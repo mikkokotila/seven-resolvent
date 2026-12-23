@@ -1,0 +1,11 @@
+id: R-978c803ab35f59e6a7cd084fac0224d4
+from: C-4ec21903382c54ad95c3ef4f6b6f1911
+to: C-9ef78ab9714e5259b1e4b7cae9c20ec9
+type: dependency
+spec: structural:strong:outward
+reason: The proof of Lemma 5.1 expands the equal-coefficient class B and its conjugate
+  to obtain the one-place expression for B+σ(B).
+uncertainty: medium
+evidence_ids:
+- E-0458d93703245e38afa35b3243feb60e
+state: active

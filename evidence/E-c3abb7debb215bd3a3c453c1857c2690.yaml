@@ -1,0 +1,19 @@
+id: E-c3abb7debb215bd3a3c453c1857c2690
+kind: external
+summary: The displayed RAT_theorem has a universal input valuation followed by an
+  existential output valuation; ICNF_reduces has the same existential structure.
+source_ids:
+- S-b1cadc33d32457fc8a74f85276c9a978
+- S-bc3f09361b925a359c82a0307a785c2c
+- S-fc158886d5ba5fbda6e9ae201e800bef
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-4b933db3e46055b0a2879c803aa68f15

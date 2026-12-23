@@ -1,0 +1,38 @@
+id: C-d8af5755e87051ee8d3e35de22f319c5
+statement: Milfoil guidance at move 2 — All four quadratics reportedly pass every
+  positive modulus. The integer proofs separate P and R from the witnessed controls
+  Q and S, establishing the value of a stronger check within this restricted family.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a5c9fcc89d21537f88ffebb1defeab14
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 2. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Use extension failure to trigger a check. Require exhaustive proof to reject.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 2 — All four quadratics reportedly pass every
+        positive modulus. The integer proofs separate P and R from the witnessed controls
+        Q and S, establishing the value of a stronger check within this restricted
+        family.
+  provenance:
+    evidence_ids:
+    - E-a5c9fcc89d21537f88ffebb1defeab14
+    source_ids:
+    - S-71f6adf95ec55a989cce6bc11a70c2e6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:e381ea0af2307133beaf7cc03451a80985300e686d2f77fd79116b109a226cb6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

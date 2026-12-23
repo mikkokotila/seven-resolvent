@@ -1,0 +1,12 @@
+id: E-9e823ba758595c6b8c8b5996d15f48c1
+kind: statement
+summary: Record the exact open obligation after this release, without treating any
+  search failure as a proof.
+source_ids:
+- S-272430a981ab55ad849cf94638c8bf82
+independent: false
+limitations:
+- Historical response to move 83. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-66c2eba5a27852e0b9150c6d24aed0ae

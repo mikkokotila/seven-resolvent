@@ -1,0 +1,37 @@
+id: C-63a45063381a51bab88dbc5681ebb937
+statement: Adynatos recorded PROVED for (((-20606):ℤ)^3+(20605)^3+(1084)^3=813 ∧ SignedCubes.RootTrial.Passes
+  (813) 1083 19522) ∧ (((-27815)… [full statement in long-statement artifact, SHA-256
+  9726f3b93e1ce61698478afb78157b838ebcbe5f4c11135ff291d8bc41528b5b]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-66dc4232cf535600a8abb16f59c2822b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-20606):ℤ)^3+(20605)^3+(1084)^3=813 ∧
+        SignedCubes.RootTrial.Passes (813) 1083 19522) ∧ (((-27815)… [full statement
+        in long-statement artifact, SHA-256 9726f3b93e1ce61698478afb78157b838ebcbe5f4c11135ff291d8bc41528b5b]
+  provenance:
+    evidence_ids:
+    - E-66dc4232cf535600a8abb16f59c2822b
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9726f3b93e1ce61698478afb78157b838ebcbe5f4c11135ff291d8bc41528b5b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

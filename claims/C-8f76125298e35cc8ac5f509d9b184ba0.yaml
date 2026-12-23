@@ -1,0 +1,33 @@
+id: C-8f76125298e35cc8ac5f509d9b184ba0
+class: observed_fact
+statement: Nanoda checked the nine named Lean results and dependencies, 38022 declarations,
+  including a fresh replay.
+uncertainty: medium
+evidence_ids:
+- E-2a32a71d08a35b46a66ce864ef45d27f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only propext, Classical.choice and Quot.sound allowed.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Nanoda checked the nine named Lean results and dependencies, 38022 declarations,
+        including a fresh replay.
+  provenance:
+    evidence_ids:
+    - E-2a32a71d08a35b46a66ce864ef45d27f
+    source_ids:
+    - S-25a74fc4486d51789cc44274f8667333
+    derivation:
+      kind: calculated
+      method: Independent kernel replay of Lean export
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

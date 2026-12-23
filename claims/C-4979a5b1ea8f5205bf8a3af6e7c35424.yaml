@@ -1,0 +1,38 @@
+id: C-4979a5b1ea8f5205bf8a3af6e7c35424
+statement: Milfoil guidance at move 183 — The higher-degree guard suffices at radicand
+  6, conditional on the full integral order and cutoff 8. Every remaining bounded
+  prime requires a prescribed root lift, including the degree-one prime above 5.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f0eb681a96945fcf97af9d195c0d486b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 183. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The root-table criterion suffices conditionally at six
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 183 — The higher-degree guard suffices at radicand
+        6, conditional on the full integral order and cutoff 8. Every remaining bounded
+        prime requires a prescribed root lift, including the degree-one prime above
+        5.
+  provenance:
+    evidence_ids:
+    - E-f0eb681a96945fcf97af9d195c0d486b
+    source_ids:
+    - S-591afcf7dacd50fd97fa0adc4e8fa173
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:82b0f0a44810923bcb23e724a7a0b51541776db5e8a784cd83d234a0a738f4e5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-40bdcd1499ba5396a02c1ffb99c31dfe
+from: C-89543c6371e4552497a80274d2bb8760
+to: C-faec5463d6d05e9a95384b017d6b9d4c
+reason: The missing audit limits the completeness claimed for the pre-import inquiry.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-5f987b362b1a5a8bb7787033359862f9
+- E-1970d07019ed53dab338955317b70234
+state: active

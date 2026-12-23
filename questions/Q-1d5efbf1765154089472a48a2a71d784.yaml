@@ -1,0 +1,17 @@
+id: Q-1d5efbf1765154089472a48a2a71d784
+question: Which diagonal cubic surface of Cassels and Guy has points everywhere locally
+  but no rational point? Verify the coefficients 5, 9, 10, 12 and distinguish projective
+  rational points from integral points in an affine chart.
+claim_ids:
+- C-d232b10963345e27bba648b8ef376416
+- C-0349611200db5497a78438eb0bb55184
+- C-172446a798a950ee9656efc8650a8b7e
+- C-c547a8ae6e2e5154a034fb36a23ea59d
+- C-71340ff737255dba82c9601dca5a6ca2
+- C-34d2554190245aa09443f1513c282f5f
+- C-d44a161cafcf532391f608351b9591c6
+- C-e9c6a7f79c3d5527bbfba35dcc2a21b3
+- C-f8a1ee2ea5045b4781e9a6591abe7afe
+- C-a9edf2881b2d538598902d81da0a94f2
+- C-7d76715b933a5ee19da38992181fbecf
+state: open

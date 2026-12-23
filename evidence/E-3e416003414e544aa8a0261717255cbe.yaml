@@ -1,0 +1,20 @@
+id: E-3e416003414e544aa8a0261717255cbe
+kind: statement
+summary: 'Source fidelity: Proposition 8.3 asserts the image for the containing family,
+  and Table 2/formula (4.4) affirm the restricted ell=2,p=5 family stated here. Exact
+  F_25 arithmetic gives all three character values as x0/x1 runs through F_5; every
+  residue occurs on a nonsingular point for every nonzero q residue, so Hensel lifting
+  applies. The statement identifies the original chart and asserts no p=2 result.
+  E20/R_L_B_P5 and the raw R_L_B_ORIGINAL keep checked and merely reported ranges
+  separate. L19 correctly supplies C05 with its q-family premise. Freshness: historical
+  policy, source as_of 2026-06-01, null review_after, correction trigger and rationale
+  are consistent with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-08340ad4303f52b992bc7fa2af017e38
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-cb300f51193a5b03a9c06a3c8e7cc60b

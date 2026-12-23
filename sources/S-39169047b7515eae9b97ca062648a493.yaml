@@ -1,0 +1,10 @@
+id: S-39169047b7515eae9b97ca062648a493
+kind: reasoning
+title: Latest main and input scope
+uri: null
+date: null
+locator: pilots/three_cubes/original and exact, repository PR 53
+excerpt: Remote and local main match e9b51d448f5186fa89c468f1128411a0f82896a8. The
+  original signed-integer inputs and equivalent product inputs each have seven UNKNOWN
+  entries in prior depth-three runs.
+access: inspected

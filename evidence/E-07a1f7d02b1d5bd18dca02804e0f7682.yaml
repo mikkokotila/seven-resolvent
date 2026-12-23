@@ -1,0 +1,12 @@
+id: E-07a1f7d02b1d5bd18dca02804e0f7682
+kind: statement
+summary: Can the same raw polynomial yield certificates that it defeats every finite
+  fixed modular test and nevertheless admits no integer solution?
+source_ids:
+- S-290c7336b55a583ca0aa9fe09cc2345b
+independent: false
+limitations:
+- Historical response to move 72. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d7d1f4a2a9b0525aae74d18fbb94fa58

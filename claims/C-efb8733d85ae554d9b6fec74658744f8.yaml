@@ -1,0 +1,45 @@
+id: C-efb8733d85ae554d9b6fec74658744f8
+class: derived_inference
+statement: Among all four ordered Boolean pairs, equality accepts 00 and 11, while
+  disequality accepts 01 and 10. Both endpoint values have support in both directions
+  for each relation.
+uncertainty: medium
+evidence_ids:
+- E-478115bf530e5e7dbe302c14d773434f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":2,"multiplier":1,"symbols":2,"width":2}
+      - controls={"u":[0,1],"v":[0,1]}
+      - hypotheses={"different":{"initial":1},"equal":{"initial":0}}
+      - projections={"word":{"offset":0,"terms":{"u":2,"v":1}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among all four ordered Boolean pairs, equality accepts 00 and 11, while
+        disequality accepts 01 and 10. Both endpoint values have support in both directions
+        for each relation.
+  provenance:
+    evidence_ids:
+    - E-478115bf530e5e7dbe302c14d773434f
+    source_ids:
+    - S-390bada41bc65535bc17b60f870cd3f0
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":2,"multiplier":1,"symbols":2,"width":2}
+      - controls = {"u":[0,1],"v":[0,1]}
+      - hypotheses = {"different":{"initial":1},"equal":{"initial":0}}
+      - projections = {"word":{"offset":0,"terms":{"u":2,"v":1}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

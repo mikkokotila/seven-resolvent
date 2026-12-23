@@ -1,0 +1,41 @@
+id: C-197309770bee5017b63981dadc8b754f
+class: observed_fact
+statement: Lean accepted generic simpleOfPrime, onPowers, powerTransfer and alignedOfRoots.
+  An eligible lift at each root with character u suffices for character r times u
+  on all elements of norm p to power r. The proof consumes one, two or three powers
+  and terminates on units. Empty root lists use the scalar branch and units.
+uncertainty: medium
+evidence_ids:
+- E-214f61f21cd35ba6bd11d6903a325ea8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Specific tested source, p prime, multiplicative character rules into ZMod
+        3 with scalar and unit vanishing, coprime norm.
+    observed: {}
+  outcome:
+    name: Prime power character induction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted generic simpleOfPrime, onPowers, powerTransfer and alignedOfRoots.
+        An eligible lift at each root with character u suffices for character r times
+        u on all elements of norm p to power r. The proof consumes one, two or three
+        powers and terminates on units. Empty root lists use the scalar branch and
+        units.
+  provenance:
+    evidence_ids:
+    - E-214f61f21cd35ba6bd11d6903a325ea8
+    source_ids:
+    - S-38f075b991b65211806767e05760cbdc
+    derivation:
+      kind: calculated
+      method: Compile with pinned Lean kernel and verify the finite shape test.
+      inputs:
+      - local-norm/powers.inc, PairedNorm.log, Alignment.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

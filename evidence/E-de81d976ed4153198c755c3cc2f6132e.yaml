@@ -1,0 +1,13 @@
+id: E-de81d976ed4153198c755c3cc2f6132e
+kind: statement
+summary: Discovered reductions increased comparison exclusions from two to six of
+  nine without closing an unrestricted cube case.
+source_ids:
+- S-34138d64129150e59033e0968b9a6e7c
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-9a07d011415c58d0aea9d21edd102b91

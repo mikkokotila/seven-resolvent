@@ -1,0 +1,113 @@
+id: S-f36945b20cd85c898add1426621702e9
+kind: conversation
+title: Adynatos research history · a65
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T14:33:05.253Z / a65
+excerpt: 'Assistant report a65
+
+  **Adynatos proved 8 of 17 known impossibilities.**
+
+
+  | Problem class | Proved |
+
+  |---|---:|
+
+  | Closest weighted three-cube analogues | **0/7** |
+
+  | Selmer and Fermat cubics | 0/2 |
+
+  | Prime and prime-square descent | 3/3 |
+
+  | Modular obstructions | 3/3 |
+
+  | Global growth contradictions | 2/2 |
+
+
+  Doubling search depth changed nothing. Zero false positives across seven represented
+  controls.
+
+
+  **The significant finding:** We now have seven [known impossible equations](https://arxiv.org/abs/2311.10008)
+  closely resembling our original problems, all surviving every finite collection
+  of modular tests. They provide a concrete benchmark for developing the missing global
+  obstruction capability.
+
+
+  All 190 tests passed. Lean and Nanoda verified the proofs. [PR #40](https://github.com/Arithmology/Adynatos/pull/40)
+  merged following authorized self-approval.
+
+
+  [Research report] · [Proof archive]
+
+  Earlier observations in this exchange
+
+  p468 · I’ll check the project instructions, then look for known impossibility results
+  close to the seven and test Adynatos on their original equations.
+
+  p469 · I’m using the Milfoil skill in the existing research thread and Canary for
+  the literature review. I’ll separate cases a single modulus can settle from cases
+  that require a global argument.
+
+  p470 · I found a close match. These are weighted sums of three signed cubes that
+  have solutions modulo every positive integer, yet a published proof rules out integer
+  solutions. I’ll test the equations as stated, without giving Adynatos the published
+  proof steps.
+
+  p471 · The test set is frozen at 24 equations. Seven are the closest weighted analogues,
+  ten test related kinds of impossibility, and seven have known solutions. I’ll count
+  a success only when Lean and Nanoda verify a proof of the original claim.
+
+  p472 · The first six weighted examples come with published local-solubility results.
+  The seventh needs a separate check because its published theorem uses projective
+  coordinates. I’ll verify directly in Lean that all seven exact equations pass every
+  finite list of modular tests.
+
+  p473 · The first pass exposed a useful distinction. Adynatos proposed intermediate
+  steps for the three equations covered by its existing descent rule. It proposed
+  none for the seven weighted equations. The final proof search is still running,
+  so I’m keeping that observation separate from the score.
+
+  p474 · Lean and Nanoda verified that all seven weighted equations pass every finite
+  list of modular tests. They also verified the seven control solutions. Those fourteen
+  checks validate the benchmark and don’t count toward Adynatos’s score.
+
+  p475 · **Adynatos proved 8 of 17 known impossibilities, including 0 of the 7 closest
+  weighted analogues.** It proved all three modular cases, three descent cases and
+  both mixed-product cases. It also left all seven represented controls open. I’ll
+  check whether a deeper search changes the result on the seven closest matches.
+
+  p476 · The proof logs confirm what worked. Three proofs used residues modulo 9,
+  three used built-in cube descent, and two used a growth inequality. Those last two
+  equations pass every modulus, so Adynatos did find global contradictions in a related
+  class. The deeper run and regression suite are still running.
+
+  p477 · [PR #40](https://github.com/Arithmology/Adynatos/pull/40) contains the reproducible
+  benchmark and independent checks. The engine is unchanged. GitHub has no configured
+  checks for this repository, so I’m running the regression suite locally before merging.
+
+  p478 · The independent replay confirmed all eight proofs. Canary’s review also confirmed
+  the Cassels–Guy coefficients and the implication for integer solutions. It relied
+  on a later published account, so I’m keeping that distinct from an independent verification
+  of the original impossibility proof.
+
+  p479 · 126 of 190 regression tests have passed so far, with no failures. The six-round
+  search is using the same 24 inputs and no additional hints, so we can see whether
+  more search alone helps.
+
+  p480 · **8 of 17 known impossibilities proved. 0 of 7 closest weighted analogues
+  proved.** Lean and Nanoda verified the eight proofs and confirmed that every one
+  of the seven passes all fixed modular tests. No false positives on the seven controls.
+
+
+  [PR #40](https://github.com/Arithmology/Adynatos/pull/40) is open. 131 of 190 tests
+  have passed, with no failures. The deeper search is still running.
+
+  p481 · **All 190 tests passed, with no skips.** Doubling search depth from three
+  rounds to six produced the same eight proofs through the same methods. All seven
+  weighted cases stayed open. I’m finishing the independent replay and merge checks.
+
+  p482 · [PR #40](https://github.com/Arithmology/Adynatos/pull/40) is merged. Local
+  `main` matches GitHub. I’ve packaged both search runs and the independent checks,
+  and I’m recording the final result in the same Milfoil thread.'
+access: inspected

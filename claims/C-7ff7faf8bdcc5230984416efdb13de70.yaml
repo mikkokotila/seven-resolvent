@@ -1,0 +1,35 @@
+id: C-7ff7faf8bdcc5230984416efdb13de70
+class: derived_inference
+statement: 'Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10, identify
+  the Cassels–Guy surface as S: 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 over Q.'
+uncertainty: medium
+evidence_ids:
+- E-0861502e78d456a99f82e40dd3d411bc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10, identify
+        the Cassels–Guy surface as S: 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 over Q.'
+  provenance:
+    evidence_ids:
+    - E-0861502e78d456a99f82e40dd3d411bc
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

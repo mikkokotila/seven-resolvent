@@ -1,0 +1,15 @@
+id: E-0d3ad5f341ad5c438fbe94c6f0b8a146
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","quotient_square","PROVED","AdynatosClaim_quotient_square"],["audit169","quotient_square","PROVED","AdynatosClaim_quotient_square"],["audit170","quotient_square","PROVED","AdynatosClaim_quotient_square"],["audit167","quotient_square","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-d26074cd3055561494ce941b0de84970
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-08f7cb41d3c9516797781b92e82cbf17

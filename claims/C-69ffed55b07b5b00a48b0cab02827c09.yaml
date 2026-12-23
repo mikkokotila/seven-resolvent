@@ -1,0 +1,37 @@
+id: C-69ffed55b07b5b00a48b0cab02827c09
+statement: Milfoil guidance at move 190 — The reported replay verifies a limitation
+  of the character projection. The benchmark remains at 13/17 automatic exclusions
+  and 16/17 including assisted proofs.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-04e631487f0d5404a97850b7ee88c923
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 190. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The character limitation is checked. q=71 remains UNKNOWN.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 190 — The reported replay verifies a limitation
+        of the character projection. The benchmark remains at 13/17 automatic exclusions
+        and 16/17 including assisted proofs.
+  provenance:
+    evidence_ids:
+    - E-04e631487f0d5404a97850b7ee88c923
+    source_ids:
+    - S-d2dc164c4cb2510fb6af9b3b47fa7002
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:31c11ddf0f245b406e8b92a48e583eaebadc79fa727a6a283f74523667a4ad25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

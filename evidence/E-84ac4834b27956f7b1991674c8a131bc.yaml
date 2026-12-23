@@ -1,0 +1,14 @@
+id: E-84ac4834b27956f7b1991674c8a131bc
+kind: statement
+summary: Compare two possible universal directions. First exploit an integer-dependent
+  norm, factor allocation or reciprocity constraint beyond raw modular tests. Second
+  derive exact growth or reduction of canonical representatives through an unbounded
+  divisibility chain, with the same tests imposed on controls.
+source_ids:
+- S-ec6b2663522b562a9f9c4c9f1ace1511
+independent: false
+limitations:
+- An equivalent reformulation alone cannot decide any target.
+premise_claim_ids: []
+claim_ids:
+- C-268d0c1869d85a91bf3af02c08694dd3

@@ -1,0 +1,34 @@
+id: C-73135e4f144855d29bb0d68eab3389c7
+statement: Adynatos recorded PROVED for SignedCubes.SlopeTrial.Trial 732
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-38e98d7a5b63508dad459c7d4741a246
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.SlopeTrial.Trial 732
+  provenance:
+    evidence_ids:
+    - E-38e98d7a5b63508dad459c7d4741a246
+    source_ids:
+    - S-ca728db01b0c59309b34240c3e9cdb6e
+    - S-cc34e7f6789b547aa3cda12c0e0a2880
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5a0232644f8d559a5fd1784a882657d653d980b47e995bd11f69d12000251fa0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-5cd971a269695e078c8dfda26a7333fb
+kind: reasoning
+title: Automatic benchmark
+uri: null
+date: null
+locator: transfer/bench53/audit.json and exported sources
+excerpt: Automatic depth 3 delivered 16 of 17 exact integer target proofs, 76952 declarations,
+  Lean and Nanoda PASS, all statements identical to inputs. The seventh weighted claim
+  at 71 and all seven represented controls remain UNKNOWN. No prior application modules
+  or earlier reductions in imported laws.
+access: inspected

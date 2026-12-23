@@ -1,0 +1,37 @@
+id: C-734f97e5402c59db824b207ec549fddd
+statement: Adynatos recorded PROVED for Adynatos.Offset.Progression 975 63 ∧ Adynatos.Offset.Unbounded
+  975
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a60c014c9d5857419a01ab2eb500d5b2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 975
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Offset.Progression 975 63 ∧ Adynatos.Offset.Unbounded
+        975
+  provenance:
+    evidence_ids:
+    - E-a60c014c9d5857419a01ab2eb500d5b2
+    source_ids:
+    - S-52b9c3f624c55bdd8f7970a29298c3d0
+    - S-d01eaa3c01385fe5ba08fc7acb39e03c
+    - S-1e7870e6038652d8b559d135cae9112c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5e7bc0ef711de8325b70dc10eae6a23f14741e4cd354aae9fcebcffecd709560
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

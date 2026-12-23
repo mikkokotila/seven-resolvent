@@ -1,0 +1,15 @@
+id: E-6435deedb4915bc4bac29e802abbbb95
+kind: derivation
+summary: LocalNorm.lean compiles the denominator cancellation theorem and two residue
+  implications over any domain with well-founded divisibility. NormBasis.lean now
+  proves the norm polynomial by the actual multiplication determinant and clears denominators
+  of every element of any cubic field with a power basis. It derives both implications
+  for Algebra.norm.
+source_ids:
+- S-9985f666bb275278a7bf60ebaca518b5
+independent: false
+limitations:
+- No end-to-end exported refutation or concrete ideal character yet
+premise_claim_ids: []
+claim_ids:
+- C-a041fd08b9c3514aadcf2ee936141dd2

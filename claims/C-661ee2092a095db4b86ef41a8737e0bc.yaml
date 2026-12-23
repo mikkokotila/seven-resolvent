@@ -1,0 +1,47 @@
+id: C-661ee2092a095db4b86ef41a8737e0bc
+class: decision
+statement: Take the all-shift warning at 44 further. Try proving that arbitrarily
+  large z survive the signed-divisor, sign, height and finite fixed-sum checks for
+  each eligible r in an unbounded class. For each k find a seed d=1 or 17 with x+y=−d,
+  z=u, 3M dividing x³+y³+u³−k, gcd(y,M)=1, and d dividing k−u³. M=5135130 contains
+  all the current auxiliary moduli. For r≡1 modulo 3Md with bijective cubing, CRT
+  gives arbitrarily large z ≡ u modulo 3Md with r dividing k−z³. Then s=−dr divides
+  k−z³ and the registered sum is right modulo M. Check this and all control permutations.
+uncertainty: medium
+evidence_ids:
+- E-2b9b8e3832a35196a6d9debe5bbddb09
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - New universal limitation test. It is a test of the chosen r and registered
+        moduli only.
+    observed: {}
+  outcome:
+    name: Guarded family
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Take the all-shift warning at 44 further. Try proving that arbitrarily
+        large z survive the signed-divisor, sign, height and finite fixed-sum checks
+        for each eligible r in an unbounded class. For each k find a seed d=1 or 17
+        with x+y=−d, z=u, 3M dividing x³+y³+u³−k, gcd(y,M)=1, and d dividing k−u³.
+        M=5135130 contains all the current auxiliary moduli. For r≡1 modulo 3Md with
+        bijective cubing, CRT gives arbitrarily large z ≡ u modulo 3Md with r dividing
+        k−z³. Then s=−dr divides k−z³ and the registered sum is right modulo M. Check
+        this and all control permutations.
+  provenance:
+    evidence_ids:
+    - E-2b9b8e3832a35196a6d9debe5bbddb09
+    source_ids:
+    - S-c065d443a3ee548fbc2c593fc20a6463
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - work/ScaleSearch/seed41.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

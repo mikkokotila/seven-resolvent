@@ -1,0 +1,12 @@
+id: E-9136d0dcdd2057a285bceabb16925918
+kind: statement
+summary: Five of the nine initial misses had verified proofs at this historical checkpoint.
+source_ids:
+- S-071c3beaa4bd5a1a8cf1ee07b40b5dce
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-74310e51215056609312c0ea2817e73e

@@ -1,0 +1,12 @@
+id: E-24d7ec0cf7d25bc19d8792c05c5a6120
+kind: external
+summary: Selmer cubic 3x³+4y³+5z³=0 has no nontrivial rational zero. The test uses
+  z≠0.
+source_ids:
+- S-5bc89486c1735ff8bdfeef56aa0642e3
+independent: false
+limitations:
+- Distinct from a fixed nonzero integer on the right.
+premise_claim_ids: []
+claim_ids:
+- C-72e1a1745acb5ea89fe62d43b44b8f3f

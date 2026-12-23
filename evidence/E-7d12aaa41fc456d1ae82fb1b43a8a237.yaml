@@ -1,0 +1,12 @@
+id: E-7d12aaa41fc456d1ae82fb1b43a8a237
+kind: statement
+summary: Integrate the signed divisibility gap test with polynomial discovery. Also
+  test it against primitive rational witnesses on generated families.
+source_ids:
+- S-69635aadf6015444a34250d121884342
+independent: false
+limitations:
+- No implication for all integral points without a covering theorem.
+premise_claim_ids: []
+claim_ids:
+- C-bfd59668a3e057f4962f4232691fb4be

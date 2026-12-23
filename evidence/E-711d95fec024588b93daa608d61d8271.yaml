@@ -1,0 +1,20 @@
+id: E-711d95fec024588b93daa608d61d8271
+kind: external
+summary: Keating fixes a complete discretely valued base with perfect residue field
+  of characteristic p and a finite separable totally ramified extension. For nonzero
+  x, C01 equates the normalized valuations of N(x) and x, so either is nonnegative
+  exactly when the other is. Zero and its norm are both integral.
+source_ids:
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C01. The cited theoretical reports are reused for those premises
+  and in the associated link-evidence records; they do not supply independent replications
+  of this derived proposition.'
+premise_claim_ids:
+- C-ca98c8865fa75468bfa4bcdc3b96905a
+claim_ids:
+- C-bc4c8286b93c5379b03009659974a32b

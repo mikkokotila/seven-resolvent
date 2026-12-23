@@ -1,0 +1,12 @@
+id: E-c3fb04f28953517391f35775e26d1c01
+kind: statement
+summary: Results by export, case, status and theorem · [["audit24","control_linear","UNKNOWN",null]]
+source_ids:
+- S-7793f2e48e565ca49f09a226e412c24a
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-5a7599c3499355a7b063656574d66621

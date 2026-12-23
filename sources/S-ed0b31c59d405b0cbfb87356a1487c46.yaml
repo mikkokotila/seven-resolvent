@@ -1,0 +1,85 @@
+id: S-ed0b31c59d405b0cbfb87356a1487c46
+kind: conversation
+title: Adynatos research history · a42
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T10:36:21.483Z / a42
+excerpt: 'Assistant report a42
+
+  **Adynatos now discovers and formally verifies exhaustive coverage** for constant,
+  linear and quadratic integer families within its supported domain.
+
+
+  The seven-target experiment produced a stronger result than expected.
+
+
+  **We proved that no finite collection of the quadratic families we previously used
+  can exhaust the modular candidates**, regardless of how many finite congruence tests
+  we add.
+
+
+  This holds for all seven targets and 81 independently represented controls. All
+  seven original problems remain open.
+
+
+  The engine also proved three complete impossibility benchmarks using its new coverage
+  machinery.
+
+
+  - 104 tests passed.
+
+  - Lean and Nanoda verified 30 proof roots.
+
+  - [PR #18](https://github.com/Arithmology/Adynatos/pull/18) was self-approved through
+  bit-mis and merged.
+
+
+  **The next frontier is discovering solution-dependent partitions** that provably
+  cover every exact solution, allowing infinitely many branches to be handled by one
+  argument.
+
+
+  [Download the verified proofs]( [local artifact]
+
+  Earlier observations in this exchange
+
+  p254 · I’ll check the latest Adynatos code, then build a reusable coverage check
+  and test it against the seven targets and the known solutions.
+
+  p255 · The existing engine can prove individual families impossible. It still needs
+  a separate proof that every candidate belongs to one of them. I’ll add that check
+  and make it report an uncovered range when it can prove one exists.
+
+  p256 · I found a general way to test the previous result. A finite list of growing
+  quadratic sequences leaves arbitrarily long gaps. I’m formalizing that in Lean,
+  along with a positive check for collections that really do cover every natural number.
+
+  p257 · The coverage checker now handles constants, linear progressions and quadratics
+  together. I’m connecting it to the power-gap search so a proof over all integers
+  must account for both signs and every value before the infinite ranges begin.
+
+  p258 · Lean checked the stronger result. For any finite collection of these quadratic
+  families and any finite list of moduli, there are arbitrarily large triples that
+  pass every congruence and avoid the families on all three coordinates. Those triples
+  are modular witnesses. Exact equality remains open.
+
+  p259 · The new search proved three unrestricted benchmark equations involving squares,
+  cubes and fourth powers. All three solvable controls stayed open. Lean also rejected
+  a deliberately damaged cover that omitted one integer. I’ll now run the audit on
+  the exact 1,875 progressions from the previous test.
+
+  p260 · The audit found infinitely many missed magnitudes for each of the seven targets.
+  Lean and Nanoda also verified the same limitation for all 81 represented control
+  levels. A coverage gap tells us where the method falls short. It gives no evidence
+  that a target is impossible.
+
+  p262 · PR #18 is open. I extracted the evidence archive and replayed all 30 proof
+  roots successfully. The remaining regression tests are still running.
+
+  p263 · All 104 tests passed, and the PR is current with main with no open review
+  threads. I’m finishing one repeat run of the coverage tests after tightening how
+  the checker handles redundant progressions.
+
+  p264 · The repeat run passed and PR #18 merged. I’ll verify that main contains the
+  tested code and schedule the ten-minute follow-up check.'
+access: inspected

@@ -1,0 +1,37 @@
+id: C-8fd45119ad40530b9acb0bcea8091627
+statement: Adynatos recorded PROVED for (((-2330):ℤ)^3+(2158)^3+(1375)^3=687 ∧ SignedCubes.RootTrial.Passes
+  (687) 1203 955) ∧ (((-4966):ℤ)^3… [full statement in long-statement artifact, SHA-256
+  f06aadcbfc9354bebc2e653ba3a0c3eee878e0edfd9baf141ea1772a3579c1d8]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8dd6d98524b25f849c63c796cacd18d3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol96
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-2330):ℤ)^3+(2158)^3+(1375)^3=687 ∧ SignedCubes.RootTrial.Passes
+        (687) 1203 955) ∧ (((-4966):ℤ)^3… [full statement in long-statement artifact,
+        SHA-256 f06aadcbfc9354bebc2e653ba3a0c3eee878e0edfd9baf141ea1772a3579c1d8]
+  provenance:
+    evidence_ids:
+    - E-8dd6d98524b25f849c63c796cacd18d3
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f06aadcbfc9354bebc2e653ba3a0c3eee878e0edfd9baf141ea1772a3579c1d8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

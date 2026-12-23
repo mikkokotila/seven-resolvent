@@ -1,0 +1,22 @@
+id: E-33f924dd97c55d2689e665263bed8510
+kind: external
+summary: Booker factors N = k − z³ as (x + y)(x² − xy + y²), then uses the positive
+  divisor d = |x + y|. On N ≠ 0, q = |N|/d is fixed by that same d, not a free quadratic
+  coefficient. The displayed equality q = 3t² − 3dt + d² gives the integer quadratic
+  3t² − 3dt + d² − q = 0. Computing B² − 4AC from A = 3, B = −3d and C = d² − q gives
+  D = 12q − 3d². Its failure to be a nonnegative integer square excludes integer t
+  for this fixed candidate. This arithmetic normalization is the investigator’s derivation
+  from the source coefficients.
+source_ids:
+- S-411c970c6cfc50e5a53662f13960b656
+- S-33616737f869500a84f5f16497fe7162
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Direct primary support for
+  C1, but not independent of E2–E4: the evidence reuses the same Booker algebraic
+  analysis, rather than a separate proof study or dataset. Independence is unnecessary
+  for C1’s one-source attribution.'
+premise_claim_ids: []
+claim_ids:
+- C-4d7ab455fd1e5138adf92b2fea3ddf1f

@@ -1,0 +1,33 @@
+class: derived_inference
+evidence_ids:
+- E-9070e9f3fd76506ba605dd4acb6562e7
+id: C-002b0b9e59695e61ad339871a704a1fc
+statement: Inconclusive for both hypotheses.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#assessment
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Inconclusive for both hypotheses.
+  provenance:
+    evidence_ids:
+    - E-9070e9f3fd76506ba605dd4acb6562e7
+    source_ids:
+    - S-40d2d140a4035badb28f4cffb178aa10
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#assessment
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

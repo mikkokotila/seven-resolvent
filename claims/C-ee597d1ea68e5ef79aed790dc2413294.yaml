@@ -1,0 +1,38 @@
+id: C-ee597d1ea68e5ef79aed790dc2413294
+statement: 'Adynatos recorded PROVED for ∀ k : ℤ, (∀ z x y : ℤ, x^3+y^3+z^3≠k) ↔ ∀
+  z s q : ℤ, ∀ T : ℕ, k-z^3=s*q → 4*q-s^2=3*T → ∃ p e : ℕ, p.Prime ∧ p ∣ T ∧ p^e ∣
+  T^2 ∧ ∀ w : ℤ, ¬ w^2 ≡ (T:ℤ) [ZMOD (p:ℤ)^e]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4caa2d028e615f309ce17c478e099f63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ k : ℤ, (∀ z x y : ℤ, x^3+y^3+z^3≠k) ↔
+        ∀ z s q : ℤ, ∀ T : ℕ, k-z^3=s*q → 4*q-s^2=3*T → ∃ p e : ℕ, p.Prime ∧ p ∣ T
+        ∧ p^e ∣ T^2 ∧ ∀ w : ℤ, ¬ w^2 ≡ (T:ℤ) [ZMOD (p:ℤ)^e]'
+  provenance:
+    evidence_ids:
+    - E-4caa2d028e615f309ce17c478e099f63
+    source_ids:
+    - S-f2ca77b124e05cd2bb28580f0800587e
+    - S-75fbd33c8af857799343bde32eb4baa8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 846c071d02fb1a5a1f169c2412d2fb63129bdec0ccc1a5163ff6cf1774ba4302
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

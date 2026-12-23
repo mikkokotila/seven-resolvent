@@ -1,0 +1,12 @@
+id: S-09d0ccf74a5f537299b295f280a954df
+kind: reasoning
+title: Discovery route
+uri: null
+date: null
+locator: lean/PairedNorm.lean and engine/affine_image.py
+excerpt: Split a diagonal four-term polynomial into two binary forms. For each pure
+  order and orientation the coefficient ratio fixes a direction up to a rational cube.
+  Enumerate bounded coordinates for a multiplier of the necessary signed norm, retaining
+  denominators made integral by proved congruences. Seek a polynomial Bézout identity
+  for the first adjugate with integer coefficients.
+access: inspected

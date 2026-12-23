@@ -1,0 +1,11 @@
+id: E-572ee4122774516dae564f1d7977c88d
+kind: statement
+summary: Which prerequisites block a direct transfer?
+source_ids:
+- S-7b30cd1837e459f1b79673163d25bc0c
+independent: false
+limitations:
+- Historical response to move 155. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1afa73ddc9bd57d0ae85144305631d15

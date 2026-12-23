@@ -1,0 +1,206 @@
+id: S-516e3d86a81056ff92c57547c892c3c7
+kind: conversation
+title: Adynatos research history · a54
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T20:43:32.370Z / a54
+excerpt: 'Assistant report a54
+
+  **0 of 7 settled.** All seven remain open in Adynatos.
+
+
+  | Result | Verified |
+
+  |---|---:|
+
+  | Infinite families excluded through integrality | 7/7 |
+
+  | Limitations of adaptive modular reasoning proved | 7/7 |
+
+  | Global impossibility proved | 0/7 |
+
+
+  **The breakthrough is methodological.** Adynatos can now formally prove when an
+  entire class of arguments cannot succeed.
+
+
+  The remaining gap is finding a genuinely global integer obstruction that escapes
+  these limitations.
+
+
+  Lean and Nanoda passed. All 142 tests passed. Both [PR #28](https://github.com/Arithmology/Adynatos/pull/28)
+  and [PR #31](https://github.com/Arithmology/Adynatos/pull/31) were self-approved
+  and merged.
+
+
+  [Gödel research report] · [Milfoil evidence ledger]
+
+  Earlier observations in this exchange
+
+  p347 · I’ll read the project instructions, check the latest remote, and resume the
+  same Milfoil thread. Then I’ll integrate the proof checks into Adynatos, run the
+  seven targets and controls, and take the work through review and merge.
+
+  p348 · I’m using the Milfoil skill in the existing research world. I verified the
+  thread and the two audited Canary reviews. The remote has advanced to PR #26, so
+  I’ll check what the latest engine already covers before adding anything.
+
+  p349 · Milfoil recommended looking for quantities that must be integers but fall
+  strictly between consecutive integers. I’ll build that as a general proof rule.
+  The seven targets will test whether it can exclude whole families of rational solutions
+  and whether those families cover the original integer problem.
+
+  p350 · The first search found a candidate obstruction for six targets. Reversing
+  one direction in the same search found one for 633 as well. I’ll now check all seven
+  in Lean and test that the rule rejects examples with genuine integer solutions.
+  These candidates cover specific families, so the full problems remain open.
+
+  p351 · Lean checked the core divisibility lemma. I’ve connected it to Adynatos’s
+  theorem search and started testing equations with growing quotients, exact equality,
+  and zero divisors. I’ll also check that the rational families reach arbitrarily
+  large reduced denominators.
+
+  p352 · Lean and Nanoda verified four complete impossibility proofs, including one
+  where the quotient grows without bound. All three soluble controls stayed open.
+  A separate PR is changing the same search entry point, so I’ll reconcile the branches
+  before merging.
+
+  p353 · All seven family proofs passed both checkers. The same proof also passed
+  for 3 and 6 alongside explicit integer solutions. That confirms the coverage gap
+  matters. I’ll now test a necessary inequality that applies to every possible integer
+  triple, including points outside the generated families.
+
+  p354 · The direct search returned `UNKNOWN` for all seven. I also found triples
+  that pass the new divisibility checks for all three pairs while missing the target.
+  I’ll have Lean verify both the global condition and those counterexamples, so we
+  know exactly what the condition can rule out.
+
+  p355 · Both checkers verified the global result for all seven. They also verified
+  its limit. Requiring every transformed divisibility and size bound is equivalent
+  to the original pair divisibility. For 114, the triple \((-91,-79,74)\) passes all
+  three pair checks and agrees modulo 9, yet its cubes don’t sum to 114. I’ll include
+  that counterexample in the PR.
+
+  p356 · **0 of 7 proved impossible.** Lean and Nanoda verified one infinite family
+  exclusion per target and a condition covering every integer triple. They also verified
+  that this condition adds no restriction beyond the original divisibility check.
+  Four separate impossibility problems were proved completely. The full regression
+  suite is running. The changes are local and haven’t merged yet.
+
+  p357 · All seven counterexamples fail modulo 7. That confirms the projection test
+  alone misses cases an existing check catches. I’ll document that limit in the PR.
+  I’m using the GitHub CLI to pin the required author and self-review accounts, since
+  the connector doesn’t offer account selection.
+
+  p358 · **Partly.** Adynatos has proved limits of specific methods. The new projection
+  result is one example. It still lacks a general way to discover those limits and
+  use them to choose the next argument. I’ll finish [PR #28](https://github.com/Arithmology/Adynatos/pull/28),
+  then take that gap through Russian-language research, Canary, and the same Milfoil
+  thread.
+
+  p359 · I’ll use **Gödel** as the heading and keep three outcomes distinct throughout
+  the research: a failed search, a proved limitation of a method, and independence
+  from a specified axiom system.
+
+  p360 · The proof traces caught a benchmark issue. An older rule solved one example
+  before the new integrality rule ran. I’ve changed that example and kept the test
+  strict. Each of the four proofs must show that it used the new rule. Both seven-target
+  pilots passed fresh replay.
+
+  p361 · All four benchmark proofs now use the new rule, and Nanoda replayed them
+  successfully. The three soluble controls stayed open. PR #28 has no outstanding
+  review threads. The full regression run has reached test 44 with no failures.
+
+  p362 · PR #27 merged while testing was underway. I resolved the two conflicts, kept
+  its cubic rule ahead of the new integrality check, and pushed the combined branch.
+  I restarted verification on that revision so the result covers all 142 current tests.
+
+  p363 · The combined branch passed all six new tests. The direct search also returned
+  `UNKNOWN` for all seven targets after the cubic rule was added. The remaining regression
+  tests are still running.
+
+  p364 · 71 of 142 tests have passed, with no skips. My reporting script misread two
+  successful runs because proof output appeared after Python’s `OK` line. I checked
+  the raw logs and updated the report to verify each test by name.
+
+  p365 · All 142 tests passed on the updated branch, with zero skips. I’ll record
+  the authorized self-approval as `bit-mis`, merge PR #28, and verify the remote before
+  moving to **Gödel**.
+
+  p366 · [PR #28](https://github.com/Arithmology/Adynatos/pull/28) merged at `b7835f2`.
+  Local `main` matches GitHub. I’m starting **Gödel** with a check of what Adynatos
+  can already certify, then I’ll compare Russian originals with later work and send
+  the audited findings to the same Milfoil world.
+
+  p367 · I’m using the PDF skill to check the original Russian papers. Orevkov’s work
+  looks particularly relevant because it compares proof lengths with and without intermediate
+  lemmas. That gives us a concrete test for when changing proof methods may help.
+
+  p368 · I found a documented case of independent rediscovery. Mal’tsev applied compactness
+  to algebra, and Henkin and Robinson later rediscovered the theorem. I’ll test whether
+  it gives Adynatos a stronger certificate for the seven, with answers that stay consistent
+  even when a proof method keeps refining its moduli.
+
+  p369 · Lean and Nanoda verified the **Gödel** experiment. For every target, one
+  compatible family answers all positive moduli, including later refinements. On a
+  separate equation, the same formal method cannot derive a contradiction, while Adynatos’s
+  exact integrality rule proves impossibility. That gives us a checked reason to switch
+  methods.
+
+  p370 · **0 of 7 proved impossible. All seven remain open in Adynatos.** Lean and
+  Nanoda verified that every target admits compatible solutions across all positive
+  moduli. That rules out a contradiction using only those congruences and their compatibility.
+  The gap is whether any compatible family comes from one fixed integer triple. PR
+  #28 is merged. The new Gödel proofs are in the research dossier.
+
+  p371 · I’m testing a stronger statement for the seven. If we keep every residue
+  in a finite set of observations, can we still extend those answers consistently
+  in a way that cannot come from integers? I’m including 3 and 6 as controls because
+  we know they have integer solutions.
+
+  p372 · The stronger statement passed Lean and Nanoda for all seven, and for 3 and
+  6. Any finite set of residues from a compatible family also fits a compatible family
+  with no integer lift. So finite observations cannot certify that a particular family
+  comes from integers. The controls show why this still leaves open whether some other
+  family lifts.
+
+  p373 · I’ve formalized what changes when a method chooses its next modulus based
+  on earlier answers. I’ll put the checked Gödel proofs and a reproduction command
+  in a separate research PR. That keeps the results available in Adynatos while the
+  automatic method selector remains a research proposal.
+
+  p374 · **Adynatos has settled 0 of 7.** Lean and Nanoda verified that even when
+  a method chooses each modulus from earlier answers, a finite run can be reproduced
+  by compatible residues that come from no integer triple. The remaining question
+  is whether *any* compatible family comes from one integer triple.
+
+  p375 · The combined replay passed Lean and Nanoda on all 11 claims, including four
+  controls. Two controls, 3 and 6, have known integer solutions and still exhibit
+  the same modular limitation. That rules out using this limitation alone as evidence
+  of impossibility.
+
+  p376 · I’ve generalized the observer proof beyond cubes. The new check asks whether
+  a method that sees only residues can ever soundly certify a lift, even if it may
+  stay silent on other inputs. I’m verifying that stronger statement now.
+
+  p377 · The universal proof passed. Under the matching condition we proved for all
+  seven, any sound method restricted to residue queries must withhold every positive
+  lift verdict. The proof still allows exact integer arguments. I’m publishing it
+  with the controls and replay command.
+
+  p378 · [PR #31](https://github.com/Arithmology/Adynatos/pull/31) is open. Canary’s
+  two Gödel reviews supported 33 claims across seven papers. I verified those claims
+  in the same Milfoil thread and kept three that needed correction out of the evidence.
+  The review found historical rediscovery, with no evidence of a current blind spot
+  in Western research.
+
+  p379 · I changed 114’s rational witness from 19 to 20 in a temporary copy. Lean
+  rejected the false equality and the pipeline issued no certificate. I also confirmed
+  that the valid export keeps all seven integer questions marked `UNKNOWN`.
+
+  p380 · 122 of 142 regression tests have passed. Three test groups are still running.
+  PR #31 is current with `main`, with no conflicts or outstanding review comments.
+
+  p381 · All 142 tests passed with zero skips. I’ll record the authorized self-approval
+  as `bit-mis`, merge PR #31, and verify the resulting commit on `main`.'
+access: inspected

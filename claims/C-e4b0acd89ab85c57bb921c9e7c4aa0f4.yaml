@@ -1,0 +1,33 @@
+id: C-e4b0acd89ab85c57bb921c9e7c4aa0f4
+statement: Adynatos recorded PROVED for ThreeCubes.Survives 633 211
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b63b54d916805d61858cd7d5d34f47e4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for survivors_633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for ThreeCubes.Survives 633 211
+  provenance:
+    evidence_ids:
+    - E-b63b54d916805d61858cd7d5d34f47e4
+    source_ids:
+    - S-e1db3474ccdc52bb90719f74a0714c68
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5601f3c8939be8f86ec26d284f4eb16001e8c76189632e3eadb2e2ff87f8075b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

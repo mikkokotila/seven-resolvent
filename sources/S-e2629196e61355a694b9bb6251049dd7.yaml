@@ -1,0 +1,10 @@
+id: S-e2629196e61355a694b9bb6251049dd7
+kind: reasoning
+title: Adynatos full regression
+uri: null
+date: null
+locator: godel/regression.txt
+excerpt: All 142 local regression tests in 23 modules passed with zero skips, verified
+  by matching test names to discovery. PR 31 provided no remote CI checks. The module-specific
+  replay, independent Nanoda recheck and mutation test are separate.
+access: inspected

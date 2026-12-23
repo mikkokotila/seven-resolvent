@@ -1,0 +1,20 @@
+id: E-d3660f8a403d5221b23928173b04d4d9
+kind: external
+summary: The exact-monoid portion of the comparison requires Theorem 1’s algebraic
+  transportation condition for the guarantee over all acyclic schemas.
+source_ids:
+- S-c4a3da8af37d5ed391cd783469fac88d
+- S-aa0c4c87bf75510aaeb15864acbf2ce0
+- S-b0390b8c6de15fd4b79d7f200ccd6dff
+- S-6c0b3133d1a95946aa9f8aa0929c82b9
+- S-caa35b15efdb5863883ed0e37935cd87
+- S-34eb9bf698d85f1a9bd2d4bf5555f8d9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

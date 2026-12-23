@@ -1,0 +1,11 @@
+id: E-3c74c6b421ee55f08b3282b2d29a67bc
+kind: statement
+summary: Results by export, case, status and theorem · [["audit146","firstDigit","PROVED","normExclusion_0_0_7_2"]]
+source_ids:
+- S-597a2d77fc4a5efb8c58c65955ae76b6
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-cfb284c218f25147a7d450be02a84440

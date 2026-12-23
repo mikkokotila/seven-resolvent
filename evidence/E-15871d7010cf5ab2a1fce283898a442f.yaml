@@ -1,0 +1,21 @@
+id: E-15871d7010cf5ab2a1fce283898a442f
+kind: external
+summary: The acquired title pages explicitly date the Atserias–Dalmau manuscript September
+  2, 2005 and the Ben-Sasson–Wigderson manuscript April 25, 2002. Catalog dates are
+  bibliographic metadata, not evidence that these exact manuscripts were published
+  on those dates.
+source_ids:
+- S-33699a56d67e5dab8ac8f21c01791458
+- S-d7b0e4bf14815f88a97364d4fcb24541
+- S-4d28c8ba8b465e838ba77c8c5d84abc1
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. The exact dated title pages
+  establish the two acquired manuscript editions. This documentary check reuses the
+  S-AD and S-BW source documents; it does not inspect their final journal versions
+  or add independent theorem evidence.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-bc10854cded952869bd49919debbbba5

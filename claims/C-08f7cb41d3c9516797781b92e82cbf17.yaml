@@ -1,0 +1,39 @@
+id: C-08f7cb41d3c9516797781b92e82cbf17
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b k : ℤ, 0<a → 0<b → 0<k
+  → a^2+b^2=(a*b+1)*k → ¬ (∃ t : ℤ, k=t^2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0d3ad5f341ad5c438fbe94c6f0b8a146
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quotient_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b k : ℤ, 0<a → 0<b → 0<k
+        → a^2+b^2=(a*b+1)*k → ¬ (∃ t : ℤ, k=t^2) → False'
+  provenance:
+    evidence_ids:
+    - E-0d3ad5f341ad5c438fbe94c6f0b8a146
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-d26074cd3055561494ce941b0de84970
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3adfc602a23fc08d299d02d187365e651f30b6f1aa7c1e086ebcf80377d3cd19
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

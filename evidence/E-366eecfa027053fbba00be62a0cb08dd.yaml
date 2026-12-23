@@ -1,0 +1,17 @@
+id: E-366eecfa027053fbba00be62a0cb08dd
+kind: derivation
+summary: The combined-equation native search and independent replay verified 5459
+  declarations. It proved four of five including a norm, a quotient gap, a cubic product
+  and an inconsistent constant. The represented control stayed UNKNOWN. Lean separately
+  accepted the conditional 114 implication with both continuation goals. All seven
+  proposed 11/32 and 12/32 bounds, with automatically chosen cutoffs ranging from
+  13 to 27.
+source_ids:
+- S-0f0277e8b87158009cf7ca9daf23313d
+independent: false
+limitations:
+- The generated branch search is pending. A failed initial harness execution was corrected
+  before the 25-case run. No closure of the seven yet.
+premise_claim_ids: []
+claim_ids:
+- C-3ecfe94b77fc51b39ded8ffb582e884e

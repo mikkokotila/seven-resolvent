@@ -1,0 +1,42 @@
+id: C-2c96629a14c35c5eb24de1567c225f71
+statement: Milfoil guidance at move 214 — Run the known q=431 success through the
+  same uncached depth-three driver with paired_forms enabled and disabled, requiring
+  a freshly generated map in the enabled proof’s independently replayed dependencies.
+  Log rule entry, arithmetic eligibility and attempted maps for both presentations
+  of each of the seven to distinguish bypass from rejection or unsuccessful search.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-3ec1bcf89729580395279ffeba79b9b3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 214. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Use q=431 as the positive control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 214 — Run the known q=431 success through the
+        same uncached depth-three driver with paired_forms enabled and disabled, requiring
+        a freshly generated map in the enabled proof’s independently replayed dependencies.
+        Log rule entry, arithmetic eligibility and attempted maps for both presentations
+        of each of the seven to distinguish bypass from rejection or unsuccessful
+        search.
+  provenance:
+    evidence_ids:
+    - E-3ec1bcf89729580395279ffeba79b9b3
+    source_ids:
+    - S-5710111d26ab51fdab64ee54370c869f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:32460794042ac1c4a6c379655a8d4c3b45aa090e5589c3040573550e983d54d3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

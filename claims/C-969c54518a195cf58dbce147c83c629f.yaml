@@ -1,0 +1,38 @@
+id: C-969c54518a195cf58dbce147c83c629f
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ (a b m : ℤ) (n : ℕ), a ≡ b
+  [ZMOD m] → ¬ m ∣ b^n-a^n → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-74fb2e2575b05631a91a8d91b69500ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for modvar
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ (a b m : ℤ) (n : ℕ), a ≡ b
+        [ZMOD m] → ¬ m ∣ b^n-a^n → False'
+  provenance:
+    evidence_ids:
+    - E-74fb2e2575b05631a91a8d91b69500ff
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-d15500a11d0958d1b8a390e349132f45
+    - S-f058ae949df254bda628c06098b052ea
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f48b96f3be50b0be9cc35d59a596f852ec020f70f045be936edae28906d101ee
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-840e697741595682abc5baac47cd2d0f
+statement: Milfoil guidance at move 38 — An explicit proof strategy couples local
+  solubility and integer exclusion on infinitely many identical slices for 114, 390
+  and 975. It combines the existing height rule with congruences on an integer quotient
+  and awaits formal verification.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-3ff6f700d01a5145bee7bd6e163d1115
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 38. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · A route to infinitely many shared slices
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 38 — An explicit proof strategy couples local
+        solubility and integer exclusion on infinitely many identical slices for 114,
+        390 and 975. It combines the existing height rule with congruences on an integer
+        quotient and awaits formal verification.
+  provenance:
+    evidence_ids:
+    - E-3ff6f700d01a5145bee7bd6e163d1115
+    source_ids:
+    - S-2a6d3851abcb58e78f710754eb64e404
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:24cee751364226ab696c379923f49ced07cd590dd75807a7510968082220b9e2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

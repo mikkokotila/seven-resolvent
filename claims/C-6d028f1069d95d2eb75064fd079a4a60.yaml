@@ -1,0 +1,42 @@
+id: C-6d028f1069d95d2eb75064fd079a4a60
+class: observed_fact
+statement: For each of the nine residue pairs, separate searches retaining exactly
+  one side at a time found equal norm candidates with the other side explicitly off
+  its image. This suggests even intersecting both one-sided tests fails at these residues.
+  A targeted search for a correction or counterexample turned up no new source resolving
+  the affine integer case.
+uncertainty: medium
+evidence_ids:
+- E-6a509e1c88185e7384dc9d6d66e2b013
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - q71 at 5 and 9
+    observed: {}
+  outcome:
+    name: One-sided witness search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each of the nine residue pairs, separate searches retaining exactly
+        one side at a time found equal norm candidates with the other side explicitly
+        off its image. This suggests even intersecting both one-sided tests fails
+        at these residues. A targeted search for a correction or counterexample turned
+        up no new source resolving the affine integer case.
+  provenance:
+    evidence_ids:
+    - E-6a509e1c88185e7384dc9d6d66e2b013
+    source_ids:
+    - S-5a053f581401515d9a65b2d205da1b31
+    derivation:
+      kind: calculated
+      method: Filter one exact image and explicitly exclude the opposite image before
+        each match
+      inputs:
+      - cassels/xlarge, cassels/yresults, cassels/direct.cpp, cassels/exact2.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

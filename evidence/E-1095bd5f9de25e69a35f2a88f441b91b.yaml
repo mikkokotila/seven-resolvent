@@ -1,0 +1,29 @@
+id: E-1095bd5f9de25e69a35f2a88f441b91b
+kind: external
+summary: At level n take simultaneous roots modulo n! and join a root to its reduction
+  modulo (n−1)!. Every level is finite and nonempty, and every node has finitely many
+  children. Include the trivial root at modulus 1. König’s lemma gives an infinite
+  branch; every modulus divides some n!, so the branch determines all ordinary-modulus
+  coordinates. The source uses this pattern for finite divisibility-witness sets U_n;
+  replacing U_n by polynomial root sets is the explicit application made here. No
+  surjectivity between root sets or extension of every preselected root is required.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-9468ee8a4ada560fa0b4dd015ff67432
+- S-5718957cc76951b889d085eeb8646135
+- S-c30d50844dd85c5d80e529c935bda4b2
+- S-e385465321415afcbc9bea2eeb9c6222
+- S-f97d295922a45b3493e86b3c65c518b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The polynomial-root tree adapts
+  the source''s same finite-witness branching argument in Theorem 20, with C01 and
+  C05 explicitly recorded. It is not a second original proof report.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+- C-6730084856655c1ebf25fe47525ddc28
+claim_ids:
+- C-bb3f3db1d0195f60b68ec750d6110817

@@ -1,0 +1,11 @@
+id: E-b2c7ff8ec4bd5a949f42ee75d0a7d6bd
+kind: statement
+summary: Results by export, case, status and theorem · [["audit107","390","PROVED","Checked.boundary390"]]
+source_ids:
+- S-52a58336735851f4a8dc0ee1b3d65a37
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a520e60db0ef5371942bf8bbebbd9bbe

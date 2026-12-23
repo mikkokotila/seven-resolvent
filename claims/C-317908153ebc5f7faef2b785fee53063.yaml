@@ -1,0 +1,35 @@
+id: C-317908153ebc5f7faef2b785fee53063
+statement: 'Adynatos recorded PROVED for ∀ a b : ℤ, (-12) + 7*a + (-1)*a^3 + 4*a*b
+  + 4*a*b^2 = 0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4f69518c90ff5ba5b3d1c7ecdfdeb40c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for twelve
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b : ℤ, (-12) + 7*a + (-1)*a^3 + 4*a*b
+        + 4*a*b^2 = 0 → False'
+  provenance:
+    evidence_ids:
+    - E-4f69518c90ff5ba5b3d1c7ecdfdeb40c
+    source_ids:
+    - S-898eaba13fb756efb7caa14545951d98
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0d195e0823156863de9a1ce214c16c7fbf779eda4d03a43dc37ca395d4defb8b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

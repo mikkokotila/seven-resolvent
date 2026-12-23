@@ -1,0 +1,15 @@
+id: E-4751a7c967ac5128a781d5c6d3232c62
+kind: statement
+summary: After isolating slow re-elaboration of generated branch terms, branch runs
+  now replay the local tactic and recompile the exported source. A superseded exploratory
+  print-and-parse run was stopped. The trace first found mod 13 while tactic replay
+  used grind. The separate standard export still tries standalone terms.
+source_ids:
+- S-12057f3d8c2858928000ad75da95b0e6
+independent: false
+limitations:
+- A replay can reconstruct a different proof. The first search route is not the final
+  proof provenance.
+premise_claim_ids: []
+claim_ids:
+- C-993f6f63ea605fd984fdaf28a6b4f70f

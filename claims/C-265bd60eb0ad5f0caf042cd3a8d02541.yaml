@@ -1,0 +1,41 @@
+id: C-265bd60eb0ad5f0caf042cd3a8d02541
+class: observed_fact
+statement: Lean compiled the universal column replacement step and a degree-nine application
+  replacing four columns at denominator 3. Integrality of the last vector follows
+  from its integral cube. Absolute discriminant at most 243000² and a strict bound
+  below 600 follow under the linked tower hypotheses, with every possible complex
+  place count checked.
+uncertainty: medium
+evidence_ids:
+- E-a6fc100c3a9a5296a6371bcbae8bf18c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scratch Grid.fieldSize under Tower and Linked.
+    observed: {}
+  outcome:
+    name: Improved discriminant bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled the universal column replacement step and a degree-nine
+        application replacing four columns at denominator 3. Integrality of the last
+        vector follows from its integral cube. Absolute discriminant at most 243000²
+        and a strict bound below 600 follow under the linked tower hypotheses, with
+        every possible complex place count checked.
+  provenance:
+    evidence_ids:
+    - E-a6fc100c3a9a5296a6371bcbae8bf18c
+    source_ids:
+    - S-9d2afd3d692c5dd7b7dbf3dafa4ea902
+    derivation:
+      kind: calculated
+      method: Lean compilation after explicit coordinate and integrality proofs
+      inputs:
+      - local-norm/Grid.lean, TowerDiscr.lean, IntegralStep.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

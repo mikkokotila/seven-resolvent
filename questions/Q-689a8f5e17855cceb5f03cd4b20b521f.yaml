@@ -1,0 +1,12 @@
+id: Q-689a8f5e17855cceb5f03cd4b20b521f
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/cassels/global49/audit.json?
+claim_ids:
+- C-b05db62ed970500ab2d5f7db680dd61a
+- C-9d7aa939d8865745a4cde9023e61cef9
+- C-6b0e94a1fb2f597eb64e3747908108a2
+- C-e16810008c265cd3859f1a57543ad7e3
+- C-1b68495ced94532eb5c32d365bb2723a
+- C-8d2018e0b04a52ee8afe301a3069584c
+- C-03d77e7ece7f53cbbe745c661be44f61
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

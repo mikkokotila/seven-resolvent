@@ -1,0 +1,13 @@
+id: E-ae3ab2da0c7f5edca4b802ef60169777
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-4e521b6a2c3250df84b4af29747db367
+source_ids:
+- S-cf3e9e92c6f45bd9b6f019c4296ed837
+summary: The required offsets appear among the candidates, but reconstruction loses
+  the frame at a later constraint or bounded choice.
+claim_ids:
+- C-77e78a793ad950c599dcde208448b1e9

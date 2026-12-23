@@ -1,0 +1,12 @@
+id: R-31a568dbf2dd5f2982bd1fd515a9d7cb
+from: C-78010aeeb336590d8da3f395c8a6b499
+to: C-4ec21903382c54ad95c3ef4f6b6f1911
+type: dependency
+spec: structural:strong:outward
+reason: Lemma 5.1 and the corestriction identity require summing both places above
+  a split prime, or using B+σ(B) at one place; the recommendation must include this
+  step.
+uncertainty: medium
+evidence_ids:
+- E-5613ca18a0ab5a45a634aee65eaf4f41
+state: active

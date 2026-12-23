@@ -1,0 +1,36 @@
+id: C-a8ee262c5dd3511eaf15bc587404e67a
+statement: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 9*w^3 + 694*u^3 = 12 - 347*v^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-480ce207700757ac8340f088530f7462
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for two
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 9*w^3 + 694*u^3 = 12 - 347*v^3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-480ce207700757ac8340f088530f7462
+    source_ids:
+    - S-26f26ed1e3585173bd929504b5211406
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 23969d8aaebe2baf8bee1e41c9f2b4a089b8d2822e24aa71e224352f9dcfae4a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

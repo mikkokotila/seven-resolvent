@@ -1,0 +1,41 @@
+id: C-33220bd29d50581fbca974b61931a240
+class: observed_fact
+statement: For 125*u1^3+5*q*u2^3+4*q*u3^3=2 over Z with prime q≡8 (mod 9), Lyczak,
+  Mitankin and Uppal (2026, Proposition 8.11) state that real points and integral
+  points over Z_p exist at every finite prime p.
+uncertainty: medium
+evidence_ids:
+- E-a444d7e6c90559fa8a4820703a039c96
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10L of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10L
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 125*u1^3+5*q*u2^3+4*q*u3^3=2 over Z with prime q≡8 (mod 9), Lyczak,
+        Mitankin and Uppal (2026, Proposition 8.11) state that real points and integral
+        points over Z_p exist at every finite prime p.
+  provenance:
+    evidence_ids:
+    - E-a444d7e6c90559fa8a4820703a039c96
+    source_ids:
+    - S-e8dbdde3712a5a56b5d0ec6dc98bce1b
+    - S-91e8f11e4ef0552c954db55bef7403d6
+    - S-384ce112633359e6996032f06415e85e
+    - S-89c60d91bb84586594a475685052c103
+    - S-fc47046b812552d39d3b72ba47f04e94
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10L
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

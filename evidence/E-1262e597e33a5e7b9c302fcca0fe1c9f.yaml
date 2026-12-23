@@ -1,0 +1,11 @@
+id: E-1262e597e33a5e7b9c302fcca0fe1c9f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit98","branch","PROVED","Check.branchLift"]]
+source_ids:
+- S-b001b96480595ed19fd0c17c37a8a238
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-d8e3e2caac9058049a896a480fa6e225

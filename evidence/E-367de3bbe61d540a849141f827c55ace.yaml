@@ -1,0 +1,19 @@
+id: E-367de3bbe61d540a849141f827c55ace
+kind: external
+summary: The source evaluates the class of zeta in its local invariant convention
+  as 2/3; replacing the generator by its negative would change the representative
+  value. The source computation was inspected but the cocycle algorithm was not rerun.
+source_ids:
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C13; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-29333502832f5a209de13006f8aea777

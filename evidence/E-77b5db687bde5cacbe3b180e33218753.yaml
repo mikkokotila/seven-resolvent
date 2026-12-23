@@ -1,0 +1,12 @@
+id: E-77b5db687bde5cacbe3b180e33218753
+kind: statement
+summary: Which precise assumption would make this detector complete for all the original
+  equations?
+source_ids:
+- S-b3cb5e9ff0cb5316abdb15c4c38785f3
+independent: false
+limitations:
+- Historical response to move 49. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-72f00f1cef3e5c849a911bd99e7be3cc

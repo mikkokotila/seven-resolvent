@@ -1,0 +1,38 @@
+id: C-be9907cd2d1d59a2bb68528abc323481
+statement: Milfoil guidance at move 95 — The reported far survivors evade every fixed-width
+  band while retaining exact division and the specified congruences. The next universal
+  test should require certified elimination of the uncovered exact domain.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2269d3efe9b751f28b9684b4c932cee9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 95. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The next test must cover the far branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 95 — The reported far survivors evade every fixed-width
+        band while retaining exact division and the specified congruences. The next
+        universal test should require certified elimination of the uncovered exact
+        domain.
+  provenance:
+    evidence_ids:
+    - E-2269d3efe9b751f28b9684b4c932cee9
+    source_ids:
+    - S-e6d153c114ab5ca7b544945c8835a0ac
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:678a372563b6a2580a243a2cdbfc2517cf57fc05da2dccbcb01c515820144302
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

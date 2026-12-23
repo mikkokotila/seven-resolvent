@@ -1,0 +1,20 @@
+id: S-6f7406fa8c4a52a6986403e3c3097035
+kind: model
+title: Principal-ideal vanishing is the shared gap
+uri: null
+date: '2026-12-22'
+locator: sha256:f5bb5f8e53d570b7e323d31ce7a262a2521b2644ab028757ffdf7b83a35b320c
+excerpt: 'Both paired applications require χ((α))=0 for every admissible nonzero principal
+  ideal. Proving this would connect their local character calculations to the general
+  class coverage rule.
+
+  Gödel · Move 131, 2026-12-22. Records e131 and d131 preserved through admissions/131.json.
+  PR 41 reportedly remains merged. PR 42 is open at 5470add. Five conditional class
+  applications reportedly compile in Lean. Nanoda remains pending. Principal-ideal
+  vanishing is the recommended shared proof obligation. Field-specific premises and
+  universal compatibility remain open. All seven denominator-one goals remain UNKNOWN.
+
+  The two proposed applications share a cancellation requirement before the reported
+  conditional coverage theorem can establish character vanishing throughout the admissible
+  domain.'
+access: inspected

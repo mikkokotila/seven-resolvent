@@ -1,0 +1,13 @@
+id: E-835fc89ffdfa5af5ab3988fd27d8f6ac
+kind: derivation
+summary: We can also certify the numerical cutoff for any degree, number of complex
+  places and upper discriminant bound by natural arithmetic with 3.14 below pi. Applications
+  should cover degree 9 at 599 and 388, and smaller unrelated fields.
+source_ids:
+- S-7200c46190485ce595ee1049877181ab
+independent: false
+limitations:
+- No automated discriminant calculation implied
+premise_claim_ids: []
+claim_ids:
+- C-54f1f4a85ddb5c09b1879d158ecac0de

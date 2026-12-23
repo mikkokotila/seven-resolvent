@@ -1,0 +1,16 @@
+id: E-51fe6f044b205873b220e7915dccd1a9
+kind: external
+summary: The explicit polynomial axiomatic refutations supply the other half of the
+  comparison and preclude interpreting the lower bound as logical independence.
+source_ids:
+- S-5959b2b08e535c99907b392641f1d800
+- S-a7101e19cdd454a8975ad4589faa41c1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-U’s Lemma 6.1 supplies the
+  axiomatic side of C19→C20. It is the same upper-bound construction as E19, and compares
+  one input family across proof systems.'
+premise_claim_ids:
+- C-1244522c822953b0bc2bb0562349b36a
+claim_ids: []

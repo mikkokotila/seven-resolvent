@@ -1,0 +1,33 @@
+id: C-ed96342435a858afb1415c6481996cd0
+statement: Adynatos recorded PROVED for Trials.Signed 114 ∧ Trials.Signed (-114)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c6a7b7b2ec175b07a4491b9d53aa7852
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for limit114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trials.Signed 114 ∧ Trials.Signed (-114)
+  provenance:
+    evidence_ids:
+    - E-c6a7b7b2ec175b07a4491b9d53aa7852
+    source_ids:
+    - S-41e991148268512fb20aab91dadddc9d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9b079aa4ef54e31e33c6c064260c3de2313f8757ca975b1c777e332c39dd255c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

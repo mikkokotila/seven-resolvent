@@ -1,0 +1,13 @@
+id: E-7af4d84e943754f9a507a7213af865f6
+kind: statement
+summary: The pilot retained 972,324 of 2,916,972 locally viable residue classes after
+  eliminating 1,944,648. No unrestricted case closed.
+source_ids:
+- S-4353fb09249b507bae886eaff3d5fbf3
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-a1f9607f1e6852708ed5ef7979b300b9

@@ -1,0 +1,39 @@
+id: C-f0f88954547b513e9827fb8cb48b701b
+statement: Milfoil guidance at move 172 — The reported finite experiment gives cancelling
+  character pairs throughout its unit domain. A generic rule must establish that every
+  admissible integral element reaches this table through one common multiplier prime
+  to 3.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-9fdd18a8bfa457d69430ce81c2340cba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 172. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Finite cancellation is reported. Integral coverage remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 172 — The reported finite experiment gives cancelling
+        character pairs throughout its unit domain. A generic rule must establish
+        that every admissible integral element reaches this table through one common
+        multiplier prime to 3.
+  provenance:
+    evidence_ids:
+    - E-9fdd18a8bfa457d69430ce81c2340cba
+    source_ids:
+    - S-93e20102df24527883c1f65925a2e953
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:d5f18e6bc5613f31eb33686fc30a43e1c365eaa03fbe6c74da87a9d04cbafa5a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

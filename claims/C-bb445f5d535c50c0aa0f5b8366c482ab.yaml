@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-223d3f6be24a519bb625281647bc3719
+id: C-bb445f5d535c50c0aa0f5b8366c482ab
+statement: The frozen engine generates a previously withheld or inequivalent valid
+  reduction that enters a complete independently replayed exclusion.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The frozen engine generates a previously withheld or inequivalent valid
+        reduction that enters a complete independently replayed exclusion.
+  provenance:
+    evidence_ids:
+    - E-223d3f6be24a519bb625281647bc3719
+    source_ids:
+    - S-e9f1b4e2fadb518fbc1d212f66c1ae5d
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

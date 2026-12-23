@@ -1,0 +1,35 @@
+id: E-f7a1480873f05178b714f7cef36ffba0
+kind: external
+summary: C22 supplies the local finite-residue subgroup and quotient setup. At the
+  positive upper break u in Monge's prescribed inductive stage, Lemma 8 uses the previously
+  fixed coefficient residues to place the candidate norm in H U_u and make its class
+  modulo H U_(u+1) depend only on the residue of theta. The following page establishes
+  F_p-linearity in that residue and the remaining coefficient residues, which justifies
+  basis tests. This argument concerns u>=1; it does not replace the separate multiplicative
+  tame condition at u=0.
+source_ids:
+- S-d783c46509835497a314b7f13efef0c8
+- S-7837f0ac557f563988ce65fb2a9db6dc
+- S-51912d29d91c57df994a10c88166d9f3
+- S-87b6a48e661853e680311315d3fdfbd6
+- S-b5bde0b14a6151cd8e43b25771a43e2c
+- S-e5162e74ade85b8a98b3a812e130c5b5
+- S-8aaf3fa4634c55409ae831fc2231a133
+- S-9323fd5a1f20524f81ca5d736b811431
+- S-e802a74942c0511592f5627a036968b7
+- S-fcaeb867efd15ff885e3d2cae8d3d753
+- S-be41642bc6fc5919be825641f972a82d
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-69ea2c324bcc5ce28c66aab2ad223852
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C22. The cited theoretical reports are reused for those premises
+  and in the associated link-evidence records; they do not supply independent replications
+  of this derived proposition.'
+premise_claim_ids:
+- C-3c9f48b1985c56998868a0e011ea23cc
+claim_ids:
+- C-d162f142e9d55e80a41391712018d355

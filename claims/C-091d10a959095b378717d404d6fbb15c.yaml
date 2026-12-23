@@ -1,0 +1,45 @@
+id: C-091d10a959095b378717d404d6fbb15c
+class: derived_inference
+statement: At 3, w=0 or 1 in the residue field and r,s vanish there. If w=0 then t
+  also vanishes by its monic equation. If w=1 use the second candidate. At 5, c=0
+  and the factorization of a^3-2 gives the linear or quadratic candidate. A root of
+  the quadratic forces norm at least 25. Each candidate norm has exactly the required
+  p-part, so dividing its principal ideal by the selected prime produces an inverse
+  representative of norm 256,121,457 or 311, all covered by the prime-power theorem.
+uncertainty: medium
+evidence_ids:
+- E-4785c9dc0ca051948e62eb1bc08f59cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional on tower. This could avoid prime splitting or class enumeration.
+    observed: {}
+  outcome:
+    name: Selecting an inverse representative directly
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 3, w=0 or 1 in the residue field and r,s vanish there. If w=0 then
+        t also vanishes by its monic equation. If w=1 use the second candidate. At
+        5, c=0 and the factorization of a^3-2 gives the linear or quadratic candidate.
+        A root of the quadratic forces norm at least 25. Each candidate norm has exactly
+        the required p-part, so dividing its principal ideal by the selected prime
+        produces an inverse representative of norm 256,121,457 or 311, all covered
+        by the prime-power theorem.
+  provenance:
+    evidence_ids:
+    - E-4785c9dc0ca051948e62eb1bc08f59cb
+    source_ids:
+    - S-41e47ef85b1d58389adbe7a07e638de9
+    derivation:
+      kind: calculated
+      method: Separate residue conditions and account for the entire rational prime
+        part in the norm.
+      inputs:
+      - local-norm/check_exceptional.py and lean/Projected.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-fb5e6082a5e251e0bef8a690f658d2c1
+class: derived_inference
+statement: Fourteen checked theorems force |h-3u n²|≥6 for every integer n. Exact
+  divisibility leaves offsets -3,0,3. There were 202 divisor cases and 3812 finite
+  prefix entries plus proofs of all tails.
+uncertainty: medium
+evidence_ids:
+- E-f486e2208c4e5a5db1aeb5352ec6a291
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Both signed branches
+    observed: {}
+  outcome:
+    name: Exact offset exclusion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fourteen checked theorems force |h-3u n²|≥6 for every integer n. Exact
+        divisibility leaves offsets -3,0,3. There were 202 divisor cases and 3812
+        finite prefix entries plus proofs of all tails.
+  provenance:
+    evidence_ids:
+    - E-f486e2208c4e5a5db1aeb5352ec6a291
+    source_ids:
+    - S-f0f4abc52a575c11ade25d36e0066159
+    derivation:
+      kind: calculated
+      method: Lean, Nanoda, count rows and list lengths
+      inputs:
+      - coupled/offsets/audit.json and inputs.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

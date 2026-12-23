@@ -1,0 +1,13 @@
+id: E-ed9a4147cdff5ce6835b4b5c7da02827
+kind: derivation
+summary: 'Canary final audited known-cubics batch, original labels in attachment order:
+  C1, C2, C3, C4, C5, C6, C7, C8, C9, C10. Withheld labels excluded: .'
+source_ids:
+- S-2ce39e437f72503b83df564096816e71
+independent: false
+limitations:
+- Supported claims only. No claims of historical priority, novelty or independent
+  reproduction.
+premise_claim_ids: []
+claim_ids:
+- C-bf37fbc20e1253a8ab25a40512d1fca5

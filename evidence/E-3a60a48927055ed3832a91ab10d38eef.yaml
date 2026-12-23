@@ -1,0 +1,12 @@
+id: E-3a60a48927055ed3832a91ab10d38eef
+kind: derivation
+summary: All local Lean research modules rebuilt against both 1d928d2 and e18f3d1
+  of Arithmology/Adynatos.
+source_ids:
+- S-019bbdb28c8950688058ae57a333d49d
+independent: false
+limitations:
+- Hand builds and experimental generators. No claim of production integration.
+premise_claim_ids: []
+claim_ids:
+- C-818f856f7a3756ec861c2ca4bcc641af

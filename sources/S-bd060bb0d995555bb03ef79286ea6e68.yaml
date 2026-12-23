@@ -1,0 +1,11 @@
+id: S-bd060bb0d995555bb03ef79286ea6e68
+kind: reasoning
+title: Conditional class rule and tests
+uri: null
+date: null
+locator: global-cubics/ideals/cc1.log,tc1.log
+excerpt: Lean compiled the universal ideal coverage rule and five generated conditional
+  applications with cutoffs 2,4,8,599,388. Also compiled missing-representative implication
+  and two control instantiations. Test inputs include degree 2 one complex pair and
+  d=157² where the rational bound equals 100 exactly.
+access: inspected

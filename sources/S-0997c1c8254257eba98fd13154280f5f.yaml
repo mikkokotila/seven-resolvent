@@ -1,0 +1,12 @@
+id: S-0997c1c8254257eba98fd13154280f5f
+kind: reasoning
+title: Independent audit
+uri: null
+date: null
+locator: global-cubics/post3.log, post6.log, ref.log, small599.log and audit_tests.py
+excerpt: Frozen inputs match at depths three and six. Lean and Nanoda passed the same
+  13 proof roots in both, 72029 declarations per independent replay. All five new
+  proofs use the stated new rule. Verified 21 source checks with 14621 declarations,
+  five prime-related auxiliary statements with 18722 declarations, all replayed independently.
+  200 tests passed in 32 modules including new character checks.
+access: inspected

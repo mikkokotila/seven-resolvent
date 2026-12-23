@@ -1,0 +1,13 @@
+id: E-43b41dd0ce3c5db1b9e5c8360271b343
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-e0f7fce8290e54fc98a23a81b39aeddd
+source_ids:
+- S-237337268f225da0ad071bfc0a0d4a07
+summary: Proofs concentrate on familiar families, including disguised versions, while
+  structurally unfamiliar cases lack independently generated reductions.
+claim_ids:
+- C-49b2b07a3fa45a1aa22f20faf16f0502

@@ -1,0 +1,11 @@
+id: S-284019cc97b1522fbb68c94c40008381
+kind: reasoning
+title: Repository baseline
+uri: null
+date: null
+locator: lean/Forced.lean
+excerpt: The existing Forced.size already combines a squarefree divisor with injective
+  powering and |x+y|^n ≤ c |N|. FactorWindow gives unbounded excluded z, but the prior
+  proof does not require compatible residues at every modulus on those same fixed
+  slices.
+access: inspected

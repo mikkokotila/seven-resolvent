@@ -1,0 +1,10 @@
+id: S-917c8794e4275b4c9da6a9cb8eec3626
+kind: reasoning
+title: Qualification for q = 71
+uri: https://github.com/Arithmology/Adynatos/blob/e9b51d448f5186fa89c468f1128411a0f82896a8/research/known_cubics/arguments.md
+date: null
+locator: transfer/report.md and bench53/audit.json / primeC
+excerpt: The affine lift, the local replacement at 3 and the conditional argument
+  have different premises. C25 documents the map substitution. The next Canary correction
+  is unaudited.
+access: inspected

@@ -1,0 +1,10 @@
+id: S-e3e40866fa1b545385d0b3dadc7de94b
+kind: reasoning
+title: Restored term at 3
+uri: null
+date: null
+locator: source-audit/v4.txt equations (4.5), (4.6), Table 2, Proposition 8.8
+excerpt: Choose b=2/β, b³=10, r(b)=ω b. Set P=−(5+2b+b²)u with u=3−b,−3+2b,−9+2b².
+  Then r(P)/P≡1−λP′(1)/P(1) mod λ². The digits P′(1)/P(1) are 0,0,1. Retaining other
+  local terms −2 and +1 in thirds yields totals 2,2,0 for q=17,53,71 respectively.
+access: inspected

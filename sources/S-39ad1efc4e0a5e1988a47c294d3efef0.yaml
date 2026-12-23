@@ -1,0 +1,11 @@
+id: S-39ad1efc4e0a5e1988a47c294d3efef0
+kind: reasoning
+title: Controls
+uri: null
+date: null
+locator: test_reductions.py and engine/linear_patches.py
+excerpt: Nine pure tests passed. Reversing equation order preserved the chosen contradiction
+  technique in three systems. Exact multiplier identities were checked, malformed
+  and tampered plans rejected. The local section search discovered slopes 2 and 3
+  for the impossible cubic and 22 and 17 on its mixed translation.
+access: inspected

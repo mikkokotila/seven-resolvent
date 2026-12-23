@@ -1,0 +1,13 @@
+id: E-850fb74234635f70812273bec59cf90b
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-b6f02751425c52659aaee54e93bd9f67
+source_ids:
+- S-a2e61e4f7dfa580da83369094f2cb282
+summary: The disabled or rewrite-only configuration reproduces the same original-domain
+  exclusions, with any differences confined to presentation or proof route.
+claim_ids:
+- C-3bde6075870a5d2fbaeb0033a9a3ca7a

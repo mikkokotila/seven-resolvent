@@ -1,0 +1,33 @@
+id: Q-051a7d158d2a5f84a0741ba0cfde7ed7
+question: Which results for ramified local fields let one certify congruences for
+  the relative norm of every element with integral norm via a finite residue computation,
+  especially Eisenstein cubic extensions at 3?
+claim_ids:
+- C-ca98c8865fa75468bfa4bcdc3b96905a
+- C-bc4c8286b93c5379b03009659974a32b
+- C-245c0817d2f95555804caf35e4f90ba6
+- C-e149a929bc4b56fb8441d4156ba58fac
+- C-5902482d08065ad7b36acd13a26cd280
+- C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+- C-f11f777fb10d5e7dbbea44f562d29f32
+- C-a81ac8aad241561287fe01a2f3f75161
+- C-a06179d8901a57bfb79c0273cc6a030a
+- C-16ee51e008715da78ed6cd83d7c00b9c
+- C-a4d1d1adaba952f585613c56e587fb6f
+- C-2a14e719a5cd558d8580094a127c63bd
+- C-bb7a6ab05f2557cdb1f831bfd01fd176
+- C-32f03380e00553798b376651a3be0adf
+- C-4a591d2a53055618a242003287bcf59c
+- C-970362fac10154998f023a5477735ccc
+- C-2705800ce48c55aeb3fc7e2a1d9bea7a
+- C-b30eaba682e4541f8d67777d498c82fe
+- C-6ebcf33447d75333b333d90a927f18e9
+- C-89971c63d364527594c9c24ee0f3674f
+- C-2b8a2a5496765cc1a178e156e8044190
+- C-3c9f48b1985c56998868a0e011ea23cc
+- C-d162f142e9d55e80a41391712018d355
+- C-00ebabad22b35597b725777c248b0e23
+- C-097c94652d355af08a3317c9479d4617
+- C-10bbaf16dc9952a99c89c0d8d8724711
+- C-8014609bba005f4fa16ffe211aa5dcd4
+state: open

@@ -1,0 +1,44 @@
+id: C-05b14978108156be85db84941ed798a4
+class: decision
+statement: Prove a single coherent binary family on each explicit slice with x,y fixed
+  modulo V=27k. Lift y from equation precision 3V through 3V^e when V divisible by
+  three and y has an inverse modulo V. Combine independent primes by CRT. Verify all
+  integer conditions on reciprocity inputs in Lean and cross-check symbol values separately.
+  Then use signed height and forced sum to exclude all integer pairs on each chosen
+  slice.
+uncertainty: medium
+evidence_ids:
+- E-a834c07941f85dfa930a4a4deb0dc286
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Seven particular coordinate values. Separate experimental controls and uniform
+        progression theorem.
+    observed: {}
+  outcome:
+    name: Strengthen joint test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Prove a single coherent binary family on each explicit slice with x,y
+        fixed modulo V=27k. Lift y from equation precision 3V through 3V^e when V
+        divisible by three and y has an inverse modulo V. Combine independent primes
+        by CRT. Verify all integer conditions on reciprocity inputs in Lean and cross-check
+        symbol values separately. Then use signed height and forced sum to exclude
+        all integer pairs on each chosen slice.
+  provenance:
+    evidence_ids:
+    - E-a834c07941f85dfa930a4a4deb0dc286
+    source_ids:
+    - S-228bdb2b50f351a88b2342676e6353a9
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/41.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

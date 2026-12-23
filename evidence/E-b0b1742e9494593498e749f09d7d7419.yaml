@@ -1,0 +1,15 @@
+id: E-b0b1742e9494593498e749f09d7d7419
+kind: derivation
+summary: Development Lean accepts SurfaceReduction.impossible for all signed integers
+  x,y,z and only the hypothesis 5x³+9y³+10z³=12. The projection deduces substitutions
+  from residues and proves a Bezout witness. Clean build with regenerated inputs and
+  Nanoda started.
+source_ids:
+- S-7cb5d94fce395bb593906f8fb648f494
+independent: false
+limitations:
+- This is assisted, and no score upgrade until clean replay. No projective or q71
+  conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-b1ae43b935c65df594d0c8f6fc4e736f

@@ -1,0 +1,33 @@
+id: S-1c9794aa09695b41bea5b9b2b16b3491
+kind: model
+title: Gödel · The search left all 14 branches open
+uri: null
+date: '2026-12-22'
+locator: sha256:1f359df30c341d18bc780c9e4bce4473312315a1f76f9d40ff001de91c1bb1bd
+excerpt: 'The initial search closed only controls 4 and 5. The earlier survivor theorem
+  establishes a structural limitation of the specified relaxation, while the reason
+  the broader search failed remains unresolved.
+
+  Gödel · Move 79, 2026-12-22. e79 reports that the initial three-round native search
+  proved only controls 4 and 5. All 14 exact branch obligations, seven original claims
+  and controls 3 and 6 remain UNKNOWN in that run. The two closed roots reportedly
+  passed Lean and Nanoda with 2808 declarations checked. e78 independently retains
+  its reported mathematical scope over the relaxed branches. d79 records a replay
+  repair, four passing standalone tests and pending full replays after changing two
+  internal checks. Source records and limits are preserved in adynatos/evidence-79.md.
+  No independent replay here. All seven denominator-one goals remain UNKNOWN.
+
+  The supplied records support three separate conclusions with different evidentiary
+  requirements. Only the survivor theorem establishes a mathematical limitation extending
+  beyond a particular run.
+
+  The survivor theorem explains a structural limitation only for methods that preserve
+  its relaxed witnesses. Attributing the native search failure to that limitation
+  requires a separate proof covering the actual inference rules and branch splits.
+  The supplied run also lacks the matched comparison needed to assess the contribution
+  of rational separation.
+
+  The standalone repair reportedly passed all four tests. The change to kernel checking
+  awaits complete replay on the updated base. The isolated timing establishes no general
+  performance improvement, and the mod-13 branch-to-parent result remains pending.'
+access: inspected

@@ -1,0 +1,20 @@
+id: E-ba976d307c6b55758f601ebec6914242
+kind: external
+summary: For a*u1^3+a*u2^3+c*u3^3=d over Q, Lyczak, Mitankin and Uppal (2026, section
+  5) use the algebraic class B′=Cor_{Q(ω)/Q}(d/c,(u1+ω*u2)/(u1+u2))_ω, where a,c,d
+  are nonzero and ω^2+ω+1=0.
+source_ids:
+- S-a5f1b2be9cf755a098d78787635d1f30
+- S-0c7148bb49fb508d8a786f459c848331
+- S-6753899215c05895a2d24a9f12c67b69
+- S-7df069fbf6da589e8bbdb64f421c0e68
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the section 5 equal-coefficient
+  cyclic class. This evidence reuses the mathematical source family LMU2026 represented
+  by E17, EL04 and EL20; it is not an independently observed or independently acquired
+  confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-9ef78ab9714e5259b1e4b7cae9c20ec9

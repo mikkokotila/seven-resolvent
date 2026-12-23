@@ -1,0 +1,33 @@
+id: C-395761a9ec9556ef91333eeb3b092339
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(3623)^3=114 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-72e78f718f8d5143b7a593ae2f435107
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level_114_pos
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(3623)^3=114 → False'
+  provenance:
+    evidence_ids:
+    - E-72e78f718f8d5143b7a593ae2f435107
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1fb2ad5d1a4c27a5636781076ba9b3608be05d51fb267f1e3a67da0ddcb81c95
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

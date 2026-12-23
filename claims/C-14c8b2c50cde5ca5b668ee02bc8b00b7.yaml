@@ -1,0 +1,39 @@
+id: C-14c8b2c50cde5ca5b668ee02bc8b00b7
+statement: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∀ L : ℤ,
+  ∃ a b c : ℤ, L<a ∧ a<b ∧ b<c ∧ ∀ m ∈ ms, (5)*a*b*c + (10)*a*b + (5)*a*c*c + (-22)*a
+  + (5)*b*b*c + (10)*b*b + (5)*b*c*c + (5)*b*c + (-14)*b + (5)*c*c + (-25) + (-4)*c
+  ≡ 0 [ZMOD m]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-59a06305d7c2564486ce6de23b38468e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for local_mixed
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∀ L : ℤ,
+        ∃ a b c : ℤ, L<a ∧ a<b ∧ b<c ∧ ∀ m ∈ ms, (5)*a*b*c + (10)*a*b + (5)*a*c*c
+        + (-22)*a + (5)*b*b*c + (10)*b*b + (5)*b*c*c + (5)*b*c + (-14)*b + (5)*c*c
+        + (-25) + (-4)*c ≡ 0 [ZMOD m]'
+  provenance:
+    evidence_ids:
+    - E-59a06305d7c2564486ce6de23b38468e
+    source_ids:
+    - S-1bd3df5ae6c15e2fae57572f85a9b184
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 10db81f57df3d8ab2a800b9d2b43ec71e75ddecceab804700cb1c13d6d654bf8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

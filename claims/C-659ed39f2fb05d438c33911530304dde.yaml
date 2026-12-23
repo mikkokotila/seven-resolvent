@@ -1,0 +1,68 @@
+id: C-659ed39f2fb05d438c33911530304dde
+class: derived_inference
+statement: Sharipov (2012, arXiv:1207.4081v1, equations (4.12)/(7.3)) derives the
+  exact necessary condition F = 4E11² + (E01² + L² − E10²)² − 8E01²L² = 0 for positive
+  integer solutions of the perfect-cuboid equations x1² + x2² + x3² = L² and di² =
+  xj² + xk², where {i,j,k} = {1,2,3}, xi are edges, di are opposite face diagonals,
+  L is the space diagonal, E10 = x1 + x2 + x3, E01 = d1 + d2 + d3, and E11 = ∑(i≠j)
+  xi dj.
+uncertainty: medium
+evidence_ids:
+- E-eb3190d42d7955c98ab11e8d3aa66b2d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C1 of RUN-0466761dda574020bf5a94dccecd5ba1
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sharipov (2012, arXiv:1207.4081v1, equations (4.12)/(7.3)) derives the
+        exact necessary condition F = 4E11² + (E01² + L² − E10²)² − 8E01²L² = 0 for
+        positive integer solutions of the perfect-cuboid equations x1² + x2² + x3²
+        = L² and di² = xj² + xk², where {i,j,k} = {1,2,3}, xi are edges, di are opposite
+        face diagonals, L is the space diagonal, E10 = x1 + x2 + x3, E01 = d1 + d2
+        + d3, and E11 = ∑(i≠j) xi dj.
+  provenance:
+    evidence_ids:
+    - E-eb3190d42d7955c98ab11e8d3aa66b2d
+    source_ids:
+    - S-16946a9b0bc3513dbc1e72b5c038ce99
+    - S-306f20867a755ead9b0905c021ab0710
+    - S-49d775760e0853279a51ebdc9632d1fb
+    - S-7122656d5f835bc3849867e7fd9d6715
+    - S-f7f487f5db8457289ea88fb80d97b451
+    - S-711d15edb0745321a4f373c0841e7bb5
+    - S-7bb545d86cf0503ea9029973d58768e2
+    - S-a95dbb3a2ff956899f37e33a609e3fca
+    - S-1a1a889bc5df51c89a5274b8028601ee
+    - S-1bf986b0c9a95cc8877bbfd434c868f7
+    - S-a2f3d36866755f139bff13aa5e300b50
+    - S-2790415121f15741ab14a4de14cf722e
+    - S-ca923e041b0e5bff86f14695cf3f9cd1
+    - S-8347f027957557c5ab1f3e3014766742
+    - S-e4d3f4675f5d531384e30dfdff5d1e4d
+    - S-098d66aa8c3e5201bc90b564d8c501ee
+    - S-e95f5713deef5366b48f8442edbcd321
+    - S-0987bf339b2e57699262778a57797abd
+    - S-5f24b06c49e5570cb4b688f8a9e0ed4a
+    - S-ddd207b0063c5666b5d46f079baab8f9
+    - S-c591477961e853b3a4bb64b56104c8b2
+    - S-9f29379a023150c8a87871d3fc61e78c
+    - S-5ad6186ad3f85b39ba2097f04270a253
+    - S-e6e95b7a962b5851bd85a6d04a7ff76f
+    - S-9ea85932a4645732af6b862e693f1d6d
+    - S-c88c9f6168bf5704a152c2723f96aae4
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

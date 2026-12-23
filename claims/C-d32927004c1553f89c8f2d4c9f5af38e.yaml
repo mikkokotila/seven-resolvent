@@ -1,0 +1,37 @@
+id: C-d32927004c1553f89c8f2d4c9f5af38e
+statement: Milfoil guidance at move 123 — The second pairing has a promising character
+  relation. Universal compatibility still requires a complete class-group argument,
+  particularly the contribution above 2 in the norm-6 relation.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-cd635160d98258239abbe2be962e2ff1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 123. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Prime-class transfer remains conditional
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 123 — The second pairing has a promising character
+        relation. Universal compatibility still requires a complete class-group argument,
+        particularly the contribution above 2 in the norm-6 relation.
+  provenance:
+    evidence_ids:
+    - E-cd635160d98258239abbe2be962e2ff1
+    source_ids:
+    - S-6e5cdde8db215b0a9db1d5eb7a3146b9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0dd8506601a4ec1d2d4971078c87a93d634c3458e8ad02a89b8b43b28214b8d8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-42e1c00023a65e5c911a1ad264b03aa4
+statement: Research report a20 · Polynomial cancellation and solution-dependent square
+  divisors raised the reported cofactor growth bound to order s^(3/4).
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d3fb9ec0dc27506ab345923607d983ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a20 · Polynomial cancellation and solution-dependent square
+        divisors raised the reported cofactor growth bound to order s^(3/4).
+  provenance:
+    evidence_ids:
+    - E-d3fb9ec0dc27506ab345923607d983ed
+    source_ids:
+    - S-f7b1cf42a39351cc9613a46d5dea0a0d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T20:19:00.074Z / a20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

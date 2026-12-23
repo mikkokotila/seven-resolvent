@@ -1,0 +1,11 @@
+id: R-742df788970d534b958560472546070b
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-b1748a669f0055b1a2e4875b82bc7d36
+reason: The specialization inherits the evidential limits of the family statement.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-6552a43a79705658b9ceb23a492ea26f
+state: active

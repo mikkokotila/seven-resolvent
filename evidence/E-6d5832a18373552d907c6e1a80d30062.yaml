@@ -1,0 +1,18 @@
+id: E-6d5832a18373552d907c6e1a80d30062
+kind: external
+summary: The invariant at the prime above 3 supplies the nonzero term in the global
+  sum. The source also accounts for good-reduction and complex places.
+source_ids:
+- S-9a470bc94f395f3fb3c22220c740fcd1
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L12 supplies the source-bound
+  C13 -> C16 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids: []

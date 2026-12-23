@@ -1,0 +1,35 @@
+id: C-beb26424b61b52d0a459df700da6dafb
+class: observed_fact
+statement: Rational points of a variety over a global field lie in its Brauer–Manin
+  set by reciprocity.
+uncertainty: medium
+evidence_ids:
+- E-78abf782b9c75585bc39770483df3cf3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ordinary global reciprocity on rational base point
+    observed: {}
+  outcome:
+    name: Poonen, Insufficiency of the Brauer-Manin obstruction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Rational points of a variety over a global field lie in its Brauer–Manin
+        set by reciprocity.
+  provenance:
+    evidence_ids:
+    - E-78abf782b9c75585bc39770483df3cf3
+    source_ids:
+    - S-92f8d61e8353519ea68a66b934f1af4b
+    derivation:
+      kind: reported
+      method: Read statement and hypotheses
+      inputs:
+      - p3 section 3.1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

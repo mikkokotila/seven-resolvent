@@ -1,0 +1,37 @@
+id: C-5a26ac861e8158adaefa037921cc8ea9
+class: decision
+statement: Combine a discovered linear factor and its univariate residual with automatic
+  dilation descent to show the homogeneous form has no rational root. Prove the bound
+  for all common divisors and three pairs simultaneously.
+uncertainty: medium
+evidence_ids:
+- E-425ba8e5259d51c6b034782cc4c22248
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate engine/projection.py and lean/Projection.lean
+    observed: {}
+  outcome:
+    name: Universal projection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Combine a discovered linear factor and its univariate residual with automatic
+        dilation descent to show the homogeneous form has no rational root. Prove
+        the bound for all common divisors and three pairs simultaneously.
+  provenance:
+    evidence_ids:
+    - E-425ba8e5259d51c6b034782cc4c22248
+    source_ids:
+    - S-3b695a3997e15f1fa99282dab4b6ce7b
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - feat/scale-witnesses based on d08686c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,42 @@
+id: C-a1d8dc86f0925b57b9a2139735ff673b
+class: derived_inference
+statement: w=(1+b+b²)/3 norm 3 generates the ramified L prime. At this prime t=(1+a)^2/w
+  is Eisenstein with trace 3/w, e2=-9/w² and norm 9/w³. Norm of A+B t+C t² reduces
+  modulo w² to A³ + A²B tr(t)+ B³ N(t) = ±1 because 3/w²=-1 modulo w. Integral t-w
+  has absolute norm 768. 1+a has norm 27 in F. These relations remove both primes
+  over 3 from class generation. 1+a²+c of norm 460 and c remove both primes over 5.
+uncertainty: medium
+evidence_ids:
+- E-b17d7096f0945740883a3e6699997f07
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Relative degree 3, 3 splits into two primes in L, 5 splits into 1+2 in K
+    observed: {}
+  outcome:
+    name: Exceptional primes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: w=(1+b+b²)/3 norm 3 generates the ramified L prime. At this prime t=(1+a)^2/w
+        is Eisenstein with trace 3/w, e2=-9/w² and norm 9/w³. Norm of A+B t+C t² reduces
+        modulo w² to A³ + A²B tr(t)+ B³ N(t) = ±1 because 3/w²=-1 modulo w. Integral
+        t-w has absolute norm 768. 1+a has norm 27 in F. These relations remove both
+        primes over 3 from class generation. 1+a²+c of norm 460 and c remove both
+        primes over 5.
+  provenance:
+    evidence_ids:
+    - E-b17d7096f0945740883a3e6699997f07
+    source_ids:
+    - S-c0f7e2a9b6bb5984a10c97d3ddc5ad71
+    derivation:
+      kind: calculated
+      method: trace and norm identities
+      inputs:
+      - global-cubics/pair/ram.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

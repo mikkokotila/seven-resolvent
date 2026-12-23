@@ -1,0 +1,11 @@
+id: E-2232037b97015f3281a138101cd5d4af
+kind: statement
+summary: Suggest one audit check against overstating what survives the window.
+source_ids:
+- S-473fb361d96251488f6be1f4455c9ea0
+independent: false
+limitations:
+- Historical response to move 90. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-bb82a0cd5a635148a809e5e784ab8373

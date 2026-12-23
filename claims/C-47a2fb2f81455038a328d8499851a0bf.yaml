@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-39c9bbb543de5fccb056de32ca67c955
+id: C-47a2fb2f81455038a328d8499851a0bf
+statement: The existing proof rules can derive a contradiction from at least one fresh
+  ordered remainder within the fixed budget.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The existing proof rules can derive a contradiction from at least one
+        fresh ordered remainder within the fixed budget.
+  provenance:
+    evidence_ids:
+    - E-39c9bbb543de5fccb056de32ca67c955
+    source_ids:
+    - S-04f0d8bc1b305fd98e2fa38bcb7a7cc0
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

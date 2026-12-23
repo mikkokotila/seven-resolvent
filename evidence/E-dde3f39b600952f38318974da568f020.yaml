@@ -1,0 +1,11 @@
+id: E-dde3f39b600952f38318974da568f020
+kind: statement
+summary: Which kind of method does this limitation rule out, and what remains possible?
+source_ids:
+- S-ffe12e4116485d82bbbaec93df44fdea
+independent: false
+limitations:
+- Historical response to move 93. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-81225bd03802596dbb0cca24592c5a61

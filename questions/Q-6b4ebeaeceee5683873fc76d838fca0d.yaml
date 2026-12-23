@@ -1,0 +1,14 @@
+id: Q-6b4ebeaeceee5683873fc76d838fca0d
+question: Can the original failure and shifts exceeding the former range by orders
+  of magnitude now be recovered?
+claim_ids:
+- C-cc3800cb9620516bb4be62d573e7eb25
+- C-c7c2f515e6df59cc9b1e897feb636d54
+- C-861ec70bb3df526fb10808ab3027edb4
+- C-f8025adaed0c538eac67be16081927df
+- C-14c317495020561593ece877a60490ec
+- C-4e521b6a2c3250df84b4af29747db367
+- C-77e78a793ad950c599dcde208448b1e9
+- C-ca65909f2f975e30b61746fde324e7e8
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

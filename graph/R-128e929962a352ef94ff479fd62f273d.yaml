@@ -1,0 +1,11 @@
+id: R-128e929962a352ef94ff479fd62f273d
+from: C-6715d1684f8e5969b8522db40218f09f
+to: C-7a8173e692ab5148b87550f1b29d7c6a
+reason: The checker run verifies the fixed-pair exclusions from this pilot.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-473cbb151cf9505fadc19b0827670b91
+- E-188f53743a1d5ee09e2812cd582bc4fb
+state: active

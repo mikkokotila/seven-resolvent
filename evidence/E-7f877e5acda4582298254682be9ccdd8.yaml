@@ -1,0 +1,16 @@
+id: E-7f877e5acda4582298254682be9ccdd8
+kind: external
+summary: This algebraic refinement condition supplies exact marginal witnesses.
+source_ids:
+- S-a6fb8acfc90452d1b607eb84cbadba71
+- S-aa0c4c87bf75510aaeb15864acbf2ce0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-8fe316d9b03f5f648f2acff5294f1cdc

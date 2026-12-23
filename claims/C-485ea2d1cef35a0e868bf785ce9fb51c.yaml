@@ -1,0 +1,39 @@
+id: C-485ea2d1cef35a0e868bf785ce9fb51c
+class: observed_fact
+statement: Ben-Sasson and Wigderson’s manuscript dated 2002-04-25 proves that a clause
+  minimally implied by a set of vertex parity constraints of a Tseitin formula must
+  mention every edge variable crossing from that vertex set to its complement.
+uncertainty: medium
+evidence_ids:
+- E-d56d1b0f460f5c09aba04589ac04066e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C15 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ben-Sasson and Wigderson’s manuscript dated 2002-04-25 proves that a clause
+        minimally implied by a set of vertex parity constraints of a Tseitin formula
+        must mention every edge variable crossing from that vertex set to its complement.
+  provenance:
+    evidence_ids:
+    - E-d56d1b0f460f5c09aba04589ac04066e
+    source_ids:
+    - S-863ab6ef59185c5b9ce4bcc4cf7fcf18
+    - S-18090a9ce1ed5ccc8a7179c3b6bae6c4
+    - S-b5b86ab7ff925b56a3bb5cdc5764191e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C15
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

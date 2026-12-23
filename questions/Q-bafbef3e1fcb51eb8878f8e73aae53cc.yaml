@@ -1,0 +1,30 @@
+id: Q-bafbef3e1fcb51eb8878f8e73aae53cc
+question: What proof obligations make exhaustive case refutation sound in proof-producing
+  automated reasoning? Compare the Russian Soviet work of G. S. Tseitin (Г. С. Цейтин,
+  О сложности вывода в исчислении высказываний, 1968) and later independently checkable
+  case-split or resolution proofs in finite mathematical problems. Distinguish checking
+  unsatisfiability from proving that an abstraction covers all original witnesses.
+claim_ids:
+- C-049452a25dfb5ecdb595eacaf98d589d
+- C-1fa1d91a53e1560991912b4d4ee29727
+- C-db392e325508557cb8db8651d413c238
+- C-72116541712152099b8d16a8775c2b3f
+- C-02b8968ff5ce5100bc8e59739fb98188
+- C-48b5d8c68b245a5e9b6df1e22ba3027e
+- C-4b933db3e46055b0a2879c803aa68f15
+- C-58d532e2cb495ab782d9a297e078b04c
+- C-73d607a4bb1154b59fc1d319e88c47d5
+- C-03ba27004d0e5c95bec532c1bc33d815
+- C-824cde152fe85aa39ea560fd371c97af
+- C-07a0016bf0165206acf1f728613580f2
+- C-7ed1825b179b5e91a3b6dafb85988707
+- C-f0522b8bc0bf53d58530503a3c83f702
+- C-d7556c352d245462a0cd96a829dfbd9e
+- C-ce268cc9b89a52ba8a2401910d52372c
+- C-e7e0ffbbbae05cee8fc476b6d4989046
+- C-483772fc597f5bc786b76c237e2c8087
+- C-3137a4c9f99e56e887a28366b88a9809
+- C-047c17ef218751fc82ee99f46b0d81ac
+- C-0c3a313d9b5650a9a0a3b0b03d6c0394
+- C-6b16354a7c4d5775bfdcbd5e95e68441
+state: open

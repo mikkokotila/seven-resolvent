@@ -1,0 +1,39 @@
+id: C-4dbaa51e8b7c5f55b4965d6ec5e85b46
+statement: 'Adynatos recorded PROVED for SignedCubes.ScaleTrial.Trial 6 (Adynatos.ScaleWitness.cubic
+  (-243) (558) (-432) (112)) (fun t => ((182)*t^0 + (-702)*t^1 + (918)*t^2 + (-405)*t^3))
+  (fun t => ((-70)*t^0 + (198)*t^1 + (-162)*t^2 + (27)*t^3)) (fun t => ((140)*t^0
+  + (-522)*t^1 + (648)*t^2 + (-270)*t^3)) ∧ (∃ x y z : ℤ, x^3+y^3+z^3=6)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c90cc26ca79957c4849dd38dd877484c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for SignedCubes.ScaleTrial.Trial 6 (Adynatos.ScaleWitness.cubic
+        (-243) (558) (-432) (112)) (fun t => ((182)*t^0 + (-702)*t^1 + (918)*t^2 +
+        (-405)*t^3)) (fun t => ((-70)*t^0 + (198)*t^1 + (-162)*t^2 + (27)*t^3)) (fun
+        t => ((140)*t^0 + (-522)*t^1 + (648)*t^2 + (-270)*t^3)) ∧ (∃ x y z : ℤ, x^3+y^3+z^3=6)'
+  provenance:
+    evidence_ids:
+    - E-c90cc26ca79957c4849dd38dd877484c
+    source_ids:
+    - S-ef2738ce3411561ea96096a2dbe9648e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fd9af08b4f2f514623683bf476a338e2f4938f13241582272889c38267b1e820
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-760b708841d457ac9c35e8fb5cfd2559
+kind: statement
+summary: Results by export, case, status and theorem · [["audit73","equalARational","PROVED","Check.equalARational"],["audit81","equalARational","PROVED","Check.equalARational"],["audit84","equalARational","PROVED","Check.equalARational"]]
+source_ids:
+- S-519694f671575f798376d343325c0bee
+- S-bab28af45d6f5b76875949f271f75633
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-557702cd9b3b5d8197c9973cde3cfc30

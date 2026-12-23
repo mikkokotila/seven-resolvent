@@ -1,0 +1,24 @@
+id: E-20df2cd562a05e8dacba25fd6ed1cf36
+kind: external
+summary: Booker (2019, arXiv:1903.04284v2), system (5), states the finite bound |z|
+  ≤ B within its specialized search conditions. The modular square-residue conditions
+  in equation (7) reject candidate pairs (d, z), and the later paragraph applies a
+  separate exact multiprecision square test to surviving candidates. Passing the modular
+  filters alone is not that final square test. These source passages directly bound
+  the search and distinguish a candidate rejection from a complete search over the
+  stated range; no unrestricted nonexistence conclusion is imported. This qualification
+  uses the source procedure directly, without assuming the exclusion claim as a prerequisite.
+source_ids:
+- S-2d86060fe35458c580b3d2160de18ae2
+- S-6daa024103935242bcf71870abf2c871
+- S-c767a0b5e9f355b5b4757bf0b3c0f48a
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. The bounded system, modular
+  prefilters and final exact square test are successive stages of S1, not independent
+  studies. The current empty premise array is correct for this direct procedural qualification.'
+premise_claim_ids: []
+claim_ids:
+- C-4d7ab455fd1e5138adf92b2fea3ddf1f
+- C-9e7c873b2ed45c97ad0a387caceb1f5b

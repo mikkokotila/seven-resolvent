@@ -1,0 +1,36 @@
+id: C-5125b9c7c5a45d1eb1c6474d28c5b4b3
+statement: Research report a4 · The offline CPython benchmark reported 5,382 questions
+  on 18 systems or workloads and 21,528 runs with no wrong decisions.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9568eb2740aa5d8ca48e2677752730a4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a4
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a4 · The offline CPython benchmark reported 5,382 questions
+        on 18 systems or workloads and 21,528 runs with no wrong decisions.
+  provenance:
+    evidence_ids:
+    - E-9568eb2740aa5d8ca48e2677752730a4
+    source_ids:
+    - S-71c04cd6434154949d46dbb38f532040
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:13:24.688Z / a4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

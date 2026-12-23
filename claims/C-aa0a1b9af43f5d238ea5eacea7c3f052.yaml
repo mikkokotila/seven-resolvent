@@ -1,0 +1,36 @@
+id: C-aa0a1b9af43f5d238ea5eacea7c3f052
+statement: Research report a13 · For a hypothetical solution, the absolute product
+  of the three pair sums cannot be a prime power or twice a prime power.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7c761c81f88e5c0db329e61652c6522e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a13 · For a hypothetical solution, the absolute product
+        of the three pair sums cannot be a prime power or twice a prime power.
+  provenance:
+    evidence_ids:
+    - E-7c761c81f88e5c0db329e61652c6522e
+    source_ids:
+    - S-8f021aa5f4f75cdbbfa97fdacd64e12e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T17:18:28.019Z / a13
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

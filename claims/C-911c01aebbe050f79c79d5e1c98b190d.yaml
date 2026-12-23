@@ -1,0 +1,49 @@
+id: C-911c01aebbe050f79c79d5e1c98b190d
+class: derived_inference
+statement: At be1e17a the matched nine cases at three rounds closed two without discovery
+  and six with it. With only the two new discovery hooks disabled, only a direct contradiction
+  and the non-unimodular transformed variant failed. With discovery the hidden norm,
+  hidden polynomial gap, hidden product and original growth cubic changed from UNKNOWN
+  to PROVED. The first three used elimination and the fourth used factor discovery.
+  All four used their step in both the trace and checked Lean replay. They also closed
+  in the earlier separate batches. Represented controls and 114 remained open.
+uncertainty: medium
+evidence_ids:
+- E-088a85f889735e2db56c5ee9105ca757
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Same nine formulas, same search depth, standard PR with or without two discovery
+        hooks in an isolated copy. Lean and Nanoda replayed both conditions with 2817
+        and 5532 declarations.
+    observed: {}
+  outcome:
+    name: Ablation result
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At be1e17a the matched nine cases at three rounds closed two without discovery
+        and six with it. With only the two new discovery hooks disabled, only a direct
+        contradiction and the non-unimodular transformed variant failed. With discovery
+        the hidden norm, hidden polynomial gap, hidden product and original growth
+        cubic changed from UNKNOWN to PROVED. The first three used elimination and
+        the fourth used factor discovery. All four used their step in both the trace
+        and checked Lean replay. They also closed in the earlier separate batches.
+        Represented controls and 114 remained open.
+  provenance:
+    evidence_ids:
+    - E-088a85f889735e2db56c5ee9105ca757
+    source_ids:
+    - S-936fe05a191053d9a5bb2a34f9e6c5a0
+    derivation:
+      kind: calculated
+      method: Compared exact input maps, per-case statuses, replay dependencies and
+        prior standalone runs.
+      inputs:
+      - reductions/compare.log and reductions/with/lean.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

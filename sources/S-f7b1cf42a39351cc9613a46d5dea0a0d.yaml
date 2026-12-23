@@ -1,0 +1,75 @@
+id: S-f7b1cf42a39351cc9613a46d5dea0a0d
+kind: conversation
+title: Adynatos research history · a20
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T20:19:00.074Z / a20
+excerpt: 'Assistant report a20
+
+  **Adynatos found a stronger global restriction for all seven targets. None was proved
+  impossible.**
+
+
+  The engine now discovers polynomial cancellations and derives size inequalities
+  using divisors that grow with the unknowns.
+
+
+  The minimum required cofactor grows as \(s^{3/4}\), improving the previous \(s^{1/2}\)
+  bound.
+
+
+  More importantly, we proved that arbitrarily large candidates survive this new restriction
+  combined with any finite collection of the earlier modular tests. We now know precisely
+  why that combination cannot close the gap.
+
+
+  - All 14 theorems verified by Lean and Nanoda.
+
+  - All 26 tests passed.
+
+  - Universal engine preserved.
+
+  - [PR #3](https://github.com/Arithmology/Adynatos/pull/3) self-reviewed as authorized
+  and merged.
+
+
+  **The next frontier is discovering constraints that couple the exact factorization
+  and additive equality simultaneously.**
+
+  Earlier observations in this exchange
+
+  p103 · I’ll read the project instructions, sync `main`, and test which global arguments
+  Adynatos can discover. I’ll keep a full impossibility proof separate from any restrictions
+  on possible solutions.
+
+  p104 · I’m testing whether the size of the factors and their shared divisors force
+  a stronger bound on every possible solution. The argument uses the exact integer
+  equation and covers both signs of the total.
+
+  p105 · I found a way to use divisors that grow with the unknowns. The key check
+  is whether subtracting an exact multiple of a divisor’s square leaves a small, nonzero
+  remainder. I’m building that search into Adynatos and checking the argument in Lean.
+
+  p106 · Lean accepted the general bound for three factors with an additive constraint.
+  I’ll now check whether the search can supply the missing remainder proof for each
+  target. I also confirmed PR #1 is on `main` and closed its follow-up poll.
+
+  p107 · The search found the same cancellation for all seven targets, with different
+  numerical bounds. If the proofs pass, the required cofactor grows at least as the
+  total to the power ¾, up from ½. I’m checking the generated proofs and whether any
+  target is fully excluded.
+
+  p108 · Lean checked all seven bounds. I also found a way to construct arbitrarily
+  large totals that may pass both the new bound and any finite list of the earlier
+  congruence tests. I’m formalizing that construction to check exactly where the method
+  stops.
+
+  p109 · The first seven proofs passed Lean and Nanoda. I also found a concrete example
+  for each target where the old cofactor bound passes and the new one fails. The separate
+  proof of what still gets through is now in verification.
+
+  p111 · [PR #3](https://github.com/Arithmology/Adynatos/pull/3) is open. All 26 local
+  tests passed, including rejection of an altered proof certificate. Nanoda also replayed
+  the saved export successfully. GitHub has no CI checks configured, so I’m reviewing
+  the exact commit before merging.'
+access: inspected

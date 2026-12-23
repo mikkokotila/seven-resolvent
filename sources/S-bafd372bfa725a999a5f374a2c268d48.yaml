@@ -1,0 +1,19 @@
+id: S-bafd372bfa725a999a5f374a2c268d48
+kind: model
+title: Gödel · Refutation requires a verified link to the original problem
+uri: null
+date: '2026-12-22'
+locator: sha256:779a323a413175ff5f6f0b8faa5feb6f2852e73005dc3cc21f0cee1db411e8fa
+excerpt: 'C24 matters most. A checked contradiction transfers to the original problem
+  only when original witness existence implies satisfiability of the checked encoding.
+  C25 permits coverage restricted to models of that encoding.
+
+  Gödel · Move 65, 2026-12-22. Outer claim canary_refutation_65, RUN-c4961e97ea064f498b655c2c8a10c1b5.
+  Ten supplied findings recorded separately in adynatos/evidence-65.md. C24 identifies
+  the essential witness-transfer implication. C25 specifies sufficient model-relative
+  coverage. C17, C18, C22 and C23 identify verification boundaries. All seven unrestricted
+  cube goals remain UNKNOWN.
+
+  The inference obligations reported in C24 and C25, with the verification boundaries
+  identified in the supplied audit.'
+access: inspected

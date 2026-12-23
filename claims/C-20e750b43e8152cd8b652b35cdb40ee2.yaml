@@ -1,0 +1,33 @@
+id: C-20e750b43e8152cd8b652b35cdb40ee2
+class: derived_inference
+statement: For each of 114,390,627,633,732,921,975 and each prime p there exists a
+  positive denominator t avoiding p with x³+y³+z³=k t³.
+uncertainty: medium
+evidence_ids:
+- E-044394ebd1875d0ab2617e84191426e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Two witnesses per k. t may depend on p.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each of 114,390,627,633,732,921,975 and each prime p there exists
+        a positive denominator t avoiding p with x³+y³+z³=k t³.
+  provenance:
+    evidence_ids:
+    - E-044394ebd1875d0ab2617e84191426e6
+    source_ids:
+    - S-c377de4a5e205d1cad31c91cc7d4266b
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

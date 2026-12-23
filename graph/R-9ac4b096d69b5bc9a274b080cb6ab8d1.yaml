@@ -1,0 +1,12 @@
+id: R-9ac4b096d69b5bc9a274b080cb6ab8d1
+from: C-04430976eb225c6796d3305604eb7d7d
+to: C-4cb9cb5c204054828f3379dc1e9bcb91
+reason: Proposed by the unfinished source review. The second necessary norm identity
+  is required alongside the first to define and exclude compatible pairs.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2b979eb1530d5e9591f0aa9ea34ac12a
+- E-84b550cec9385679ab3e210b0cd6b8a0
+state: active

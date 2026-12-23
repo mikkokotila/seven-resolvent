@@ -1,0 +1,12 @@
+id: E-0378e354b1825fefa435646aa5fdac02
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","reduce_k921","PROVED","Checked.reduce_k921"],["audit139","reduce_k921","PROVED","Checked.reduce_k921"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+- S-7a015488f7815c3d8fa5cb53643cb035
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-0c701af6ff4e5329a1f8dc7d7a71505f

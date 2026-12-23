@@ -1,0 +1,12 @@
+id: E-8bf62da3fed351fd9993c6f02771d326
+kind: simulation
+summary: computation simulation of state, accepted
+source_ids:
+- S-f12749d4425d51bb9e2c0ef90c9520f7
+independent: false
+limitations:
+- Model-dependent result. No independent observation.
+- Replay checks the calculation, not the interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-8cf5acfb4e7c58b1b7287e29f1f74870

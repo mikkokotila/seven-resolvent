@@ -1,0 +1,15 @@
+id: Q-7aa4834beb8b576a921d4203af025936
+question: Can the scopes distinguish provable length costs, no derivation under restricted
+  rules, and independence?
+claim_ids:
+- C-c6f856be0a7a5614ad05bba569b9ef18
+- C-9cff4e3e468450b7af8be863d42f5b4d
+- C-74e1527f9cf55f1bb769db9445b15a0c
+- C-ea34d7b041ac505ba52b95cde49e3e55
+- C-2a634a3352ee51e69688d4711c5e8178
+- C-00f7207b633955779e7bf721e0af20cb
+- C-ebd715813d2d5b0dbc1bd7b4baea2322
+- C-cd4fd1af6b7a56ea943aa13af7c16e64
+- C-26256b4f88315d7b86790838c77b1918
+- C-4295201acb315493962c5edb0d477eff
+state: open

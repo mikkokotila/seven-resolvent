@@ -1,0 +1,10 @@
+id: Q-d91a1b7d3e505cc1a0bc46cfd85c8c21
+question: How should prior built-in method coverage affect the reported result?
+claim_ids:
+- C-42378a5259fa5cb5aba27cf50ba17d7c
+- C-72e1a1745acb5ea89fe62d43b44b8f3f
+- C-46eda204aa78565787bda99576a546e0
+- C-3cf519d001da5f8286b48a6b45a0d4af
+- C-6c3e8a5e0f4558a1a4590421ba5743de
+- C-f84cce2345cc5e94a38227df0e5e489c
+state: open

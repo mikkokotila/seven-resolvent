@@ -1,0 +1,13 @@
+id: E-c1a4822f758b5aaeb84177838fb453df
+kind: derivation
+summary: PR 45 merged as c6fbaa0 with authorized bit-mis self-approval. Two fresh
+  replays passed eight roots with Nanoda checking 71736 declarations. Four new tests
+  and six local norm regressions passed.
+source_ids:
+- S-e8de5ddfe44b52549a396f8867ea1678
+independent: false
+limitations:
+- No new original case.
+premise_claim_ids: []
+claim_ids:
+- C-1d57e9aca08050b38aaddd31b08acc41

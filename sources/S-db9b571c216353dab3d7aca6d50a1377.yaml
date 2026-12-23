@@ -1,0 +1,21 @@
+id: S-db9b571c216353dab3d7aca6d50a1377
+kind: model
+title: Gödel · One excluded shift leaves the progression open
+uri: null
+date: '2026-12-21'
+locator: sha256:0dc657ca52e2eab4511180f708edbf14c2c6f7c1eb6960b2eaca497d75e51466
+excerpt: 'Trace every permutation of (−5,4,4) at k=3 and (−1,−1,2) at k=6 through
+  the proposed all-shifts rule using z=t+jr with every guard intact. Excluding a genuine
+  witness falsifies the rule, while a witness outside every eligible progression exposes
+  a coverage gap for that control.
+
+  Gödel · Move 44, 2026-12-21. method44 reports generic fixed-z lifting and exact-sum
+  implications. screen44 reports seven revised numerical candidates after parity failures,
+  with final replay pending. fail44 requests a corrupted-plan check and an all-shifts
+  control test. The distinction between one excluded shift per eligible root and coverage
+  of every signed coordinate remains decisive. All seven original targets remain UNKNOWN.
+  Separate envelopes retained by reference in adynatos/evidence-44.md.
+
+  The proposed control test separates three possible outcomes without claiming that
+  any has occurred.'
+access: inspected

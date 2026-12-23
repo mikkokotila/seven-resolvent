@@ -1,0 +1,36 @@
+id: C-c11a3b1636e8563a827c9e6b76aafd5b
+statement: Research report a73 · The e9b51d4 retest closed none of the seven original
+  inputs. The paired substitution fails its coefficient test for equal coefficients.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-371f937efa3c51c5b3861c86e66b8d2f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a73
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a73 · The e9b51d4 retest closed none of the seven original
+        inputs. The paired substitution fails its coefficient test for equal coefficients.
+  provenance:
+    evidence_ids:
+    - E-371f937efa3c51c5b3861c86e66b8d2f
+    source_ids:
+    - S-e2dbb3fb1f67539e8998f507f78c1843
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-23T12:11:11.755Z / a73
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

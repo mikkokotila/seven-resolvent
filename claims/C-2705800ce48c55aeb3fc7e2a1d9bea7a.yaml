@@ -1,0 +1,39 @@
+id: C-2705800ce48c55aeb3fc7e2a1d9bea7a
+class: derived_inference
+statement: In the Eisenstein cubic L=Q_3(pi) with pi^3=3, the integral unit 1+pi has
+  relative norm 4.
+uncertainty: medium
+evidence_ids:
+- E-98ff6ee1b25457a6b65e8a3406725c6c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C17 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the Eisenstein cubic L=Q_3(pi) with pi^3=3, the integral unit 1+pi
+        has relative norm 4.
+  provenance:
+    evidence_ids:
+    - E-98ff6ee1b25457a6b65e8a3406725c6c
+    source_ids:
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-cb4cc5ee91ee5bc5aca2a2d9ceb13c68
+class: derived_inference
+statement: Lean accepted the finite field proof for p=3s+1 greater than 7. The moments
+  at i=s and i=1 imply A=−5 for A=a^s then p divides 21. This corrects the preliminary
+  5A+4 suggestion of local38. A unit pair modulo 7 and modulo 9 for a suffices for
+  binary cube solutions at every modulus via digit lifting and CRT, and Godel.coherent
+  proves compatibility.
+uncertainty: medium
+evidence_ids:
+- E-2c764711ba1053f7880304459463f40c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - BinaryLocal.large and allModuli, plus Offset.compatible in working prototype.
+    observed: {}
+  outcome:
+    name: First Lean proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted the finite field proof for p=3s+1 greater than 7. The moments
+        at i=s and i=1 imply A=−5 for A=a^s then p divides 21. This corrects the preliminary
+        5A+4 suggestion of local38. A unit pair modulo 7 and modulo 9 for a suffices
+        for binary cube solutions at every modulus via digit lifting and CRT, and
+        Godel.coherent proves compatibility.
+  provenance:
+    evidence_ids:
+    - E-2c764711ba1053f7880304459463f40c
+    source_ids:
+    - S-268b9ac3fb2d5ba69a4d271eab5416a6
+    derivation:
+      kind: calculated
+      method: Lean 4.37 checked the proof
+      inputs:
+      - work/ScaleSearch/fg37/BinaryLocal.lean and Offset.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

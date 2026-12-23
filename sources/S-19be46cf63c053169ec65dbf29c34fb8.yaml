@@ -1,0 +1,11 @@
+id: S-19be46cf63c053169ec65dbf29c34fb8
+kind: reasoning
+title: Joint lift
+uri: null
+date: null
+locator: local-norm/PrimeTransfer.lean, CubicRoot.lean, Joint.lean
+excerpt: Lean compiled commonRoot and compatibleOfGenerators for all primes outside
+  3dm. A single prime kernel has both projected ideals. In the 17 and 53 applications
+  joint uses this for p>5. Sufficient uses a finite check through 5 including p=2,
+  with 3 and 5 removed by the coprimality theorem.
+access: inspected

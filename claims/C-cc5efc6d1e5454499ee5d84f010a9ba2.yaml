@@ -1,0 +1,36 @@
+id: C-cc5efc6d1e5454499ee5d84f010a9ba2
+class: observed_fact
+statement: Fesenko emphasizes explicit computation with Milnor K groups in higher-dimensional
+  local class field theory for mixed characteristic.
+uncertainty: medium
+evidence_ids:
+- E-d1cc322e5e0253bfadc0bdf3d6654873
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Russian-language 1991 publication, abstract
+    observed: {}
+  outcome:
+    name: И. Б. Фесенко, Теория полей классов многомерных локальных полей нулевой
+      характеристики с полем вычетов положительной характеристики
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fesenko emphasizes explicit computation with Milnor K groups in higher-dimensional
+        local class field theory for mixed characteristic.
+  provenance:
+    evidence_ids:
+    - E-d1cc322e5e0253bfadc0bdf3d6654873
+    source_ids:
+    - S-c444920c6be256b4b766a3ddff0c9828
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Алгебра и анализ 3:3 (1991), 165–196, abstract
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

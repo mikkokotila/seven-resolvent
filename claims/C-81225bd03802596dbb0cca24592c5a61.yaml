@@ -1,0 +1,37 @@
+id: C-81225bd03802596dbb0cca24592c5a61
+statement: Milfoil guidance at move 93 — The reported exclusion establishes a necessary
+  distance of at least 6. If the proposed far theorem passes replay, no fixed increase
+  in band width could exhaust the relaxed candidates.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-dde3f39b600952f38318974da568f020
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 93. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Fixed-width coverage faces a conditional limit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 93 — The reported exclusion establishes a necessary
+        distance of at least 6. If the proposed far theorem passes replay, no fixed
+        increase in band width could exhaust the relaxed candidates.
+  provenance:
+    evidence_ids:
+    - E-dde3f39b600952f38318974da568f020
+    source_ids:
+    - S-ffe12e4116485d82bbbaec93df44fdea
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f58edba73629ea20e96ce3a91da83974eb444da163dfeae62d0f91f447a9f04d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

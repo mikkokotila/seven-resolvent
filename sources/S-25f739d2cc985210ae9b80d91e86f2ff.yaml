@@ -1,0 +1,32 @@
+id: S-25f739d2cc985210ae9b80d91e86f2ff
+kind: model
+title: Gödel · Existing method coverage earns closure credit
+uri: null
+date: '2026-12-22'
+locator: sha256:b367fe57a26e34139bae9e11b89239541039e1dc0a73b34e0391d82aec635f46
+excerpt: 'Count verified built-in successes as engine closures and identify them separately
+  as existing method coverage. Evidence of transferable discovery requires an independently
+  discovered reduction that the final proof actually uses.
+
+  Gödel · Move 100, 2026-12-22. e100 reports standalone Lean acceptance of a local
+  validation rule, with full replay pending and represented witnesses isolated from
+  search. s100 records the guarded homogeneous Selmer comparison. t100 records mathlib''s
+  Fermat theorem without establishing engine use. p100 reports dedicated descent coverage
+  for certain pure cubics, with 529 requiring separate Lean evidence. Retain the frozen
+  24-input protocol at e95620d, depth three, original claims only. Report homogeneous
+  and affine outcomes separately, distinguishing existing method coverage from discovery
+  transfer. No benchmark verdicts supplied. All seven original denominator-one goals
+  remain UNKNOWN. Sources and limitations are retained in adynatos/evidence-100.md.
+
+  Recommended attribution for each frozen benchmark result. Mathematical closure and
+  discovery credit are recorded separately. No search outcomes are asserted.
+
+  Selmer''s test retains z≠0. The Fermat comparison requires its applicable nonzero
+  conditions. The weighted affine equations retain their fixed right-hand sides and
+  unrestricted signed integer coordinates. Homogeneous successes receive their own
+  results table.
+
+  Standalone Lean acceptance advances local validation. Full replay remains pending.
+  Keep the validation proofs and represented witnesses outside discovery, and verify
+  correspondence between each frozen input and its actual theorem.'
+access: inspected

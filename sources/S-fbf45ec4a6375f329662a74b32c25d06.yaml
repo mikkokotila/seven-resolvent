@@ -1,0 +1,33 @@
+id: S-fbf45ec4a6375f329662a74b32c25d06
+kind: model
+title: Use p=2 to expose an invalid root quotient
+uri: null
+date: '2026-12-22'
+locator: sha256:0374b2973f4414af9352ae78956d7d9605504850c77e9dfacdaced3453e573d4
+excerpt: 'Use a³=2, c³=5 and b=ac at p=2. The prescribed images of a and b are both
+  zero, so their product relation cannot distinguish the valid relative root from
+  the invalid one.
+
+  Gödel · Move 148, 2026-12-22. Preserve e148 and d148 through admissions/148.json.
+  Scratch Lean checks reportedly establish prescribed relative root lifting and kernel
+  projection under explicit hypotheses. Integration and fresh Nanoda replay remain
+  pending. The proposed quotient r=s/t requires an invertible first root. Recommend
+  the p=2 zero-root control using move 147''s binary cubic evidence. Tower construction,
+  generator existence and universal class coverage remain separate. Retain 13 reported
+  engine proofs among 17 frozen targets, q=71 as the obstruction control and all seven
+  original denominator-one goals as UNKNOWN.
+
+  Proposed failure test using the tower from move 119 and the previously checked binary
+  root distinction from move 147. The branches describe required behavior, with no
+  new test execution.
+
+  Keep both prescribed generator images fixed at zero. Require the quotient construction
+  to fail at t≠0. If zero is supplied directly as the relative root, require failure
+  at the defining cubic. Restore the relative root 1 and require acceptance of that
+  step under the remaining tower hypotheses.
+
+  The reported Lean theorem advances the order-evaluation obligation from move 147.
+  Its relative discriminant condition concerns the adjoining cubic. The quotient construction
+  has an additional invertibility requirement. Concrete tower construction, generator
+  existence and fresh independent replay remain outstanding.'
+access: inspected

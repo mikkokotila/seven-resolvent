@@ -1,0 +1,34 @@
+id: S-ae07e273dc285d5994da6b8fde765197
+kind: model
+title: Gödel · Three weighted cubics force incompatible parities
+uri: null
+date: '2026-12-22'
+locator: sha256:2a56d452e47fc6f9265de537c973136fc9cc0ee6dd4ee1ee651334e2160b2cf1
+excerpt: 'Yes. The norm argument forces equal parity wherever its prime and coordinate
+  guards hold. Each of the three equal-coefficient cubics forces opposite parity,
+  giving a complete mathematical contradiction awaiting Lean and Nanoda verification.
+
+  Gödel · Move 108, 2026-12-22. The supplied h108 invariant has a complete informal
+  proof using cubic characters, Jacobi sums and Eisenstein norm descent. Eleven exact
+  experiments establish finite residue implications and guard controls. The argument
+  excludes the equal-coefficient cases (17,11), (17,29) and (53,11) from move 98.
+  No new Lean or Nanoda replay or automated discovery is claimed. The corresponding
+  published exclusion is reported in Lyczak, Mitankin and Uppal, arXiv, https://arxiv.org/pdf/2311.10008#page=22,
+  source date unspecified. The other six benchmark misses retain their previous standing.
+  The power-transport prototype remains unverified. General discovery versus familiar-template
+  recognition remains unresolved. All seven original denominator-one goals remain
+  UNKNOWN. The four supplied claim envelopes and the proof are retained in adynatos/evidence-108.md.
+
+  For a prime p≡1 modulo 3 admitting 2 as a cube, the two nontrivial character fibers
+  split into pairs and separately into triples. Their sizes must therefore vanish
+  modulo six. This forces the Jacobi sum J to satisfy J≡−1 modulo 6.
+
+  The pair (−2,1) defeats the rule without the split-prime condition. The pair (0,1)
+  defeats it without the coordinate condition. The pair (−5,1) satisfies the complete
+  invariant with norm 31. The contradiction requires the independently forced opposite
+  parity.
+
+  The argument covers the three equal-coefficient inputs. The published Brauer–Manin
+  exclusion retains its separate attribution. Formal replay, automatic discovery and
+  transfer to the remaining six benchmark misses are still open.'
+access: inspected

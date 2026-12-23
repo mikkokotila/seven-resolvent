@@ -1,0 +1,11 @@
+id: E-c8ce4c59c8d25878b0ed81efc3543808
+kind: statement
+summary: Which small test should reject a missing multiplier?
+source_ids:
+- S-9003c66a98fa59c3b353322924671db2
+independent: false
+limitations:
+- Historical response to move 153. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-3c03ee37ad8252b297e29145f76076cb

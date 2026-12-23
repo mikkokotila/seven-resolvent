@@ -1,0 +1,37 @@
+id: C-03d7ec276eb85dde97b226841f95c0e8
+statement: Milfoil guidance at move 30 — C13 supplies the counterexample. C14 explains
+  exactly when a finite modular obstruction must exist. Together they delimit what
+  searching for a rootless modulus can establish.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-114266ccdec454c0a5d9349701679fc9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 30. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: C13 exposes the limit of modular refutation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 30 — C13 supplies the counterexample. C14 explains
+        exactly when a finite modular obstruction must exist. Together they delimit
+        what searching for a rootless modulus can establish.
+  provenance:
+    evidence_ids:
+    - E-114266ccdec454c0a5d9349701679fc9
+    source_ids:
+    - S-04b1c9045c41551db013a56b219dfa8f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:bc5e12279c34ae9a28e26dee2a77c328ace384de2a2a78afdb217fe4a6a2664f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

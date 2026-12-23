@@ -1,0 +1,13 @@
+id: E-02b56d1c77605fd18b9f49ea3159dd29
+kind: statement
+summary: Require an actual satisfiable control with the same local behaviour and a
+  certificate that names the exact restricted inference rule. No conclusion of independence
+  from failure.
+source_ids:
+- S-1ccf4270d4f651dc9c188ba7dce8c5e7
+independent: false
+limitations:
+- Historical response to move 1. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-477d04e9ee4a5a768bd2b5e6b53bcca5

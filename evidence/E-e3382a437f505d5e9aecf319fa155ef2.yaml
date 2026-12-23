@@ -1,0 +1,13 @@
+id: E-e3382a437f505d5e9aecf319fa155ef2
+kind: statement
+summary: Implemented polynomial division with denominators cleared, shifted bounds
+  on two complementary signed rays, and the Lean gap lemma. The generic proposer reads
+  exact divisibility and equations involving powers of one other variable.
+source_ids:
+- S-21b275bc334b5f7781605d5358847bd6
+independent: false
+limitations:
+- Sufficient test only.
+premise_claim_ids: []
+claim_ids:
+- C-3549b2f369905a5eac8d21b145ae80cd

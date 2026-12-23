@@ -1,0 +1,35 @@
+id: C-cd4fd1af6b7a56ea943aa13af7c16e64
+class: decision
+statement: Requested a full-paper Canary review of bounded-width resolution, partial
+  assignment witnesses and the Tseitin tradition.
+uncertainty: medium
+evidence_ids:
+- E-f55c6cfe0e545d24a56f13416c1bb8bf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Canary question run.
+    observed: {}
+  outcome:
+    name: Canary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Requested a full-paper Canary review of bounded-width resolution, partial
+        assignment witnesses and the Tseitin tradition.
+  provenance:
+    evidence_ids:
+    - E-f55c6cfe0e545d24a56f13416c1bb8bf
+    source_ids:
+    - S-abedf54904b2546a9464ff50e044c615
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - how-do-existential-pebble-games-or-parti-202612211958
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

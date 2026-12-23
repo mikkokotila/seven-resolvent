@@ -1,0 +1,37 @@
+id: C-2ea11fc666d652c5a35b6ea58046a972
+class: derived_inference
+statement: Under de la Bretèche and Browning’s (2013) definition, a smooth proper
+  model of the Iskovskikh equation y²+z²=(x²−2)(3−x²) over Q is a Châtelet surface.
+uncertainty: medium
+evidence_ids:
+- E-81c0d173828858b786cab36c9cf0384c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Under de la Bretèche and Browning’s (2013) definition, a smooth proper
+        model of the Iskovskikh equation y²+z²=(x²−2)(3−x²) over Q is a Châtelet surface.
+  provenance:
+    evidence_ids:
+    - E-81c0d173828858b786cab36c9cf0384c
+    source_ids:
+    - S-22cd3a3417ce51ed9c687d38366a2efb
+    - S-a093ce117d945798b052fa5c520bcab5
+    - S-b9f4933ebbb157dfa5da1fb89929d5e7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

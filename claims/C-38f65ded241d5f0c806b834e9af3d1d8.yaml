@@ -1,0 +1,35 @@
+id: C-38f65ded241d5f0c806b834e9af3d1d8
+statement: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 x1 : ℤ, y0 = x0+x1
+  ∧ y1 = -x1 ∧ y2 = x1) ↔ y1+y2 = 0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1124c03709ca5915bc3183401b722b2b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for surfaceSecond
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 x1 : ℤ, y0 = x0+x1
+        ∧ y1 = -x1 ∧ y2 = x1) ↔ y1+y2 = 0'
+  provenance:
+    evidence_ids:
+    - E-1124c03709ca5915bc3183401b722b2b
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 36ce9e4b89ab2a44830bcafcc9f031be488f17f86d0cec83de8ed089471ff687
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

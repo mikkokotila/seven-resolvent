@@ -1,0 +1,10 @@
+id: S-6aa2a9f426715851afb35ea00c1bbb12
+kind: reasoning
+title: No omitted nonunit branch
+uri: null
+date: null
+locator: local-norm/Digits.lean
+excerpt: Both leftZero and rightZero now compile without an assumption of being a
+  local unit. The nonunit branches are closed separately. No global class conclusion
+  follows yet.
+access: inspected

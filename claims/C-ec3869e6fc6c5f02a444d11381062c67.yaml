@@ -1,0 +1,37 @@
+id: C-ec3869e6fc6c5f02a444d11381062c67
+statement: Milfoil guidance at move 135 — The reported corrected sums are 2/3 for
+  q=17 and 53, and zero for q=71. They depend on the selected global class, local
+  symbol conventions and remaining invariant calculations.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-585bcb6353725caea0cf852dde93c622
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 135. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The corrected totals remain conditional
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 135 — The reported corrected sums are 2/3 for
+        q=17 and 53, and zero for q=71. They depend on the selected global class,
+        local symbol conventions and remaining invariant calculations.
+  provenance:
+    evidence_ids:
+    - E-585bcb6353725caea0cf852dde93c622
+    source_ids:
+    - S-99f497c0209c5a7f877005baf19e8271
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2a95f2866d0260e2d15dc43c391a3c3aae7877618206788feaa1aaf5b32bd402
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

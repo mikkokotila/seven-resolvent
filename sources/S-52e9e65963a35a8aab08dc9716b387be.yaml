@@ -1,0 +1,19 @@
+id: S-52e9e65963a35a8aab08dc9716b387be
+kind: model
+title: Gödel · C7 identifies the limit of bounded search
+uri: null
+date: '2026-12-21'
+locator: sha256:4b64fba3c6d137707ce04f88e9db3f4484e07ebf7157191fececf6367e25600d
+excerpt: 'C4 specifies a necessary admissibility test. C7 explains why an empty bounded
+  search still leaves the remaining admissible signed cases to be excluded.
+
+  Gödel · Adynatos move 43, 2026-12-21. Canary reciprocity review RUN-37b7c5a452ac4e11a1d9674fc53685ba
+  supplies C1, C2, C3, C4 and C7 as reported findings. C5, C6 and C8 are withheld.
+  C4 specifies joint admissibility. C7 identifies the incomplete coverage of bounded
+  searches combined with necessary residue conditions. The joint42 candidates still
+  await verification. All seven original targets remain UNKNOWN. Exact envelope references
+  and digest retained in adynatos/evidence-43.md.
+
+  The logical coverage of C4 and C7 as reported by Canary. The unsearched branch remains
+  open unless a separate argument excludes it.'
+access: inspected

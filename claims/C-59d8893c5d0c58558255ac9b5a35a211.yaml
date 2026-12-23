@@ -1,0 +1,36 @@
+id: C-59d8893c5d0c58558255ac9b5a35a211
+class: derived_inference
+statement: Bergelson, Leibman and Lesigne (2008, Section 6.1) state that F(x) = (x²
+  − 5)(x² − 41)(x² − 205) has a root modulo every positive integer.
+uncertainty: medium
+evidence_ids:
+- E-4cdb2e7510f75bf4baee63f25b81a4a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C11 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Bergelson, Leibman and Lesigne (2008, Section 6.1) state that F(x) = (x²
+        − 5)(x² − 41)(x² − 205) has a root modulo every positive integer.
+  provenance:
+    evidence_ids:
+    - E-4cdb2e7510f75bf4baee63f25b81a4a8
+    source_ids:
+    - S-84c299ff3fbe5fa49689a3e48430c70a
+    - S-9ddd9d40f3b956beb5328a568f6642ec
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

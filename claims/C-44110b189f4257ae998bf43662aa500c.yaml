@@ -1,0 +1,35 @@
+id: C-44110b189f4257ae998bf43662aa500c
+class: derived_inference
+statement: The soluble target 3 has an integer point and also blocks the plain modular
+  calculus.
+uncertainty: medium
+evidence_ids:
+- E-8009ff459b6e591e83175ed001d98d6b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.soluble, no order constraint.
+    observed: {}
+  outcome:
+    name: Soluble control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The soluble target 3 has an integer point and also blocks the plain modular
+        calculus.
+  provenance:
+    evidence_ids:
+    - E-8009ff459b6e591e83175ed001d98d6b
+    source_ids:
+    - S-db2eb81e463b5b01ab986b0b00d04d5a
+    derivation:
+      kind: calculated
+      method: Constant family and direct witness
+      inputs:
+      - godel/Cases.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

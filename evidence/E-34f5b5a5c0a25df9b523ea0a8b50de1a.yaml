@@ -1,0 +1,15 @@
+id: E-34f5b5a5c0a25df9b523ea0a8b50de1a
+independent: false
+kind: statement
+limitations:
+- Self-report only.
+premise_claim_ids: []
+source_ids:
+- S-05caeb1cfd315c5caf1a8211067ea5c9
+summary: User reported “With discovery the hidden norm, hidden polynomial gap, hidden
+  product and original growth cubic changed from UNKNOWN to PROVED. The first three
+  used elimination and the fourth used factor discovery. All four used their step
+  in both the trace and checked Lean replay. They also closed in the earlier separate
+  batches.”
+claim_ids:
+- C-7cb223ef0ec95184868cdf996734bf48

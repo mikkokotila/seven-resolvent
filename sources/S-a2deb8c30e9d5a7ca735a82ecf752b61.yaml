@@ -1,0 +1,123 @@
+id: S-a2deb8c30e9d5a7ca735a82ecf752b61
+kind: conversation
+title: Adynatos research history · a29
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T20:53:15.574Z / a29
+excerpt: 'Assistant report a29
+
+  **Adynatos eliminated 86 of the 112 remaining target–direction combinations.** All
+  proofs passed Lean and Nanoda.
+
+
+  | Target | Directions remaining |
+
+  |---|---:|
+
+  | 114 | **0** |
+
+  | 390 | **0** |
+
+  | 627 | 9 |
+
+  | 633 | 6 |
+
+  | 732 | **0** |
+
+  | 921 | 10 |
+
+  | 975 | **1** |
+
+
+  For three targets, we proved that this entire family of transformations cannot produce
+  an integral descent.
+
+
+  **All seven original problems remain open.** We proved limitations of the method,
+  without establishing impossibility of representation.
+
+
+  Adynatos gained a reusable capability to turn solution-dependent divisibility into
+  finite, verified exclusion proofs.
+
+
+  All 54 tests passed. [PR #8](https://github.com/Arithmology/Adynatos/pull/8) was
+  approved through the authorized self-review process and merged.
+
+
+  [Download the verified proofs and coverage matrix]
+
+  Earlier observations in this exchange
+
+  p163 · I’ll check the project instructions and latest code, then test whether the
+  16 remaining directions can guarantee a smaller integral solution for any of the
+  seven targets.
+
+  p165 · The search found a useful global identity. For any exact tangent direction
+  \(v=(a,b,c)\), its denominator divides \(3abck\). Combined with a modulo-27 condition,
+  that reduces several unbounded cases to short divisor lists. The preliminary calculation
+  rules out all 16 directions for 114. I’ll formalize it before treating that as proved.
+
+  p166 · Lean verified the denominator identity for arbitrary weighted diagonal cubics.
+  It also verified the modulo-27 restriction under the engine’s residue checks. I’m
+  combining those results with the plane equations so each exclusion covers every
+  integer solution, regardless of size.
+
+  p167 · The calculation now points to complete exclusions for 114, 390 and 732. I’m
+  checking them in Lean using five families of plane equations that cover all 16 directions
+  by symmetry. A complete exclusion would show this descent method cannot work on
+  that target. It would leave the existence of solutions unresolved.
+
+  p168 · The search has reduced the other four targets to smaller sets of possible
+  directions. I’m now making Adynatos generate the Lean proofs directly, including
+  the polynomial identities and every divisor case, so the checker can catch an incorrect
+  calculation or a skipped branch.
+
+  p169 · Lean has checked the complete exclusions for 114 and 390. A further test
+  looks promising for 975. Because \(13\mid975\) but \(13^3\nmid975\), a hypothetical
+  solution cannot have all three coordinates divisible by 13. That extra condition
+  could eliminate nine more directions.
+
+  p170 · Lean and Nanoda confirmed all 16 exclusions for 114, 390 and 732. For 975,
+  the latest search leaves just the direction that preserves \(x+y+z\). I also found
+  a real descent in that direction at 867, which gives us a control against rejecting
+  it too broadly.
+
+  p171 · Lean checked the stronger result for 975 and six additional exclusions for
+  633. Across all seven targets, that accounts for 86 of the 112 target–direction
+  combinations. I’m checking the final export in Nanoda and testing that real integral
+  moves still pass.
+
+  p172 · Nanoda verified the final seven proofs. For 975, any exact move in this family
+  must preserve the coordinate sum. For 114, 390 and 732, no direction in the family
+  can produce an integral image, even before requiring a smaller one.
+
+  p173 · The three control descents passed Lean and Nanoda, including the sum-preserving
+  move at 867. I’m finishing the regression suite and checking that the published
+  results can be reproduced from the exported proofs.
+
+  p174 · [PR #8](https://github.com/Arithmology/Adynatos/pull/8) is open and conflict-free.
+  The tests confirmed that Lean rejects both a falsely excluded direction and a corrupted
+  polynomial identity. The full regression run is still in progress.
+
+  p175 · **No guaranteed descent emerged. All seven problems remain open.** Lean and
+  Nanoda verified 86 of 112 possible exclusions. For 114, 390 and 732, none of the
+  16 remaining directions can produce an integral move. For 975, only the sum-preserving
+  direction remains. [PR #8](https://github.com/Arithmology/Adynatos/pull/8) is awaiting
+  the full regression run before merge.
+
+  p176 · All six new regression tests passed. The machine is under heavy load, so
+  the existing suite and the independent replay are taking longer than usual. Both
+  are still running, with no failures reported.
+
+  p177 · The [proof bundle] is ready. Nanoda replayed both exports from the ZIP without
+  errors. `coverage.csv` lists the result for every direction and target. The remaining
+  work is the existing regression suite and merge.
+
+  p178 · 41 of 54 tests have passed, including the proof-sharing and factorization
+  tests. The remaining 13 cover quotient descent and theorem search. PR #8 is still
+  current with `main` and has no outstanding review comments.
+
+  p179 · All 54 tests passed with no skips. I’m checking the final commit and review
+  status, then I’ll merge using the authorized `bit-mis` self-review process.'
+access: inspected

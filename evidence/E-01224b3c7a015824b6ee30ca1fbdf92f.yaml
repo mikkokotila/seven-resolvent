@@ -1,0 +1,13 @@
+id: E-01224b3c7a015824b6ee30ca1fbdf92f
+kind: derivation
+summary: For all seven and each M>0 and B natural there are d>B coprime to M and z,s,q,w
+  with s nonzero, s q=k d³−z³, 4q=s²+3w², s and w same parity, and gcd(d,|(s+w)/2|)=1.
+source_ids:
+- S-efdcdacc9e09570d8067ad6edf9bac5d
+independent: false
+limitations:
+- A new inference needs a hypothesis that genuinely uses d=1. There is no conclusion
+  about existence at d=1.
+premise_claim_ids: []
+claim_ids:
+- C-60e31f6d666b52eda424d9e451102aca

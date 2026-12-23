@@ -1,0 +1,11 @@
+id: E-2a32a71d08a35b46a66ce864ef45d27f
+kind: derivation
+summary: Nine Scale roots and dependencies checked
+source_ids:
+- S-25a74fc4486d51789cc44274f8667333
+independent: false
+limitations:
+- Formal statements only. No inference of completeness.
+premise_claim_ids: []
+claim_ids:
+- C-8f76125298e35cc8ac5f509d9b184ba0

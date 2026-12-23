@@ -1,0 +1,10 @@
+id: S-21b275bc334b5f7781605d5358847bd6
+kind: conversation
+title: Implementation
+uri: null
+date: null
+locator: engine/integrality.py and lean/Integrality.lean
+excerpt: Implemented polynomial division with denominators cleared, shifted bounds
+  on two complementary signed rays, and the Lean gap lemma. The generic proposer reads
+  exact divisibility and equations involving powers of one other variable.
+access: inspected

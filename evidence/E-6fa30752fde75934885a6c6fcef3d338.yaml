@@ -1,0 +1,22 @@
+id: E-6fa30752fde75934885a6c6fcef3d338
+kind: external
+summary: For a place w of Q(ω) above p≠3 and a unit u, Lyczak, Mitankin and Uppal
+  (2026, equations 4.2–4.4) compute the cubic-symbol index of (u,p) as −i (mod 3),
+  where the residue u^((Q−1)/3)=ω^i and Q=p for split p≡1 (mod 3) or Q=p^2 for inert
+  p≡2 (mod 3); a pair of unit entries has index 0.
+source_ids:
+- S-4510017b6658581285798b49c1898852
+- S-294a5fee624358a9adb76118ece61a70
+- S-71c5e4b649665adb9bab0ff2dee525b3
+- S-ff6af32af37d5cabb30add2fec43fe39
+- S-6f1f3a6d30b05c19878ca24a74d079e3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the tame-prime formulas
+  (4.2)–(4.4). This evidence reuses the mathematical source family LMU2026 represented
+  by E22, EL13, EL17 and EL25; it is not an independently observed or independently
+  acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-ad0ce442b3cc50c5a2094ffb00f36dae

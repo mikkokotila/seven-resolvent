@@ -1,0 +1,46 @@
+id: C-cb30024a989f5868b4994f06f2162b5a
+class: observed_fact
+statement: Atserias and Kolaitis’s 2020 converse proof reduces cyclic finite hypergraphs
+  to either chordless graph cycles of length at least four or nonconformal hypergraphs
+  on at least three vertices whose edges are all subsets obtained by deleting one
+  vertex.
+uncertainty: medium
+evidence_ids:
+- E-90d854f318cb581f874854dc8c250607
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis’s 2020 converse proof reduces cyclic finite hypergraphs
+        to either chordless graph cycles of length at least four or nonconformal hypergraphs
+        on at least three vertices whose edges are all subsets obtained by deleting
+        one vertex.
+  provenance:
+    evidence_ids:
+    - E-90d854f318cb581f874854dc8c250607
+    source_ids:
+    - S-ffe9fce6a77f55a893d09a010ce67c4b
+    - S-27642aaeaad05487aabad0cf0a3c59eb
+    - S-a285df028ee2597b9cb5b0478ae0c32c
+    - S-36e616f68add5338953949d5c604bcb4
+    - S-cd3e0891a7cb5e0095420600d0127b19
+    - S-d8165eed1f6453bd9897462f2840e402
+    - S-9e6697b711865ee08edbef7dc9b02f49
+    - S-45343cbf333a50c4a47efde93b7c828e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

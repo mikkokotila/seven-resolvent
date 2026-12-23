@@ -1,0 +1,13 @@
+id: Q-7ebded08da2053c3b716223619669b45
+question: Can changing the reduction technique and the underlying contradiction rule
+  independently still produce complete checked theorems from the raw equations?
+claim_ids:
+- C-7da09c99cbf655c0965059c0ae926678
+- C-f291eccd349659488f5d279c80d60e76
+- C-f863972d197054bcbf34d97782e6eeb1
+- C-77e5201e5bd659489a475549be0a1063
+- C-fa4d29e7139551d8b7eef369f65c8456
+- C-59cdf1cd61e857bd8d43e1be220afbf1
+- C-a2f8dc3fc61b5bbbb9acf2e9629ab085
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

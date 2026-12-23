@@ -1,0 +1,13 @@
+id: E-5f9266f592d0562791804b35b6e24177
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","imo_2007_5","PROVED","AdynatosClaim_imo_2007_5"],["audit156","imo_2007_5","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-4d97fa7a604353eab8b7766d1a4abda5

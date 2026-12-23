@@ -1,0 +1,24 @@
+id: E-cb1d19040f1c5f59be69f4613cf8e38c
+kind: external
+summary: Vavilov describes Booker’s 33 computation as using PARI/GP. Booker’s implementation
+  section instead describes C with assembly routines and primesieve, while his methodology
+  explicitly uses PARI/GP for the separate equal-coordinate Thue checks. The descriptions
+  differ in software attribution; the inspected texts do not establish whether Vavilov
+  intended a broad helper-software attribution or the main search implementation.
+  This peripheral discrepancy is preserved without turning it into a contradiction
+  of the algebra.
+source_ids:
+- S-c56c4188f08f5a33b92f83f544686c88
+- S-ec117fbbaf645923ae9d2ac21e9a9f54
+- S-87ccc152d244544b8fd74d6cc2b4b5fe
+independent: false
+limitations:
+- 'Recorded evidence relation: contradicts'
+- 'Audited study-family assessment: same_study_family. The two reports concern the
+  same underlying Booker 33 computation, not independent computations. Their different
+  software descriptions remain a peripheral unresolved discrepancy; they do not contradict
+  C1–C3’s algebraic propositions.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-cafade2c9e885fd3aa55bdaeb657857a

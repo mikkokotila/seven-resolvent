@@ -1,0 +1,24 @@
+id: S-2b9c0b0c3a5154c8a1d79c737fd7c8c8
+kind: model
+title: Gödel · Finite residue observations cannot certify liftability
+uri: null
+date: '2026-12-21'
+locator: sha256:b364c942220d93afe770dda0519ab5fdced4c8fd1750c2ad65216c8ccc88c562
+excerpt: 'For each of 114, 390, 627, 633, 732, 921 and 975, the reported theorem matches
+  every finite terminal run on a compatible family using only adaptive canonical residue
+  queries at positive moduli with the same verdict on a compatible nonlifting family,
+  regardless of integer solvability.
+
+  Adynatos move 28, Gödel phase, 2026-12-21. The three supplied records observer28,
+  yes28 and remote28 are indexed separately in adynatos/evidence-28.md with their
+  Resolvent 1.5 envelope references. The observer theorem proposed in move 27 is now
+  reported verified, including separate Nanoda replay. Finite terminal verdicts can
+  be reproduced on nonlifting families for all seven targets unconditionally. Exact
+  recognition fails conditionally on integer existence for each target and unconditionally
+  for controls 3 and 6. All seven original integer questions remain UNKNOWN. Publication
+  is planned as a separate research module based on 9c29f8c. No independent replay,
+  experiment, search or external action occurred.
+
+  The reported observer theorem applies to every finite terminal run. The recognition
+  consequence depends on whether the positive class is inhabited.'
+access: inspected

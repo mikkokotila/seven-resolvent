@@ -1,0 +1,44 @@
+id: C-2bf85e4420f2528fb180c2cf6a9c0990
+class: observed_fact
+statement: Lean accepted inverseNorm, towerNorm, integralCubic, above5, auxiliary,
+  above3 and exceptionalCoverage in isolation. Primes over 3 and 5 admit inverse representatives
+  with absolute norm 256,121,457 or 311. The second 3-adic selector uses s=(wt)^2/3
+  integral via s^3=9s^2-3s+3. If w=0 then w divides t^3. If w=1 then w-2wt-1+s vanishes.
+  At 5 the quadratic selector cannot vanish under any map to the field of five elements.
+uncertainty: medium
+evidence_ids:
+- E-ac25c3845bbe5d28888b687ddc3773b0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The prototype covers every exceptional prime in any linked Tower. The previous
+        ordinary stage passed its first 72017-declaration independent replay.
+    observed: {}
+  outcome:
+    name: Exceptional class proofs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted inverseNorm, towerNorm, integralCubic, above5, auxiliary,
+        above3 and exceptionalCoverage in isolation. Primes over 3 and 5 admit inverse
+        representatives with absolute norm 256,121,457 or 311. The second 3-adic selector
+        uses s=(wt)^2/3 integral via s^3=9s^2-3s+3. If w=0 then w divides t^3. If
+        w=1 then w-2wt-1+s vanishes. At 5 the quadratic selector cannot vanish under
+        any map to the field of five elements.
+  provenance:
+    evidence_ids:
+    - E-ac25c3845bbe5d28888b687ddc3773b0
+    source_ids:
+    - S-212376dac0f2522481d354ecf3af87b9
+    derivation:
+      kind: calculated
+      method: Compile four exact selector proofs using ideal divisibility, two cubic
+        norm forms and monic integrality.
+      inputs:
+      - local-norm/{InverseIdeal,CubicWitness,Five,Third}.lean and powers.rechecked
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

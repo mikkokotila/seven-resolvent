@@ -1,0 +1,11 @@
+id: S-9c7790e05834505fa54b9e86c9d12703
+kind: reasoning
+title: Table implementation
+uri: null
+date: null
+locator: global-cubics/pair/Rapid.lean and lean/PairedNorm.lean
+excerpt: Finite 599 table compiled using Lean kernel. Replaced an expensive full Fin
+  type enumeration by List.range and natural root tests with a checked conversion
+  from ZMod. Stopped the redundant runs of the superseded version. Corrected larger
+  paired export running.
+access: inspected

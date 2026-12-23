@@ -1,0 +1,36 @@
+id: C-973e46ccde255065a2a12928a558e24a
+statement: 'Adynatos d78a5e1 · chore: import Adynatos engine, proof catalogue and
+  three-cubes pilot'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f1ed9a6833ab5484908d70434a174d58
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos d78a5e1 · chore: import Adynatos engine, proof catalogue and
+        three-cubes pilot'
+  provenance:
+    evidence_ids:
+    - E-f1ed9a6833ab5484908d70434a174d58
+    source_ids:
+    - S-a78f1718e28755c69a142263e9cd37f0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - d78a5e1f7a1572540343c5f673f85773e4c71a33
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

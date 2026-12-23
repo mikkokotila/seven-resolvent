@@ -1,0 +1,42 @@
+id: C-b8bd10e117cc5c5da3194065954e68a2
+class: derived_inference
+statement: Lean and Nanoda verified Godel.finiteRun, imitate, abstain, rejectAll and
+  criterion over arbitrary level tests and observed integer coordinates. Matching
+  nonlifting completions for every finite observation imply no sound positive acceptance
+  and existence of a recognizer iff no model lifts. Constant rejection proves the
+  converse.
+uncertainty: medium
+evidence_ids:
+- E-20ef69eb10f250d989efa23cf6f6ce59
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - State machines receive only residue functions at positive moduli, may diverge,
+        and start from the same state on all inputs.
+    observed: {}
+  outcome:
+    name: Universal criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda verified Godel.finiteRun, imitate, abstain, rejectAll
+        and criterion over arbitrary level tests and observed integer coordinates.
+        Matching nonlifting completions for every finite observation imply no sound
+        positive acceptance and existence of a recognizer iff no model lifts. Constant
+        rejection proves the converse.
+  provenance:
+    evidence_ids:
+    - E-20ef69eb10f250d989efa23cf6f6ce59
+    source_ids:
+    - S-b3df47605c0a54258c0169be861a05e7
+    derivation:
+      kind: calculated
+      method: Lean export and Nanoda check with separate recheck.py
+      inputs:
+      - godel/universal/Observer.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-4524b786d90e55b7bce1ab8bef1d7086
+kind: derivation
+summary: Adynatos searches for checked proofs, with PROVED and UNKNOWN. For impossibility,
+  lack of a proof is inconclusive. The default search does not look for counterexamples.
+source_ids:
+- S-7a51ed007d1b59c6a578dae0d6b969bc
+independent: false
+limitations:
+- The status concerns the claim as stated, which may be narrower than the original
+  question.
+premise_claim_ids: []
+claim_ids:
+- C-b86c528be9ae5845acad990254b8cf5e

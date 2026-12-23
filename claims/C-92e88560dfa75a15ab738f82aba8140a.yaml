@@ -1,0 +1,40 @@
+id: C-92e88560dfa75a15ab738f82aba8140a
+class: observed_fact
+statement: Local Lean accepts the unrestricted pair cancellation at 2 and 10 using
+  the field diagram, small-prime proof and the generic transfer. A first declaration
+  name collided with an existing lemma, corrected to cancelAll. An analogous field-only
+  theorem exists at 6 and 2.
+uncertainty: medium
+evidence_ids:
+- E-d63d91344c3450538ea42202bec9a2af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local development elaboration, conditional only on the norm pair and primitive
+        adjugate hypotheses
+    observed: {}
+  outcome:
+    name: Field package
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Local Lean accepts the unrestricted pair cancellation at 2 and 10 using
+        the field diagram, small-prime proof and the generic transfer. A first declaration
+        name collided with an existing lemma, corrected to cancelAll. An analogous
+        field-only theorem exists at 6 and 2.
+  provenance:
+    evidence_ids:
+    - E-d63d91344c3450538ea42202bec9a2af
+    source_ids:
+    - S-3ac3df1681b0521a8c78433e20ff65a9
+    derivation:
+      kind: calculated
+      method: Lean compilation
+      inputs:
+      - transfer/TransferFields.lean and research/known_cubics/SurfaceTransfer.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

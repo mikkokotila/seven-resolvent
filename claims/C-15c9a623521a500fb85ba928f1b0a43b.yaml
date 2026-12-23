@@ -1,0 +1,35 @@
+id: C-15c9a623521a500fb85ba928f1b0a43b
+class: decision
+statement: Keep the three-round primary figure of eight verified closures among 17
+  known impossibilities separate from the deeper search while final checks run.
+uncertainty: medium
+evidence_ids:
+- E-00071fc70c9751378fc433b88fc57b5c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - User status request
+    observed: {}
+  outcome:
+    name: Status
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Keep the three-round primary figure of eight verified closures among 17
+        known impossibilities separate from the deeper search while final checks run.
+  provenance:
+    evidence_ids:
+    - E-00071fc70c9751378fc433b88fc57b5c
+    source_ids:
+    - S-8a2fdce48b1a5ef8b3b1046383e1bdb1
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - 'Current question: what is our status'
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

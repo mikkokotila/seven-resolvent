@@ -1,0 +1,23 @@
+id: E-8df8659b02a25f1f9820aadbf8c0057c
+kind: external
+summary: The §6 construction and §8 compatibility identify which global class the
+  norm representatives evaluate at 2; without this identification the local norm test
+  would concern an unspecified cyclic algebra.
+source_ids:
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-304baf17fd345f4eaedd8810883be6f9
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L23 supplies the source-bound
+  C10 -> C14 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-250cf4cf0ecf59cea08837b40f739ea2
+claim_ids: []

@@ -1,0 +1,37 @@
+id: C-4ad42857ff30501787e3f16811a199d4
+class: observed_fact
+statement: Remote and local main match e9b51d448f5186fa89c468f1128411a0f82896a8. The
+  original signed-integer inputs and equivalent product inputs each have seven UNKNOWN
+  entries in prior depth-three runs.
+uncertainty: medium
+evidence_ids:
+- E-56a27c379e995920b4b5785c5a5d585e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Unweighted targets 114 390 627 633 732 921 975
+    observed: {}
+  outcome:
+    name: Latest main and input scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Remote and local main match e9b51d448f5186fa89c468f1128411a0f82896a8.
+        The original signed-integer inputs and equivalent product inputs each have
+        seven UNKNOWN entries in prior depth-three runs.
+  provenance:
+    evidence_ids:
+    - E-56a27c379e995920b4b5785c5a5d585e
+    source_ids:
+    - S-39169047b7515eae9b97ca062648a493
+    derivation:
+      kind: calculated
+      method: Inspected recorded inputs and benchmark depth
+      inputs:
+      - pilots/three_cubes/original and exact, repository PR 53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

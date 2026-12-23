@@ -1,0 +1,35 @@
+id: C-9b20b1ca0ed550068d62c929578a8d2e
+class: derived_inference
+statement: A rational solution of 5x³+9y³+10z³=12 would give a projective point of
+  the Cassels and Guy example by adjoining -1.
+uncertainty: medium
+evidence_ids:
+- E-0888650cc1565106b2bb4dad3dec6997
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The affine chart inherits nonexistence
+    observed: {}
+  outcome:
+    name: American Institute of Mathematics
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A rational solution of 5x³+9y³+10z³=12 would give a projective point of
+        the Cassels and Guy example by adjoining -1.
+  provenance:
+    evidence_ids:
+    - E-0888650cc1565106b2bb4dad3dec6997
+    source_ids:
+    - S-6cdd9817cec8500785609b23b5f66eae
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Diagonal cubic surface
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

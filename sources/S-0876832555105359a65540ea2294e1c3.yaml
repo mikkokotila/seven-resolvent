@@ -1,0 +1,13 @@
+id: S-0876832555105359a65540ea2294e1c3
+kind: reasoning
+title: Exact-divisor limitation
+uri: null
+date: null
+locator: lean/Coupled.lean
+excerpt: 'A stronger limit may hold for both signs of all seven: arbitrarily large
+  common parameters can satisfy exact divisibility, all inequalities, and the discriminant-square
+  test for that exact quotient modulo an arbitrary finite list. Use a seed with quotient
+  -c^2, then shift the height by a multiple of the divisor times the product of moduli.
+  For large primes prove a cubic value set intersects the values z+c^2/z with z nonzero
+  and z^2 different from c^2. Lift small primes separately.'
+access: inspected

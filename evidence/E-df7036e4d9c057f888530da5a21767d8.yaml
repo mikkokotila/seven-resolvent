@@ -1,0 +1,22 @@
+id: E-df7036e4d9c057f888530da5a21767d8
+kind: external
+summary: 'C03 supplies a prerequisite used in the deduction of C04: Write x=sum a_i
+  pi^i in the K-basis. Since v_L(a_i pi^i)=n v_K(a_i)+i, nonzero summands have distinct
+  valuations modulo n and cannot cancel at their minimum. Thus v_L(x)>=0 is equivalent
+  to every a_i lying in O_K, proving the integral-basis assertion.'
+source_ids:
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-1526a97cf23b5807bab8f4e1242fd451
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C04. It documents
+  a logical prerequisite, not a second study or independent corroboration of C04.
+  Multiple reports here supply complementary algebraic prerequisites or context. Their
+  explicit shared classical ancestry precludes treating the source count alone as
+  independent support.'
+premise_claim_ids:
+- C-245c0817d2f95555804caf35e4f90ba6
+claim_ids: []

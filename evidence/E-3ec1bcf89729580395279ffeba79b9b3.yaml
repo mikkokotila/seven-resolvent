@@ -1,0 +1,11 @@
+id: E-3ec1bcf89729580395279ffeba79b9b3
+kind: statement
+summary: Which extra control best shows that the new search was actually exercised?
+source_ids:
+- S-5710111d26ab51fdab64ee54370c869f
+independent: false
+limitations:
+- Historical response to move 214. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-2c96629a14c35c5eb24de1567c225f71

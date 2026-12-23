@@ -1,0 +1,13 @@
+id: E-74c6da74c6f65300a7960b58023224c9
+kind: statement
+summary: The first coverage review identified a difference between the existing Milfoil
+  state and the full project history.
+source_ids:
+- S-33dee3141c93516f99a0f896a6500ff4
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-1c43ea337d8b5aff8061e2f310d29483

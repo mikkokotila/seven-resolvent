@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-0a34b39f00e85a729f7d46db65eadcd2
+id: C-14c317495020561593ece877a60490ec
+statement: The required offsets and complete checked frames are recovered across the
+  eligible translations without expanding any search bound.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The required offsets and complete checked frames are recovered across
+        the eligible translations without expanding any search bound.
+  provenance:
+    evidence_ids:
+    - E-0a34b39f00e85a729f7d46db65eadcd2
+    source_ids:
+    - S-7f6e441607d75189a405f49b9fbe7971
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

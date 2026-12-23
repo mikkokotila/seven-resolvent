@@ -1,0 +1,29 @@
+id: E-591cd91495ae5c2ca59986b45695840b
+kind: external
+summary: Each element is a+b pi+c pi^2 with a,b,c in Z_3 once its norm is integral.
+  Its norm is det([[a,-C*c,-C*b+A*C*c],[b,a-B*c,-B*b+(A*B-C)*c],[c,b-A*c,a-A*b+(A*A-B)*c]]).
+  Every entry has integral polynomial coefficients, so reducing the three coordinates
+  modulo 3^m is sufficient. The count 3^(3m) is the size of the full coordinate quotient,
+  not an optimal algorithmic lower bound.
+source_ids:
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C02, C04, C05, C07. The cited theoretical reports are reused for
+  those premises and in the associated link-evidence records; they do not supply independent
+  replications of this derived proposition. Multiple reports here supply complementary
+  algebraic prerequisites or context. Their explicit shared classical ancestry precludes
+  treating the source count alone as independent support.'
+premise_claim_ids:
+- C-bc4c8286b93c5379b03009659974a32b
+- C-e149a929bc4b56fb8441d4156ba58fac
+- C-5902482d08065ad7b36acd13a26cd280
+- C-f11f777fb10d5e7dbbea44f562d29f32
+claim_ids:
+- C-a81ac8aad241561287fe01a2f3f75161

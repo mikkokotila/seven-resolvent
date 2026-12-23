@@ -1,0 +1,19 @@
+id: E-7ff301b97a0959ab89f12f848f62485e
+kind: external
+summary: The exact example has [K:Q_3]=54 and N(alpha)=alpha^54; it limits a stronger
+  modulus beyond the theorem’s 3^5. The acquired formula and exponents were checked
+  visually. This is a cyclotomic example, not a cubic extension.
+source_ids:
+- S-3944c26906285b1aac97f03fbe8fde3c
+- S-540e7fa755ed517c8ba28a984aa6679d
+- S-fe2ee7835b145a64b0c54f9100359800
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-89971c63d364527594c9c24ee0f3674f

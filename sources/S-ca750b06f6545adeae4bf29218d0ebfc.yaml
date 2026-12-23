@@ -1,0 +1,9 @@
+id: S-ca750b06f6545adeae4bf29218d0ebfc
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Primitive.lean, Primitive.primitive and escape
+excerpt: If a nonzero constant C equals r(t)D(t)+s(t)X(t) for each t, the same parameter
+  choice with M times |C| also ensures gcd(D(t),X(t))=1.
+access: inspected

@@ -1,0 +1,11 @@
+id: R-45772bab80525da6b75716e9a45498b1
+from: C-ecfb149aafe35149968e55025dd849eb
+to: C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+type: dependency
+spec: structural:strong:outward
+reason: The inward spanning-tree construction can satisfy all vertices except the
+  chosen root; odd total charge then forces the remaining violation.
+uncertainty: medium
+evidence_ids:
+- E-5116156ecd6550a99ac8d1109c18ea3d
+state: active

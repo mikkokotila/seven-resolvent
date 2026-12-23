@@ -1,0 +1,39 @@
+id: C-9f347de8f93558e7819242b8e1e292e8
+statement: 'Adynatos recorded UNKNOWN for ∀ a b k : ℤ, 0<a → 0<b → 0<k → a^2+b^2=(a*b+1)*k
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-317a53551fa356b6bb9e184cff1266cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_quotient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b k : ℤ, 0<a → 0<b → 0<k → a^2+b^2=(a*b+1)*k
+        → False'
+  provenance:
+    evidence_ids:
+    - E-317a53551fa356b6bb9e184cff1266cd
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-d26074cd3055561494ce941b0de84970
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7f0da9809c028ae97697fa831eb91600389c7125f0604ac452f99fd16acd4530
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-b897cddbc07a585385d8947931ed5836
+id: C-cb9c171931355e398e7a82d57aeedc90
+statement: The shared-divisor rule enables additional checked exclusions by exploiting
+  the dependence between exact divisibility and squareness.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The shared-divisor rule enables additional checked exclusions by exploiting
+        the dependence between exact divisibility and squareness.
+  provenance:
+    evidence_ids:
+    - E-b897cddbc07a585385d8947931ed5836
+    source_ids:
+    - S-120b8231c31e5968abd79cd858a9c323
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

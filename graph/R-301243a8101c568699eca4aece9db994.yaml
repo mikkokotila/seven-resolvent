@@ -1,0 +1,11 @@
+id: R-301243a8101c568699eca4aece9db994
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-faec5463d6d05e9a95384b017d6b9d4c
+reason: The unreviewed qualifications concern the printed argument for this family.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-1970d07019ed53dab338955317b70234
+state: active

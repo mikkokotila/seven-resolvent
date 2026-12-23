@@ -1,0 +1,43 @@
+id: C-82787a5727b6521095a05b07f4663ed5
+class: derived_inference
+statement: The joint experiment passed Lean and Nanoda including independent recheck,
+  18 roots and 4298 declarations. The same projection certified all targets 4 and
+  5 modulo 9. For 114,390,627,633,732,921,975 it certified the exact equivalence with
+  the remaining region, including the original equation, absolute total above 48 and
+  all retained filters. All seven remain UNKNOWN. Target 3 had its known solution
+  just outside. Target 6 stayed open even inside.
+uncertainty: medium
+evidence_ids:
+- E-933362aa6bf658dda8b81109ef750917
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - joint replay, moduli 2 through 9 and finite exact sum window
+    observed: {}
+  outcome:
+    name: Joint audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The joint experiment passed Lean and Nanoda including independent recheck,
+        18 roots and 4298 declarations. The same projection certified all targets
+        4 and 5 modulo 9. For 114,390,627,633,732,921,975 it certified the exact equivalence
+        with the remaining region, including the original equation, absolute total
+        above 48 and all retained filters. All seven remain UNKNOWN. Target 3 had
+        its known solution just outside. Target 6 stayed open even inside.
+  provenance:
+    evidence_ids:
+    - E-933362aa6bf658dda8b81109ef750917
+    source_ids:
+    - S-9af1426ce3b65781930717ee22927778
+    derivation:
+      kind: calculated
+      method: Compared theorem statements with checked logs
+      inputs:
+      - refutation/joint/audit.json and obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

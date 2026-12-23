@@ -1,0 +1,15 @@
+id: S-a479c8c912c852d8ae8e6eb91ff748ca
+kind: conversation
+title: Canary transfer review · C23
+uri: null
+date: null
+locator: 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C23 /
+  W4388788894-p0008, W4388788894-p0009, W4388788894-p0012, W3044071473-p0003, W3044071473-p0006,
+  W3044071473-p0028, W3044071473-p0040
+excerpt: For nonzero integers a,b,c,d, let theta^3=a^2 b and eta^3=a^2 c be noncube
+  rational radicands with K=Q(theta) and L=Q(eta) both of degree three; the paired
+  rewrite derived from Lyczak-Mitankin-Uppal (2026 arXiv v4) and Hirakawa (acquired
+  2021 arXiv v3 associated with the 2023 publication) adds no algebraic restriction
+  on the same integer x,y,z, since each of N_(K/Q)(ax+theta y)=a^2(d-c z^3) and N_(L/Q)(ax+eta
+  z)=a^2(d-b y^3) expands to a^2(a x^3+b y^3+c z^3-d)=0.
+access: inspected

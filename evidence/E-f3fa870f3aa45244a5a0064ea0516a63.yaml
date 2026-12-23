@@ -1,0 +1,13 @@
+id: E-f3fa870f3aa45244a5a0064ea0516a63
+kind: derivation
+summary: Kernel reduction confirmed divisibility of the full coordinate vector at
+  power 18 by 9 and all 17 positive factor pairs before it, including both coprimalities
+  and joint zero.
+source_ids:
+- S-73e85d3e781c5ec68b35b0ea1ce139ea
+independent: false
+limitations:
+- Character laws and field instantiation still needed.
+premise_claim_ids: []
+claim_ids:
+- C-d15d41c6cd3d54e6aa7f52be56ad8397

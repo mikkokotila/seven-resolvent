@@ -1,0 +1,37 @@
+id: C-4ca477a0ba955d39a0b695d05bc3fd73
+class: derived_inference
+statement: 'Canary compact supported claims in this batch: C01, C02, C03, C04, C05,
+  C06, C07, C08, C09, C10, C11, C12. Withheld identifiers, excluded from evidence:
+  none.'
+uncertainty: medium
+evidence_ids:
+- E-ca7dba310ba85cd8977104a5b8c5237c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full-paper source audit. Refer to the attached envelopes by run ID and digest.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary compact supported claims in this batch: C01, C02, C03, C04, C05,
+        C06, C07, C08, C09, C10, C11, C12. Withheld identifiers, excluded from evidence:
+        none.'
+  provenance:
+    evidence_ids:
+    - E-ca7dba310ba85cd8977104a5b8c5237c
+    source_ids:
+    - S-921181d13baf543487640809a44b7a12
+    derivation:
+      kind: calculated
+      method: Check source IDs, audit and native-to-connector claim mapping
+      inputs:
+      - canary/compact.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

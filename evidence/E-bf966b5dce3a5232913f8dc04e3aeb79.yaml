@@ -1,0 +1,12 @@
+id: E-bf966b5dce3a5232913f8dc04e3aeb79
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-d307033c4d8e59e2889f35b400286c18
+summary: The checker independently verifies that the parametrization covers every
+  original signed witness.
+claim_ids:
+- C-24d9d07b0c1b5319a206f0fd0bb664e2

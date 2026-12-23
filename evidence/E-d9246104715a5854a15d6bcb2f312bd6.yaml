@@ -1,0 +1,18 @@
+id: E-d9246104715a5854a15d6bcb2f312bd6
+kind: external
+summary: The edge-incidence parity encoding is what makes every edge occur twice when
+  the vertex equations are added.
+source_ids:
+- S-fb589370b7155bfaa81f6935a4672c38
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-e5611755639f525a9a04a80b818a438a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The S-U and S-BW sources both
+  expose the edge-incidence encoding used by the parity criterion, supporting C08→C09
+  as a logical dependency. Their appearances of this construction are shared mathematical
+  background, not two independent studies of the criterion.'
+premise_claim_ids:
+- C-65d05fb2a8bc5c5ba452413329f54e5d
+claim_ids: []

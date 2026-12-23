@@ -1,0 +1,47 @@
+id: C-f31e79cc2b7e5c7da8ad1fd814853daf
+statement: "Adynatos recorded PROVED for ∀ (K F : Type) [Field K] [NumberField K]\
+  \ [Field F] [NumberField F] [Algebra K F]\n    (A : Adynatos.LocalNorm.CubicBasis\
+  \ ℚ K (0) (-1) (1)) (B : Adynatos.LocalNorm.CubicBasis K F 0 0 (algebraMap ℚ K (-2))),\n\
+  \    IsIntegral ℤ (A.basis 1) → IsIntegral ℤ (B.basis 1) →\n    NumberField.minkowskiNormBound\
+  \ F < (305:ℝ)+1"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-77b9441c6334580aa1eee4cbe9f99e80
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for productBound_0_m1_1_m2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K F : Type) [Field K] [NumberField K]\
+        \ [Field F] [NumberField F] [Algebra K F]\n    (A : Adynatos.LocalNorm.CubicBasis\
+        \ ℚ K (0) (-1) (1)) (B : Adynatos.LocalNorm.CubicBasis K F 0 0 (algebraMap\
+        \ ℚ K (-2))),\n    IsIntegral ℤ (A.basis 1) → IsIntegral ℤ (B.basis 1) →\n\
+        \    NumberField.minkowskiNormBound F < (305:ℝ)+1"
+  provenance:
+    evidence_ids:
+    - E-77b9441c6334580aa1eee4cbe9f99e80
+    source_ids:
+    - S-466b83b894d85fb99029931dcd00bdba
+    - S-8019d2b8eba15da8a84eb25ce59d8211
+    - S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+    - S-490baea0a7985e98b9af5aceade8ed28
+    - S-ed5248640b95597bbdd21d84e299754e
+    - S-c8f67fab1efc5d159d7a2d1a1deab47a
+    - S-7f9727f4af385bc89267fc3af0cc4d55
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d3c923589c3df579d7f40d001317cb6a8d2ed13fc016cb925c23a2a80e885604
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

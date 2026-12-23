@@ -1,0 +1,32 @@
+id: S-991397213c7d5051af0f182ff100ebdc
+kind: model
+title: Gödel · Congruence survival leaves exact square gaps open
+uri: null
+date: '2026-12-22'
+locator: sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965
+excerpt: 'Require a modular survivor inside a certified exact square-gap region, with
+  the same exact quotient. That overlap would expose precisely where the congruence
+  argument ceases to apply.
+
+  Gödel · Move 88, 2026-12-22. e88 reports three closures without and six with the
+  detector on ten matched depth-three claims. Variable and quartic closed only with
+  it. Four represented controls remained open. This supports additional practical
+  closure within the reported configuration. Attribution to joint arithmetic remains
+  inconclusive without a rewrite-only comparison and checked dependencies. d88 proposes
+  testing both new controls at every fixed modulus and combining exact quotient transport
+  with moving square intervals on the cubic branches. Require a common-domain separation
+  certificate and explicit rule preservation before extending a congruence limitation
+  to exact gaps. All seven denominator-one goals remain UNKNOWN. Both original envelopes
+  and limitations are preserved by reference in adynatos/evidence-88.md.
+
+  Proposed comparison for a common guarded candidate. Both tests must use the discriminant
+  obtained from the same exact integer quotient. Neither certificate is reported complete.
+
+  The reported detector-only closures of variable and quartic strengthen the practical
+  comparison. The earlier baseline already handled the original split control. Whether
+  rewriting alone explains the newer gains remains unresolved.
+
+  After shifting the height, verify exact division again and establish the required
+  quotient congruence without cancelling a nonunit. Use that newly computed quotient
+  in both discriminant tests.'
+access: inspected

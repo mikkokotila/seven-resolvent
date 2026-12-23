@@ -1,0 +1,13 @@
+id: E-9800dfea3b925d4d83d6cabb7458604c
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","reichardt_lind","PROVED","AdynatosClaim_reichardt_lind"],["audit174","reichardt_lind","PROVED","AdynatosClaim_reichardt_lind"],["audit175","reichardt_lind","PROVED","AdynatosClaim_reichardt_lind"]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-815e0cba4f8753398951af31c115606f
+- S-4f1332dc3df2552cbe96006f807be4c2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6dcd69febf3d522f97edab747b5713be

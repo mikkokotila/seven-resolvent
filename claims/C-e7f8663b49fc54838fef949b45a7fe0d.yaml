@@ -1,0 +1,41 @@
+id: C-e7f8663b49fc54838fef949b45a7fe0d
+class: observed_fact
+statement: Remote and local main match 21056c6. PR 43 remained merged ten minutes
+  later. Saved archive shows the same 13 proved at both depths. For a route to two
+  actual new proofs the outstanding requirements include certifying principal ideal
+  vanishing from local norm characters.
+uncertainty: medium
+evidence_ids:
+- E-31c96ec1a37d5450bd658c2e14e66216
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Earlier goal turn verified as progress, no unfinished implementation or live
+        work to restart
+    observed: {}
+  outcome:
+    name: Current evidence baseline
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Remote and local main match 21056c6. PR 43 remained merged ten minutes
+        later. Saved archive shows the same 13 proved at both depths. For a route
+        to two actual new proofs the outstanding requirements include certifying principal
+        ideal vanishing from local norm characters.
+  provenance:
+    evidence_ids:
+    - E-31c96ec1a37d5450bd658c2e14e66216
+    source_ids:
+    - S-06994f5d5255554fb2606890274bcf78
+    derivation:
+      kind: calculated
+      method: Git fetch, inspect claims and replay logs
+      inputs:
+      - global-cubics/ideals/pr43-confirmed.json; global-cubics/replay-archive.log;
+        research/known_cubics/compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

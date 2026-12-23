@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-bf966b5dce3a5232913f8dc04e3aeb79
+id: C-24d9d07b0c1b5319a206f0fd0bb664e2
+statement: The checker independently verifies that the parametrization covers every
+  original signed witness.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker independently verifies that the parametrization covers every
+        original signed witness.
+  provenance:
+    evidence_ids:
+    - E-bf966b5dce3a5232913f8dc04e3aeb79
+    source_ids:
+    - S-d307033c4d8e59e2889f35b400286c18
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

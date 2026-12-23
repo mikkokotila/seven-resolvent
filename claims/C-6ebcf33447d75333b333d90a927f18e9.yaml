@@ -1,0 +1,45 @@
+id: C-6ebcf33447d75333b333d90a927f18e9
+class: derived_inference
+statement: Pisolkar’s acquired 2008 manuscript (indexed publication 2010), Theorem
+  1.2, p. 1, proves N_K/Qp(alpha)=1 modulo p^(m+1) when K/Q_p is finite, m>=1, K contains
+  a primitive p^m-th root of unity and alpha is a p-primary unit, meaning K(alpha^(1/p))/K
+  is unramified.
+uncertainty: medium
+evidence_ids:
+- E-02273e0f24cf5c8dae8dd5982a7862b1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C19 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pisolkar’s acquired 2008 manuscript (indexed publication 2010), Theorem
+        1.2, p. 1, proves N_K/Qp(alpha)=1 modulo p^(m+1) when K/Q_p is finite, m>=1,
+        K contains a primitive p^m-th root of unity and alpha is a p-primary unit,
+        meaning K(alpha^(1/p))/K is unramified.
+  provenance:
+    evidence_ids:
+    - E-02273e0f24cf5c8dae8dd5982a7862b1
+    source_ids:
+    - S-3cc8bb89603d5f5a858e4031deb0fb39
+    - S-bb339871beb35837bf40de9684579e08
+    - S-c4d62f004cf755ca966ac94c4059fd4c
+    - S-1f04725408cd5762bb7264ef30f9bd7e
+    - S-d8ca193253025c02a9dc4c224ba6d03b
+    - S-5271aeb2a79b529a8ce38bec4b79baa7
+    - S-affb2cce1b12550194661ba26b770734
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C19
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

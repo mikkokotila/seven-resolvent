@@ -1,0 +1,35 @@
+id: C-a5c1296ed2d75ea08e8df318fb16c286
+class: derived_inference
+statement: Proposition 8.11 gives integral Hasse failures for 125x³+5qy³+4qz³=2 with
+  q prime congruent to 8 mod 9. Use 17,53,71.
+uncertainty: medium
+evidence_ids:
+- E-f655cf59191d513582fcee48f303bddd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three instances of the second family
+    observed: {}
+  outcome:
+    name: Cubic surfaces failing the integral Hasse principle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Proposition 8.11 gives integral Hasse failures for 125x³+5qy³+4qz³=2 with
+        q prime congruent to 8 mod 9. Use 17,53,71.
+  provenance:
+    evidence_ids:
+    - E-f655cf59191d513582fcee48f303bddd
+    source_ids:
+    - S-e5a6b1329f315877a6948ad6e1c5fefd
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Proposition 8.11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

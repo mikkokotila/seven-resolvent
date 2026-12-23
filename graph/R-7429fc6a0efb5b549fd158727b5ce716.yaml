@@ -1,0 +1,11 @@
+id: R-7429fc6a0efb5b549fd158727b5ce716
+from: C-71340ff737255dba82c9601dca5a6ca2
+to: C-c547a8ae6e2e5154a034fb36a23ea59d
+type: dependency
+spec: structural:strong:outward
+reason: An empty Q-point set, reported in Sato’s counterexample passage, is the global
+  prerequisite in Bright’s definition.
+uncertainty: medium
+evidence_ids:
+- E-4fea113a484051fab64a56174aa03d67
+state: active

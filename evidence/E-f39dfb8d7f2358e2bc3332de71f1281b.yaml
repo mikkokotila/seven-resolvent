@@ -1,0 +1,13 @@
+id: E-f39dfb8d7f2358e2bc3332de71f1281b
+kind: statement
+summary: The additive filter excluded the previously identified family for 390, 627,
+  633, 921 and 975, and nine totals passing moduli 2 through 256.
+source_ids:
+- S-2a9449e3142e546ab21c549a4a4f93cd
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-a0acfa2aa3aa525485e05c25c53b6335

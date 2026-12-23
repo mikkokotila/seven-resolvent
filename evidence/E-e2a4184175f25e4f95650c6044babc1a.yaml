@@ -1,0 +1,12 @@
+id: E-e2a4184175f25e4f95650c6044babc1a
+kind: external
+summary: 'feat: refine residue checks for descent and quadratic divisors (#26)'
+source_ids:
+- S-09707e5d59f150f98624a8aadbac7d75
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-e1790de2d54d5639b8ef3074f50ca271

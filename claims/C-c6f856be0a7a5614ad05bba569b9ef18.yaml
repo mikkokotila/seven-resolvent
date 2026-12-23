@@ -1,0 +1,38 @@
+id: C-c6f856be0a7a5614ad05bba569b9ef18
+class: derived_inference
+statement: A focused review found special-purpose limitations and trace/axiom checks
+  but no general mechanism synthesizing and reusing a rule-set insufficiency certificate
+  in the merged code.
+uncertainty: medium
+evidence_ids:
+- E-eaf12e36bb525a58bdce91b5d6f7c7fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos b7835f2, targeted grep of history and tracked Lean, Python
+        and documentation plus inspection of the proof pipeline.
+    observed: {}
+  outcome:
+    name: Current scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A focused review found special-purpose limitations and trace/axiom checks
+        but no general mechanism synthesizing and reusing a rule-set insufficiency
+        certificate in the merged code.
+  provenance:
+    evidence_ids:
+    - E-eaf12e36bb525a58bdce91b5d6f7c7fd
+    source_ids:
+    - S-c31ec1273ead50ebaca3dafe0440d3a0
+    derivation:
+      kind: calculated
+      method: Code and history review
+      inputs:
+      - engine/leanpipe.py, theorems.py, pilots/three_cubes and commit subject search
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

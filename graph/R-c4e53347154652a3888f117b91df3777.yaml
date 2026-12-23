@@ -1,0 +1,11 @@
+id: R-c4e53347154652a3888f117b91df3777
+from: C-61801460257c597b8f56c8b535f652fe
+to: C-c7846d8dda8350c387c41214a0997cd9
+reason: The rational obstruction generalizes the fixed field-pair coefficient test.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4aef8215ec665aa583724d734723ce19
+- E-6efb29a7db7f5104854a6cb63e2826e0
+state: active

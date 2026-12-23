@@ -1,0 +1,12 @@
+id: R-88afac68454f594b9fd02c5fd76a7613
+from: C-915ff6b5e33159c7a66d50793caa7712
+to: C-250cf4cf0ecf59cea08837b40f739ea2
+type: dependency
+spec: structural:strong:outward
+reason: The §6 construction and §8 compatibility identify which global class the norm
+  representatives evaluate at 2; without this identification the local norm test would
+  concern an unspecified cyclic algebra.
+uncertainty: medium
+evidence_ids:
+- E-8df8659b02a25f1f9820aadbf8c0057c
+state: active

@@ -1,0 +1,14 @@
+id: E-d64eb15a13b85c0d87ce66c080609580
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-279c769dac0b5416879509a4ab4bf172
+- C-002b0b9e59695e61ad339871a704a1fc
+source_ids:
+- S-45990bf8d1a657f79873306d1b64de51
+summary: The apparent improvement comes from presenting the same constraint in a form
+  that existing proof rules already handle.
+claim_ids:
+- C-c58851aa7f30559c931b8744d92127cd

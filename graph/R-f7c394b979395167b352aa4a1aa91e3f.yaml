@@ -1,0 +1,11 @@
+id: R-f7c394b979395167b352aa4a1aa91e3f
+from: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+to: C-c11a3b1636e8563a827c9e6b76aafd5b
+reason: The final retest evaluates transfer of the paired rule to equal coefficients.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+- E-371f937efa3c51c5b3861c86e66b8d2f
+state: active

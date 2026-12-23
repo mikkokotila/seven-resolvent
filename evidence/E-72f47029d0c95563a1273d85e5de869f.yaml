@@ -1,0 +1,13 @@
+id: E-72f47029d0c95563a1273d85e5de869f
+independent: false
+kind: statement
+limitations:
+- Self-report only.
+premise_claim_ids: []
+source_ids:
+- S-55d419d593eb5a749b8da240878f572e
+summary: User reported “Matched depth three tests on ten claims with only the new
+  detector toggled closed three without and six with. Both rechecked, including variable
+  and quartic only with the new detector. Four represented controls remained open.”
+claim_ids:
+- C-2b7ea32971fd5a61ba698dbdd6810931

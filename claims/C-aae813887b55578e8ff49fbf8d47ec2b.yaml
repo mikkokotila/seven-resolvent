@@ -1,0 +1,36 @@
+id: C-aae813887b55578e8ff49fbf8d47ec2b
+statement: 'Adynatos 1d928d2 · feat: certify descent through repeating quadratic forms
+  (#24)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-dc4d5759b530529d8dad4be1b6f7eaca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 1d928d2 · feat: certify descent through repeating quadratic
+        forms (#24)'
+  provenance:
+    evidence_ids:
+    - E-dc4d5759b530529d8dad4be1b6f7eaca
+    source_ids:
+    - S-dbfaf3f066315c35a0fb1137c55a0932
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 1d928d27a285917798d41809afc62ac11452849c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

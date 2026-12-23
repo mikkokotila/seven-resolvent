@@ -1,0 +1,14 @@
+id: E-efb23f389e2e5ca8b3dbf4fc28f04bff
+kind: derivation
+summary: PR 47 at 56f5742e5f8850b67c6b66779d7e3e825a845775 proves product discriminants
+  for rational relative trace and integral column replacement. All-signature bounds
+  48550,10486,305 and four supplied changes to the first grid give 599. The 17,53
+  original exclusions now require a linked tower and coverage through ideal norm 599.
+source_ids:
+- S-bcd8efe3f3c555c3849fa9122dee6305
+independent: false
+limitations:
+- Supplied vectors, no new benchmark impossibility. Cutoff bounds ideal norms only.
+premise_claim_ids: []
+claim_ids:
+- C-250770db8600565793b9c32f58559818

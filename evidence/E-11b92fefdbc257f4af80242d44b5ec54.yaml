@@ -1,0 +1,12 @@
+id: E-11b92fefdbc257f4af80242d44b5ec54
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-3b78c2d1a005561e9712cb803826348e
+summary: The apparent improvement comes from presenting the same constraint in a form
+  that existing proof rules already handle.
+claim_ids:
+- C-3a2697cc14a8501ea111b347354742e9

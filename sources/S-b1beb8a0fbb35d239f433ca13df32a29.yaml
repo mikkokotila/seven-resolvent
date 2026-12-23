@@ -1,0 +1,30 @@
+id: S-b1beb8a0fbb35d239f433ca13df32a29
+kind: model
+title: Yes. Even dense nonlifting families can coexist with an integer point.
+uri: null
+date: '2026-12-21'
+locator: sha256:c7d5e1f2e2d245a1241a694fc58332666e0756ec425497066a8e461943e0fed4
+excerpt: 'The reported integer point at k=3 supplies a liftable family. Even through
+  every finite observation of that family, a nonlifting extension can exist.
+
+  Adynatos move 25, Gödel phase, 2026-12-21. The supplied dense25 hypothesis and control25
+  decision are indexed in adynatos/evidence-25.md with their Resolvent 1.5 envelope
+  references. An informal two-prime argument using the reported k=3 integer point
+  demonstrates that nonlifting extensions through every extendible finite observation
+  can coexist with a liftable family. The proposed rational construction remains unverified.
+  Distinctness requires explicit treatment. No experiment, search or proof replay
+  occurred. All seven denominator-one questions remain UNKNOWN.
+
+  At k=3, the same finite observations from the reported integer point admit two kinds
+  of continuation. The mixed continuation uses distinct primes outside the observed
+  modulus. This is an informal mathematical construction.
+
+  The proposed quantifiers establish that nonliftable families are dense among compatible
+  families. A global exclusion requires every compatible family to lack an integer
+  lift. The extension may change whenever the observation changes.
+
+  The rational construction needs only one fresh prime outside Md. Its entire prime-power
+  tower can force a hypothetical integer coordinate to equal the noninteger rational
+  coordinate. Preserve the original family elsewhere and assemble the residues by
+  CRT.'
+access: inspected

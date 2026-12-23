@@ -1,0 +1,11 @@
+id: R-14c4accf6a805d1aa3434184b422732f
+from: C-75232f67a50f5570b04819a63b226f42
+to: C-0a3768fd4c2f5bab8153988a9920ad0b
+type: dependency
+spec: narrative:strong:outward
+reason: The comparative conclusion uses the positive-semiring characterization with
+  its normalization convention, as stated in Theorem 3.
+uncertainty: medium
+evidence_ids:
+- E-7b435bb948cc53e0a70f36308e7a1725
+state: active

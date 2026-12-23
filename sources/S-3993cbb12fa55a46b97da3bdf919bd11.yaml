@@ -1,0 +1,11 @@
+id: S-3993cbb12fa55a46b97da3bdf919bd11
+kind: reasoning
+title: Scope control
+uri: null
+date: null
+locator: godel/Scope.lean, godel/scope/audit.json
+excerpt: Lean and Nanoda verified 10 additional roots over 7786 declarations. For
+  each of the seven, no pure modular refutation exists for either ordered or plain
+  tests. For the plain tests, existence of a compatible family admitting a common
+  ordinary integer lift is equivalent to existence of an integer cube solution.
+access: inspected

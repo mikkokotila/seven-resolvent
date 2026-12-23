@@ -1,0 +1,98 @@
+id: S-79475f8069a1575b9b52234395898895
+kind: conversation
+title: Adynatos research history · a71
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T21:29:57.034Z / a71
+excerpt: 'Assistant report a71
+
+  Standing down. Goal paused.
+
+
+  - **16/17** benchmark targets formally proved.
+
+  - [PR #53](https://github.com/Arithmology/Adynatos/pull/53) merged and verified.
+
+  - The 71 case remains unresolved.
+
+  - Canary stopped with its partial audit preserved.
+
+
+  [Proof record]
+
+  Earlier observations in this exchange
+
+  p609 · I’ll recheck the project instructions and merged work, then focus on the
+  remaining case at 71 and the reductions that still need human guidance.
+
+  p610 · The three assisted proofs share a useful step. Each turns four cubic terms
+  into an equality of two norms. I’ll test whether Adynatos can discover those substitutions
+  from the coefficients alone, with the existing number-field theorems available for
+  reuse.
+
+  p611 · I’ve separated the general cancellation theorems from the proofs of the benchmark
+  equations. A clean Lean build is checking that the field library stands on its own.
+  I’ll also test whether the engine rejects a substitution that silently drops a valid
+  residue class.
+
+  p612 · The search found substitutions for all three assisted cases and abstained
+  at 71. For Cassels–Guy, it found a different reduction that divides by 3. The earlier
+  hand-built proof divided by 15. I’ll have Lean check the new identities and every
+  restriction on the variables.
+
+  p613 · Lean accepted the construction of integral points at every prime for the
+  71 case. The step about Brauer–Manin evaluations still depends on the paper’s earlier
+  proposition. I’m checking the proof exports and testing the discovery method on
+  changed coefficients.
+
+  p614 · The new test set has 12 coefficient changes, three rewrites of earlier equations
+  and two equations with known solutions. I’m checking separately whether all 12 changed
+  equations pass every finite collection of modular tests. That will tell us what
+  the new proofs add beyond congruences.
+
+  p615 · All 12 changed equations passed the modular check in Lean and Nanoda. I also
+  gave the search a deliberately wrong prediction for an equation with a known solution.
+  Lean rejected the proposed proof at the exact step where the prediction was false.
+
+  p616 · Adynatos now proves **16 of 17 benchmark targets automatically**, up from
+  13. That closes eight of the original nine misses. Lean and Nanoda accepted the
+  proofs, and all seven known-solvable controls stayed UNKNOWN. The two additional
+  equations selected after freezing the search also returned UNKNOWN.
+
+  p617 · I’ve documented exactly what Adynatos learned to do. It finds the substitutions
+  and proves they preserve integrality. The two general theorems about cubic fields
+  are still supplied. I also separated the earlier application proofs from the modules
+  the search can import.
+
+  p618 · The independent replay passed all 76,952 declarations in the benchmark export.
+  I’ve checked the saved theorem statements against the original inputs and am packaging
+  the proofs with their replay logs. The 71 result is recorded separately as a limit
+  on the argument.
+
+  p619 · Lean and Nanoda verified six exclusions among the 12 changed equations, plus
+  all three rewrites. Including the two later trials, that’s **6 of 14 changed coefficients**.
+  [PR #53](https://github.com/Arithmology/Adynatos/pull/53) is open. I’m finishing
+  the independent replays and merge checks.
+
+  p620 · [PR #53](https://github.com/Arithmology/Adynatos/pull/53) is merged. All
+  39 targeted tests passed locally, and Nanoda independently replayed the four proof
+  exports. I used the authorized `bit-mis` self-approval. GitHub had no configured
+  checks or outstanding review threads.
+
+  p621 · The [proof archive] is ready. I verified all 237 files and the archive checksum.
+  Canary is auditing four papers. I’ll add its supported findings to the same Milfoil
+  thread when the audit finishes.
+
+  p622 · The ten-minute follow-up confirmed that PR #53 is merged and local `main`
+  matches GitHub. Canary’s audit is still running. The proof results are unchanged.
+
+  p623 · Canary’s first audit supported 11 of 24 literature claims and flagged 13
+  for correction. It also flagged the coordinate mismatch in the published proof at
+  71. That finding alone doesn’t settle the equation. I’ll keep the flagged claims
+  out of the evidence record pending review.
+
+  p624 · Canary now supports 24 of 26 records. The remaining two concern how the paper’s
+  claims depend on the disputed calculation. The audit verified by substitution that
+  the printed map fails. That’s a specific flaw in the proof, and the integer question
+  at 71 remains open in our work.'
+access: inspected

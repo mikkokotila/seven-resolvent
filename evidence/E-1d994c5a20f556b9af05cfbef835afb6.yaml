@@ -1,0 +1,12 @@
+id: E-1d994c5a20f556b9af05cfbef835afb6
+kind: derivation
+summary: After the indentation correction the real Lean type mismatch mutation test
+  passed, as did the other 13 tests on this pass.
+source_ids:
+- S-a58422431175550ba5c95df6fbe66a5d
+independent: false
+limitations:
+- This is a test of a particular attempted misuse of the second theorem.
+premise_claim_ids: []
+claim_ids:
+- C-d6cdb8194a185458a089eba87df47984

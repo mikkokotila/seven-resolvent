@@ -1,0 +1,41 @@
+id: C-a81ac8aad241561287fe01a2f3f75161
+class: derived_inference
+statement: For F(T)=T^3+A T^2+B T+C in Z_3[T] with 3 dividing A,B,C and 9 not dividing
+  C, a congruence modulo 3^m for every element of Q_3[T]/(F) with integral norm can
+  be certified by at most 3^(3m) coordinate triples modulo 3^m, for m>=1.
+uncertainty: medium
+evidence_ids:
+- E-591cd91495ae5c2ca59986b45695840b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C08 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For F(T)=T^3+A T^2+B T+C in Z_3[T] with 3 dividing A,B,C and 9 not dividing
+        C, a congruence modulo 3^m for every element of Q_3[T]/(F) with integral norm
+        can be certified by at most 3^(3m) coordinate triples modulo 3^m, for m>=1.
+  provenance:
+    evidence_ids:
+    - E-591cd91495ae5c2ca59986b45695840b
+    source_ids:
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-03b915955a3c5929a227c49da6f587d0
+statement: 'Adynatos recorded PROVED for ∀ t u : ℤ, t^4-17=2*u^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2cd5bd88f2ef5f7dabbabcac72741070
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for affine_curve
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t u : ℤ, t^4-17=2*u^2 → False'
+  provenance:
+    evidence_ids:
+    - E-2cd5bd88f2ef5f7dabbabcac72741070
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-815e0cba4f8753398951af31c115606f
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5e906e6a3d9013792cbed4d8e2a1812e70443f0fcfad24ea9ffc81d76cb26c11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-e8de5106901c5feaba92a1ac79bde452
+kind: statement
+summary: Results by export, case, status and theorem · [["audit141","touch","UNKNOWN",null],["audit144","touch","UNKNOWN",null],["audit163","touch","UNKNOWN",null]]
+source_ids:
+- S-9dac2e6d01785989bffcb350c83a1206
+- S-33bcce7e6e2153c087e464370230932d
+- S-a9425e2a88f85653b310cc751bf0e27a
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-2f23f0c097435561a69c786cf82e0a43

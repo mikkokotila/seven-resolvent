@@ -1,0 +1,50 @@
+id: C-bafa65b24b605dd1bd522e2d0f03a86a
+statement: 'Adynatos recorded UNKNOWN for ∀ t a b : ℤ, a*b*(a+b+6*t) = 9*t^3-38 →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bcb2c4fbf3b35edb811f644859051b69
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for product_114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t a b : ℤ, a*b*(a+b+6*t) = 9*t^3-38 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-bcb2c4fbf3b35edb811f644859051b69
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-7aeeaa02fb97582c8795f389dee4f344
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-78110d735715558da7d5c1b15c32bceb
+    - S-8a440bdabd7b5f7d9cb77b6b280bbe56
+    - S-b5c851e679a05014b70599f852233db9
+    - S-a26f25ab4cac5995ab1815ed68a3ec61
+    - S-4422f71ba76258c8bdd7555979ef6e65
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 68dc48f3f6455c5f18d6a976eae088afb25fd6cd2d94e04b72a8b93ba52d79e2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

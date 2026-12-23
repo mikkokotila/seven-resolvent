@@ -1,0 +1,14 @@
+id: R-c06ceabb5fbf5ac1983984156ce164bc
+from: C-00ebabad22b35597b725777c248b0e23
+to: C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+type: dependency
+spec: structural:strong:outward
+reason: C06 is needed for the explicit mathematical inference in C24. The determinant
+  congruence makes norm residues agree modulo p_K^m. For units their norm ratio then
+  lies in 1+p_K^m, where chi is trivial. A character on units does not by itself assign
+  a value to zero or to nonunits; the all-integral-elements assertion requires an
+  explicitly extended function or valuation cases.
+uncertainty: medium
+evidence_ids:
+- E-06b54c333aa3507c89df7f4c5671f067
+state: active

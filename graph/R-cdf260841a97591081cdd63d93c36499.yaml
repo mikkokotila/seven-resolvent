@@ -1,0 +1,12 @@
+id: R-cdf260841a97591081cdd63d93c36499
+from: C-b0d2c077edd05d80b58941537336389b
+to: C-97aef855fdcf5bb79787e6d2e9bfbf80
+reason: This exact supported envelope is part of the batch counted in the export record.
+  It determines the scope of the reported coverage.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-a75be23013a952e08329cb49a4b43942
+- E-7f6433a166415a0c83fadaf5ef60d536
+state: active

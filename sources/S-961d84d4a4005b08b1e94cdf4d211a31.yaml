@@ -1,0 +1,11 @@
+id: S-961d84d4a4005b08b1e94cdf4d211a31
+kind: reasoning
+title: Mutation tests
+uri: null
+date: null
+locator: local-norm/Valid{0,1,2}.lean and Broken{List,Wild,Target}.lean plus logs
+excerpt: Lean accepted standalone certificates for targets -2, -2, 2 in (0,0,-13),
+  (-3,0,3), (0,0,7) respectively. Lean independently rejected the depth-two transfer
+  at norm 4 for (0,0,3), omission of index prime 3 for (0,0,2), and attempted exclusion
+  of norm 1 for (0,0,7).
+access: inspected

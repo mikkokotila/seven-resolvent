@@ -1,0 +1,13 @@
+id: E-6b09b577855d57109eaf2d9e2adb1b1a
+kind: derivation
+summary: Choose B by integer square root and floor division and certify with the strict
+  Lean check. Require witnesses for every bounded prime including exceptional primes,
+  testing that loss of a sole representative blocks this proof.
+source_ids:
+- S-b338e067bab35ca1b213bf8ef55521be
+independent: false
+limitations:
+- Field invariants, principal vanishing, and the witnesses themselves are still premises
+premise_claim_ids: []
+claim_ids:
+- C-99feec1ecb79516eac481c3f7c401804

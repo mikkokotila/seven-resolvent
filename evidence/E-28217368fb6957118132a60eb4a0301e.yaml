@@ -1,0 +1,15 @@
+id: E-28217368fb6957118132a60eb4a0301e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","both_branches","PROVED","AdynatosClaim_both_branches"],["audit168","alternatives","PROVED","AdynatosClaim_alternatives"],["audit169","both_branches","PROVED","AdynatosClaim_both_branches"],["audit167","both_branches","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-18922ad6c73b545ca4dcfbcb1b9ee073

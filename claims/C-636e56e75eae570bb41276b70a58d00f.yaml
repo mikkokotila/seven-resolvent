@@ -1,0 +1,36 @@
+id: C-636e56e75eae570bb41276b70a58d00f
+class: derived_inference
+statement: Three-round proof search against the original signed cube equations found
+  no contradiction for the seven targets or controls 3 and 6.
+uncertainty: medium
+evidence_ids:
+- E-18dd077e93a8575b9d49767da3e54e25
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Direct integer formulations on feat/scale-witnesses based on d08686c with
+        the proposed integrality method.
+    observed: {}
+  outcome:
+    name: Adynatos theorem search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Three-round proof search against the original signed cube equations found
+        no contradiction for the seven targets or controls 3 and 6.
+  provenance:
+    evidence_ids:
+    - E-18dd077e93a8575b9d49767da3e54e25
+    source_ids:
+    - S-e3bc112c894c5468bf6802e85a659495
+    derivation:
+      kind: calculated
+      method: theorems.py default depth
+      inputs:
+      - work/ScaleSearch/originals/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

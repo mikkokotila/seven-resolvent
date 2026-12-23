@@ -1,0 +1,20 @@
+id: E-84b550cec9385679ab3e210b0cd6b8a0
+kind: statement
+summary: 'Source fidelity: each displayed norm equation is necessary for an integral
+  surface point, so exhaustive rejection of all pairs with the same x,y,z suffices.
+  Distinct cubic fields are an explicit assumption, not inferred from different radicands.
+  This is a conditional deduction, not an attributed published paired-field exclusion
+  or an implemented classification. E14 and L04/L23 correctly record C13 and C21.
+  Citation presentation only: clarify Hirakawa as the acquired 2021 arXiv v3 associated
+  with the 2023 publication; the linked edition supports the norm identity. Freshness:
+  historical policy and null composite source date are defensible for this fixed deduction;
+  no scheduled horizon is asserted.'
+source_ids:
+- S-bafcd7beda0b5be5b8135834a1da1785
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-4cb9cb5c204054828f3379dc1e9bcb91

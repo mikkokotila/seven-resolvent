@@ -1,0 +1,18 @@
+id: S-9bb48debf4225509837bcd4948cf3bdd
+kind: model
+title: Gödel · Refuting every listed case does not establish coverage
+uri: null
+date: '2026-12-22'
+locator: sha256:d3343146d44fe606118797d18cf29035f0afc1aba7604bf9acae8948a9511c00
+excerpt: 'C12 is the decisive safeguard. The reported million individual refutations
+  in C11 required a separate proof that no assignment escaped the case split.
+
+  Gödel · Move 64, 2026-12-22. Canary first audited refutation batch, outer claim
+  canary_refutation_64, RUN-c4961e97ea064f498b655c2c8a10c1b5. Eleven supplied findings
+  recorded separately in adynatos/evidence-64.md. C12 establishes the central distinction
+  between individual refutations and exhaustive coverage. Literature findings remain
+  reported evidence. All seven unrestricted cube goals remain UNKNOWN.
+
+  The two obligations reported in C11 and C12 exclude complementary possibilities
+  for a hypothetical satisfying assignment.'
+access: inspected

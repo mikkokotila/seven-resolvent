@@ -1,0 +1,14 @@
+id: E-905d132f9fcf5d4baa7c7fe72ce2e883
+kind: derivation
+summary: Development Lean accepts both cancellation theorems packaged as laws on arbitrary
+  pairs, and the generic exclusion using two explicit integer combinations. Application-specific
+  consequences were physically separated from the dependency graph. Clean replays
+  are in flight.
+source_ids:
+- S-e165e8e8061c554e9e6dccf13a91d327
+independent: false
+limitations:
+- Tests of the integrated search and fresh kernel certification are still pending.
+premise_claim_ids: []
+claim_ids:
+- C-0ca3b7fb181e57e485d3b264bcb14102

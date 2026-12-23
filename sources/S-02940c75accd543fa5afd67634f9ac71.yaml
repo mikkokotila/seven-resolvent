@@ -1,0 +1,11 @@
+id: S-02940c75accd543fa5afd67634f9ac71
+kind: reasoning
+title: Lean 4.37 and Nanoda replay
+uri: null
+date: null
+locator: offsets/exact/audit.json
+excerpt: For k=114 and z=-937 the only eligible sum is 1. N=822657067, T=(4N-1)/3=1096876089
+  is divisible by 71 but not its square. No integer pair exists. The same candidate
+  sum has one compatible family to all powers of every prime through 19 and every
+  prime dividing N.
+access: inspected

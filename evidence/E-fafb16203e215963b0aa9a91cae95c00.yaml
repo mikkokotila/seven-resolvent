@@ -1,0 +1,11 @@
+id: E-fafb16203e215963b0aa9a91cae95c00
+kind: statement
+summary: Results by export, case, status and theorem · [["audit16","633","PROVED","SignedCubes.IsolatedTrial.trial_633"]]
+source_ids:
+- S-ace6ff05dbca5c6abd16a50df9cb73fa
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b53dea9dde2c5327bca978fde45fb3f1

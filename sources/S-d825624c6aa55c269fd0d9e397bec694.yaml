@@ -1,0 +1,23 @@
+id: S-d825624c6aa55c269fd0d9e397bec694
+kind: model
+title: Test transfer on a cubic that defeats every supplied map
+uri: null
+date: '2026-12-22'
+locator: sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0
+excerpt: 'Use one concealed cubic that independently requires a new substitution within
+  the frozen search grammar. The six proposed exclusions remain provisional until
+  replay and provenance checks succeed.
+
+  Gödel · Move 205, 2026-12-22. e205 reports verification of the integral patch with
+  18131 declarations. d205 retains conditional Brauer–Manin nonemptiness at q=71 against
+  the reported Proposition 8.11, subject to affine constancy, functoriality and reciprocity.
+  Lyczak, Mitankin and Uppal, arXiv v4, https://arxiv.org/pdf/2311.10008v4#page=30
+  and https://arxiv.org/pdf/2311.10008v4#page=34 . h205 reports six proposed exclusions
+  among twelve changed-coefficient trials, with certification pending. Retain 13/17
+  automatic and 16/17 including verified assisted exclusions. q=71 and the seven unweighted
+  originals remain UNKNOWN. Recommend a concealed eligible case requiring a genuinely
+  new substitution.
+
+  Proposed single blind test separating reusable arithmetic knowledge from application-specific
+  constructions.'
+access: inspected

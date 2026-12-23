@@ -1,0 +1,10 @@
+id: S-4cdf6b390dfe5adbbd491e09d1e9e02c
+kind: reasoning
+title: SignedCubes.ProjectionTrial.projection_k
+uri: null
+date: null
+locator: work/ScaleSearch/proj2/inputs.json, audit.json
+excerpt: Lean and Nanoda certified a non-solution satisfying all three projections
+  simultaneously and the target modulo 9 for each of the seven, including (-91,-79,74)
+  for 114.
+access: inspected

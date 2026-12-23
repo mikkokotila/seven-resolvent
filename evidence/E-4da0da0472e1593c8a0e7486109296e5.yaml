@@ -1,0 +1,13 @@
+id: E-4da0da0472e1593c8a0e7486109296e5
+kind: external
+summary: 'Booker and Sutherland section 3 Lemma 3.2 and footnote 2: cubic reciprocity
+  gives further necessary restrictions at k congruent to ±3 mod 9. They explain that
+  this obstruction alone never forbids integer points outright.'
+source_ids:
+- S-a0d94f70d44653198b550dfaa63dc924
+independent: false
+limitations:
+- Not a proof about general exact-integer reasoning.
+premise_claim_ids: []
+claim_ids:
+- C-50ddbdc886db53349157d5d09c6df231

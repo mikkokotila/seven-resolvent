@@ -1,0 +1,11 @@
+id: S-241952d92679596aafdc8f6814f240a9
+kind: reasoning
+title: Cubic base plan
+uri: null
+date: null
+locator: ClassCoverage.generate and compatibility.md
+excerpt: A generic proof of class number one can use a small bound B and factorizations
+  of every rational prime up to B into elements of prime norm, up to units. Every
+  small prime ideal contains a rational prime in range and one of the factors, hence
+  equals its span.
+access: inspected

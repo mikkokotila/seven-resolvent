@@ -1,0 +1,39 @@
+id: C-4e91e009f5095410bbb732da2852e125
+statement: Adynatos recorded PROVED for (((-50539):ℤ)^3+(50054)^3+(15440)^3=645 ∧
+  SignedCubes.RootTrial.Passes (645) 14955 35099) ∧ (((-41762):ℤ)^3+(41272)^3+(13633)^3=57
+  ∧ SignedCubes.RootTrial.Passes (57) 13143 28129) ∧ (((-3472):ℤ)^3+(2981)^3+(2486)^3=-651
+  ∧ SignedCubes.RootTrial.Passes (-651) 1995 986)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fa897627d25f58f4b661190c9dc5c41e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol128
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-50539):ℤ)^3+(50054)^3+(15440)^3=645 ∧
+        SignedCubes.RootTrial.Passes (645) 14955 35099) ∧ (((-41762):ℤ)^3+(41272)^3+(13633)^3=57
+        ∧ SignedCubes.RootTrial.Passes (57) 13143 28129) ∧ (((-3472):ℤ)^3+(2981)^3+(2486)^3=-651
+        ∧ SignedCubes.RootTrial.Passes (-651) 1995 986)
+  provenance:
+    evidence_ids:
+    - E-fa897627d25f58f4b661190c9dc5c41e
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 06f77940b8042713c4e4fa44f9c874c46df630b4d87b7adb4ca4eda189f7c2b5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

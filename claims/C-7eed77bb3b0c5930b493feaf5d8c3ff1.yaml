@@ -1,0 +1,38 @@
+id: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+statement: Research report a70 · Eight of the nine initial misses had verified proofs
+  at the final comparison checkpoint. The total reached 16 of 17 and q = 71 remained
+  open in Adynatos.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a70
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a70 · Eight of the nine initial misses had verified proofs
+        at the final comparison checkpoint. The total reached 16 of 17 and q = 71
+        remained open in Adynatos.
+  provenance:
+    evidence_ids:
+    - E-45559f9c6c2b5e9581bf0c9dd40d0281
+    source_ids:
+    - S-4976e1a37ee25486be66d9ec87add5a6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T20:08:29.268Z / a70
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

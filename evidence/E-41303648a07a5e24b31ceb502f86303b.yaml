@@ -1,0 +1,12 @@
+id: E-41303648a07a5e24b31ceb502f86303b
+kind: statement
+summary: What must a test require to avoid treating excluded prime ideals as covered
+  automatically?
+source_ids:
+- S-454f83f6181e59abbcfc8c5cc8a81063
+independent: false
+limitations:
+- Historical response to move 129. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-4672ca8968cb592696b7d4b8357337a9

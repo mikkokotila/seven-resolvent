@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-78b28c9b16e450e8b9d86196a9b4729b
+id: C-fa4d29e7139551d8b7eef369f65c8456
+statement: The engine depends on familiar pairings of reduction techniques and contradiction
+  rules to complete proofs.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The engine depends on familiar pairings of reduction techniques and contradiction
+        rules to complete proofs.
+  provenance:
+    evidence_ids:
+    - E-78b28c9b16e450e8b9d86196a9b4729b
+    source_ids:
+    - S-c214c0636fc4525cad468d43e12f63f9
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-c5f63b90c0435adf994cbf4b0e295cc9
+kind: reasoning
+title: Observer theorem
+uri: null
+date: null
+locator: godel/Observer.lean, godel/observer/audit.json
+excerpt: For every one of the seven, every finite terminal run of a state machine
+  observing only canonical residue triples at successively chosen positive moduli
+  on a compatible family can be matched with the same verdict on a nonlifting compatible
+  family. Hence if Actual k, no such observer accepts exactly the liftable families.
+access: inspected

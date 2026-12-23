@@ -1,0 +1,23 @@
+id: E-4723aba99c1458a7a9902f0a3fc8ab3a
+kind: external
+summary: Proposition 8.3 explicitly invokes Theorem 1.1 to rule out transcendental
+  classes before asserting the full cyclic Brauer quotient. For the chart coefficients
+  1,5q,4q with prime q≡8 mod 9, the product divided by 2 is 10q^2; its q-valuation
+  is 2, so the exceptional cube class cannot occur.
+source_ids:
+- S-a8dd28cd9323587f8fa30a06e06aba60
+- S-ed816e468eef52de94f4a4bd35c4826f
+- S-ddd787936d0b5298bc8a610ff17ed7dd
+- S-8d4a0f7bb1805b27ad02ceed4150040d
+- S-4f657465c48959a9b475a4aba8ccc994
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L26, C23 -> C09. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-08e38ea196dd5f7b8507ab5e7f737a7c
+claim_ids:
+- C-751a91f57b04550ab25e559acbc4d49a

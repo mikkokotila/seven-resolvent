@@ -1,0 +1,35 @@
+id: C-cbc1c827549d595aa71239bc77af5892
+class: observed_fact
+statement: Lean 4.37 and Nanoda verified 12 roots for the unrestricted theorem, with
+  4940 declarations and only propext, Classical.choice, Quot.sound allowed.
+uncertainty: medium
+evidence_ids:
+- E-908106d3876e564d8c07af985ad24727
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - External formal replay. The 31-prime case is now subsumed.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean 4.37 and Nanoda verified 12 roots for the unrestricted theorem, with
+        4940 declarations and only propext, Classical.choice, Quot.sound allowed.
+  provenance:
+    evidence_ids:
+    - E-908106d3876e564d8c07af985ad24727
+    source_ids:
+    - S-4ebf82d59ec45863896e7bfb7f333e5b
+    derivation:
+      kind: calculated
+      method: Independent replay of Lean export
+      inputs:
+      - checks/Seven.nanoda.log, seven-nanoda.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

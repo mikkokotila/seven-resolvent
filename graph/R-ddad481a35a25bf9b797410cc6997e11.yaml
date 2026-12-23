@@ -1,0 +1,15 @@
+id: R-ddad481a35a25bf9b797410cc6997e11
+from: C-7546d55b839258b9aa00146ea060634f
+to: C-7ca543f46b4656a3a6c17caabd12d5a2
+reason: C25 establishes that the map printed in the source proof does not land in
+  the stated target X. This is the prerequisite for C03's qualification that the proposed
+  pullback i*B-prime and its sum on U-prime are not verified as printed. The source's
+  numerical report and normalisation remain direct documentary evidence in E03. This
+  qualification appears in the second correction and awaits audit.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b76a3625b95b5dba9607863457dc90d1
+- E-70f71a90926a5b519361c32aa2c66c4c
+state: active

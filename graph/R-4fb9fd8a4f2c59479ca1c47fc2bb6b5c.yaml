@@ -1,0 +1,12 @@
+id: R-4fb9fd8a4f2c59479ca1c47fc2bb6b5c
+from: C-8121d09574815a3fb50f41209172c2a0
+to: C-a1ce27bee2035065b3b7bd3395217902
+reason: Proposed by the unfinished source review. Expanding the first norm identity
+  is required to establish its algebraic equivalence to the original surface equation.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-aed1342f31115a1981adb04869d68ae6
+- E-58f8af8f6efb5f3cb080ca99abc030f5
+state: active

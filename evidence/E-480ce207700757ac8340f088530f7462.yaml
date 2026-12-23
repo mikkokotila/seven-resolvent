@@ -1,0 +1,12 @@
+id: E-480ce207700757ac8340f088530f7462
+kind: statement
+summary: Results by export, case, status and theorem · [["audit86","two","UNKNOWN",null]]
+source_ids:
+- S-26f26ed1e3585173bd929504b5211406
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-a8ee262c5dd3511eaf15bc587404e67a

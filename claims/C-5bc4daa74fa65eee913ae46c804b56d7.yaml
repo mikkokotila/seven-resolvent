@@ -1,0 +1,35 @@
+id: C-5bc4daa74fa65eee913ae46c804b56d7
+class: observed_fact
+statement: All 26 supported Canary claims appeared exactly once in the same world
+  with no quarantined claims, and no missing admission ID through 160.
+uncertainty: medium
+evidence_ids:
+- E-f1fc46128a6f5c50a284d124947087fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local norm review RUN-e15be9cb5bb24e8f90540be9c202bcf0.
+    observed: {}
+  outcome:
+    name: World readback
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 26 supported Canary claims appeared exactly once in the same world
+        with no quarantined claims, and no missing admission ID through 160.
+  provenance:
+    evidence_ids:
+    - E-f1fc46128a6f5c50a284d124947087fd
+    source_ids:
+    - S-7c0ea3eafb9a50d7af86ef0f6edc7cc2
+    derivation:
+      kind: calculated
+      method: Compare verified labels, hashes and envelope IDs.
+      inputs:
+      - World.json through 160
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

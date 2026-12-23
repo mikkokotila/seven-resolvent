@@ -1,0 +1,13 @@
+id: E-6961228858655ae3b8f1fa045928e31b
+kind: derivation
+summary: Check a negative control by deleting a row while maintaining all remaining
+  equal norms. The compilation must fail on image coverage. A deterministic coordinate
+  search should be a separate follow-up from the method limitation.
+source_ids:
+- S-e26dafb4955e509ca32375bf68533ab2
+independent: false
+limitations:
+- Abstaining at other multipliers is not a theorem about them.
+premise_claim_ids: []
+claim_ids:
+- C-5428b6e7e8d05e1e9866683d70de0a94

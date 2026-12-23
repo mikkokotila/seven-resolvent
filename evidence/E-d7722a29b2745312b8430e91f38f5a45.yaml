@@ -1,0 +1,15 @@
+id: E-d7722a29b2745312b8430e91f38f5a45
+kind: derivation
+summary: Lean accepted Joint.liftBlock, joint and forceSum. Holding x fixed and y
+  fixed modulo V=27k, lift from 3V to arbitrary powers using an inverse of y². CRT
+  gives a compatible family. If the forced divisor r satisfies r³≤4|N|<8r³, size and
+  sign force the exact pair sum s=±r. The published admissibility test only fixes
+  it modulo 27k.
+source_ids:
+- S-c1388a41238154e1a02eaa837a41257d
+independent: false
+limitations:
+- This is a fixed-z theorem. The general reciprocity law is external.
+premise_claim_ids: []
+claim_ids:
+- C-0c05364e2fd95cbaad665551ec117b44

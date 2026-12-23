@@ -1,0 +1,12 @@
+id: R-cebd79203b6551e18e5ce3f87ff1c090
+from: C-f29a76edb68b592ba24583e780fe3664
+to: C-e53da9f58fd357dcacfe33b96fca89bc
+reason: The original admission explicitly records this result as a premise of the
+  inference.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-4dd0b40d451b56f58f4cd2b80f8835bd
+- E-7fe7e832df0f5854b2b8af6ba8ce165e
+state: active

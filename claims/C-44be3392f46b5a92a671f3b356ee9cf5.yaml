@@ -1,0 +1,35 @@
+id: C-44be3392f46b5a92a671f3b356ee9cf5
+statement: Adynatos recorded PROVED for Adynatos.FamilyCover.Missing [⟨1,0,0⟩,⟨1,1,1⟩,⟨2,3,7⟩]
+  1 0
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-03e9cfc4c41856aeb75822d098fd87ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for only_quadratics
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.FamilyCover.Missing [⟨1,0,0⟩,⟨1,1,1⟩,⟨2,3,7⟩]
+        1 0
+  provenance:
+    evidence_ids:
+    - E-03e9cfc4c41856aeb75822d098fd87ea
+    source_ids:
+    - S-d6a29f1baa575d2a836b0d4a4ba1e132
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1b1fd2cee2dc6d8ac97678239e071b6260d11cdb6525857fc375c66817cd5247
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

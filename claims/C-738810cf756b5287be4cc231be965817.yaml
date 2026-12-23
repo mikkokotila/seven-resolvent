@@ -1,0 +1,48 @@
+id: C-738810cf756b5287be4cc231be965817
+class: derived_inference
+statement: 'In Elsenhans and Jahnel (2012; inspected 2011 preprint), Definition 4.9,
+  for a nonsingular cubic surface S/Q with a Galois-invariant triplet and Br(S)/pi^*Br(Q)
+  nonzero (pi: S -> Spec Q), a chosen splitting field L containing F = Q(sqrt(Delta))
+  with [L:Q] equal to 3 or 6 and L/F cyclic of degree 3, a rational function Psi in
+  F(S) represents a nontrivial Brauer class when div(Psi) = N_{L/F}D for some geometric
+  divisor D on S_L but not for any principal divisor D on S_L.'
+uncertainty: medium
+evidence_ids:
+- E-6bd55668cf51560f9f60593ec0a16dcf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C21 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'In Elsenhans and Jahnel (2012; inspected 2011 preprint), Definition 4.9,
+        for a nonsingular cubic surface S/Q with a Galois-invariant triplet and Br(S)/pi^*Br(Q)
+        nonzero (pi: S -> Spec Q), a chosen splitting field L containing F = Q(sqrt(Delta))
+        with [L:Q] equal to 3 or 6 and L/F cyclic of degree 3, a rational function
+        Psi in F(S) represents a nontrivial Brauer class when div(Psi) = N_{L/F}D
+        for some geometric divisor D on S_L but not for any principal divisor D on
+        S_L.'
+  provenance:
+    evidence_ids:
+    - E-6bd55668cf51560f9f60593ec0a16dcf
+    source_ids:
+    - S-9bea736556f85c38a1830393383c6a25
+    - S-b112708888eb56f6b4bad1d8d4a35fee
+    - S-1a5ad11e89425c3c92ce6480e0788aab
+    - S-94b152a00f575e8aa6027f5358d95082
+    - S-509dabc055bc59f7babe3697b3668702
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

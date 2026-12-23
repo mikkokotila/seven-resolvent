@@ -1,0 +1,39 @@
+id: C-d20e6e16c21154a78fb22ea066bda8c6
+class: derived_inference
+statement: For finite ordinary relations, Atserias and Kolaitis (2020) define global
+  consistency as existence of one relation whose projection onto each local schema
+  equals that entire local relation.
+uncertainty: medium
+evidence_ids:
+- E-391873c921ce56b5b7ea227f5c964152
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For finite ordinary relations, Atserias and Kolaitis (2020) define global
+        consistency as existence of one relation whose projection onto each local
+        schema equals that entire local relation.
+  provenance:
+    evidence_ids:
+    - E-391873c921ce56b5b7ea227f5c964152
+    source_ids:
+    - S-1fdfbb710ad354c78049d6ddb4e5c7cc
+    - S-cda0593ccef95551a30e8f6947ed34db
+    - S-881b0a873f345e0d838a6643214a04c5
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

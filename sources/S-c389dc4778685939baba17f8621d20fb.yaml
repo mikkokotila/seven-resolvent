@@ -1,0 +1,11 @@
+id: S-c389dc4778685939baba17f8621d20fb
+kind: reasoning
+title: Realized joint marking
+uri: null
+date: null
+locator: cassels/{OrderBasis,SurfaceLocal,SurfaceFields}.lean
+excerpt: Development Lean accepts SurfaceFields.realize, constructing K,L,F and the
+  same integral T over both fields. The supplied residue maps are a=4 at 31 and b=6
+  at 7. SurfaceLocal.annihilate and SurfaceFields.principal hold on these towers with
+  full-basis precision, exact norm index and no assumed integral basis of the compositum.
+access: inspected

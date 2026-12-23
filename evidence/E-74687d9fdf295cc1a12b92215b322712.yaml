@@ -1,0 +1,18 @@
+id: E-74687d9fdf295cc1a12b92215b322712
+kind: external
+summary: Substitute k = 3 in their displayed family X(1,1−k,−1,k); the attribution
+  to Iskovskikh is explicit. This identifies the equation without pretending to have
+  read the unavailable 1971 original.
+source_ids:
+- S-a093ce117d945798b052fa5c520bcab5
+- S-b9f4933ebbb157dfa5da1fb89929d5e7
+- S-8fe91c0907d453db89378e034026ffb5
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The equation and attribution
+  concern the same k=3 example reused by E02,E04,E05,E07 and later historical accounts,
+  not a replication.'
+premise_claim_ids: []
+claim_ids:
+- C-445d86df02425419953496adb1782f3b

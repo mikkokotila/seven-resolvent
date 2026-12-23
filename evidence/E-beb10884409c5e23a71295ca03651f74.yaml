@@ -1,0 +1,12 @@
+id: E-beb10884409c5e23a71295ca03651f74
+kind: statement
+summary: The first family replay left the cubic definition folded in the gap subgoal.
+  Explicit unfolding fixed the ring proof. No axiom or change to the statement.
+source_ids:
+- S-6c1167a907675ebcb6be86e97db49ed2
+independent: false
+limitations:
+- The initial run did not certify any family.
+premise_claim_ids: []
+claim_ids:
+- C-78ba45de93cf584c88d755bc129a5bef

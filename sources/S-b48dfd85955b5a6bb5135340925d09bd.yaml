@@ -1,0 +1,11 @@
+id: S-b48dfd85955b5a6bb5135340925d09bd
+kind: reasoning
+title: Release checks
+uri: https://github.com/Arithmology/Adynatos/pull/47
+date: null
+locator: local-norm/TowerCertificates.md and global-cubics/ideals/pr46-confirmed.json
+excerpt: PR 47 merged at 797bd53a099cdcaa6916c0c48042ea394ea1ef1d with disclosed bit-mis
+  self-approval after green checks. Local main matches. PR 46 rechecked merged after
+  ten minutes. The 175-file 361855366-byte archive includes all 37 roots in independent
+  stages tested against the manifests.
+access: inspected

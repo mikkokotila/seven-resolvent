@@ -1,0 +1,26 @@
+id: E-86b8965d06d85ace88bc3e97b9b29aa9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","cube_627","UNKNOWN",null],["audit25","cube_627","UNKNOWN",null],["audit37","cube_627","UNKNOWN",null],["audit50","cube_627","UNKNOWN",null],["audit51","cube_627","UNKNOWN",null],["audit55","cube_627","UNKNOWN",null],["audit66","cube_627","UNKNOWN",null],["audit109","cube_627","UNKNOWN",null],["audit111","cube_627","UNKNOWN",null],["audit113","cube_627","UNKNOWN",null],["audit167","cube_627","UNKNOWN",null],["audit168","cube_627","UNKNOWN",null],["audit169","cube_627","UNKNOWN",null],["audit180","cube_627","UNKNOWN",null],["audit185","cube_627","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-7aeeaa02fb97582c8795f389dee4f344
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-78110d735715558da7d5c1b15c32bceb
+- S-c4ce19dcfee055e0bd1a52723d036a6c
+- S-b5c851e679a05014b70599f852233db9
+- S-a26f25ab4cac5995ab1815ed68a3ec61
+- S-4422f71ba76258c8bdd7555979ef6e65
+- S-1e6acd8996ca5e648f0ed7704c55135f
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-112f7cfa551b52809421e2b5850663ef
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-0191ba43bdea5d53bc4c4b4822e374c3

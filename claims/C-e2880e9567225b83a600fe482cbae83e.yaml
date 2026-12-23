@@ -1,0 +1,38 @@
+id: C-e2880e9567225b83a600fe482cbae83e
+class: derived_inference
+statement: Standalone Lean verified the conditional moving gap and conditional unbounded
+  exact-divisibility survivors both inside and outside it. Both use a single quotient.
+  The shift of h by 3u times a multiple of the modulus preserves Q modulo that modulus.
+uncertainty: medium
+evidence_ids:
+- E-e900741f929559a489c40872416af55f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Windows and Survivors conditional theorems
+    observed: {}
+  outcome:
+    name: Conditional gap and its scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Standalone Lean verified the conditional moving gap and conditional unbounded
+        exact-divisibility survivors both inside and outside it. Both use a single
+        quotient. The shift of h by 3u times a multiple of the modulus preserves Q
+        modulo that modulus.
+  provenance:
+    evidence_ids:
+    - E-e900741f929559a489c40872416af55f
+    source_ids:
+    - S-2580ca3717e65fa099acd5e6a9f22343
+    derivation:
+      kind: calculated
+      method: Lean compilation
+      inputs:
+      - research/coupled/Survivors.lean and Windows.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

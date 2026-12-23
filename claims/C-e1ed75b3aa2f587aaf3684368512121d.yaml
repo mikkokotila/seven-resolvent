@@ -1,0 +1,37 @@
+id: C-e1ed75b3aa2f587aaf3684368512121d
+statement: Milfoil guidance at move 197 — The deduction is sound conditional on e197.
+  Its scope covers the two exact shape images. Additional ideal-lift requirements
+  could change the conclusion and require separate proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-506e3cc706775f059e08af0a0919f499
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 197. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Fixed eventually periodic norm tests cannot separate these images
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 197 — The deduction is sound conditional on e197.
+        Its scope covers the two exact shape images. Additional ideal-lift requirements
+        could change the conclusion and require separate proof.
+  provenance:
+    evidence_ids:
+    - E-506e3cc706775f059e08af0a0919f499
+    source_ids:
+    - S-372daa4874e75b0287b9c231b5aa1fbb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:ab1d8d5f5a8bad38c8a22a6b7d73a53557c030154b93674019d53f46247950ec
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

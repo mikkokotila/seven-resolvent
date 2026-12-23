@@ -1,0 +1,39 @@
+id: C-3e68ffb837535fd1add4f7f8e021a71a
+class: observed_fact
+statement: Development Lean accepts fieldSize for every realized Surface.Tower by
+  three index-three enlargements using s, a*s and s². All signatures checked through
+  bound 388. Separate scan tests cover the family T^9=p at 5,7 and 11 and precisions
+  up to p³; altered rows and missing precision rejected.
+uncertainty: medium
+evidence_ids:
+- E-37bcd9655e5e52178926931f3aa41dec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Actual benchmark and synthetic test models.
+    observed: {}
+  outcome:
+    name: Cutoff and search tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts fieldSize for every realized Surface.Tower by
+        three index-three enlargements using s, a*s and s². All signatures checked
+        through bound 388. Separate scan tests cover the family T^9=p at 5,7 and 11
+        and precisions up to p³; altered rows and missing precision rejected.
+  provenance:
+    evidence_ids:
+    - E-37bcd9655e5e52178926931f3aa41dec
+    source_ids:
+    - S-60676517a8f956a9b71dfc1dc924fd32
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile and four unit tests
+      inputs:
+      - cassels/SurfaceGrid.lean and test_local_filtration.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

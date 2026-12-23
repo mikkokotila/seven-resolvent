@@ -1,0 +1,38 @@
+id: C-3a4082e4d7165b8ca3429c40d1e989a1
+class: decision
+statement: Keep the Gödel results as a separate reproducible research module under
+  research/godel in Arithmology/Adynatos. Keep production search unchanged. Reuse
+  integrated integrality machinery on the control. Use a separate reviewed PR.
+uncertainty: medium
+evidence_ids:
+- E-cd528dbb725d539389d8454b6ef9069c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Base 9c29f8c after earlier PR 28.
+    observed: {}
+  outcome:
+    name: Publication plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Keep the Gödel results as a separate reproducible research module under
+        research/godel in Arithmology/Adynatos. Keep production search unchanged.
+        Reuse integrated integrality machinery on the control. Use a separate reviewed
+        PR.
+  provenance:
+    evidence_ids:
+    - E-cd528dbb725d539389d8454b6ef9069c
+    source_ids:
+    - S-2fa5da7c57f352ea83220de429971125
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/godel-limits
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-d74b56c92f1d57ab969f37e8fc088c32
+class: derived_inference
+statement: A trace audit of the first four valid proofs showed that two originally
+  used existing residue checks. The new scaled case used the gap rule with multiplier
+  4; the first test had expected 2. A proof of impossibility alone would not demonstrate
+  use of the new method.
+uncertainty: medium
+evidence_ids:
+- E-2a2bb7fa895c5f4085ceb078a65d154a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - controls01 and integrality/controls on Adynatos branch.
+    observed: {}
+  outcome:
+    name: Benchmark audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A trace audit of the first four valid proofs showed that two originally
+        used existing residue checks. The new scaled case used the gap rule with multiplier
+        4; the first test had expected 2. A proof of impossibility alone would not
+        demonstrate use of the new method.
+  provenance:
+    evidence_ids:
+    - E-2a2bb7fa895c5f4085ceb078a65d154a
+    source_ids:
+    - S-7710844628ac523dacf15831cf770d0f
+    derivation:
+      kind: calculated
+      method: Inspect used steps; test failed on power and multiplier
+      inputs:
+      - work/ScaleSearch/inttest.log and controls01/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-3bb00d86f2585a2f98cf6f9bf42d832e
+class: observed_fact
+statement: 'After fresh extraction of the archive and SHA256 comparison, independent
+  replay passed: 23 validation roots/15516 declarations, 5 prime-pair/18722, 5 conditional
+  ideal coverage/64816, 13 at depth 3/72029 and 13 at depth 6/72029. The post-merge
+  check at 16:42:44 confirmed PR42 on main. The PR43 merge was confirmed and its delayed
+  check is scheduled.'
+uncertainty: medium
+evidence_ids:
+- E-8afe0d57f93758588615d6f6de78d4c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Replay from final archive for commit 21056c6
+    observed: {}
+  outcome:
+    name: Final exported evidence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'After fresh extraction of the archive and SHA256 comparison, independent
+        replay passed: 23 validation roots/15516 declarations, 5 prime-pair/18722,
+        5 conditional ideal coverage/64816, 13 at depth 3/72029 and 13 at depth 6/72029.
+        The post-merge check at 16:42:44 confirmed PR42 on main. The PR43 merge was
+        confirmed and its delayed check is scheduled.'
+  provenance:
+    evidence_ids:
+    - E-8afe0d57f93758588615d6f6de78d4c5
+    source_ids:
+    - S-9fa9b4910e955d5fab8bd4d8f7fd085d
+    derivation:
+      kind: calculated
+      method: Fresh extraction plus recheck.py for each directory
+      inputs:
+      - global-cubics/replay-archive.log and global-cubics/ideals/pr42-confirmed.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

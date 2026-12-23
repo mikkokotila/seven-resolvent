@@ -1,0 +1,35 @@
+id: C-557702cd9b3b5d8197c9973cde3cfc30
+statement: 'Adynatos recorded PROVED for ∃ x y z d : ℤ, 0 < d ∧ 17*x^3+17*y^3-22*z^3=11*d^3'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-760b708841d457ac9c35e8fb5cfd2559
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for equalARational
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∃ x y z d : ℤ, 0 < d ∧ 17*x^3+17*y^3-22*z^3=11*d^3'
+  provenance:
+    evidence_ids:
+    - E-760b708841d457ac9c35e8fb5cfd2559
+    source_ids:
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cbecaa11dfe886aa3ce8e30fe63ff189b36e7537f8b0e168ea713e1e46f3d84e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

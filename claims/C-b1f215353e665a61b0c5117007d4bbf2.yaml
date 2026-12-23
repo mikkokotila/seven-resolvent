@@ -1,0 +1,36 @@
+id: C-b1f215353e665a61b0c5117007d4bbf2
+statement: 'Adynatos 980a69e · feat: share verified facts and discover quadratic descent
+  proofs (#5)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b07aab1c2bde5c9fba062b652224b3e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 980a69e · feat: share verified facts and discover quadratic
+        descent proofs (#5)'
+  provenance:
+    evidence_ids:
+    - E-b07aab1c2bde5c9fba062b652224b3e2
+    source_ids:
+    - S-df4f1ad23b445137b676c416583ba46f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 980a69e709c4a63d38ca35c78b1b636d6111853a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

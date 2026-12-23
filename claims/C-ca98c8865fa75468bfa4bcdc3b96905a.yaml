@@ -1,0 +1,40 @@
+id: C-ca98c8865fa75468bfa4bcdc3b96905a
+class: derived_inference
+statement: Keating’s acquired manuscript (indexed publication 2018), Section 1, p.
+  2, states v_K(N_L/K(x))=v_L(x) for nonzero x in a finite separable totally ramified
+  extension L/K of a complete discretely valued field with perfect residue field,
+  using normalized valuations.
+uncertainty: medium
+evidence_ids:
+- E-c3393e7fead25732b8ed0a009c7b593f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Keating’s acquired manuscript (indexed publication 2018), Section 1, p.
+        2, states v_K(N_L/K(x))=v_L(x) for nonzero x in a finite separable totally
+        ramified extension L/K of a complete discretely valued field with perfect
+        residue field, using normalized valuations.
+  provenance:
+    evidence_ids:
+    - E-c3393e7fead25732b8ed0a009c7b593f
+    source_ids:
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

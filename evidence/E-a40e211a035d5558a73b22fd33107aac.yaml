@@ -1,0 +1,13 @@
+id: E-a40e211a035d5558a73b22fd33107aac
+kind: derivation
+summary: Development Lean accepts both character laws, reducing the mod 9 product
+  to normalization by units and 9^4 digit cases. The unit orbit proof applies on the
+  full infinite norm ±1 sets using the positive units (5,4,3) and (109,60,33).
+source_ids:
+- S-a61c6a298c195e50a5e82ad8e31fde5a
+independent: false
+limitations:
+- Development compilation only. Global field linkage remains.
+premise_claim_ids: []
+claim_ids:
+- C-5a51953d30be5b4db69886184d2718d2

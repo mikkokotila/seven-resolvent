@@ -1,0 +1,14 @@
+id: E-b10310f399575768b754b799b6ed0520
+kind: statement
+summary: Integrated upstream variable-discriminant support and started affected test
+  replays. The first deliberately duplicated sign mutation test rejected its malformed
+  Lean file at parsing due to wrong indentation. Corrected indentation to test a real
+  type mismatch.
+source_ids:
+- S-2690f36d62be55ba94fc8d73d101e983
+independent: false
+limitations:
+- The parser failure does not count as a successful mutation test.
+premise_claim_ids: []
+claim_ids:
+- C-73fdb715eaeb551494f6498b109519d0

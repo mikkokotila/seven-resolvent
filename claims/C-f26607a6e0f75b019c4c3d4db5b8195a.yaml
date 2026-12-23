@@ -1,0 +1,36 @@
+id: C-f26607a6e0f75b019c4c3d4db5b8195a
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, a^3+b^3+c^3=627 → Windows.Remaining
+  (627) 23 ∨ Windows.Remaining (-627) 23'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-78d4989b145152b091c78a4f0728f951
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for source627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, a^3+b^3+c^3=627 → Windows.Remaining
+        (627) 23 ∨ Windows.Remaining (-627) 23'
+  provenance:
+    evidence_ids:
+    - E-78d4989b145152b091c78a4f0728f951
+    source_ids:
+    - S-024cfe167bf753c59ff311f72b81c6d3
+    - S-b62f9d710615578eb246a7ddf5434b36
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f769410d403c5fcea467cb060359cb205d8a00936e8027cc3bd59fc0b5521326
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

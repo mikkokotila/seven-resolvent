@@ -1,0 +1,39 @@
+id: C-dc0f2119ce1f5252a473921eedcb6c32
+class: decision
+statement: Once the current implementation is done, assess what is missing for discovering
+  and certifying the limits of proof methods. Use Russian-language research, Canary
+  reviews and this same world. Keep search failure, method limitations and axiomatic
+  independence distinct.
+uncertainty: medium
+evidence_ids:
+- E-1b8bcb82ba1551909997d5d012f5b73a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - User request in this thread.
+    observed: {}
+  outcome:
+    name: Next research objective
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Once the current implementation is done, assess what is missing for discovering
+        and certifying the limits of proof methods. Use Russian-language research,
+        Canary reviews and this same world. Keep search failure, method limitations
+        and axiomatic independence distinct.
+  provenance:
+    evidence_ids:
+    - E-1b8bcb82ba1551909997d5d012f5b73a
+    source_ids:
+    - S-b579e755895b521f8c24f92e827946ad
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - User follow-up 2026-12-21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

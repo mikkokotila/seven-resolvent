@@ -1,0 +1,11 @@
+id: R-512252c1475a50d0a6c759b9da30d531
+from: C-3328aa52da8e5df9a1b8a21add3c0aa7
+to: C-1ab52e8f77b957869d896d9c389376c1
+type: dependency
+spec: structural:strong:outward
+reason: The exact indexing in the characterization converts width-k impossibility
+  into Duplicator survival with k+1 pebbles.
+uncertainty: medium
+evidence_ids:
+- E-ab76059e07ab546eb15d82faa87829cf
+state: active

@@ -1,0 +1,37 @@
+id: C-3eee921a8ca55800bf47624346ec08de
+statement: Milfoil guidance at move 54 — Proceed with the generic certificate design.
+  The decisive test is to remove the proof covering the unbounded remainder and require
+  UNKNOWN even when every bounded case closes.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-45d18c4b4a1c5ef5a3b55a01d56c7a19
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 54. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Universal soundness is a defensible goal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 54 — Proceed with the generic certificate design.
+        The decisive test is to remove the proof covering the unbounded remainder
+        and require UNKNOWN even when every bounded case closes.
+  provenance:
+    evidence_ids:
+    - E-45d18c4b4a1c5ef5a3b55a01d56c7a19
+    source_ids:
+    - S-653d69d8f2f651ae9f1b6a80fc8d2030
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7bf2ed71ca1347379827cf88ea3f8819e7400c53ba18d77dff865f17618755bf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

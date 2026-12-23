@@ -1,0 +1,12 @@
+id: E-fe63e4e5266f5ae68aa48bab50f7ec15
+kind: statement
+summary: The next proof must explicitly depend on an integrality condition lost on
+  rational scaling. Keep other mechanisms open.
+source_ids:
+- S-0e0ab345c2105c48889d223496f93eb6
+independent: false
+limitations:
+- Historical response to move 4. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b819b657c6c259f7980753b0b5127247

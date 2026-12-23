@@ -1,0 +1,41 @@
+id: C-b3faaa6ee2fa5f60ae475a6aa8013f45
+class: observed_fact
+statement: Verified the supplemental paired_forms driver reached all 42 target and
+  branch statements, found no maps there, and reached the positive q=431 control.
+  Enabled at depth 3 the control used the regenerated AdynatosStep0 and grind. Disabled
+  it returned depth 0. The step and plan exactly match the prior independently replayed
+  proof.
+uncertainty: medium
+evidence_ids:
+- E-235eba5242c456c5a33fa490adc6af3b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current law plus prior q=431 evidence
+    observed: {}
+  outcome:
+    name: Diagnostic trace
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Verified the supplemental paired_forms driver reached all 42 target and
+        branch statements, found no maps there, and reached the positive q=431 control.
+        Enabled at depth 3 the control used the regenerated AdynatosStep0 and grind.
+        Disabled it returned depth 0. The step and plan exactly match the prior independently
+        replayed proof.
+  provenance:
+    evidence_ids:
+    - E-235eba5242c456c5a33fa490adc6af3b
+    source_ids:
+    - S-c692eec4a6395e76a136189192aecd86
+    derivation:
+      kind: calculated
+      method: Compared enabled and disabled runs and prior control
+      inputs:
+      - seven-e9b51d4/trace.json and trace.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

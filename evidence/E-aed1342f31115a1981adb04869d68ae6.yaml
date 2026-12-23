@@ -1,0 +1,20 @@
+id: E-aed1342f31115a1981adb04869d68ae6
+kind: statement
+summary: 'Source fidelity: the norm polynomial gives the binary identity for the displayed
+  noncube radicand; the formal determinant and residual calculations confirm it for
+  all stated integer coefficients. This uses a polynomial identity, without transferring
+  Hirakawa’s restricted insolubility theorem. Standalone field and coefficient scope
+  are adequate, and E13/L03/L20 correctly record C06 and C22. Citation presentation
+  only: name the inspected Hirakawa report as acquired 2021 arXiv v3 associated with
+  the 2023 publication; that exact linked edition supports the algebra. Freshness:
+  historical policy and null composite source date are defensible for this fixed deduction;
+  no scheduled horizon is asserted.'
+source_ids:
+- S-60a420db95c95476a6d5001914990a83
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-8121d09574815a3fb50f41209172c2a0

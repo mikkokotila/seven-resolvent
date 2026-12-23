@@ -1,0 +1,21 @@
+id: E-65485e8156a456b5b2282b4469cc4986
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","fermat","UNKNOWN",null],["audit69","fermat","UNKNOWN",null],["audit71","fermat","PROVED","AdynatosClaim_fermat"],["audit72","fermat","PROVED","AdynatosClaim_fermat"],["audit76","fermat","PROVED","AdynatosClaim_fermat"],["audit77","fermat","PROVED","AdynatosClaim_fermat"],["audit78","fermat","PROVED","AdynatosClaim_fermat"],["audit82","fermat","PROVED","AdynatosClaim_fermat"],["audit83","fermat","PROVED","AdynatosClaim_fermat"],["audit91","fermat","PROVED","AdynatosClaim_fermat"]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-bcb7ecfaf9b750b38a7e489a3f4ed579
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-fcbeb68fc2955746a71c4514df05609a

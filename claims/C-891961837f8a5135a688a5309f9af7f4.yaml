@@ -1,0 +1,38 @@
+id: C-891961837f8a5135a688a5309f9af7f4
+statement: Milfoil guidance at move 45 — If r or the auxiliary modulus may be chosen
+  after seeing z, the stronger limitation requires arbitrarily large z that each survive
+  every admissible choice, since different fixed tests may have different survivors.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f34287fb9d4f5d9f8a9bf83204e73eb2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 45. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Adaptive exclusion remains open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 45 — If r or the auxiliary modulus may be chosen
+        after seeing z, the stronger limitation requires arbitrarily large z that
+        each survive every admissible choice, since different fixed tests may have
+        different survivors.
+  provenance:
+    evidence_ids:
+    - E-f34287fb9d4f5d9f8a9bf83204e73eb2
+    source_ids:
+    - S-98e9ee8775e250fb8454fafb6f5dda88
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4eae3090b9084aeb46a2eceb7de55ed83ab4e5b12c6a3d54e5ed25f2c53f3a00
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

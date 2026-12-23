@@ -1,0 +1,39 @@
+id: C-eb8524e4de31559cb23487ea4290306c
+statement: Milfoil guidance at move 71 — One exhaustive proof from a fresh remainder
+  would answer the discriminator affirmatively. Freeze the existing rules before introducing
+  the proposed rational separation lemma so that its contribution can be assessed
+  separately.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-52cae09f0cef55e6aacfba06e642bd08
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 71. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Fresh remainder closure remains untested
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 71 — One exhaustive proof from a fresh remainder
+        would answer the discriminator affirmatively. Freeze the existing rules before
+        introducing the proposed rational separation lemma so that its contribution
+        can be assessed separately.
+  provenance:
+    evidence_ids:
+    - E-52cae09f0cef55e6aacfba06e642bd08
+    source_ids:
+    - S-f2622eb4c77751858354626949112d55
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

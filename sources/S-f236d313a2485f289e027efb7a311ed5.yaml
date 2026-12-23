@@ -1,0 +1,19 @@
+id: S-f236d313a2485f289e027efb7a311ed5
+kind: model
+title: Global cancellation reportedly compiles. The signed projection remains open.
+uri: null
+date: '2026-12-22'
+locator: sha256:daf459277d1d3aa72cb394575fea9d5d1a2705f2748659a06b183faf2412aae2
+excerpt: 'The reported global cancellation advances the proof substantially. The remaining
+  risk is silently narrowing the original signed-integer domain when establishing
+  admissibility.
+
+  Gödel · Move 184, 2026-12-22. Preserve e184 and d184 through admissions/184.json.
+  Local principal cancellation and regression replays reported. Global class coverage
+  and admissible-pair cancellation reportedly compile in development Lean. Original
+  signed projection, complete linkage and clean independent replay remain outstanding.
+  Benchmark standing unchanged.
+
+  The remaining proof obligations connecting the original Cassels–Guy equation to
+  the reported cancellation theorem.'
+access: inspected

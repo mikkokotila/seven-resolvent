@@ -1,0 +1,22 @@
+id: S-1219bc9f4c315231a2e5b9f92d583cb7
+kind: model
+title: A modular block leaves the integer question open
+uri: null
+date: '2026-12-21'
+locator: sha256:a2ee684c452bf612e4cf2d2a3e409682630838e4bb8b6a4b4096f02cb26e1e2c
+excerpt: 'Keep ordinary liftability as an explicit existential obligation. Suspend
+  only certified pure modular refutations while retaining exact search, modular deductions
+  and mixed proofs.
+
+  Adynatos move 24, 2026-12-21, Gödel phase. Four scoped records are indexed in adynatos/evidence-24.md
+  with their Resolvent 1.5 envelope references. Reported Lean and Nanoda results establish
+  the plain lift equivalence, the growing benchmark''s exclusion of all lifts, the
+  contrasting controls at 3 and 4, and sufficient conditions for certificate reuse.
+  Earlier hypotheses lifting23 and escape23 now have reported formal support within
+  the stated scope. Selector integration remains open. All seven denominator-one questions
+  remain UNKNOWN.
+
+  Reported outcomes from Adynatos admissions 22 and 24, dated 2026-12-21. The same
+  modular limitation coexists with opposite lift outcomes. The seven targets retain
+  an unresolved lift obligation.'
+access: inspected

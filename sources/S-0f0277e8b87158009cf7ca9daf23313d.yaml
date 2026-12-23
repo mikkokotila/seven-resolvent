@@ -1,0 +1,13 @@
+id: S-0f0277e8b87158009cf7ca9daf23313d
+kind: reasoning
+title: Combination results
+uri: null
+date: null
+locator: reductions/combined/audit.json, engine/reductions.py and lean/FactorBand.lean
+excerpt: The combined-equation native search and independent replay verified 5459
+  declarations. It proved four of five including a norm, a quotient gap, a cubic product
+  and an inconsistent constant. The represented control stayed UNKNOWN. Lean separately
+  accepted the conditional 114 implication with both continuation goals. All seven
+  proposed 11/32 and 12/32 bounds, with automatically chosen cutoffs ranging from
+  13 to 27.
+access: inspected

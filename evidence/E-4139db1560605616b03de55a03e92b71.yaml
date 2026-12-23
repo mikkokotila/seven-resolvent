@@ -1,0 +1,11 @@
+id: E-4139db1560605616b03de55a03e92b71
+kind: statement
+summary: What failure mode should a complete fixed-offset certificate guard against?
+source_ids:
+- S-319671e4b68357b88e1b7bb10cf61d70
+independent: false
+limitations:
+- Historical response to move 91. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-83f4b436290952c198d358e39a8562a8

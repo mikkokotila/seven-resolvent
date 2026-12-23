@@ -1,0 +1,12 @@
+id: R-7bd0158f0a4d506fab06dc15589c3faa
+from: C-aa0a1b9af43f5d238ea5eacea7c3f052
+to: C-a0acfa2aa3aa525485e05c25c53b6335
+reason: The additive requirement restricts factorizations of the product of those
+  pair sums.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7c761c81f88e5c0db329e61652c6522e
+- E-f39dfb8d7f2358e2bc3332de71f1281b
+state: active

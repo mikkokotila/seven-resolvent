@@ -1,0 +1,12 @@
+id: E-a0ed932a8e5e5e3b96c31f6e8c52915d
+kind: statement
+summary: Can this close an infinite tail, or give a certified unbounded positive factor
+  restriction in lieu of a proof?
+source_ids:
+- S-10611076462e5944928bf164bc01c3af
+independent: false
+limitations:
+- Historical response to move 69. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-955cae264cce56b980c340bcf4e27082

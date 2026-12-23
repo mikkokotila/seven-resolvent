@@ -1,0 +1,15 @@
+id: E-f39d4e5b80025cf2a402314eaa3b659c
+kind: derivation
+summary: A general Lean lemma extracts a single coherent family from feasible finite
+  prefixes for finitely many integer coordinates, using an ultrafilter on prefix indices.
+  The model satisfies the level condition for every positive modulus and agreement
+  on every positive divisor.
+source_ids:
+- S-36b5fc4b21535422a5b76d390157b470
+independent: false
+limitations:
+- A nonconstructive existence certificate. It need not be a constant family of ordinary
+  integers.
+premise_claim_ids: []
+claim_ids:
+- C-9eb530f6bfac5c779d30bb990f099bec

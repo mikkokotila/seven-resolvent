@@ -1,0 +1,13 @@
+id: E-bc32b3631d605edc833f4c5e9367021d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit130","constant","PROVED","AdynatosClaim_constant"],["audit131","constant","PROVED","AdynatosClaim_constant"],["audit140","constant","PROVED","AdynatosClaim_constant"]]
+source_ids:
+- S-63cc7cd0f5cc552f829170885d6a0852
+- S-edfe4bda05b85b4eb24a51fdbf592156
+- S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6ba36cef7e5b581fb7020177b5871108

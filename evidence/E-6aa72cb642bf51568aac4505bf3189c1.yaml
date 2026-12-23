@@ -1,0 +1,13 @@
+id: E-6aa72cb642bf51568aac4505bf3189c1
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-2b231f10917053e29a018832cf06da45
+source_ids:
+- S-ed8ef2316155564c85ff35d2c4e3a0e3
+summary: At least one distinct mathematical case closes only with the joint rule,
+  and its checked proof depends on the shared exact quotient and square condition.
+claim_ids:
+- C-7d05a7fa06f05b17aed6ce439701b920

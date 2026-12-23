@@ -1,0 +1,17 @@
+id: E-201b346caa30579780ab01a76f5dc9da
+kind: external
+summary: For a resolvent A∨B, restrict a putative falsifying family member to its
+  at most k variables and extend to the pivot x; its value forces falsification of
+  A∨x or B∨¬x, contradicting the induction hypothesis.
+source_ids:
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The inspected induction in
+  Lemma 3 is the same S-AD proof used by E04 and E06. The pivot argument is original-source
+  evidence here, not another independently performed investigation.'
+premise_claim_ids: []
+claim_ids:
+- C-f5f79719168853398190fc3cdfe4e028

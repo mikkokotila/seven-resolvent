@@ -1,0 +1,11 @@
+id: R-f56c7613de535fc0a26135a89a209ed7
+from: C-d44a161cafcf532391f608351b9591c6
+to: C-d232b10963345e27bba648b8ef376416
+type: dependency
+spec: structural:strong:outward
+reason: The normalized chart is obtained by dividing Sato’s displayed homogeneous
+  equation by its fourth coordinate cubed.
+uncertainty: medium
+evidence_ids:
+- E-94548d002c065ffe9ffac71c1f62da36
+state: active

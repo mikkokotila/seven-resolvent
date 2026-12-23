@@ -1,0 +1,13 @@
+id: E-6b3c82047613523c8d2c8ac605dc849d
+kind: statement
+summary: The architecture separates refutation and exhaustive coverage from witness
+  search. Problem-specific mathematical inputs must remain identifiable.
+source_ids:
+- S-5a0cec5ceef35bcfb67447cc79cd88f9
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-eb63f946302f5ea9a7190b15469a2492

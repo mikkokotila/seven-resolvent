@@ -1,0 +1,13 @@
+id: E-8fb63937810b50128ad4f1878167f451
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-8485aa4a04ce546cbf73dd6bc316a7cb
+source_ids:
+- S-3339f4535c695a2a95602c613ae535e8
+summary: The restricted parametrization passes the coverage check despite omitting
+  the certified witness.
+claim_ids:
+- C-55e98be345d25c18bd1bde01b0c64f37

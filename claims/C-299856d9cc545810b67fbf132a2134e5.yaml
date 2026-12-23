@@ -1,0 +1,33 @@
+id: C-299856d9cc545810b67fbf132a2134e5
+statement: Adynatos recorded PROVED for Adynatos.Offset.Remaining 627 5135130 17
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ac904a11d17c5c40874ac4efeaa19d0a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Offset.Remaining 627 5135130 17
+  provenance:
+    evidence_ids:
+    - E-ac904a11d17c5c40874ac4efeaa19d0a
+    source_ids:
+    - S-88f067dcf3db5a60b37b77d6a3c108cd
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f3ad71570516ca66401236092cae073c0fbdd173ce1d0c0abf39bc06c1cddd71
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

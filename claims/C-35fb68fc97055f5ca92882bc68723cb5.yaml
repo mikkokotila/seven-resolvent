@@ -1,0 +1,41 @@
+id: C-35fb68fc97055f5ca92882bc68723cb5
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=392 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-03332c1c9cac5be5ae3393c58f615e57
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sumB
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=392 → False'
+  provenance:
+    evidence_ids:
+    - E-03332c1c9cac5be5ae3393c58f615e57
+    source_ids:
+    - S-c9842357e31150b995393e4a5dc26ff6
+    - S-24136422e0405e8b8f475ece12a11238
+    - S-51a35ebbf6aa551db9037560684d8393
+    - S-755c865908bc5051a8021509200c1d81
+    - S-905abd517fd65e1789c31f62a34f7fbe
+    - S-2bc74c67afee574eb309ed0a200b00c2
+    - S-851c4b87efb2525daad1f458d58f8cd3
+    - S-df27d7aa40445d25b2c93f35d399568d
+    - S-ddcf5722dd2b5c818e59bffbe5796f24
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 14d5d30e25984b38e1207b0090a87f3c975af474d2d6ba033d610273f289d8de
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

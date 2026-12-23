@@ -1,0 +1,12 @@
+id: R-99ba00969a4c5db2bbfe3c59318743d8
+from: C-acdba58d205e586d920cfa168856dfdc
+to: C-659ed39f2fb05d438c33911530304dde
+type: dependency
+spec: structural:strong:outward
+reason: C3 evaluates acceptance of surviving solutions of the necessary image condition
+  in C1; Section 6 explicitly distinguishes that image condition from lifting it to
+  original positive rational lengths.
+uncertainty: medium
+evidence_ids:
+- E-aa829e16288851339ac0544ef5474aae
+state: active

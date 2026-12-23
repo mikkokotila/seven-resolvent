@@ -1,0 +1,43 @@
+id: C-5e51b1376d25532eb9ae15cafc548f74
+class: observed_fact
+statement: Local compilation of NormResidue, Principal and Digits succeeded. For cubic
+  bases of the two projections specified in compatibility.md, the prime over 5 has
+  norm 25 and the prime at 3 has norm 3. Arbitrary relative norms which are local
+  units obey n^8≡1 mod π and n²≡1 mod w² respectively. In original triple coordinates
+  these imply left and right each vanish on the indicated norm values.
+uncertainty: medium
+evidence_ids:
+- E-4fe1cb7a4c6254ff8a3cd365146a0fcb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Abstract number fields with the precise displayed bases and integral evaluation
+        equality. Local compilation before export.
+    observed: {}
+  outcome:
+    name: Principal norm power and character rules
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Local compilation of NormResidue, Principal and Digits succeeded. For
+        cubic bases of the two projections specified in compatibility.md, the prime
+        over 5 has norm 25 and the prime at 3 has norm 3. Arbitrary relative norms
+        which are local units obey n^8≡1 mod π and n²≡1 mod w² respectively. In original
+        triple coordinates these imply left and right each vanish on the indicated
+        norm values.
+  provenance:
+    evidence_ids:
+    - E-4fe1cb7a4c6254ff8a3cd365146a0fcb
+    source_ids:
+    - S-b3b0be09c8375787864bb4926d8bff0b
+    derivation:
+      kind: calculated
+      method: Lean multiplication determinant, residue characters and orbit laws
+      inputs:
+      - local-norm/NormResidue.lean, Principal.lean, Digits.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

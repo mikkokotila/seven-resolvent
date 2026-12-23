@@ -1,0 +1,37 @@
+id: C-f61a6c71171553e7adc76f86daa9b474
+statement: Milfoil guidance at move 152 — Keep the generator when its two residues
+  agree. Otherwise multiply by the proposed norm-one unit that flips exactly one residue,
+  then choose the overall sign for norm +p.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2de2c5b9aa3d520a8108508d4743e7bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 152. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: One adjusting unit covers both nonzero residue cases
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 152 — Keep the generator when its two residues
+        agree. Otherwise multiply by the proposed norm-one unit that flips exactly
+        one residue, then choose the overall sign for norm +p.
+  provenance:
+    evidence_ids:
+    - E-2de2c5b9aa3d520a8108508d4743e7bd
+    source_ids:
+    - S-d28203de7ec5568288140b0b8d18868c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b79aaa1b7f3c2083cc63d3ec24e20d29f07e4a571b1e7257ee48bd4a2315aa1e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

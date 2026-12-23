@@ -1,0 +1,37 @@
+id: C-3e38a32d5b7858be90908a7a87a3b796
+class: decision
+statement: Stopped the superseded preliminary regression after 56 completed tests.
+  Restarted all 142 tests in 23 modules on the synchronized revision. Also rerun the
+  original signed targets after incorporating the cubic rule.
+uncertainty: medium
+evidence_ids:
+- E-9418fb9c78405ad886b714d31800f2aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current PR head fddb3c1.
+    observed: {}
+  outcome:
+    name: Regression scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Stopped the superseded preliminary regression after 56 completed tests.
+        Restarted all 142 tests in 23 modules on the synchronized revision. Also rerun
+        the original signed targets after incorporating the cubic rule.
+  provenance:
+    evidence_ids:
+    - E-9418fb9c78405ad886b714d31800f2aa
+    source_ids:
+    - S-95c0494533a254c9927435baa5accde6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - work/ScaleSearch/suite.py and synced.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

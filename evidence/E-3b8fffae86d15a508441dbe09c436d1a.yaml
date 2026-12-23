@@ -1,0 +1,19 @@
+id: E-3b8fffae86d15a508441dbe09c436d1a
+kind: external
+summary: The source’s statement that the original ratio is not a representing Brauer
+  function over E prevents equating the two constructions.
+source_ids:
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L31 supplies the source-bound
+  C08 -> C22a relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-baad2a568a915a41be0100b1c3347710
+claim_ids: []

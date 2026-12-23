@@ -1,0 +1,11 @@
+id: E-2d5c9dc03af554cda90bb894aba33398
+kind: statement
+summary: Results by export, case, status and theorem · [["audit7","867","PROVED","Controls.sieve_867"]]
+source_ids:
+- S-679813fd8828545590eef100473e5b6d
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-eb9694df4a8759e79e391c4c92540e0c

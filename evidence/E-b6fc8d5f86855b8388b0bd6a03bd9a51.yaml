@@ -1,0 +1,15 @@
+id: E-b6fc8d5f86855b8388b0bd6a03bd9a51
+kind: statement
+summary: Results by export, case, status and theorem · [["audit12","odd_plus_one","PROVED","AdynatosClaim_odd_plus_one"],["audit13","odd_plus_one","PROVED","AdynatosClaim_odd_plus_one"],["audit50","odd_plus_one","PROVED","AdynatosClaim_odd_plus_one"],["audit51","odd_plus_one","PROVED","AdynatosClaim_odd_plus_one"],["audit185","odd_plus_one","PROVED","AdynatosClaim_odd_plus_one"]]
+source_ids:
+- S-0129c4f9960e5fefacd2521eff5c29c3
+- S-09ca4a0f21d65c3098921401a6e00dc3
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-649d05e1247a554d8ea87b8c4040c69e

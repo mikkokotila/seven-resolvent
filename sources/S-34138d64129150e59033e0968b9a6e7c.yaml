@@ -1,0 +1,167 @@
+id: S-34138d64129150e59033e0968b9a6e7c
+kind: conversation
+title: Adynatos research history · a60
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T10:33:33.480Z / a60
+excerpt: 'Assistant report a60
+
+  **Adynatos now discovers mathematical reductions autonomously.** [PR #37](https://github.com/Arithmology/Adynatos/pull/37)
+  is merged.
+
+
+  | Result | Before | After |
+
+  |---|---:|---:|
+
+  | Impossibility proofs on nine comparison cases | 2 | 6 |
+
+  | Seven open cube problems proved impossible | 0 | 0 |
+
+
+  All four additional proofs used automatically discovered intermediate theorems.
+
+
+  **A new mathematical result for the seven:** Adynatos proved that every finite collection
+  of fixed congruences remains insufficient, even when combined with the newly discovered
+  exact inequalities. This eliminates another research direction across all seven.
+
+
+  **Next target:** Discover contradictions that enforce exact divisibility and exact
+  squareness simultaneously, using the same solution-dependent divisor.
+
+
+  All 177 tests passed. Lean and Nanoda verified the proofs. Milfoil and Canary records
+  are complete. The authorized `bit-mis` self-approval is recorded.
+
+
+  [Research report] · [Verified proofs]
+
+  Earlier observations in this exchange
+
+  p427 · I’ll read the project instructions, check the latest code and research ledger,
+  then identify which reductions Adynatos still needs us to supply. I’ll use the existing
+  Milfoil thread and Canary review process.
+
+  p428 · The previous pilot supplied the cube identity by hand. I’ll test whether
+  Adynatos can recover it from the expanded equation alone, then use the same search
+  on disguised equations and known-soluble controls. Lean will check that every original
+  solution would survive each reduction.
+
+  p429 · I’m giving the engine a general way to look for hidden products. It will
+  compare how a polynomial simplifies on different planes, then try to reconstruct
+  an identity for the whole equation. A separate size argument may close some cases
+  over all integers.
+
+  p430 · From the coefficients alone, the search recovered the total \(x+y+z\), the
+  three pair sums, and the factor of 3 in their product identity. I’ll now check whether
+  it can use that identity to exclude the two unbounded ranges of the total.
+
+  p431 · Lean checked the first automatically generated reductions. For 114, the search
+  found a cutoff of 10 and proved a necessary factorization for both unbounded ranges.
+  It also closed a separate cubic equation over all integers. I’ll test that result
+  against transformed inputs and known solutions.
+
+  p432 · The standard theorem search proved both the original cubic test and a transformed
+  version. It left the known solution and 114 open. I’ve also added a way to combine
+  several equations, so Adynatos can try to uncover a contradiction that none of the
+  equations exposes on its own.
+
+  p433 · The combined-equation tests passed. Adynatos uncovered a hidden negative
+  Pell equation, an exact divisibility contradiction, and a cubic product contradiction.
+  The represented control stayed open. For the seven, it found the same pair of rational
+  bounds on both unbounded ranges. I’ll now run the proof search on those remaining
+  cases.
+
+  p434 · The search generated 14 unbounded cases, two for each target. I’m checking
+  the implication back to the original equation in Lean, so the engine can’t report
+  a proof if it skips a sign or loses a condition.
+
+  p435 · The search recovered the hidden total after I mixed and shifted the variables
+  in 114. A larger shift fell outside its current search range. I’ll keep that miss
+  in the tests so the reported results show where discovery stops.
+
+  p436 · I fixed the missed translation by deriving the offsets from the polynomial.
+  The search now recovers the same reduction for shifts of 2, −27, and 10,000. I’ve
+  added the 10,000 case to the independent proof replay.
+
+  p437 · The first batch passed Lean and Nanoda, including all seven conditional reductions.
+  I’m now testing a stronger control on the same polynomial. Can Adynatos prove that
+  every finite collection of modular tests admits a candidate while also proving that
+  no exact integer solution exists?
+
+  p438 · **That stronger control passed.** For \(5xyz=2(x+y+z)+3\), Adynatos proved
+  that every finite collection of congruences can be satisfied together and that the
+  integer equation is impossible. Lean and Nanoda also verified both results after
+  a change of variables.
+
+  p439 · The new engine has produced two unbounded cases for each of the seven. I’m
+  testing all 14 cases through Adynatos’s existing proof search and checking that
+  it can only close a parent claim when both branches have verified proofs.
+
+  p440 · I confirmed that all 14 propositions sent to proof search match the checked
+  reductions exactly. A negative test failed for the wrong reason, so I corrected
+  it to check whether Lean rejects a duplicated sign even when the proof file parses.
+
+  p441 · Canary’s audit cleared all four findings from the paper it reviewed. I’m
+  now testing a sharper question on the seven. If we keep every new inequality exact,
+  can any finite list of congruences rule out even one sign? A proof either way would
+  tell us more than an unsuccessful search.
+
+  p442 · Lean and Nanoda verified the limitation for both signs of all seven. Even
+  with every inequality enforced exactly, arbitrarily large candidates pass any finite
+  list of fixed congruences on the product and square. Those candidates needn’t satisfy
+  the two equalities exactly. The duplicated-sign test also passed for the intended
+  reason.
+
+  p443 · I found a replay regression. A proof that used only the existing residue
+  rule still imported a new intermediate theorem it didn’t need. I changed the exporter
+  to omit that dependency and am rerunning the standalone replay test.
+
+  p444 · The full search finished. It proved the known impossible controls 4 and 5,
+  left the represented controls 3 and 6 open, and found no contradiction for any of
+  the seven or their 14 branches. The result is **0 of 7 proved impossible**. I’m
+  finishing the end-to-end proof and release checks.
+
+  p445 · The standalone replay regression is fixed. The two-branch control also exposed
+  a slowdown when Lean read a large generated proof back as text. I’ve switched branch
+  replay to rerun the proof tactic directly, with Lean and Nanoda still checking the
+  result.
+
+  p446 · [PR #37](https://github.com/Arithmology/Adynatos/pull/37) is open and current
+  with `main`. I regenerated all 21 theorem statements and proof bodies from the PR
+  and confirmed they match the checked files exactly. The full regression run is still
+  in progress.
+
+  p447 · The end-to-end control passed. Adynatos found two required cases, proved
+  each one, and applied both proofs to the original equation. Lean and Nanoda verified
+  the final theorem. This confirms the pipeline can close a claim when every case
+  is covered.
+
+  p448 · I’m checking how much the new discovery rules contributed. I’ll run the same
+  nine inputs with those two rules disabled and enabled, keeping the existing proof
+  methods and search depth fixed. That will show which proofs actually depended on
+  discovery.
+
+  p449 · All 16 tests for the new capability passed, including rejection of a forged
+  identity and a duplicated branch. GitHub has no automated checks configured for
+  this PR, so I’m verifying the full local suite before approval.
+
+  p450 · With discovery disabled, the existing engine proved two of the nine comparison
+  cases. One was a transformed cubic that already fails modulo 2. I’ll count it as
+  an existing capability when comparing the results.
+
+  p451 · The comparison finished. Discovery raised the result from **2 to 6 proofs
+  on the same nine inputs**. All four additional proofs used the intermediate theorem
+  Adynatos discovered. They cover three mathematical cases, since two inputs express
+  the same cubic. The represented controls and 114 stayed open.
+
+  p452 · The repeat run on the updated code confirmed the same result for all 25 claims.
+  I also checked that every one of the 14 branch statements matches its verified reduction.
+  Two test modules remain before the merge check.
+
+  p453 · [PR #37](https://github.com/Arithmology/Adynatos/pull/37) is merged. All
+  177 local tests passed with no skips, and Nanoda replayed all eight proof sets from
+  the packaged archive. `bit-mis` recorded the authorized self-approval. Local `main`
+  matches the merged revision.'
+access: inspected

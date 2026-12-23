@@ -1,0 +1,10 @@
+id: S-d3c16a15373950b1940d6da7261bb828
+kind: reasoning
+title: Targeted suite
+uri: https://github.com/Arithmology/Adynatos/pull/28
+date: null
+locator: work/ScaleSearch/finalcontrols.log
+excerpt: The six dedicated integrality tests pass including the trace requirement
+  and checked quadratic and quartic projections. The PR remained clean at the latest
+  readback.
+access: inspected

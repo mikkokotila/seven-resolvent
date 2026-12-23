@@ -1,0 +1,16 @@
+id: E-e69f3338d7915dea93a9aa40e3021fb9
+kind: derivation
+summary: An integral element X can first be multiplied by a scalar prime to 3 to land
+  in the order O_K[T], using denominator cancellation at 1+a and replacing the remaining
+  denominator by its rational norm. For any integral Y,Z, twice the relative cubic
+  norm of Y+3Z can be interpolated from norms of Y, Y+Z, Y-Z and Z with all coefficients
+  of nonconstant contributions divisible by 3. This should control the second projection
+  without constructing a new integral basis.
+source_ids:
+- S-74c5540241b85160998ae56c57e9857b
+independent: false
+limitations:
+- Neither lifting nor this interpolation is yet a formal proof.
+premise_claim_ids: []
+claim_ids:
+- C-5619c72db6ab5e6f8add432a8ea9d9ea

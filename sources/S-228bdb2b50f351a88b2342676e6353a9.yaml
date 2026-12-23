@@ -1,0 +1,13 @@
+id: S-228bdb2b50f351a88b2342676e6353a9
+kind: conversation
+title: Strengthen joint test
+uri: null
+date: null
+locator: admissions/41.reply.json
+excerpt: Prove a single coherent binary family on each explicit slice with x,y fixed
+  modulo V=27k. Lift y from equation precision 3V through 3V^e when V divisible by
+  three and y has an inverse modulo V. Combine independent primes by CRT. Verify all
+  integer conditions on reciprocity inputs in Lean and cross-check symbol values separately.
+  Then use signed height and forced sum to exclude all integer pairs on each chosen
+  slice.
+access: inspected

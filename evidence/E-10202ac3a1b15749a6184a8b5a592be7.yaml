@@ -1,0 +1,14 @@
+id: E-10202ac3a1b15749a6184a8b5a592be7
+kind: derivation
+summary: No compatible family for the growing benchmark can have an ordinary lift,
+  although its pure modular refutation is blocked. The control at target 3 admits
+  such a lift. Target 4 has a modular refutation and no integer solution.
+source_ids:
+- S-2ed1a3a510c155b69031c8e21d6b2f19
+independent: false
+limitations:
+- The inference from compatible residues to an ordinary integer point is invalid in
+  general.
+premise_claim_ids: []
+claim_ids:
+- C-7bfde167a1e955f7bf4c752352c00791

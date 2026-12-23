@@ -1,0 +1,14 @@
+id: E-fbcef790180f579c9c1ff7fb1eb70b73
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","control_squeeze","UNKNOWN",null],["audit167","control_squeeze","UNKNOWN",null],["audit169","control_squeeze","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-1e6acd8996ca5e648f0ed7704c55135f
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-5f2bcfd3c3ee54278efb33298d7d6c7f

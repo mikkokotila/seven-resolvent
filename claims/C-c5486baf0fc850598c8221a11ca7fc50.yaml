@@ -1,0 +1,33 @@
+id: C-c5486baf0fc850598c8221a11ca7fc50
+class: observed_fact
+statement: Atserias and Kolaitis suggest the 1983 database authors were unaware of
+  Vorobyev (1962).
+uncertainty: medium
+evidence_ids:
+- E-aa8f4639285a5cd4b8de20a20576eca6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical link between two literatures.
+    observed: {}
+  outcome:
+    name: Atserias and Kolaitis
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis suggest the 1983 database authors were unaware of
+        Vorobyev (1962).
+  provenance:
+    evidence_ids:
+    - E-aa8f4639285a5cd4b8de20a20576eca6
+    source_ids:
+    - S-b4a510251d155063981965d7b6db7a3c
+    derivation:
+      kind: reported
+      method: Read source
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

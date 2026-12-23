@@ -1,0 +1,37 @@
+id: C-37cf36a7539458b8898055cc09a650a0
+statement: 'Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (B
+  : Adynatos.LocalNorm.CubicBasis ℚ K 0 0 2) (w : NumberField.RingOfIntegers K), (w:K)
+  = B.basis 1 → Check.Principal.Single 2'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1273d2c8b4ad541da2fb1af231f42633
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for singleLeft
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (B
+        : Adynatos.LocalNorm.CubicBasis ℚ K 0 0 2) (w : NumberField.RingOfIntegers
+        K), (w:K) = B.basis 1 → Check.Principal.Single 2'
+  provenance:
+    evidence_ids:
+    - E-1273d2c8b4ad541da2fb1af231f42633
+    source_ids:
+    - S-90af6c7929fc5a548c2334ec897fe65c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6305ad85c2453113040f4b66fea776fdba45ce1b3a68783cf10d89ffb234f294
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

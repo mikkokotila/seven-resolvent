@@ -1,0 +1,36 @@
+id: C-bb0811a1150453f78cb1353420b2a574
+statement: 'Adynatos ca1fd6e · feat: descend on primitive cubic norms to prove a denominator
+  vanishes (#32)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f8f5bf20b91d51ccb7b93b8cb99f7878
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos ca1fd6e · feat: descend on primitive cubic norms to prove a
+        denominator vanishes (#32)'
+  provenance:
+    evidence_ids:
+    - E-f8f5bf20b91d51ccb7b93b8cb99f7878
+    source_ids:
+    - S-44b4700033435b218cd6d6a51efab7db
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - ca1fd6ec87bb276b850108e231b64ba909f767c9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

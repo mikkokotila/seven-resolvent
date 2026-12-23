@@ -1,0 +1,16 @@
+id: E-71edc7cdaf9355399b4b12e3a7fd2e58
+kind: derivation
+summary: Standalone Lean accepted proposed frames for 114, 4, 6 and 5abc=2(a+b+c)+3.
+  It proves an ordered positive parameter reduction on both tails for 114 outside
+  |T|≤10. It closed the last equation exactly, after the growth inequality needed
+  nonzero branches separately. Small-modulus screening up to 80 guided selection of
+  that example.
+source_ids:
+- S-0f1dbc4f2bda539d91169a8272df385a
+independent: false
+limitations:
+- The exact input was selected as a development example. No claim of blindness or
+  proof for 114.
+premise_claim_ids: []
+claim_ids:
+- C-7da09c99cbf655c0965059c0ae926678

@@ -1,0 +1,36 @@
+id: S-2aae3009c881588bacaa84819907a0c4
+kind: model
+title: Gödel · A forced divisor could exclude entire integer branches
+uri: null
+date: '2026-12-21'
+locator: sha256:6f4acb960c5b6296262e4e9c98494f6881a3235744930914024adbe406716b44
+excerpt: 'Prioritize a universal proof that forced prime factors of x+y can exceed
+  its maximum possible integer size. This gives a concrete exclusion criterion to
+  challenge against compatible modular solutions.
+
+  Gödel, Adynatos move 37, 2026-12-21. sync37 reports confirmation of PR 31 and the
+  later main snapshot 8798f95. target37 requests a genuine global integer obstruction
+  for all seven targets. The Canary reciprocity review has started without findings.
+  idea37 proposes comparing norm and factor allocation with growth of canonical representatives.
+  The recommended first theorem combines forced divisibility of x+y with its ordinary
+  integer size bound. Strictness requires a compatible modular family on the same
+  excluded slice. All seven targets remain UNKNOWN. The three original envelopes are
+  referenced in adynatos/evidence-37.md. No search, calculation or independent replay
+  occurred.
+
+  Proposed proof structure. The two independent bounds must apply to the same ordinary
+  integer pair. Their strict incompatibility would certify exclusion.
+
+  Put R=k−z³, s=x+y and w=x−y. Use the exact identity 4R=s(s²+3w²). For R≠0, seek
+  a certified divisor B of s large enough that B³>4|R|. This would exclude every integer
+  pair on that slice, including pairs of opposite signs.
+
+  Start with z=2 at k=114 and retain k=6 at the same z as a soluble control. Require
+  a compatible pair of residues at every modulus on the proposed excluded slice. A
+  failed local test would disqualify that slice as evidence of improvement over the
+  modular calculus.
+
+  Run every coordinate permutation of (−5,4,4) at k=3 and (−1,−1,2) at k=6. The repeated-coordinate
+  cases must survive equality in the size bound. The common factors in the first control
+  challenge any unjustified assumption of primitive coordinates.'
+access: inspected

@@ -1,0 +1,38 @@
+id: C-3818592399295ebbbe0e02581d366afe
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ (f : ℤ → ℤ) (x : ℤ), (f x)^2
+  = -1 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b9af7dd4a8305860bed4b6c4485251bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for func
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ (f : ℤ → ℤ) (x : ℤ), (f x)^2
+        = -1 → False'
+  provenance:
+    evidence_ids:
+    - E-b9af7dd4a8305860bed4b6c4485251bd
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-d15500a11d0958d1b8a390e349132f45
+    - S-f058ae949df254bda628c06098b052ea
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 265a00c074d97c22522537b1243f7f461053faf6366998f9b7bc0fbe21a896b8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

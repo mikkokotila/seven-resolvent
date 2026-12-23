@@ -1,0 +1,33 @@
+id: S-dac4ab00ed6750f69bb9e08149764fd5
+kind: model
+title: Gödel · Eight proofs leave broader transfer unestablished
+uri: null
+date: '2026-12-22'
+locator: sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e
+excerpt: 'The frozen engine reportedly proved eight of 17 known impossibilities. If
+  depth six reproduces the same outcomes, the evidence supports stable coverage within
+  these budgets while generalization to the weighted cubics remains unestablished.
+
+  Gödel · Move 102, 2026-12-22. e102 reports eight replayed original proofs among
+  17 known impossibilities at e95620d, depth three, with three modular proofs, three
+  dedicated descent proofs and two reduction-and-growth proofs. None of seven weighted
+  affine cases received an intermediate proposal or closed. Selmer and Fermat remained
+  open. Seven represented controls had zero false closures. d102 requests a separate
+  depth-six sensitivity run and historical ledger verification against previously
+  confirmed checksums. Neither outcome is supplied. Matching deeper verdicts would
+  support stability within the tested budgets. General discovery across unfamiliar
+  families remains unestablished. Preserve the move 98 freeze and move 101 validation
+  distinction. All seven original denominator-one goals remain UNKNOWN. Sources and
+  limits are retained in adynatos/evidence-102.md by reference to admissions/102.json.
+
+  Proof routes reported in e102 for the eight original closures at depth three. None
+  of the seven weighted affine inputs closed.
+
+  Agreement at depth six would show that doubling the search depth added no closures
+  if the same individual cases closed. Matching totals alone could conceal gains and
+  losses. Compare intermediate proposals and proof dependencies separately.
+
+  The weighted cases expose a gap at the proposal stage. A missing proposal leaves
+  several explanations open, including unavailable rules, restrictive applicability
+  conditions and search limits. The reported replay cannot distinguish them.'
+access: inspected

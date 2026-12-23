@@ -1,0 +1,15 @@
+id: E-cf817f9e3c5f59baa9b77a83516df094
+kind: derivation
+summary: Check.cubeRatio proves that for any rational noncube e, rational r and nonzero
+  s, neither r^3*e nor r^3*e^2 equals s^3. Lean and Nanoda verified 3599 declarations
+  and replay succeeded. This blocks the variable-pair direction even if the pure cubic
+  radicand or separate rational scalings change.
+source_ids:
+- S-f31fb431f93b59b8873c72a98ccb4d7a
+independent: false
+limitations:
+- Auxiliary method proof written to audit the search. No limitation on other substitutions
+  or arithmetic methods.
+premise_claim_ids: []
+claim_ids:
+- C-33e3df9f686d5d9386b2d6afb0b980d1

@@ -1,0 +1,10 @@
+id: S-31b2946f3ce85a5cb4bc6f81781abaf3
+kind: publication
+title: Source audit of the invariant at 3
+uri: https://arxiv.org/pdf/2311.10008v4#page=33
+date: null
+locator: pp.18,19,32,33, local PDF SHA256 bc7012275722abdc1b417b681e0de2a28142d5f6ddf4248f4872ef889d15cbcc
+excerpt: Section 4.3 defines r=st and rβ=ω²β. Table 2 retains a term involving r(ε)/ε
+  at 3. Lemma 8.7 takes ε in Q(β) with norm −5q, while the proof of Proposition 8.8
+  says r fixes ε. This fixedness is independent of the chosen local point.
+access: inspected

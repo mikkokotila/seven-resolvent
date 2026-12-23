@@ -1,0 +1,36 @@
+id: C-8a6adaf6ee085bf2bc73568063c7e6e2
+statement: 'Adynatos recorded PROVED for ∀ n : ℕ, (∃ y : ℤ, y^2=n) ↔ ∃ y : ℤ, y^2
+  ≡ (n:ℤ) [ZMOD (n:ℤ)^2]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4b00857cb3385ee4bcd1e26b7bc56c8d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ n : ℕ, (∃ y : ℤ, y^2=n) ↔ ∃ y : ℤ, y^2
+        ≡ (n:ℤ) [ZMOD (n:ℤ)^2]'
+  provenance:
+    evidence_ids:
+    - E-4b00857cb3385ee4bcd1e26b7bc56c8d
+    source_ids:
+    - S-f2ca77b124e05cd2bb28580f0800587e
+    - S-75fbd33c8af857799343bde32eb4baa8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 85bc7bb99dc7f2c2f9967dc9fb72d5db531726ebfe03b152ede7d31e6ebebb48
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

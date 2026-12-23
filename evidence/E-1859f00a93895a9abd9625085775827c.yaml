@@ -1,0 +1,13 @@
+id: E-1859f00a93895a9abd9625085775827c
+kind: derivation
+summary: The witness search operates exclusively on the relaxed norm data, while the
+  independent proof checks both algebraic validity and image coverage. A useful negative
+  control is the same view at the other multiplier q=17, which has a valid contradiction.
+source_ids:
+- S-be4a5d9be7b85c43a9891bbaad0187a8
+independent: false
+limitations:
+- No transfer from a failed bounded search.
+premise_claim_ids: []
+claim_ids:
+- C-1440d3cacfb75a22bfadd7d59a2c1901

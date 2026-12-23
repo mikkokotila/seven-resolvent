@@ -1,0 +1,16 @@
+id: S-495f83c1df3756e0af685d0c5be9459b
+kind: conversation
+title: Canary transfer review · C24
+uri: null
+date: null
+locator: 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C24 /
+  W3063500270-p0005, W3063500270-p0007, W3063500270-p0026, W3063500270-p0028, W3063500270-p0029,
+  W3063500270-p0030, W3063500270-p0031, W3063500270-p0033
+excerpt: Hirakawa and Shimizu (acquired 2020 arXiv v2 associated with the 2022 publication,
+  Lemma 2.3) prove that (X^3+aY^3) product_(j=1)^((n-3)/2)(b_j^2 X^2+b_j c_j XY+c_j^2
+  Y^2)=LZ^n has no nonzero integer solution when n>=3 is odd, a,b_j,c_j are integers
+  for j=1,...,(n-3)/2, L is a positive integer supported on primes ell congruent to
+  2 modulo 3 with v_ell(L)<n, each a b_j^3+c_j^3 is prime congruent to 2 modulo 3
+  and prime to a, and gcd(L,b_j c_j)=1, and every primitive integer solution of x^3+a
+  y^3=L z^n has ell dividing x and y for some prime ell dividing L.
+access: inspected

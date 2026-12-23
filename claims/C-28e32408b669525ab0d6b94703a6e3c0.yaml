@@ -1,0 +1,42 @@
+id: C-28e32408b669525ab0d6b94703a6e3c0
+class: derived_inference
+statement: For every one of the seven, plain compatible families exist. For every
+  such family and every M>0, a compatible family with no ordinary lift agrees on all
+  divisors of M. The new family also satisfies m<y<x<−z for its representative at
+  every positive level m.
+uncertainty: medium
+evidence_ids:
+- E-323df0ba277a57ea963cb38084b38d66
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.dense114 through Checked.dense975, Godel.Nonvacuous. The finite observations
+        come from an already compatible family.
+    observed: {}
+  outcome:
+    name: Density of nonlifting models
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every one of the seven, plain compatible families exist. For every
+        such family and every M>0, a compatible family with no ordinary lift agrees
+        on all divisors of M. The new family also satisfies m<y<x<−z for its representative
+        at every positive level m.
+  provenance:
+    evidence_ids:
+    - E-323df0ba277a57ea963cb38084b38d66
+    source_ids:
+    - S-21a7aab7b85555b3903541558a5f3bd4
+    derivation:
+      kind: calculated
+      method: Use a rational point with a nonintegral coordinate away from Md; preserve
+        old residues on that support by CRT; compactness and fixedAway exclude a lift.
+        Checked by Lean and Nanoda.
+      inputs:
+      - godel/Density.lean, godel/density/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

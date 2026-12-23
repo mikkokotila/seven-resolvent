@@ -1,0 +1,15 @@
+id: E-d632bc53b1f852ae816046050c15e839
+kind: derivation
+summary: Intermediate adaptive export passed Lean, Nanoda and recheck, nine roots
+  and 18193 declarations. Stronger criterion and outside-support prime witness elaborated
+  in Lean. Combined export failed on the generated universal iff wrapper, using forall_congr
+  in place of forall_congr prime.
+source_ids:
+- S-04dfe7517c3d5b29b56c55922c090ba0
+independent: false
+limitations:
+- All unrestricted equations remain unknown. The initial nine roots did not include
+  the outside prime or the criterion.
+premise_claim_ids: []
+claim_ids:
+- C-4817d7c715fc5356903ce1176eb89b31

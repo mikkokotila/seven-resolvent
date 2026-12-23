@@ -1,0 +1,13 @@
+id: S-227bbe38b91955cf8aedbe7b326c5e89
+kind: reasoning
+title: Relative lift checks
+uri: null
+date: null
+locator: local-norm/ResidueMap.lean and CubicRoot.lean
+excerpt: Lean checked the prescribed root lift over any number-field base with a power
+  basis, exact relative minimal polynomial and relative discriminant unit. For a cubic
+  basis T³=d the actual minimal polynomial and discriminant were proved, so a chosen
+  root works whenever 3d is nonzero mod p. The kernel is prime of absolute norm p,
+  and each subfield generator of absolute norm p killed by this evaluation generates
+  the projected ideal.
+access: inspected

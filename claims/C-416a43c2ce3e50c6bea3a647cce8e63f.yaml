@@ -1,0 +1,37 @@
+id: C-416a43c2ce3e50c6bea3a647cce8e63f
+class: derived_inference
+statement: All seven explicit non-solutions certified in survive14 fail a simple mod
+  7 comparison. For 114 the error is -841500, not divisible by 7. With s=-170 and
+  z=74 the required 4q-s² is -19368, negative.
+uncertainty: medium
+evidence_ids:
+- E-6a588d087d85519a87d58b70e7fb30f4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checks of fixed triples from proj2/inputs.json.
+    observed: {}
+  outcome:
+    name: Projection witness audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All seven explicit non-solutions certified in survive14 fail a simple
+        mod 7 comparison. For 114 the error is -841500, not divisible by 7. With s=-170
+        and z=74 the required 4q-s² is -19368, negative.
+  provenance:
+    evidence_ids:
+    - E-6a588d087d85519a87d58b70e7fb30f4
+    source_ids:
+    - S-dc04caa37f3e5e8d8e599e9f9344c8f1
+    derivation:
+      kind: calculated
+      method: Exact integer evaluation of cubic sums and 4q-s²
+      inputs:
+      - work/ScaleSearch/proj2/inputs.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-5350abb8ef015ce9b40ded6a24be9e33
+class: observed_fact
+statement: The review confirmed Selmer attribution and use of the nonzero hypotheses
+  for exponent three. The projective counterexample checked against Corollary 8.10
+  in the v4 text does not exclude integer solutions of the 71 affine chart.
+uncertainty: medium
+evidence_ids:
+- E-1c5f790e5cfa5d1facec694e228a121d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Source attribution and audit scope
+    observed: {}
+  outcome:
+    name: Primary and historical review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The review confirmed Selmer attribution and use of the nonzero hypotheses
+        for exponent three. The projective counterexample checked against Corollary
+        8.10 in the v4 text does not exclude integer solutions of the 71 affine chart.
+  provenance:
+    evidence_ids:
+    - E-1c5f790e5cfa5d1facec694e228a121d
+    source_ids:
+    - S-eaf5a86c9d005ef08c84486ffe32ca5f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - ProofRecord.md references to Conrad, Mathlib and v4 of Lyczak Mitankin Uppal
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

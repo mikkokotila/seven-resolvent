@@ -1,0 +1,14 @@
+id: E-4adc8f7512e052b6b8bfd3e5653bbc91
+kind: derivation
+summary: The verified archive digest is 5b76a572eeec37e8810b5ac80ad69e884740c8589b3d73b08113509dcee21948.
+  Replayed positive controls and auxiliary arithmetic lemmas. Local repository is
+  clean and synchronized. No implementation changes.
+source_ids:
+- S-dbd0b6e4558450d78c86cd903c88ec1d
+independent: false
+limitations:
+- Two method lemmas written for this test. No new literature or claim of current global
+  status.
+premise_claim_ids: []
+claim_ids:
+- C-b52fb1023bca56b98cd3d3ba748db207

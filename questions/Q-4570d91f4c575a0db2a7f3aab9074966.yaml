@@ -1,0 +1,11 @@
+id: Q-4570d91f4c575a0db2a7f3aab9074966
+question: How can a polynomial identity automatically discovered by eliminating variables
+  provide a sound necessary condition for integer points, and what must be checked
+  at exceptional values? Focus on one worked algebraic reduction.
+claim_ids:
+- C-659ed39f2fb05d438c33911530304dde
+- C-62a247e31ce95e11829717e818323cc2
+- C-acdba58d205e586d920cfa168856dfdc
+- C-d29dee421a1b58bd82ac1595e8e42a23
+- C-4f4ec9ef165051e39cf4bc871b40523f
+state: open

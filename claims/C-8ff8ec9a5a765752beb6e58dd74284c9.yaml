@@ -1,0 +1,39 @@
+id: C-8ff8ec9a5a765752beb6e58dd74284c9
+class: decision
+statement: Okay, let's now bake this into Adynatos and have it discover where integrality
+  can give us a global obstruction for any of the seven. Again, keeping Adynatos universal
+  and following our new research protocol. And yea we gotta keep getting the work
+  merged with remote.
+uncertainty: medium
+evidence_ids:
+- E-24e73f31a10d59a1ae0ea78f79c3a303
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Universal integer proof engine, seven three-cube targets, Lean and Nanoda.
+    observed: {}
+  outcome:
+    name: Research request
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Okay, let's now bake this into Adynatos and have it discover where integrality
+        can give us a global obstruction for any of the seven. Again, keeping Adynatos
+        universal and following our new research protocol. And yea we gotta keep getting
+        the work merged with remote.
+  provenance:
+    evidence_ids:
+    - E-24e73f31a10d59a1ae0ea78f79c3a303
+    source_ids:
+    - S-8409a8aaa13f542eb0f3e35941ec332b
+    derivation:
+      kind: reported
+      method: Researcher objective
+      inputs:
+      - Current user message
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

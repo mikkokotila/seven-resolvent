@@ -1,0 +1,43 @@
+id: C-7ca963a423ec5088baec4558e81589ee
+statement: "Adynatos recorded PROVED for SignedCubes.AdditiveResult 732 244 ∧\n  \
+  \  (∀ x y z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%2 ∈ ([0] : List ℤ)) ∧\n    (∀ x y\
+  \ z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%5 ∈ ([0, 1, 2, 4] : List ℤ)) ∧\n    (∀ x\
+  \ y z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%27 ∈ ([1, 4, 10, 13, 19, 22] : List ℤ))\
+  \ ∧\n    (∀ x y z j : ℤ, x^3+y^3+z^3=732 → x+y+z=732*(2*j)^2 → j%27 ∈ ([1, 4, 5,\
+  \ 8, 10, 13, 14, 17, 19, 22, 23, 26] : List ℤ))"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-86929c9dea145756ad4ed82a65bd4e0b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for SignedCubes.AdditiveResult 732 244 ∧\n \
+        \   (∀ x y z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%2 ∈ ([0] : List ℤ)) ∧\n  \
+        \  (∀ x y z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%5 ∈ ([0, 1, 2, 4] : List ℤ))\
+        \ ∧\n    (∀ x y z : ℤ, x^3+y^3+z^3=732 → ((x+y+z)/3)%27 ∈ ([1, 4, 10, 13,\
+        \ 19, 22] : List ℤ)) ∧\n    (∀ x y z j : ℤ, x^3+y^3+z^3=732 → x+y+z=732*(2*j)^2\
+        \ → j%27 ∈ ([1, 4, 5, 8, 10, 13, 14, 17, 19, 22, 23, 26] : List ℤ))"
+  provenance:
+    evidence_ids:
+    - E-86929c9dea145756ad4ed82a65bd4e0b
+    source_ids:
+    - S-2360f1a214b656c6aeb95c40e6dbf24f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3d5adb3c361fc40a254fd2ddb70ad3f5850e659ba06fcd6d907d6216aac2d384
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

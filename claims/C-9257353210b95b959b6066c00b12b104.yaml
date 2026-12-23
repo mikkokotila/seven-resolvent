@@ -1,0 +1,39 @@
+id: C-9257353210b95b959b6066c00b12b104
+class: observed_fact
+statement: Atserias and Kolaitis (2020, Lemma 7) prove that two finite positive-semiring
+  relations are consistent up to normalization exactly when their overlap marginals
+  are equivalent up to normalization.
+uncertainty: medium
+evidence_ids:
+- E-7ce6a4528e6f50a0a4ddcb645a72810f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2020, Lemma 7) prove that two finite positive-semiring
+        relations are consistent up to normalization exactly when their overlap marginals
+        are equivalent up to normalization.
+  provenance:
+    evidence_ids:
+    - E-7ce6a4528e6f50a0a4ddcb645a72810f
+    source_ids:
+    - S-c44881bc868853d0a2987aa08e211dea
+    - S-b9777e42566559ad8cb817ea5a0e04e3
+    - S-82fc8c54a8015124bbc6f2670c3ff010
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

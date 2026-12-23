@@ -1,0 +1,23 @@
+id: S-738904affdd95c64a5ab79cb37d0ff7a
+kind: model
+title: Gödel · From a surviving witness to a proof-method limit
+uri: null
+date: '2026-12-21'
+locator: sha256:647e0cd09b38826b471e5f17e57fb32047bf8feb4dcf8d446bfac22bebb52674
+excerpt: 'Turn the semantic obstruction into an invariant of the permitted proof rules.
+  A checked preservation theorem would exclude every finite refutation in that calculus,
+  regardless of search depth.
+
+  Adynatos move 20, 2026-12-21. Gödel phase. All eight supplied records, their source
+  identifiers, URLs where supplied, limitations and original Resolvent 1.5 envelope
+  references are retained in adynatos/evidence-20.md. The focused review at b7835f2
+  reports no general reusable method-limit certificate. The proposed first application
+  uses the reported primitive scaled witnesses from move 04 to investigate finite
+  modular refutations. Rule preservation remains unproved. The Atserias–Dalmau game
+  correspondence supplies a reported methodological precedent. Canary review is pending.
+  Proof length, restricted nonderivability and axiomatic independence remain distinct.
+  All seven denominator-one questions remain open.
+
+  Proposed certificate for finite modular refutations, using the primitive scaled
+  witnesses reported in move 04. The preservation obligations remain open.'
+access: inspected

@@ -1,0 +1,41 @@
+id: C-045b1478ec37579d9e7334d12ee23065
+class: derived_inference
+statement: For Cassels–Guy take K=Q(a), a³=2, L=Q(b), b³=6, F=K(s), s=(1+a)/c, c³=3.
+  Then s³=1+a+a² and s-1 is Eisenstein at 1+a. Discriminant upper bound gives Minkowski
+  cutoff 388. The paired characters cancel on -1 and 1+(s-1)^i for i=1 to 17, generating
+  units mod 9 at the unique 3-adic prime. The principal relation from s-1 of norm
+  6 removes the unique prime over 3.
+uncertainty: medium
+evidence_ids:
+- E-d0151223d9d05269b21edb04d36252cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed second application
+    observed: {}
+  outcome:
+    name: Local and global transfer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Cassels–Guy take K=Q(a), a³=2, L=Q(b), b³=6, F=K(s), s=(1+a)/c, c³=3.
+        Then s³=1+a+a² and s-1 is Eisenstein at 1+a. Discriminant upper bound gives
+        Minkowski cutoff 388. The paired characters cancel on -1 and 1+(s-1)^i for
+        i=1 to 17, generating units mod 9 at the unique 3-adic prime. The principal
+        relation from s-1 of norm 6 removes the unique prime over 3.
+  provenance:
+    evidence_ids:
+    - E-d0151223d9d05269b21edb04d36252cd
+    source_ids:
+    - S-b3c7662fa5b3507db4afdebef8209ba7
+    derivation:
+      kind: calculated
+      method: Eisenstein and local unit filtration
+      inputs:
+      - global-cubics/cglocal.py and cgvalues
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

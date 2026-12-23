@@ -1,0 +1,15 @@
+id: E-7ea6878707ce5c84b73c856896053a40
+kind: statement
+summary: The norm construction actually forces every prime of N to be 1 modulo 3.
+  Thus there are no nontrivial admissible permutation divisors in these examples.
+  Make that explicit. Go beyond a vacuous pass by demanding that the same candidate
+  sum agree at every power of every prime dividing the residual itself, together with
+  all primes through 343. Prescribe Q=3 mod d to handle the divisor primes.
+source_ids:
+- S-68a45100e9a759789b92aea1f2b865cd
+independent: false
+limitations:
+- To be proved. This does not supply coverage for arbitrary solutions.
+premise_claim_ids: []
+claim_ids:
+- C-568354432088517f8ba84f4a9c24cf97

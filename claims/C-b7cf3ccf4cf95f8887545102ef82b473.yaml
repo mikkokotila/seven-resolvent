@@ -1,0 +1,37 @@
+id: C-b7cf3ccf4cf95f8887545102ef82b473
+class: derived_inference
+statement: Colliot-Thélène and Wittenberg’s (2012) absence-of-obstruction theorem
+  does not prove that every nonzero a≢±4 mod 9 is a sum of three integer cubes.
+uncertainty: medium
+evidence_ids:
+- E-ceedcd22044e56f79e598eae8b2a1061
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C18 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Colliot-Thélène and Wittenberg’s (2012) absence-of-obstruction theorem
+        does not prove that every nonzero a≢±4 mod 9 is a sum of three integer cubes.
+  provenance:
+    evidence_ids:
+    - E-ceedcd22044e56f79e598eae8b2a1061
+    source_ids:
+    - S-740cf201e4e258babe55f45fb264a0cf
+    - S-ede1db0049715c39989981950010f53b
+    - S-ce77ad21ba755ff18a2ec78bcfb92777
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

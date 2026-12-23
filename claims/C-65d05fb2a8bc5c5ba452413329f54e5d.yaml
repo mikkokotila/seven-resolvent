@@ -1,0 +1,40 @@
+id: C-65d05fb2a8bc5c5ba452413329f54e5d
+class: derived_inference
+statement: Ben-Sasson and Wigderson’s manuscript dated 2002-04-25 defines a Tseitin
+  formula on a finite connected graph G by assigning one Boolean variable x_e to each
+  edge and imposing the vertex equations XOR_{e incident to v} x_e = f(v), encoded
+  in conjunctive normal form, with odd total charge XOR_v f(v)=1.
+uncertainty: medium
+evidence_ids:
+- E-217968f046525d0e954077a91955c60a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C08 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ben-Sasson and Wigderson’s manuscript dated 2002-04-25 defines a Tseitin
+        formula on a finite connected graph G by assigning one Boolean variable x_e
+        to each edge and imposing the vertex equations XOR_{e incident to v} x_e =
+        f(v), encoded in conjunctive normal form, with odd total charge XOR_v f(v)=1.
+  provenance:
+    evidence_ids:
+    - E-217968f046525d0e954077a91955c60a
+    source_ids:
+    - S-e5611755639f525a9a04a80b818a438a
+    - S-770c08068b3851fda405a214dcba2601
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

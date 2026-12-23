@@ -1,0 +1,11 @@
+id: E-2d189959df4f57108fc9812f38157153
+kind: statement
+summary: Results by export, case, status and theorem · [["audit103","global","PROVED","Checked.separation"]]
+source_ids:
+- S-f8dd787786715456b7c287bce4f9a8d3
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-7eb8008dbb725044b4c676e04913796a

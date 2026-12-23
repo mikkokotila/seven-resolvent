@@ -1,0 +1,12 @@
+id: R-10c03ce29e2f5d198f7155796d4e741f
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-8394edd05acc5a03979b1452debcae6e
+type: dependency
+spec: structural:strong:outward
+reason: The source-specific distinction between the original two-field ratio, its
+  attributed idèle lemma, the cyclic local norm computation and geometric divisor
+  norms motivates verification of the missing arithmetic principal-ideal bridge.
+uncertainty: medium
+evidence_ids:
+- E-f58a542b376d507d9b22543fc02046f4
+state: active

@@ -1,0 +1,15 @@
+id: E-ac25c3845bbe5d28888b687ddc3773b0
+kind: derivation
+summary: Lean accepted inverseNorm, towerNorm, integralCubic, above5, auxiliary, above3
+  and exceptionalCoverage in isolation. Primes over 3 and 5 admit inverse representatives
+  with absolute norm 256,121,457 or 311. The second 3-adic selector uses s=(wt)^2/3
+  integral via s^3=9s^2-3s+3. If w=0 then w divides t^3. If w=1 then w-2wt-1+s vanishes.
+  At 5 the quadratic selector cannot vanish under any map to the field of five elements.
+source_ids:
+- S-212376dac0f2522481d354ecf3af87b9
+independent: false
+limitations:
+- Integrated build running. No tower yet constructed, no new benchmark score.
+premise_claim_ids: []
+claim_ids:
+- C-2bf85e4420f2528fb180c2cf6a9c0990

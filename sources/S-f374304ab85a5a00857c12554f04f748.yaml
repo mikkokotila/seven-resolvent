@@ -1,0 +1,20 @@
+id: S-f374304ab85a5a00857c12554f04f748
+kind: model
+title: At q=71, no-separation requires joint coverage
+uri: null
+date: '2026-12-22'
+locator: sha256:174150687b3dff93f3b798c7e2a4d94ce5b76c6f6e93eadd54389c873488add2
+excerpt: 'The proposed limitation applies only to necessary tests reading the joint
+  residues of A modulo 5 and B modulo 9. Complete coverage and higher-power character
+  descent remain unverified.
+
+  Gödel · Move 186, 2026-12-22. Preserve sov186, lit186 and d186 through admissions/186.json.
+  The two publication reports concern Cassels–Guy history and its projective obstruction.
+  At q=71, complete joint residue coverage modulo 5 and 9 and higher-power character
+  descent remain proposed obligations. Preserve v.b=2v.c and the signed integer domain.
+  Integer verdict UNKNOWN. Retain 13/17 automatic and 15/17 including verified assisted
+  proofs. Clean Cassels–Guy replay remains pending.
+
+  The proposed implication requires simultaneous coverage of every independently specified
+  projected tuple. No coverage result is asserted.'
+access: inspected

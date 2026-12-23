@@ -1,0 +1,43 @@
+id: C-5b19c426a11b5f34b56ac4e36f21f811
+class: derived_inference
+statement: For Q(t)=t(6t−1), t=0 is accepted at every tested modulus from 2 through
+  6. Z3 excluded 6t=1 over the integers, leaving the first factor available as a genuine
+  satisfiable branch.
+uncertainty: medium
+evidence_ids:
+- E-cc0169f0c4225218a2f5d242f2329bd3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"symbols":100,"width":2}
+      - controls={"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - projections={"modulus":{"offset":0,"terms":{"m":1}},"multiplier":{"offset":-1,"terms":{"m":1,"t":6}},"word":{"offset":0,"terms":{"t":100}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Q(t)=t(6t−1), t=0 is accepted at every tested modulus from 2 through
+        6. Z3 excluded 6t=1 over the integers, leaving the first factor available
+        as a genuine satisfiable branch.
+  provenance:
+    evidence_ids:
+    - E-cc0169f0c4225218a2f5d242f2329bd3
+    source_ids:
+    - S-197b6bfc356e594297d4ba299c59aec7
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"symbols":100,"width":2}
+      - controls = {"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - projections = {"modulus":{"offset":0,"terms":{"m":1}},"multiplier":{"offset":-1,"terms":{"m":1,"t":6}},"word":{"offset":0,"terms":{"t":100}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

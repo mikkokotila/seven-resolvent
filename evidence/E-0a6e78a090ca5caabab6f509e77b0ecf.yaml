@@ -1,0 +1,12 @@
+id: E-0a6e78a090ca5caabab6f509e77b0ecf
+kind: statement
+summary: Which control would reveal incorrect transfer from a finite truncation to
+  an unbounded problem?
+source_ids:
+- S-ba9f039f8d1a5291ad2a838f7165a0cb
+independent: false
+limitations:
+- Historical response to move 55. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-f217a23ce1db55ee93ca5fd73d2a462a

@@ -1,0 +1,19 @@
+id: S-99f497c0209c5a7f877005baf19e8271
+kind: model
+title: The corrected totals remain conditional
+uri: null
+date: '2026-12-22'
+locator: sha256:2a95f2866d0260e2d15dc43c391a3c3aae7877618206788feaa1aaf5b32bd402
+excerpt: 'The reported corrected sums are 2/3 for q=17 and 53, and zero for q=71.
+  They depend on the selected global class, local symbol conventions and remaining
+  invariant calculations.
+
+  Gödel · Move 135, 2026-12-22. Preserve e135 and d135 through admissions/135.json.
+  Orbit proof and 21 earlier validations reportedly passed Lean, Nanoda and replay
+  with 15512 declarations. The supplied restored-term calculation gives conditional
+  totals 2/3, 2/3 and 0 for q=17,53,71 respectively. Symbol verification and the remaining
+  local assumptions are outstanding. All open engine verdicts remain UNKNOWN.
+
+  Supplied record d135. The digit is P′(1)/P(1) modulo 3. A total index i represents
+  i/3 in ℚ/ℤ. Independent verification remains pending.'
+access: inspected

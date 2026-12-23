@@ -1,0 +1,14 @@
+id: E-b4df6d8560e955be85bbae337c8623f4
+kind: derivation
+summary: Five conditional applications checked by Lean and Nanoda and replayed from
+  the saved export (64816 declarations). Three new tests passed including the boundary
+  at 100 and absence of a witness. Cumulative 203 passing tests in 33 modules across
+  the unchanged 200-test suite from PR 41 and the new module.
+source_ids:
+- S-32e24ca216605cf8b41dd90a6c7c919a
+independent: false
+limitations:
+- No new original case proven by these five implications
+premise_claim_ids: []
+claim_ids:
+- C-1ba1ab8508e75ba18af43990477b72bc

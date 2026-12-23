@@ -1,0 +1,20 @@
+id: E-069251f774f05b4eaf82ad1cbef3b8b6
+kind: external
+summary: The two source linear forms fix the fields and coefficients of the computed
+  norms.
+source_ids:
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L02 supplies the source-bound
+  C02 -> C03 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-7ff7faf8bdcc5230984416efdb13de70
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+claim_ids: []

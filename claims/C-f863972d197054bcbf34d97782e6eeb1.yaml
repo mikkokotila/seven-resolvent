@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-1bea243a7a3854169c4e25a1bb41d574
+id: C-f863972d197054bcbf34d97782e6eeb1
+statement: The engine can combine independently discovered reductions with different
+  contradiction rules through their checked mathematical consequences.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The engine can combine independently discovered reductions with different
+        contradiction rules through their checked mathematical consequences.
+  provenance:
+    evidence_ids:
+    - E-1bea243a7a3854169c4e25a1bb41d574
+    source_ids:
+    - S-7c7e5ca21c9a52be8c226e64e8a0a841
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

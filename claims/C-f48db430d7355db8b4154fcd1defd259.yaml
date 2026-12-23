@@ -1,0 +1,37 @@
+id: C-f48db430d7355db8b4154fcd1defd259
+statement: Adynatos recorded PROVED for SignedCubes.SquareFamilies.Result 732 (-732)
+  16674490806895842671659008751776385350270324508909651849955453691538889375930032935391666564679008085339616000
+  256 ∧ SignedCubes.SquareFamilies.Excludes (-732) 49921 (2090833) 1675070794352
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-227e5f8bc6ee5db3b314ee10caca0867
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.SquareFamilies.Result 732 (-732)
+        16674490806895842671659008751776385350270324508909651849955453691538889375930032935391666564679008085339616000
+        256 ∧ SignedCubes.SquareFamilies.Excludes (-732) 49921 (2090833) 1675070794352
+  provenance:
+    evidence_ids:
+    - E-227e5f8bc6ee5db3b314ee10caca0867
+    source_ids:
+    - S-c7db0000592d50f7b48b6868d0dad5d0
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ee3517a79718f3b13411479f3a660be9bb52be76eccd169e9e8ad95f72ad0796
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

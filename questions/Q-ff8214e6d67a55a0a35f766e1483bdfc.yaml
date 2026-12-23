@@ -1,0 +1,21 @@
+id: Q-ff8214e6d67a55a0a35f766e1483bdfc
+question: How does compactness turn solutions of polynomial congruences modulo every
+  positive integer into a compatible solution over the profinite integers, and what
+  can this fail to decide about ordinary integer solutions?
+claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+- C-a301141db0f55c87896328095561ed62
+- C-84607ea6fdbd57b989c363cf369c7886
+- C-d9559add4c9e5b5c9293dcf9f4db96e5
+- C-6730084856655c1ebf25fe47525ddc28
+- C-8c668e5529f35c97b873977e5d9f03a4
+- C-840f0547cc77519180b30face36cc43b
+- C-bb3f3db1d0195f60b68ec750d6110817
+- C-5b6292d1eb1f5717853555154bfa30c3
+- C-2890d14aa4615852b26369560788466b
+- C-59d8893c5d0c58558255ac9b5a35a211
+- C-c0f3e36063585bf0818b89160bd56092
+- C-6c5f48b3ede450deba41e6f21c7e1ef1
+- C-9065fd685cfd5a6f94b7aed030fad70d
+- C-9e63ffda9f425c7485fb3d0de58c1435
+state: open

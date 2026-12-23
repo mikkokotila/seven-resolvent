@@ -1,0 +1,10 @@
+id: S-fdbc4d853ddd5a059c2420afcf033c08
+kind: reasoning
+title: Coordinate precision
+uri: null
+date: null
+locator: cassels/Surface.lean and cassels/all.py
+excerpt: Use a full-basis lemma to turn the residue-one conditions into two evaluations
+  on reduced coefficient triples. Use power two as a nontrivial control and a swapped
+  character sign as a false joint claim.
+access: inspected

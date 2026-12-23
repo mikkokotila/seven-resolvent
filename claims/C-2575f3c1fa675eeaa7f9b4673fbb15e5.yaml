@@ -1,0 +1,36 @@
+id: C-2575f3c1fa675eeaa7f9b4673fbb15e5
+statement: 'Adynatos 1ff68b2 · feat: exclude isolated roots with variable divisors
+  and norm descent (#23)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f0daaac07bdd5e208e2ab8eaae62c8f7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 1ff68b2 · feat: exclude isolated roots with variable divisors
+        and norm descent (#23)'
+  provenance:
+    evidence_ids:
+    - E-f0daaac07bdd5e208e2ab8eaae62c8f7
+    source_ids:
+    - S-700d206c241f5ccd96d64abe51fc300d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 1ff68b20172efb9d7887eb6aab8083de2d0e2080
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

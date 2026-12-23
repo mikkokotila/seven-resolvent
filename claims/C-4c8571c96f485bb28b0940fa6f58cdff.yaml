@@ -1,0 +1,37 @@
+id: C-4c8571c96f485bb28b0940fa6f58cdff
+class: decision
+statement: Test the quantifier reversal with existing unbounded coprime splits DQ
+  where all prime factors of Q are 1 modulo 3. Prove every divisor r of DQ permitting
+  all cube roots divides D, and test fixed-sum residues in the same family.
+uncertainty: medium
+evidence_ids:
+- E-55fe9774228d5a6e902a07a3df68908e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Power permutation divisors chosen after seeing z
+    observed: {}
+  outcome:
+    name: Milfoil response 46 and existing SquareFamilies
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test the quantifier reversal with existing unbounded coprime splits DQ
+        where all prime factors of Q are 1 modulo 3. Prove every divisor r of DQ permitting
+        all cube roots divides D, and test fixed-sum residues in the same family.
+  provenance:
+    evidence_ids:
+    - E-55fe9774228d5a6e902a07a3df68908e
+    source_ids:
+    - S-2ba18b6737a057da936c98e845924c88
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - pilots/three_cubes/SquareFamilies.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

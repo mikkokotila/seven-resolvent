@@ -1,0 +1,12 @@
+id: E-7410e596c4fe5e2e908a37a8870cc7eb
+kind: derivation
+summary: The ten-minute follow-up verified PR 28 remains MERGED, zero review threads
+  and remote main contains b7835f2. The completed one-shot polling task was removed.
+source_ids:
+- S-88e2dfd2c5115f418b53bb639c180459
+independent: false
+limitations:
+- No independent peer review claimed.
+premise_claim_ids: []
+claim_ids:
+- C-9cee5889f8ea511b9956197ae2d91f5e

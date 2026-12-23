@@ -1,0 +1,43 @@
+id: C-e92d9af4920a528898622cc7b422ea84
+class: derived_inference
+statement: We can try to bypass ideal residue degrees entirely. For norm p use transfer
+  via primitivity from the prime norm. For p to higher powers use an arbitrary common
+  character value per prime on one side and its negative on the other, vacuous for
+  empty root lists. Iterate the complementary quadratic, linear and scalar element
+  factorizations already in rightPower. Adjust principal generators of the projected
+  ideals to the suborders while preserving norm.
+uncertainty: medium
+evidence_ids:
+- E-52c9b1dd7f1f5358b08d54ed57f03394
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - New general power transfer candidate, first Lean trial local-norm/powers.inc.
+    observed: {}
+  outcome:
+    name: Prime power character proposal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We can try to bypass ideal residue degrees entirely. For norm p use transfer
+        via primitivity from the prime norm. For p to higher powers use an arbitrary
+        common character value per prime on one side and its negative on the other,
+        vacuous for empty root lists. Iterate the complementary quadratic, linear
+        and scalar element factorizations already in rightPower. Adjust principal
+        generators of the projected ideals to the suborders while preserving norm.
+  provenance:
+    evidence_ids:
+    - E-52c9b1dd7f1f5358b08d54ed57f03394
+    source_ids:
+    - S-1a1f4f86023b5371940e2c4e25bc4d67
+    derivation:
+      kind: calculated
+      method: Use a constant character on all lifts at each repeated prime.
+      inputs:
+      - lean/PairedNorm.lean and lean/OrderAdjustment.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

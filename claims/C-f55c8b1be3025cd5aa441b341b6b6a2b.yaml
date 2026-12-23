@@ -1,0 +1,37 @@
+id: C-f55c8b1be3025cd5aa441b341b6b6a2b
+class: observed_fact
+statement: For p prime to 15 and p squared at most 599, the roots for 2,10 at 2,11,17,23
+  are respectively (0,0),(7,10),(8,3),(16,5) and each is unique. At 7,13,19 both lists
+  are empty.
+uncertainty: medium
+evidence_ids:
+- E-498a1ac0136b5b439992704ce7c9b268
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All residue classes for these seven primes.
+    observed: {}
+  outcome:
+    name: Paired root census
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For p prime to 15 and p squared at most 599, the roots for 2,10 at 2,11,17,23
+        are respectively (0,0),(7,10),(8,3),(16,5) and each is unique. At 7,13,19
+        both lists are empty.
+  provenance:
+    evidence_ids:
+    - E-498a1ac0136b5b439992704ce7c9b268
+    source_ids:
+    - S-36711143e7fa5ce89ceb18be40299805
+    derivation:
+      kind: calculated
+      method: Finite exact evaluation.
+      inputs:
+      - Enumerate t in range(p) with t**3%p == d%p for d in (2,10)
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

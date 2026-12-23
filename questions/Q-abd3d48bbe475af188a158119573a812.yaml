@@ -1,0 +1,11 @@
+id: Q-abd3d48bbe475af188a158119573a812
+question: Can we prove that for every M>0 and every B a primitive rational witness
+  exists with denominator >B coprime to M?
+claim_ids:
+- C-50f2efcfd62e5b5996dfe49d31ddaa6e
+- C-5210786eef6d5dffbfd291694b084fc3
+- C-e4cfcd1c9de955049d8c3fcd1817ddc5
+- C-7fa6dc89d33258db8692911b3e35c607
+- C-bc18c57f542751e5a3b04ce0fcd6974e
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

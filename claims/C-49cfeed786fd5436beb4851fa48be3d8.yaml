@@ -1,0 +1,38 @@
+id: C-49cfeed786fd5436beb4851fa48be3d8
+statement: 'Adynatos recorded UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+1)=t^3+16*t-1
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f676acdba37a5aeaacd902b8d3e42b5d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for neighbor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+1)=t^3+16*t-1
+        → False'
+  provenance:
+    evidence_ids:
+    - E-f676acdba37a5aeaacd902b8d3e42b5d
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 010fb904ed5c2ec7769676af0b2c712c6bcc683ab54b5cb33f6ba1e6e6ea5838
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

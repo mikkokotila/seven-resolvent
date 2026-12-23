@@ -1,0 +1,14 @@
+id: Q-146d983e5d1a52fcacb47bef774ede82
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/integrality/families/audit.json?
+claim_ids:
+- C-ae7244615fb65447b8c3207fc9423eee
+- C-1b9d60ec5449589db32b36895756e5ef
+- C-ab42b984400154379048f6e987d80ac7
+- C-c13c757ed4de56e9a312c56db0053781
+- C-ac317f7d879e53a5bc8971551bfedf06
+- C-f788678965fd53c296213db2b5c2ee7f
+- C-444d85c5b14c50b38c61a423fd700517
+- C-a5d49ed7067753d98439c2e543b42546
+- C-4dbaa51e8b7c5f55b4965d6ec5e85b46
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

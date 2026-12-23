@@ -1,0 +1,13 @@
+id: E-692d990500065a15b2009e6cd3ca5e28
+kind: derivation
+summary: 'Shortcut: in the full integer ring the ideal (T,9) has index dividing gcd(6,9^9)=3.
+  Every element has a signed digit at this ideal. Iterate multiplication by 1+T^k
+  through k=17 to reduce to 1 mod 9 since 9 divides T^18. This bypasses suborder descent.'
+source_ids:
+- S-2c1b90df355352fb8666646a00499282
+independent: false
+limitations:
+- Needs kernel proof and character compatibility.
+premise_claim_ids: []
+claim_ids:
+- C-c6d3ba28b089528bb98b61a8e72c6d02

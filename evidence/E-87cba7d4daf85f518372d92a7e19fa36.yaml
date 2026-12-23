@@ -1,0 +1,12 @@
+id: E-87cba7d4daf85f518372d92a7e19fa36
+kind: statement
+summary: What must the equivalence record to ensure we cannot mistake an inadmissible
+  branch for proof of the whole goal?
+source_ids:
+- S-e44d269569f258859c421d121bed2d5c
+independent: false
+limitations:
+- Historical response to move 59. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1be0b8d9cc46508bba696b115c768037

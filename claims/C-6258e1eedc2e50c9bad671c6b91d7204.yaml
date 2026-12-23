@@ -1,0 +1,39 @@
+id: C-6258e1eedc2e50c9bad671c6b91d7204
+class: decision
+statement: Use the prior simultaneous local theorem for each k to test whether arbitrarily
+  enlarged finite windows and arbitrary finite lists of these checked projection trees
+  can ever exhaust the total parameter. Prove a reusable barrier in the same refutation
+  framework.
+uncertainty: medium
+evidence_ids:
+- E-584d770de61252cf98d879d22053494d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite projected predicates valid on all local solutions plus bounded observations
+    observed: {}
+  outcome:
+    name: Method boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use the prior simultaneous local theorem for each k to test whether arbitrarily
+        enlarged finite windows and arbitrary finite lists of these checked projection
+        trees can ever exhaust the total parameter. Prove a reusable barrier in the
+        same refutation framework.
+  provenance:
+    evidence_ids:
+    - E-584d770de61252cf98d879d22053494d
+    source_ids:
+    - S-f810c8ee64175e818b8cc7a317507488
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - lean/Refutation.lean and pilots/three_cubes/verified/CubesTrial.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

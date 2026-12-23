@@ -1,0 +1,35 @@
+id: C-3e0e8bb7b95c5c1ba4ce64723303678a
+statement: Adynatos recorded PROVED for Godel.Actual 6 ∧ Godel.DenseFailure 6 ∧ ¬
+  Godel.Recognizes 6
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ac8009fab76f5e208f7a48d81c924b5f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Actual 6 ∧ Godel.DenseFailure 6 ∧ ¬
+        Godel.Recognizes 6
+  provenance:
+    evidence_ids:
+    - E-ac8009fab76f5e208f7a48d81c924b5f
+    source_ids:
+    - S-a0276c2eff815d73af0686ed6c22967d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c31cfd9dcb26217c500726db8eba4258f5d29e8aabb4b1ae6c29f748ca792b5a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

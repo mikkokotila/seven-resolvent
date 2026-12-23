@@ -1,0 +1,27 @@
+id: E-06b54c333aa3507c89df7f4c5671f067
+kind: external
+summary: 'C06 supplies a prerequisite used in the deduction of C24: The determinant
+  congruence makes norm residues agree modulo p_K^m. For units their norm ratio then
+  lies in 1+p_K^m, where chi is trivial. A character on units does not by itself assign
+  a value to zero or to nonunits; the all-integral-elements assertion requires an
+  explicitly extended function or valuation cases.'
+source_ids:
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+- S-66c0d2740b0559a5ad72bca84227ef9f
+- S-8e6d0a9b64c0500ebd3194f90a52e40c
+- S-d783c46509835497a314b7f13efef0c8
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C24. It documents
+  a logical prerequisite, not a second study or independent corroboration of C24.
+  Multiple reports here supply complementary algebraic prerequisites or context. Their
+  explicit shared classical ancestry precludes treating the source count alone as
+  independent support.'
+premise_claim_ids:
+- C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+claim_ids: []

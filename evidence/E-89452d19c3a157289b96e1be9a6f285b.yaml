@@ -1,0 +1,12 @@
+id: E-89452d19c3a157289b96e1be9a6f285b
+kind: statement
+summary: If the 71 reference is unreliable, how should we classify its status while
+  retaining it as a benchmark?
+source_ids:
+- S-84581da8b3f6546290c2ae3eacd3c7d1
+independent: false
+limitations:
+- Historical response to move 208. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-31a865e88c415fbb928f17352717c552

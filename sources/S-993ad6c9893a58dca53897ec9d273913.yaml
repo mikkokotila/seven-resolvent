@@ -1,0 +1,11 @@
+id: S-993ad6c9893a58dca53897ec9d273913
+kind: reasoning
+title: Observer theorem
+uri: null
+date: null
+locator: Planned godel/Observer.lean
+excerpt: Formalize adaptive26 using a state machine that either returns a Boolean
+  answer or requests a positive modulus and branches on the three canonical residues.
+  For every finite accepting run on a compatible family, there should be an accepting
+  run on a nonlifting compatible family.
+access: inspected

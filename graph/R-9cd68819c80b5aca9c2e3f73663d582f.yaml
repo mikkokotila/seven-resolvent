@@ -1,0 +1,12 @@
+id: R-9cd68819c80b5aca9c2e3f73663d582f
+from: C-6a0227eff3c85dc6b8a5a88f948dea62
+to: C-460365eb29a45fdb995e4417f21912e7
+reason: The zero count concerns admissible tangent transformations. Their absence
+  leaves the underlying solution set undecided.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8eeb502fbb275835ac4980d48fd6946e
+- E-47339fe17b175bafa49b7b0d013de116
+state: active

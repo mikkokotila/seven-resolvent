@@ -1,0 +1,11 @@
+id: R-f45746d7174c5affa6c90e38be179652
+from: C-0a3768fd4c2f5bab8153988a9920ad0b
+to: C-2acb1aa0315d5b7dae9ed704dfc0f770
+type: dependency
+spec: structural:strong:outward
+reason: The cyclic obstruction establishes the reverse implication of the acyclicity
+  characterization.
+uncertainty: medium
+evidence_ids:
+- E-c902b289aa105a5cbed6db3c33cbbca9
+state: active

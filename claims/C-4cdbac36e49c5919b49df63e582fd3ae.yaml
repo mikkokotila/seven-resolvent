@@ -1,0 +1,42 @@
+id: C-4cdbac36e49c5919b49df63e582fd3ae
+class: derived_inference
+statement: Complete residue coverage shows that 2 is a noncube modulo 7, 13 and 19,
+  and a cube modulo 11, 29 and 31. The latter cases include roots 7, 26 and 4 respectively.
+uncertainty: medium
+evidence_ids:
+- E-f67c5c2501d75a64a4cda85aeceff612
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":1,"symbols":2,"width":3,"word":0}
+      - controls={"multiplier":{"count":31,"start":0,"step":1}}
+      - hypotheses={"p11":{"modulus":11},"p13":{"modulus":13},"p19":{"modulus":19},"p29":{"modulus":29},"p31":{"modulus":31},"p7":{"modulus":7}}
+      - targets={"state":{"max":2,"min":2}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Complete residue coverage shows that 2 is a noncube modulo 7, 13 and 19,
+        and a cube modulo 11, 29 and 31. The latter cases include roots 7, 26 and
+        4 respectively.
+  provenance:
+    evidence_ids:
+    - E-f67c5c2501d75a64a4cda85aeceff612
+    source_ids:
+    - S-3cf199abb1425890b4b3582e3a336374
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":1,"symbols":2,"width":3,"word":0}
+      - controls = {"multiplier":{"count":31,"start":0,"step":1}}
+      - hypotheses = {"p11":{"modulus":11},"p13":{"modulus":13},"p19":{"modulus":19},"p29":{"modulus":29},"p31":{"modulus":31},"p7":{"modulus":7}}
+      - targets = {"state":{"max":2,"min":2}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: Q-9ce9d5683c4a5f1296e46ab1a59d8b20
+question: Compare ba21798, completion of the square alone and the joint rule on identical
+  independently selected families with fixed budgets. Isolate the moving-gap contribution
+  by disabling it separately. Inspect checked proof dependencies and preserve represented
+  controls. Failure throughout leaves attribution unresolved.
+claim_ids:
+- C-5c974232b4ec5b37b1875d66c187ba71
+- C-d69c9967b78f5861b1be5bdc291e8ec3
+- C-3a2697cc14a8501ea111b347354742e9
+- C-d531965c8b47504c85f6f10acfe57788
+state: open

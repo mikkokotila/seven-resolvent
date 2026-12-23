@@ -1,0 +1,40 @@
+id: C-8ea0ca39c1f0546a877847a7956d1c08
+statement: Milfoil guidance at move 28 — For each of 114, 390, 627, 633, 732, 921
+  and 975, the reported theorem matches every finite terminal run on a compatible
+  family using only adaptive canonical residue queries at positive moduli with the
+  same verdict on a compatible nonlifting family, regardless of integer solvability.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2a1de58c09d5599190944d15643d4cfd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 28. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Finite residue observations cannot certify liftability
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 28 — For each of 114, 390, 627, 633, 732, 921
+        and 975, the reported theorem matches every finite terminal run on a compatible
+        family using only adaptive canonical residue queries at positive moduli with
+        the same verdict on a compatible nonlifting family, regardless of integer
+        solvability.
+  provenance:
+    evidence_ids:
+    - E-2a1de58c09d5599190944d15643d4cfd
+    source_ids:
+    - S-2b9c0b0c3a5154c8a1d79c737fd7c8c8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b364c942220d93afe770dda0519ab5fdced4c8fd1750c2ad65216c8ccc88c562
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

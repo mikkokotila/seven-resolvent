@@ -1,0 +1,35 @@
+id: C-8217f1b7674454c89a8ef4703bd10e7d
+class: derived_inference
+statement: Automated factor proposals from expanded P=6t²−5t+1 and R=35t²−12t+1 led
+  to Lean proofs of no integer root. Controls Q=6t²−t, S=35t²−71t+2 have roots 0,2.
+uncertainty: medium
+evidence_ids:
+- E-297baf4e7faf573fa38a6f1339b0e682
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local SymPy search and Lean verification, 13 roots replayed by Nanoda (2820
+        declarations).
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Automated factor proposals from expanded P=6t²−5t+1 and R=35t²−12t+1 led
+        to Lean proofs of no integer root. Controls Q=6t²−t, S=35t²−71t+2 have roots
+        0,2.
+  provenance:
+    evidence_ids:
+    - E-297baf4e7faf573fa38a6f1339b0e682
+    source_ids:
+    - S-f480b1e2161c51bebb2949773412d1f5
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

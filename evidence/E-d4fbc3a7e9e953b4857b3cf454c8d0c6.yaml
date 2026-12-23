@@ -1,0 +1,14 @@
+id: E-d4fbc3a7e9e953b4857b3cf454c8d0c6
+kind: external
+summary: Definition 8.1 defines U as the complement of the curve x1=0 in X. Proposition
+  8.3 gives Br(U)/Br(Q) cyclic order three and constant evaluation of its generator
+  on U(Q_v) for v other than p. Its proof of constancy at 3 uses local rationality
+  rather than the subsequent numerical calculation.
+source_ids:
+- S-68ed3659318d502f96f35e00a1bb52b1
+independent: false
+limitations:
+- Use as an explicit external premise rather than a Lean theorem.
+premise_claim_ids: []
+claim_ids:
+- C-fb237b78b2fe5d59b13fb92951c0499b

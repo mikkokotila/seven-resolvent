@@ -1,0 +1,11 @@
+id: S-3a8e61a423f35502aaf94099d85d6475
+kind: conversation
+title: Local arithmetic search
+uri: null
+date: null
+locator: offsets/small.json
+excerpt: Verify a small concrete example found by a separate search. k=114 z=-937
+  N=822657067 s=1 T=1096876089. Candidate is pinned at primes through 19 and every
+  prime of N. Try 71 squared as an exterior obstruction and eliminate all other sums
+  by a size and divisor proof.
+access: inspected

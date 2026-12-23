@@ -1,0 +1,13 @@
+id: E-738e173b1fc95fa4939d39629d3cc5cc
+kind: external
+summary: Lyczak, Mitankin and Uppal section 6 equation (6.1) supplies integral Hasse
+  failures for a(x³+y³)-2bz³=b. The selected (17,11), (17,29), (53,11) satisfy every
+  hypothesis.
+source_ids:
+- S-810761517ca65ce4a68c852b8ecb5f23
+independent: false
+limitations:
+- A literature result independent of Adynatos.
+premise_claim_ids: []
+claim_ids:
+- C-259bc3c7425453deb7a21be33cb6c835

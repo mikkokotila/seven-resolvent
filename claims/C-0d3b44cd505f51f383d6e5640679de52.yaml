@@ -1,0 +1,39 @@
+id: C-0d3b44cd505f51f383d6e5640679de52
+class: observed_fact
+statement: Canary exported 26 supported local norm claims. This part contains 11 complete
+  scoped envelopes. Partial coverage. The non-totally-ramified and Russian source
+  coverage gaps remain in Canary. No claim exceeds the source hypotheses.
+uncertainty: medium
+evidence_ids:
+- E-22ca7ba710f8529888512f507e0242bf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 'Canary RUN-e15be9cb5bb24e8f90540be9c202bcf0 part 1 of 3: c1=C01, c2=C02,
+        c3=C03, c4=C04, c5=C05, c6=C06, c7=C07, c8=C08, c9=C09, c10=C10, c11=C11'
+    observed: {}
+  outcome:
+    name: Local norm Canary audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary exported 26 supported local norm claims. This part contains 11
+        complete scoped envelopes. Partial coverage. The non-totally-ramified and
+        Russian source coverage gaps remain in Canary. No claim exceeds the source
+        hypotheses.
+  provenance:
+    evidence_ids:
+    - E-22ca7ba710f8529888512f507e0242bf
+    source_ids:
+    - S-341598933a2a57229d8b6fa552d21a03
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/local-norm.index.json and canary/local-norm.original.json.gz
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

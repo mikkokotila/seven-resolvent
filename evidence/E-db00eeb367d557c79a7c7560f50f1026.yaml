@@ -1,0 +1,13 @@
+id: E-db00eeb367d557c79a7c7560f50f1026
+kind: external
+summary: Canary final audit exported 26 scoped claims after corrections. This batch
+  covers the final eight records on dependencies, Galois action and source limitations.
+source_ids:
+- S-fcfa7a3c3e155dfba01de2f1592a5994
+independent: false
+limitations:
+- The q=71 arithmetic contradicts the uniform projective assertion. Attribution only
+  for that claim, no independent verification of the full proof.
+premise_claim_ids: []
+claim_ids:
+- C-42999ca3fba751199bbcc9b43c236677

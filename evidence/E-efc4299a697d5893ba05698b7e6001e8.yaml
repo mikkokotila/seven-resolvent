@@ -1,0 +1,13 @@
+id: E-efc4299a697d5893ba05698b7e6001e8
+kind: derivation
+summary: Automatic search indicates six exclusions in twelve changed coefficient trials.
+  Original assisted tower regression passed. Running full benchmark and holdout certification,
+  source separation and negative tests.
+source_ids:
+- S-2b7e6dd727d2529cb37ab60237392863
+independent: false
+limitations:
+- Proposals await formal replay. No new literature evidence yet.
+premise_claim_ids: []
+claim_ids:
+- C-b19ce0c3158751ab94ed2f4adea9d61c

@@ -1,0 +1,36 @@
+id: C-f89f445789f656168fa875be7f844ff1
+class: derived_inference
+statement: Atserias and Kolaitis (2020) attribute the modular obstruction idea to
+  Tseitin’s 1968 work on hard-to-prove propositional tautologies.
+uncertainty: medium
+evidence_ids:
+- E-c7e0340dfaf65e54a4c68d962b9c84cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C26 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2020) attribute the modular obstruction idea to
+        Tseitin’s 1968 work on hard-to-prove propositional tautologies.
+  provenance:
+    evidence_ids:
+    - E-c7e0340dfaf65e54a4c68d962b9c84cb
+    source_ids:
+    - S-67fbbe3426505191b533e2cb3b24b3fe
+    - S-0e1611f253f552cd9da337bd00dbaddf
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C26
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

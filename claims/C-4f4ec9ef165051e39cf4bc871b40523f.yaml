@@ -1,0 +1,45 @@
+id: C-4f4ec9ef165051e39cf4bc871b40523f
+statement: Canary export reductions carried 4 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c4bc2efbe7765c0cb990908222bb3093
+- E-e4e4a04f5f015ea3823bc664e7e32ec6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · reductions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export reductions carried 4 supported claims and withheld 0 candidates.
+        The source ledger retains 1 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-c4bc2efbe7765c0cb990908222bb3093
+    source_ids:
+    - S-e60764087fd558cdb80e125a1f5b9f2d
+    - S-04ded54b60a852159087749c37f6b609
+    - S-cc5f43ebe5355dd4abeb2561890ac9f1
+    - S-5ad6186ad3f85b39ba2097f04270a253
+    - S-0aead67565f25e278542d49687d85a76
+    - S-5fb11be8d4b0563cbee97d4e32208727
+    - S-c88c9f6168bf5704a152c2723f96aae4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-0466761dda574020bf5a94dccecd5ba1 / 434d81ce1ada2158b2c8b35b6e97c903f8ae6ee308eef5ae3a6c85b6c23708a8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

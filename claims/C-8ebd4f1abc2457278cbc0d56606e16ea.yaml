@@ -1,0 +1,33 @@
+id: C-8ebd4f1abc2457278cbc0d56606e16ea
+class: derived_inference
+statement: For coprime d,e and d nonnegative, Jacobi(a,d)=-1 excludes d e t²=u²−a
+  v² for every nonzero integer t.
+uncertainty: medium
+evidence_ids:
+- E-861f5543d24e584db0145faa0f5bc885
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integer norm equation. Descent on |t| extends Adynatos NormFactor.common.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For coprime d,e and d nonnegative, Jacobi(a,d)=-1 excludes d e t²=u²−a
+        v² for every nonzero integer t.
+  provenance:
+    evidence_ids:
+    - E-861f5543d24e584db0145faa0f5bc885
+    source_ids:
+    - S-f64a43220a455674aa702fa61ed1cca0
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

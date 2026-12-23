@@ -1,0 +1,8 @@
+id: S-997a98ea836c543bb6ee189d453e771d
+kind: reasoning
+title: Canary handoff inventory · refutation
+uri: null
+date: null
+locator: RUN-c4961e97ea064f498b655c2c8a10c1b5 / b90a8b06f75b0ea1afc13f1829cac4944435e00467ab260c24aa6c84c29aeca2
+excerpt: '{"supported":["C01","C02","C03","C04","C05","C07","C08","C09","C10","C11","C12","C16","C17","C18","C19","C20","C22","C23","C24","C25","C30"],"withheld":["C06","C13","C14","C15","C21","C26","C27","C28","C29"],"additional_context":["lit12_e17","lit12_e23"]}'
+access: inspected

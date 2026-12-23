@@ -1,0 +1,39 @@
+id: C-e0a1a084a3f9573797c22f368a664e0c
+statement: Milfoil guidance at move 107 — Test whether Adynatos can discover a transformation
+  that sends every hypothetical solution into a domain already proved impossible.
+  The decisive safeguard is proving that every original witness satisfies the receiving
+  theorem’s conditions.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-334f24b475ac5885965231cae9f9b31a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 107. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · All nine still await Adynatos proofs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 107 — Test whether Adynatos can discover a transformation
+        that sends every hypothetical solution into a domain already proved impossible.
+        The decisive safeguard is proving that every original witness satisfies the
+        receiving theorem’s conditions.
+  provenance:
+    evidence_ids:
+    - E-334f24b475ac5885965231cae9f9b31a
+    source_ids:
+    - S-705be5c4a5f259c99913177a1dd29e96
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:24fd1692180a73d7e9c310fb37c8a6475fc0bcab8503e19a368653db2a8f8a51
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

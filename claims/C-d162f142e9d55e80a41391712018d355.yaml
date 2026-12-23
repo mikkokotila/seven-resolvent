@@ -1,0 +1,64 @@
+id: C-d162f142e9d55e80a41391712018d355
+class: derived_inference
+statement: Monge's acquired arXiv:1109.4617v2 manuscript (banner 24 October 2011;
+  internal date 2 November 2018), Section 4, pp. 19-20, reduces the positive-upper-break
+  condition nu_u(N_(K(pi)/K)(1-theta pi^m))=0 to checking an F_p-basis of the finite
+  residue field kappa_K in its Eisenstein-equation reconstruction from a prescribed
+  closed finite-index norm subgroup H of a totally ramified abelian extension of a
+  local field K of residue characteristic p, once earlier coefficient choices ensure
+  N_(K(pi)/K)(1-theta pi^m) lies in H U_(u,K) and the remaining quotient condition
+  depends F_p-linearly on theta mod p_K, with u>=1 and U_(u,K)=1+p_K^u, with pi a
+  root of the candidate Eisenstein equation and m>=1 the integer selected at that
+  inductive stage.
+uncertainty: medium
+evidence_ids:
+- E-f7a1480873f05178b714f7cef36ffba0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C23 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Monge's acquired arXiv:1109.4617v2 manuscript (banner 24 October 2011;
+        internal date 2 November 2018), Section 4, pp. 19-20, reduces the positive-upper-break
+        condition nu_u(N_(K(pi)/K)(1-theta pi^m))=0 to checking an F_p-basis of the
+        finite residue field kappa_K in its Eisenstein-equation reconstruction from
+        a prescribed closed finite-index norm subgroup H of a totally ramified abelian
+        extension of a local field K of residue characteristic p, once earlier coefficient
+        choices ensure N_(K(pi)/K)(1-theta pi^m) lies in H U_(u,K) and the remaining
+        quotient condition depends F_p-linearly on theta mod p_K, with u>=1 and U_(u,K)=1+p_K^u,
+        with pi a root of the candidate Eisenstein equation and m>=1 the integer selected
+        at that inductive stage.
+  provenance:
+    evidence_ids:
+    - E-f7a1480873f05178b714f7cef36ffba0
+    source_ids:
+    - S-d783c46509835497a314b7f13efef0c8
+    - S-7837f0ac557f563988ce65fb2a9db6dc
+    - S-51912d29d91c57df994a10c88166d9f3
+    - S-87b6a48e661853e680311315d3fdfbd6
+    - S-b5bde0b14a6151cd8e43b25771a43e2c
+    - S-e5162e74ade85b8a98b3a812e130c5b5
+    - S-8aaf3fa4634c55409ae831fc2231a133
+    - S-9323fd5a1f20524f81ca5d736b811431
+    - S-e802a74942c0511592f5627a036968b7
+    - S-fcaeb867efd15ff885e3d2cae8d3d753
+    - S-be41642bc6fc5919be825641f972a82d
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-69ea2c324bcc5ce28c66aab2ad223852
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

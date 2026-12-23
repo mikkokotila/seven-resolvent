@@ -1,0 +1,35 @@
+id: C-5210786eef6d5dffbfd291694b084fc3
+class: derived_inference
+statement: For every target from the seven, any list of up to 31 fixed primes is simultaneously
+  avoided by the denominator d>1 of an exact scaled integer solution.
+uncertainty: medium
+evidence_ids:
+- E-1a9e8dd32c625727ab8313617cb4f75e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 224 points, generic disjointness argument, 3733 declarations checked by Nanoda.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every target from the seven, any list of up to 31 fixed primes is
+        simultaneously avoided by the denominator d>1 of an exact scaled integer solution.
+  provenance:
+    evidence_ids:
+    - E-1a9e8dd32c625727ab8313617cb4f75e
+    source_ids:
+    - S-ed320e55a630513488cd360eaf515a1f
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+      inputs:
+      - checks/Avoid.lean, Points.lean, Points.nanoda.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-4295201acb315493962c5edb0d477eff
+statement: Research report a54 · The integrality phase excluded infinite families
+  and identified limits of adaptive local arguments for all seven targets.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-37a36c6523d85b8e99b19b16e60def33
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a54
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a54 · The integrality phase excluded infinite families
+        and identified limits of adaptive local arguments for all seven targets.
+  provenance:
+    evidence_ids:
+    - E-37a36c6523d85b8e99b19b16e60def33
+    source_ids:
+    - S-516e3d86a81056ff92c57547c892c3c7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-21T20:43:32.370Z / a54
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

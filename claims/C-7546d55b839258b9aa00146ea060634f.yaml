@@ -1,0 +1,52 @@
+id: C-7546d55b839258b9aa00146ea060634f
+statement: The first corrected audit flagged C03 for a missing qualification dependency.
+  The following attribution remains under review. Lyczak, Mitankin and Uppal (2026,
+  acquired arXiv v4, proof of Proposition 8.11) report the constant invariant sum
+  2/3 in Q/Z on integral adeles of 125 u^3+5q v^3+4q w^3=2 for the proposed class
+  denoted i*B-prime, where q is prime congruent to 8 modulo 9 and B-prime=Cor_(Q(omega)/Q)(B)
+  uses omega^2+omega+1=0, eta=1 and an integral epsilon in Q(beta), beta^3=4/5, of
+  norm -5q; the pullback is not verified for the printed map i.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-b76a3625b95b5dba9607863457dc90d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit flagged C03 for a missing qualification dependency.
+        The following attribution remains under review. Lyczak, Mitankin and Uppal
+        (2026, acquired arXiv v4, proof of Proposition 8.11) report the constant invariant
+        sum 2/3 in Q/Z on integral adeles of 125 u^3+5q v^3+4q w^3=2 for the proposed
+        class denoted i*B-prime, where q is prime congruent to 8 modulo 9 and B-prime=Cor_(Q(omega)/Q)(B)
+        uses omega^2+omega+1=0, eta=1 and an integral epsilon in Q(beta), beta^3=4/5,
+        of norm -5q; the pullback is not verified for the printed map i.
+  provenance:
+    evidence_ids:
+    - E-b76a3625b95b5dba9607863457dc90d1
+    source_ids:
+    - S-5992599ca62a572eabe88eb81a78fd7f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C03 / W4388788894-p0009,
+        W4388788894-p0177, W4388788894-p0182, W4388788894-p0185, W4388788894-p0187,
+        W4388788894-p0188, W4388788894-p0191, W4388788894-p0334, W4388788894-p0335,
+        W4388788894-p0338, W4388788894-p0339, W4388788894-p0340, W4388788894-p0343,
+        W4388788894-p0344, W4388788894-p0345, W4388788894-p0346, W4388788894-p0348,
+        W4388788894-p0349, W4388788894-p0352, W4388788894-p0354, W4388788894-p0355,
+        W4388788894-p0356
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

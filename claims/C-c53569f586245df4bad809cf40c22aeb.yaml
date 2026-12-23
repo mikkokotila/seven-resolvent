@@ -1,0 +1,35 @@
+id: C-c53569f586245df4bad809cf40c22aeb
+class: observed_fact
+statement: Vorobyev characterizes when every compatible family of measures extends
+  by regularity of the complex.
+uncertainty: medium
+evidence_ids:
+- E-34d2a8808f975dee837955a7541ff169
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite generalized measure spaces, universal extension property.
+    observed: {}
+  outcome:
+    name: Н. Н. Воробьев, Согласованные семейства мер и их продолжения (1962)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Vorobyev characterizes when every compatible family of measures extends
+        by regularity of the complex.
+  provenance:
+    evidence_ids:
+    - E-34d2a8808f975dee837955a7541ff169
+    source_ids:
+    - S-7acdf5e91144520eb2005123940ab002
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - §§1.5, 4.2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

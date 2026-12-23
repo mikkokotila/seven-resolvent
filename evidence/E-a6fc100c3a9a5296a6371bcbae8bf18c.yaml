@@ -1,0 +1,15 @@
+id: E-a6fc100c3a9a5296a6371bcbae8bf18c
+kind: derivation
+summary: Lean compiled the universal column replacement step and a degree-nine application
+  replacing four columns at denominator 3. Integrality of the last vector follows
+  from its integral cube. Absolute discriminant at most 243000² and a strict bound
+  below 600 follow under the linked tower hypotheses, with every possible complex
+  place count checked.
+source_ids:
+- S-9d2afd3d692c5dd7b7dbf3dafa4ea902
+independent: false
+limitations:
+- Independent export pending. The size bound supplies no representatives.
+premise_claim_ids: []
+claim_ids:
+- C-265bd60eb0ad5f0caf042cd3a8d02541

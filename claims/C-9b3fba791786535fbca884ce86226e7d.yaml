@@ -1,0 +1,36 @@
+id: C-9b3fba791786535fbca884ce86226e7d
+statement: 'Adynatos c8c063d · feat: prove impossibility by repeated Vieta descent
+  (#17)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e19d6ef34df7540a947921d78c72fc0f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos c8c063d · feat: prove impossibility by repeated Vieta descent
+        (#17)'
+  provenance:
+    evidence_ids:
+    - E-e19d6ef34df7540a947921d78c72fc0f
+    source_ids:
+    - S-f2f9d49feca0571ab02e095042a977b5
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - c8c063d1095215fc6277c56a08315546233f7b25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

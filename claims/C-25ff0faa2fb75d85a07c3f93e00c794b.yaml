@@ -1,0 +1,43 @@
+id: C-25ff0faa2fb75d85a07c3f93e00c794b
+statement: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(25+w)
+  → 11*(25+w)<32*v → 3*u*v*((-((2)*(-1*(25+w))))+u+v)=(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))
+  → 3*u^2*((-((2)*(-1*(25+w))))+2*u)≤(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))
+  → (3*u*((-((2)*(-1*(25+w))))+u))^2+4*3*u*(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))=(3*u*((-((2)*(-1*(25+w))))+u+2*v))^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9297538d5d62543daf350ae16eb57cd9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_k732_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(25+w)
+        → 11*(25+w)<32*v → 3*u*v*((-((2)*(-1*(25+w))))+u+v)=(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))
+        → 3*u^2*((-((2)*(-1*(25+w))))+2*u)≤(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))
+        → (3*u*((-((2)*(-1*(25+w))))+u))^2+4*3*u*(-((-732) + (1)*(-1*(25+w))*(-1*(25+w))*(-1*(25+w))))=(3*u*((-((2)*(-1*(25+w))))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-9297538d5d62543daf350ae16eb57cd9
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-5913397b5c535f41ac74549b6aa9d0f9
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 468a7c8fa071f5c7abd1d6a5165bef61c2b1086d6055bf53ae481011078e1ef9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

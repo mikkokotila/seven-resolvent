@@ -1,0 +1,37 @@
+id: C-f7649cd2c8975945bbc4d5ee20a9be81
+class: derived_inference
+statement: No finite set of primes can hit every reduced denominator of the rational
+  representations of any one of these seven targets, even beyond an arbitrarily high
+  bound.
+uncertainty: medium
+evidence_ids:
+- E-e1d731f983085fe990f1ae192966545b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Use the product of those primes as M.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No finite set of primes can hit every reduced denominator of the rational
+        representations of any one of these seven targets, even beyond an arbitrarily
+        high bound.
+  provenance:
+    evidence_ids:
+    - E-e1d731f983085fe990f1ae192966545b
+    source_ids:
+    - S-1b75df2c2988569091dbbd0368de8276
+    derivation:
+      kind: calculated
+      method: Apply the theorem to a finite product
+      inputs:
+      - checks/Seven.lean, Primitive.seven
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

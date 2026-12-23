@@ -1,0 +1,16 @@
+id: E-681161a0295f532490a5afb8952932cd
+kind: statement
+summary: Test automatic discovery from unannotated integer polynomials. Supply no
+  reductions, target names, or intermediate identities. Check independent transformations
+  and inputs with known solutions. Attempt exact unbounded refutations before partial
+  results. Ask Canary for a focused review on eliminating variables with a verified
+  link to the original problem.
+source_ids:
+- S-e7913dffb62c5db697e39c4e02dc40b8
+independent: false
+limitations:
+- A bounded grammar supplies no guarantee of discovery. The previous projection-only
+  barrier still applies.
+premise_claim_ids: []
+claim_ids:
+- C-b1882a4d5c435058aaf15912d3022728

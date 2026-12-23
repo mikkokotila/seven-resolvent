@@ -1,0 +1,43 @@
+id: C-d78ec17040705cf1a5d9b779986c332f
+class: derived_inference
+statement: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0, the nonzero
+  adelic invariant sum computed by Kresch and Tschinkel (2008; inspected 2006 preprint)
+  excludes Q-rational points because global reciprocity excludes k-rational points
+  over k = Q(zeta_3).'
+uncertainty: medium
+evidence_ids:
+- E-554dffe8528e5bd18736c785b4f01920
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C17 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0, the nonzero
+        adelic invariant sum computed by Kresch and Tschinkel (2008; inspected 2006
+        preprint) excludes Q-rational points because global reciprocity excludes k-rational
+        points over k = Q(zeta_3).'
+  provenance:
+    evidence_ids:
+    - E-554dffe8528e5bd18736c785b4f01920
+    source_ids:
+    - S-929a9bb62f1c56f588685463329a4a80
+    - S-9a470bc94f395f3fb3c22220c740fcd1
+    - S-5b44cbdf63f25990b11bbe6551c0bbb2
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,16 @@
+id: E-9f37b6d92dfa51bf8d9131a0564978d4
+kind: derivation
+summary: Lean checked discBound for any integral rational basis, cubicBound using
+  all possible complex-place counts, and principalByFactors for a list of products
+  covering every integer norm from 1 through B inclusive. Applied this to prove every
+  nonzero ideal principal for the two base fields given their displayed bases, with
+  cutoffs 2 and 4.
+source_ids:
+- S-36edff2695c55332ba3aeffe8356d2cd
+independent: false
+limitations:
+- Independent verification pending. Need move the second generator to its proper order
+  and guarantee sign and prescribed root.
+premise_claim_ids: []
+claim_ids:
+- C-de897152a620522883223a88839c0ad6

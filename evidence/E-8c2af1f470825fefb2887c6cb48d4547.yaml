@@ -1,0 +1,12 @@
+id: E-8c2af1f470825fefb2887c6cb48d4547
+kind: statement
+summary: What test should a universal selector require before pruning any branch if
+  an additional exact premise is proposed?
+source_ids:
+- S-7912a55cdbf75ab6bc778f0f276be285
+independent: false
+limitations:
+- Historical response to move 36. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-4b8ac8bcf2d25361a25805b072d70a5b

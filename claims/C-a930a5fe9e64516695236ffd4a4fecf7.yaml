@@ -1,0 +1,36 @@
+id: C-a930a5fe9e64516695236ffd4a4fecf7
+class: derived_inference
+statement: Atserias and Dalmau’s manuscript dated 2005-09-02 defines resolution-refutation
+  width as the largest number of literals in any clause appearing in the refutation.
+uncertainty: medium
+evidence_ids:
+- E-ba541c3f9fa65edf8432674330d0057d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Dalmau’s manuscript dated 2005-09-02 defines resolution-refutation
+        width as the largest number of literals in any clause appearing in the refutation.
+  provenance:
+    evidence_ids:
+    - E-ba541c3f9fa65edf8432674330d0057d
+    source_ids:
+    - S-62452540f25550f4ae62a4b02de1b6af
+    - S-efd6f9cfbfb65c949e5606a8bf26d304
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

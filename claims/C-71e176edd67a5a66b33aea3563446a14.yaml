@@ -1,0 +1,37 @@
+id: C-71e176edd67a5a66b33aea3563446a14
+statement: For x³ + y³ + z³ = 633 over all signed integers, Adynatos e9b51d4 returned
+  UNKNOWN at depths 3 and 6. The equivalent product and all four signed subgoals also
+  stayed open at each depth.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-52c7e576e64e51f49b029a01e7778045
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Recorded search outcome only. Neither existence nor impossibility follows.
+    observed: {}
+  outcome:
+    name: Retest · 633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For x³ + y³ + z³ = 633 over all signed integers, Adynatos e9b51d4 returned
+        UNKNOWN at depths 3 and 6. The equivalent product and all four signed subgoals
+        also stayed open at each depth.
+  provenance:
+    evidence_ids:
+    - E-52c7e576e64e51f49b029a01e7778045
+    source_ids:
+    - S-fdb094b2978a5312b62c38639afef540
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - seven-e9b51d4/core{3,6}/audit.json and signed/results.json / 633
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

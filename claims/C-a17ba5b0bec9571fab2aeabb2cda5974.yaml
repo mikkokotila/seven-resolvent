@@ -1,0 +1,37 @@
+id: C-a17ba5b0bec9571fab2aeabb2cda5974
+statement: Adynatos recorded IMPOSSIBLE for PolyExcluded [1] [5, 0, 0, -2, 0, 0, 1]
+  2
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cc1bda72c0305edbaa18f4d4e4efeae9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sextic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded IMPOSSIBLE for PolyExcluded [1] [5, 0, 0, -2, 0, 0,
+        1] 2
+  provenance:
+    evidence_ids:
+    - E-cc1bda72c0305edbaa18f4d4e4efeae9
+    source_ids:
+    - S-c4976212484254449be70a74633dbd95
+    - S-b93c7cf84d865c41869790762f907f83
+    - S-ddb3899f08705227866d3204feab0b2c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fc2b97c3e2c863941087ba3584fc0b7ffdc8d7ef645b94760904c0ecd4fbfa17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

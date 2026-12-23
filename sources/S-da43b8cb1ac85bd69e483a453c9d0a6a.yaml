@@ -1,0 +1,31 @@
+id: S-da43b8cb1ac85bd69e483a453c9d0a6a
+kind: model
+title: Gödel · Seven bounded exclusions, seven open goals
+uri: null
+date: '2026-12-22'
+locator: sha256:b9534d067c7042699cee567ea87f8e227f6b46123395db4cecd02dbdc705a76f
+excerpt: 'The reported draft excludes every solution with |x+y+z|≤48 for all seven
+  targets. The highest-priority falsification is a learned exclusion that crosses
+  its guard and eliminates a known solution.
+
+  Gödel · Move 58, 2026-12-22. Reported Lean 4.37, Nanoda and recheck.py validation
+  covers 16 draft roots and 4027 declarations. Five finite-observation results and
+  one unrestricted signed fixed sum-product exclusion are reported. All seven cube
+  targets require |x+y+z|>48 if represented and remain UNKNOWN. The k=3 control has
+  a witness beyond cutoff 2. The k=6 window remains open. Recommend prioritizing rejection
+  of learned exclusions reused without sufficient guards. Default integration, partial
+  coverage checking and regression replay are decisions pending implementation. Records
+  t58 and d58 are preserved separately in adynatos/evidence-58.md.
+
+  The supplied k=3 control exposes the boundary of the checked exclusion. Transporting
+  that exclusion beyond its guard would encounter a known integer witness.
+
+  The reported replay covers 16 draft roots and 4027 declarations. It includes five
+  finite-observation results and an unrestricted exclusion of signed integer triples
+  with sum 42 and product 367567200. The 6×6 stress test remains separate from the
+  formal 5×5 tiling result.
+
+  First challenge the k=3 exclusion by removing its cutoff guard during reuse. The
+  known witness (−5,4,4) lies at total 3. Require rejection at the missing guard implication,
+  preserve the original guarded proof and confirm successful restoration.'
+access: inspected

@@ -1,0 +1,34 @@
+id: C-52d53e6981e0516ebe149b93890e153b
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, (3*x^2+5)^3-320=12*y^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-50bc4c0a13a45f6da8a51b93cdf864b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_reversed
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, (3*x^2+5)^3-320=12*y^2 → False'
+  provenance:
+    evidence_ids:
+    - E-50bc4c0a13a45f6da8a51b93cdf864b5
+    source_ids:
+    - S-b1fb820da9ee50c6a75646c5b353fa04
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3ae909afd1bddf63602837077bae2454c081fc88988ac2ea2d0251a3b6dcb532
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

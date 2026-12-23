@@ -1,0 +1,39 @@
+id: C-03ba27004d0e5c95bec532c1bc33d815
+class: observed_fact
+statement: For the encoding that excludes monochromatic Pythagorean triples in two-colorings
+  of integers 1 through 7825, Heule, Kullmann and Marek (2016) report generating and
+  validating all one million top-level cube refutations.
+uncertainty: medium
+evidence_ids:
+- E-e9ecef3c32b75ca498053c6c74c50549
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C11 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the encoding that excludes monochromatic Pythagorean triples in two-colorings
+        of integers 1 through 7825, Heule, Kullmann and Marek (2016) report generating
+        and validating all one million top-level cube refutations.
+  provenance:
+    evidence_ids:
+    - E-e9ecef3c32b75ca498053c6c74c50549
+    source_ids:
+    - S-4960248bcf01565e8a3e8682724b1e7f
+    - S-15a10b782d1954e69d9529f9c0c2a470
+    - S-fbcdb5aae91150dd8176b7880b6e602a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

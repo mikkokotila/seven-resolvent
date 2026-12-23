@@ -1,0 +1,13 @@
+id: E-b287611eab125e65af1589c528ad23d5
+kind: derivation
+summary: 'Canary final audited coupled batch, original labels in attachment order:
+  C1, C2, C3. Withheld labels excluded: .'
+source_ids:
+- S-45d3aa83d79f5dffb4cd9f67c8d6e559
+independent: false
+limitations:
+- Supported claims only. No claims of historical priority, novelty or independent
+  reproduction.
+premise_claim_ids: []
+claim_ids:
+- C-e9ac2ce6f3cd5ec596cae3c65b9ed38d

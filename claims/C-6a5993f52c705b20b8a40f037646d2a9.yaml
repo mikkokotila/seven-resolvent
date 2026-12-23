@@ -1,0 +1,37 @@
+id: C-6a5993f52c705b20b8a40f037646d2a9
+statement: Milfoil guidance at move 206 — Use the qualifier “one hash-selected prime
+  per field law, both outcomes retained without replacement or tuning.” Independent
+  blinding and transfer beyond familiar families remain unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-c2f28fef3cc65e4a8da07b3c245cc586
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 206. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Prospective, deterministic within-family transfer trials after code freeze
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 206 — Use the qualifier “one hash-selected prime
+        per field law, both outcomes retained without replacement or tuning.” Independent
+        blinding and transfer beyond familiar families remain unestablished.
+  provenance:
+    evidence_ids:
+    - E-c2f28fef3cc65e4a8da07b3c245cc586
+    source_ids:
+    - S-a08e74b1f7ab5bfab889d3981a2cae7f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:313ed42360766b346a0736d7b38f680fd8076fcd21f1a22dfec2e003046d2b36
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

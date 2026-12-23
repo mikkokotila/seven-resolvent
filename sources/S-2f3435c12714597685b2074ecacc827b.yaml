@@ -1,0 +1,9 @@
+id: S-2f3435c12714597685b2074ecacc827b
+kind: reasoning
+title: Generator release
+uri: null
+date: null
+locator: local-norm/t46.log, orders.log and PR 46
+excerpt: PR 46 merged as 42b9fb2 with explicit bit-mis self-approval. All 15 affected
+  tests passed. The two independent generator assumptions were removed.
+access: inspected

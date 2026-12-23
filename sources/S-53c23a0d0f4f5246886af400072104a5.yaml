@@ -1,0 +1,12 @@
+id: S-53c23a0d0f4f5246886af400072104a5
+kind: reasoning
+title: Transfer boundary
+uri: null
+date: null
+locator: transfer/frozen53/audit.json, negative.log, tpair2.log
+excerpt: Frozen digest 0afde140a638b24d9ea6b236aac8a21e9787f311f2a26ec5e977fbde443d19ee
+  selects q=809 and a=347. Both UNKNOWN, confirmed without changing the engine. Four
+  actual corruptions of the q=17 proof failed at map identity, forced progression,
+  unit and adjugate checks. Nine new and related unit tests pass including the corrupt
+  predictor.
+access: inspected

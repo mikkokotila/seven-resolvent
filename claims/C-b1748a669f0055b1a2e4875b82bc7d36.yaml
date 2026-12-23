@@ -1,0 +1,42 @@
+id: C-b1748a669f0055b1a2e4875b82bc7d36
+statement: The first corrected audit marked C04 supported within its stated scope.
+  As a specialization of the reported, not independently verified-as-printed, Proposition
+  8.11 of Lyczak, Mitankin and Uppal (2026, acquired arXiv v4), the prime q=71 gives
+  the claimed integral nonrepresentation 125 u^3+355 v^3+284 w^3=2.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6552a43a79705658b9ceb23a492ea26f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C04 supported within its stated scope.
+        As a specialization of the reported, not independently verified-as-printed,
+        Proposition 8.11 of Lyczak, Mitankin and Uppal (2026, acquired arXiv v4),
+        the prime q=71 gives the claimed integral nonrepresentation 125 u^3+355 v^3+284
+        w^3=2.
+  provenance:
+    evidence_ids:
+    - E-6552a43a79705658b9ceb23a492ea26f
+    source_ids:
+    - S-c6bf7b6093b556a8b8d63cec666f0670
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C04 / W4388788894-p0009,
+        W4388788894-p0334, W4388788894-p0354, W4388788894-p0355, W4388788894-p0356
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

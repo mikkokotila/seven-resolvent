@@ -1,0 +1,39 @@
+id: C-0f50c48290aa5d2ca1bc8dcdcab0ac7a
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ v t : ℤ, 4*(t-5)*v*(v+1)=(t-5)^3-3*(t-5)+4
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-db844eb407fb5a5a94a11c302ee37b62
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for translated
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ v t : ℤ, 4*(t-5)*v*(v+1)=(t-5)^3-3*(t-5)+4
+        → False'
+  provenance:
+    evidence_ids:
+    - E-db844eb407fb5a5a94a11c302ee37b62
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-3fa8a2edb3c95390a3d9adf1df86e854
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-201720e2a34b5b2c91a9e14b11ab43e4
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 418041ff773819b9ac9dcdcd632ae128d612ca874a5de82e2dfb6421a1d7c94d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

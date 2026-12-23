@@ -1,0 +1,17 @@
+id: E-935c6bd5996d5f848e4cbcfeedc19b3b
+kind: external
+summary: The resolution half of the same-formula proof-system comparison is Theorem
+  5.7’s exponential lower bound.
+source_ids:
+- S-5998b012df8a5a6ead2f6676fb3cd32a
+- S-5959b2b08e535c99907b392641f1d800
+- S-a7101e19cdd454a8975ad4589faa41c1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-U’s Theorem 5.7 supplies
+  the resolution side of C18→C20. It is the same construction and proof-length theorem
+  as E18, not a second study.'
+premise_claim_ids:
+- C-da190b559af55e44a46ce17c2e1968ad
+claim_ids: []

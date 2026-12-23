@@ -1,0 +1,39 @@
+id: C-0c3a313d9b5650a9a0a3b0b03d6c0394
+class: observed_fact
+statement: For five-colorings of integers 1 through 161 excluding monochromatic a+b=c,
+  Heule’s 2018 implication proof establishes each cube blocker from the symmetry-reduced
+  formula by refuting that formula conjoined with the corresponding cube.
+uncertainty: medium
+evidence_ids:
+- E-f0d65d793b8550c4abd40dc80e37e78f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C30 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C30
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For five-colorings of integers 1 through 161 excluding monochromatic a+b=c,
+        Heule’s 2018 implication proof establishes each cube blocker from the symmetry-reduced
+        formula by refuting that formula conjoined with the corresponding cube.
+  provenance:
+    evidence_ids:
+    - E-f0d65d793b8550c4abd40dc80e37e78f
+    source_ids:
+    - S-3a9084534a57552794dd17fee5cee5c9
+    - S-189a6d17d885553887a8ddab070d94b7
+    - S-23de644c16945a83a3a2efdb0600b593
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C30
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

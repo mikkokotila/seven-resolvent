@@ -1,0 +1,38 @@
+id: C-3431117a32e0517b87fded85179db415
+class: decision
+statement: For Adynatos maintain this one Milfoil research world across turns. Use
+  a standard admission per move, a Resolvent 1.5 envelope for each claim, and Canary
+  for literature. Keep checked proofs, external reports and hypotheses distinct.
+uncertainty: medium
+evidence_ids:
+- E-3733e193f2a25d6084687a3942f0a1c2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Standing instruction for this conversation.
+    observed: {}
+  outcome:
+    name: Adynatos research protocol
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Adynatos maintain this one Milfoil research world across turns. Use
+        a standard admission per move, a Resolvent 1.5 envelope for each claim, and
+        Canary for literature. Keep checked proofs, external reports and hypotheses
+        distinct.
+  provenance:
+    evidence_ids:
+    - E-3733e193f2a25d6084687a3942f0a1c2
+    source_ids:
+    - S-56afe7090af553cda8052956abf20b63
+    derivation:
+      kind: reported
+      method: Researcher instruction
+      inputs:
+      - PROTOCOL.md, World.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

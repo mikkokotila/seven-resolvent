@@ -1,0 +1,10 @@
+id: S-1854f29ecc38529bba0960acb2dc0a63
+kind: reasoning
+title: Regression and fresh replay
+uri: https://github.com/Arithmology/Adynatos/pull/28
+date: null
+locator: Adynatos PR 28 fbfd8c3
+excerpt: The second power benchmark at fbfd8c3 was solved by an earlier exhaustive
+  split. This failed the trace requirement. The degree two and four projection checks
+  passed; the seven family and projection proofs passed fresh replay.
+access: inspected

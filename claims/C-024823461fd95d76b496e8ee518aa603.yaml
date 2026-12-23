@@ -1,0 +1,37 @@
+id: C-024823461fd95d76b496e8ee518aa603
+class: observed_fact
+statement: Lean, Nanoda and replay accepted the point chart, rational base, Hensel
+  cube, integral family and preservation for arbitrary evaluations constant at 3.
+  18131 declarations checked.
+uncertainty: medium
+evidence_ids:
+- E-64777c0a81e15033871dfdef7ff682b3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 125x³ +355y³+284z³=2, all finite primes
+    observed: {}
+  outcome:
+    name: Integral patch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean, Nanoda and replay accepted the point chart, rational base, Hensel
+        cube, integral family and preservation for arbitrary evaluations constant
+        at 3. 18131 declarations checked.
+  provenance:
+    evidence_ids:
+    - E-64777c0a81e15033871dfdef7ff682b3
+    source_ids:
+    - S-fe93c9f9702e59338b24b637b90b746d
+    derivation:
+      kind: calculated
+      method: Lean kernel and replay
+      inputs:
+      - transfer/repair and transfer/repair.recheck
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

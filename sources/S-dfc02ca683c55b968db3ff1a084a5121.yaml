@@ -1,0 +1,8 @@
+id: S-dfc02ca683c55b968db3ff1a084a5121
+kind: reasoning
+title: Canary handoff inventory · arithmetic
+uri: null
+date: null
+locator: RUN-5fb645e08f7b40fbb63b07675e5d2f27 / 0d3a7e7db1d7cd072da41be7f5512f677e83d95cf3421fc8cea40f5837cbd6c9
+excerpt: '{"supported":["C01","C03","C04","C05","C09","C10","C11","C12","C13","C14","C16","C18","C20"],"withheld":["C02","C06","C07","C08","C15","C17","C19","C21"],"additional_context":["lit1_e22","lit1_e23"]}'
+access: inspected

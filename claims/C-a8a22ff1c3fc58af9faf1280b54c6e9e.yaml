@@ -1,0 +1,39 @@
+id: C-a8a22ff1c3fc58af9faf1280b54c6e9e
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b : ℤ, a≤b → b<a+1 → a^2+b=1
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1f57350c481b506c8bff3076a1793bed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for squeeze
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b : ℤ, a≤b → b<a+1 → a^2+b=1
+        → False'
+  provenance:
+    evidence_ids:
+    - E-1f57350c481b506c8bff3076a1793bed
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0e0f294e0780d36f4e7e93e4d008c882514fb7f6b920efc1bce7ff427d998ef8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

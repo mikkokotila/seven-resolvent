@@ -1,0 +1,42 @@
+id: C-fcef6a1d30e154188003b289a9ad8ea6
+class: derived_inference
+statement: For q=71 test a stronger method limitation. Search for equal-norm primitive
+  pairs occupying every projected residue class at 5 on the first side and 9 on the
+  second. If successful, any test valid on all primitive norm pairs and reading just
+  those residues accepts the projected classes. Order-three characters at all higher
+  powers might then reduce to these precisions by the unit filtration.
+uncertainty: medium
+evidence_ids:
+- E-425765c62fe05a498f0b48e6dad84afb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Restricted to the indicated family of proofs
+    observed: {}
+  outcome:
+    name: Proof-method separation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For q=71 test a stronger method limitation. Search for equal-norm primitive
+        pairs occupying every projected residue class at 5 on the first side and 9
+        on the second. If successful, any test valid on all primitive norm pairs and
+        reading just those residues accepts the projected classes. Order-three characters
+        at all higher powers might then reduce to these precisions by the unit filtration.
+  provenance:
+    evidence_ids:
+    - E-425765c62fe05a498f0b48e6dad84afb
+    source_ids:
+    - S-6387a4c3f8455554b8be93c98550e678
+    derivation:
+      kind: calculated
+      method: The lost-coordinate example has precisely the first-order residues.
+        Try the entire image modulo 9.
+      inputs:
+      - research/known_cubics/paired.py and compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-7f32ef66bf135c938f1088c6c5c8d4e5
+from: C-730a435e31125fdab25707024fbb0086
+to: C-af137e9e1fdd5e9c8599b4a8a860985d
+reason: Proportional growth evades a bounded-root exclusion.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7ca88b74f2985c8a897d1f4b2c36d4f0
+- E-eaed6dfaad8f59ccbae4968ca066563b
+state: active

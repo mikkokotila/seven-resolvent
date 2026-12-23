@@ -1,0 +1,11 @@
+id: R-1bb438c7824151289940da7af5547058
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-635f7c3d36505ba9949d63d246e3039f
+reason: This unresolved input accounts for the missing seventeenth proof.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-e69316274ac45bf9ac2d2362ed8e27cf
+state: active

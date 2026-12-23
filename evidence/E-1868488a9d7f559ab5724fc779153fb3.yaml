@@ -1,0 +1,11 @@
+id: E-1868488a9d7f559ab5724fc779153fb3
+kind: statement
+summary: Results by export, case, status and theorem · [["audit128","small","PROVED","Checked.small"]]
+source_ids:
+- S-75fbd33c8af857799343bde32eb4baa8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-33e0b7a21a445f83a24f9f1d2e6cbc8e

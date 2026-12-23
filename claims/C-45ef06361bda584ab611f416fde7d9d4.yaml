@@ -1,0 +1,41 @@
+id: C-45ef06361bda584ab611f416fde7d9d4
+class: derived_inference
+statement: Split a diagonal four-term polynomial into two binary forms. For each pure
+  order and orientation the coefficient ratio fixes a direction up to a rational cube.
+  Enumerate bounded coordinates for a multiplier of the necessary signed norm, retaining
+  denominators made integral by proved congruences. Seek a polynomial Bézout identity
+  for the first adjugate with integer coefficients.
+uncertainty: medium
+evidence_ids:
+- E-abc3149785a755a3b344fa11f148708b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Discovery algorithm on diagonal polynomials
+    observed: {}
+  outcome:
+    name: Discovery route
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Split a diagonal four-term polynomial into two binary forms. For each
+        pure order and orientation the coefficient ratio fixes a direction up to a
+        rational cube. Enumerate bounded coordinates for a multiplier of the necessary
+        signed norm, retaining denominators made integral by proved congruences. Seek
+        a polynomial Bézout identity for the first adjugate with integer coefficients.
+  provenance:
+    evidence_ids:
+    - E-abc3149785a755a3b344fa11f148708b
+    source_ids:
+    - S-09d0ccf74a5f537299b295f280a954df
+    derivation:
+      kind: calculated
+      method: Use multiplication matrix and norm scaling
+      inputs:
+      - lean/PairedNorm.lean and engine/affine_image.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

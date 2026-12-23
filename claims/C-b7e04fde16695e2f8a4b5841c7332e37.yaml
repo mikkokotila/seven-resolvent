@@ -1,0 +1,36 @@
+id: C-b7e04fde16695e2f8a4b5841c7332e37
+statement: 'Adynatos 8801eda · feat: discover integral quotient descent and certify
+  tangent restrictions (#7)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-91fdbbe77f0d526a89debdb0b5e2711d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 8801eda · feat: discover integral quotient descent and certify
+        tangent restrictions (#7)'
+  provenance:
+    evidence_ids:
+    - E-91fdbbe77f0d526a89debdb0b5e2711d
+    source_ids:
+    - S-65c7020da3a85cd79ec2b4d65e4a8c23
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 8801eda48d3d5abd5bd28dc7421120e4d700de74
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

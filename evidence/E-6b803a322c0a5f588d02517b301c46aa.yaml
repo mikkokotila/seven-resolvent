@@ -1,0 +1,13 @@
+id: E-6b803a322c0a5f588d02517b301c46aa
+kind: statement
+summary: The capability review through PR 6 separated verified descent examples from
+  the open seven cases.
+source_ids:
+- S-d07f1ec3150e53c8ba990ca473f6488d
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-58fd32a05bf6549ead99b67ead009344

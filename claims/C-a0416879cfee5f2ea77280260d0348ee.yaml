@@ -1,0 +1,33 @@
+id: C-a0416879cfee5f2ea77280260d0348ee
+statement: 'Adynatos recorded PROVED for ∃ x y z : ℤ, x^3+y^3+z^3=6'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e26fcfa3f1fc540e84e984e45e89ae40
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for represented_6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∃ x y z : ℤ, x^3+y^3+z^3=6'
+  provenance:
+    evidence_ids:
+    - E-e26fcfa3f1fc540e84e984e45e89ae40
+    source_ids:
+    - S-fae278152a875af1b866faf9a3836367
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - acc607182c37cfa556835514a25d65e1d03f77914736a0fcbd7552c324785b6e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

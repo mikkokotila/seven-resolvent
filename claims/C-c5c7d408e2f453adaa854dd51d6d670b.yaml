@@ -1,0 +1,37 @@
+id: C-c5c7d408e2f453adaa854dd51d6d670b
+statement: For x³ + y³ + z³ = 390 over all signed integers, Adynatos e9b51d4 returned
+  UNKNOWN at depths 3 and 6. The equivalent product and all four signed subgoals also
+  stayed open at each depth.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-baab8fa3fb9e5ec09bcf2702250f75dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Recorded search outcome only. Neither existence nor impossibility follows.
+    observed: {}
+  outcome:
+    name: Retest · 390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For x³ + y³ + z³ = 390 over all signed integers, Adynatos e9b51d4 returned
+        UNKNOWN at depths 3 and 6. The equivalent product and all four signed subgoals
+        also stayed open at each depth.
+  provenance:
+    evidence_ids:
+    - E-baab8fa3fb9e5ec09bcf2702250f75dc
+    source_ids:
+    - S-5f539fc203a950f6bfe3dbe1d0154a63
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - seven-e9b51d4/core{3,6}/audit.json and signed/results.json / 390
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

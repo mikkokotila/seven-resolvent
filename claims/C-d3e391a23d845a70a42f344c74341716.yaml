@@ -1,0 +1,37 @@
+id: C-d3e391a23d845a70a42f344c74341716
+statement: "Adynatos recorded PROVED for ∀ (h : ℕ) (r s : ℤ), r%3=2 → s%3=1 → ¬Adynatos.Periodic.Separated\
+  \ (fun N : ℤ => ∃ x : ℤ, N = 125*x^3-2) (fun N : ℤ => ∃ y z : ℤ, y ≡ r [ZMOD (3:ℤ)^h]\
+  \ ∧ z ≡ s [ZMOD (3:ℤ)^h] ∧\n          N = -355*y^3-284*z^3)"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-10f572a7cb1e53b8aeba03fe08c21ff9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for limit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (h : ℕ) (r s : ℤ), r%3=2 → s%3=1 → ¬Adynatos.Periodic.Separated\
+        \ (fun N : ℤ => ∃ x : ℤ, N = 125*x^3-2) (fun N : ℤ => ∃ y z : ℤ, y ≡ r [ZMOD\
+        \ (3:ℤ)^h] ∧ z ≡ s [ZMOD (3:ℤ)^h] ∧\n          N = -355*y^3-284*z^3)"
+  provenance:
+    evidence_ids:
+    - E-10f572a7cb1e53b8aeba03fe08c21ff9
+    source_ids:
+    - S-b001b96480595ed19fd0c17c37a8a238
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 25a0e78e3d33e7db44fab09f16960f66590b7e27384dea19e841c9c19ad13e11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

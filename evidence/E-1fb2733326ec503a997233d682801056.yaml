@@ -1,0 +1,14 @@
+id: E-1fb2733326ec503a997233d682801056
+kind: external
+summary: Matiyasevich explains how his result with earlier work by Davis, Putnam and
+  Robinson yields Diophantine representability of enumerable predicates and undecidability
+  of Hilbert's tenth problem.
+source_ids:
+- S-c5d610314ee65365a25fd6b26be3e374
+independent: false
+limitations:
+- Does not rule out complete methods on special classes. The supplied Davis URL was
+  inaccessible via the web tool.
+premise_claim_ids: []
+claim_ids:
+- C-74e1527f9cf55f1bb769db9445b15a0c

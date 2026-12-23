@@ -1,0 +1,12 @@
+id: Q-120b33368b38521ab1c724b87fb035b8
+question: Which exact inputs, check results and undecided cases occur in work/Proportional/trial/audit.json?
+claim_ids:
+- C-d69e1c239ed352caadf2cfd593b37fef
+- C-c1a10ac8795655b389fbf7b4c98e5324
+- C-a3b19a9d8164529e931a89e2a117239c
+- C-513bc43afccd5d80987e982aec9cbb48
+- C-73135e4f144855d29bb0d68eab3389c7
+- C-1215caae3f8b542ca1c2973bb0f48ab9
+- C-b94b442376b15a7d9e0767071726d7f4
+- C-af137e9e1fdd5e9c8599b4a8a860985d
+state: open

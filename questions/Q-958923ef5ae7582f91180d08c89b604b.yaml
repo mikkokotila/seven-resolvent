@@ -1,0 +1,12 @@
+id: Q-958923ef5ae7582f91180d08c89b604b
+question: Which exact inputs, check results and undecided cases occur in work/ExactPartitions/seven/audit.json?
+claim_ids:
+- C-c04732b8ff8f5802a8fa513243008810
+- C-c2c6427087a158138720c6cd08fe5c3c
+- C-31eb1783531a5fdd8d994d839b519f23
+- C-2c88b7c2a08e5277a70358a089b099f2
+- C-4f0b3289d0125556b772db74c226fffa
+- C-23f7c27cee835722ac967cb42f02e972
+- C-697b88fad1eb56eb92630a982b9c96c7
+- C-2ef4afa8217d5ed688ca2dc26b88591f
+state: open

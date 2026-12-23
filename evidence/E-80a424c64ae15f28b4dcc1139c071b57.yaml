@@ -1,0 +1,15 @@
+id: E-80a424c64ae15f28b4dcc1139c071b57
+kind: derivation
+summary: Lean accepted a generic construction of cubic bases and embeddings, irreducibility
+  by residue, and the four required irreducibility checks. The two rational cubics
+  reduce modulo 7. A residue map at 31 sends a to 4, excluding cubic roots of 5 over
+  K. A residue map at 37 sends b to 7, w to 19, and excludes roots of the relative
+  polynomial over L.
+source_ids:
+- S-2715f582ed0251fa8d5638cc4d750fb5
+independent: false
+limitations:
+- A common embedding and full theorem export still need verification.
+premise_claim_ids: []
+claim_ids:
+- C-9e4e776379565b2e94c9a2099dd5b67c

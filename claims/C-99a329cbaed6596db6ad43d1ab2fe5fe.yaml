@@ -1,0 +1,37 @@
+id: C-99a329cbaed6596db6ad43d1ab2fe5fe
+class: derived_inference
+statement: Rerun the original and equivalent forms with fresh output, exact statement
+  checks and controls. Diagnose arithmetic eligibility of the new pair laws independently
+  of search depth. Count exclusions only after full proof replay.
+uncertainty: medium
+evidence_ids:
+- E-b8b1678a0e8f52f2b490f7e8fa4d56d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Regression of current theorem search
+    observed: {}
+  outcome:
+    name: Retest design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Rerun the original and equivalent forms with fresh output, exact statement
+        checks and controls. Diagnose arithmetic eligibility of the new pair laws
+        independently of search depth. Count exclusions only after full proof replay.
+  provenance:
+    evidence_ids:
+    - E-b8b1678a0e8f52f2b490f7e8fa4d56d2
+    source_ids:
+    - S-98baa4eda8eb5f7f95458079899e8e63
+    derivation:
+      kind: calculated
+      method: Plan to compare at matching depth, then stress at greater depth
+      inputs:
+      - Adynatos latest main and pilot
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

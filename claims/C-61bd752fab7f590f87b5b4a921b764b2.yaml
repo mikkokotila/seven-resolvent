@@ -1,0 +1,37 @@
+id: C-61bd752fab7f590f87b5b4a921b764b2
+statement: Milfoil guidance at move 125 — The decisive evidence is a checked theorem
+  establishing Compatible for every admissible prime, followed by its use in an independently
+  replayed original source proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-6153ca8d38cf5257b4fd6ff11301d3b4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 125. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The reported Lean check reaches 599. All-prime certification remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 125 — The decisive evidence is a checked theorem
+        establishing Compatible for every admissible prime, followed by its use in
+        an independently replayed original source proof.
+  provenance:
+    evidence_ids:
+    - E-6153ca8d38cf5257b4fd6ff11301d3b4
+    source_ids:
+    - S-8e83e8ea6f4c5ac68821355ad89f8671
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:eb8b328b3c007ce532e33f65926cc1b206086345cef6ec03df601e038f49a44c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

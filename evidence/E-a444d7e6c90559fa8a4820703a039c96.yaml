@@ -1,0 +1,22 @@
+id: E-a444d7e6c90559fa8a4820703a039c96
+kind: external
+summary: The source states local solubility, using the chart isomorphism away from
+  5 and (0,0,1/cuberoot(2q)) at 5. The compatible chart map used for that argument
+  is recorded in C16.
+source_ids:
+- S-e8dbdde3712a5a56b5d0ec6dc98bce1b
+- S-91e8f11e4ef0552c954db55bef7403d6
+- S-384ce112633359e6996032f06415e85e
+- S-89c60d91bb84586594a475685052c103
+- S-fc47046b812552d39d3b72ba47f04e94
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the local-existence
+  paragraph of Proposition 8.11. This evidence reuses the mathematical source family
+  LMU2026 represented by E10, E16 and EL22; it is not an independently observed or
+  independently acquired confirmation of the associated claim.'
+premise_claim_ids:
+- C-0af45f196138561ea73cdf4e1ad80443
+claim_ids:
+- C-33220bd29d50581fbca974b61931a240

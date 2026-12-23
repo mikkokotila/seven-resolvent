@@ -1,0 +1,41 @@
+id: C-585c80548bb35dd7805335b04800a752
+class: derived_inference
+statement: PR 40 is open as a benchmark. All ten supported Canary claims were read
+  back including labels, parent identifier and hash. The archive reports the minus
+  twelve affine chart and the frozen test uses plus twelve, which agree by negating
+  all three variables. The seven closest local-survivor cases are separate from the
+  seven original open targets.
+uncertainty: medium
+evidence_ids:
+- E-eb966bb0b48a517f84d714f85bb3aecb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Status and source alignment
+    observed: {}
+  outcome:
+    name: Release status
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 40 is open as a benchmark. All ten supported Canary claims were read
+        back including labels, parent identifier and hash. The archive reports the
+        minus twelve affine chart and the frozen test uses plus twelve, which agree
+        by negating all three variables. The seven closest local-survivor cases are
+        separate from the seven original open targets.
+  provenance:
+    evidence_ids:
+    - E-eb966bb0b48a517f84d714f85bb3aecb
+    source_ids:
+    - S-0d02ea82dc8351cd9c7ebd00821bdb4f
+    derivation:
+      kind: calculated
+      method: Ledger and sign comparison
+      inputs:
+      - World.json move 103 and PR 40
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

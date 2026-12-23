@@ -1,0 +1,9 @@
+id: S-a58422431175550ba5c95df6fbe66a5d
+kind: reasoning
+title: Mutation replay
+uri: null
+date: null
+locator: test_reductions.py::test_unrelated_branch
+excerpt: After the indentation correction the real Lean type mismatch mutation test
+  passed, as did the other 13 tests on this pass.
+access: inspected

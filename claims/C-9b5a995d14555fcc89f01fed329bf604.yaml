@@ -1,0 +1,37 @@
+id: C-9b5a995d14555fcc89f01fed329bf604
+statement: Milfoil guidance at move 51 — The decisive distinction is between arbitrarily
+  large selected splits, every sum at one coordinate, and every coordinate of a target.
+  Only the last establishes global impossibility.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-4281f88938eb54cbb4b7a44f647c32ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 51. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Unbounded failing splits leave global existence open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 51 — The decisive distinction is between arbitrarily
+        large selected splits, every sum at one coordinate, and every coordinate of
+        a target. Only the last establishes global impossibility.
+  provenance:
+    evidence_ids:
+    - E-4281f88938eb54cbb4b7a44f647c32ff
+    source_ids:
+    - S-abceccbcdf7c5c1bb48ffacadf9e792f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:31d411250499446f5acb53ddbb3b582cda3fd3e901900f03111f6fc659447685
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

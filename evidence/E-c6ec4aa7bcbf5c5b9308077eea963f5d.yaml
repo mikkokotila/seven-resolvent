@@ -1,0 +1,15 @@
+id: E-c6ec4aa7bcbf5c5b9308077eea963f5d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","shifted_product","PROVED","AdynatosClaim_shifted_product"],["audit180","shifted_product","PROVED","AdynatosClaim_shifted_product"],["audit179","shifted_product","UNKNOWN",null],["audit181","shifted_product","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-112f7cfa551b52809421e2b5850663ef
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-6b37f4fdd1ae5ddeb47912948c2330a5

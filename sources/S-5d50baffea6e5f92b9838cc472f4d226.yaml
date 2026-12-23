@@ -1,0 +1,19 @@
+id: S-5d50baffea6e5f92b9838cc472f4d226
+kind: model
+title: The ideal index route leaves character descent as the main risk
+uri: null
+date: '2026-12-22'
+locator: sha256:f230473f33b723ec30a1867514d65123600b2b326ff456359e5a57dfd6a0bffe
+excerpt: 'The full-ring filtration could bypass suborder descent. The main remaining
+  risk is proving that both projected characters respect reduction modulo 9 on the
+  same integral element.
+
+  Gödel · Move 175, 2026-12-22. Preserve sov175a, sov175b and d175 through admissions/175.json.
+  The proposed full-ring filtration could bypass the denominator descent of move 174.
+  Prioritize character compatibility on the reduction kernel. Retain the reported
+  13 automatic exclusions among 17 frozen targets and 15 including assisted proofs.
+  No new exclusion.
+
+  Proposed proof dependencies from d175 in A=𝒪_F/9𝒪_F, with t the image of T. Formal
+  certification remains outstanding.'
+access: inspected

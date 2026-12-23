@@ -1,0 +1,39 @@
+id: C-4b933db3e46055b0a2879c803aa68f15
+class: observed_fact
+statement: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript specifies a
+  successful RAT addition as preserving existence of some satisfying valuation, rather
+  than requiring the same valuation to satisfy the augmented CNF.
+uncertainty: medium
+evidence_ids:
+- E-c3abb7debb215bd3a3c453c1857c2690
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C08 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript specifies a
+        successful RAT addition as preserving existence of some satisfying valuation,
+        rather than requiring the same valuation to satisfy the augmented CNF.
+  provenance:
+    evidence_ids:
+    - E-c3abb7debb215bd3a3c453c1857c2690
+    source_ids:
+    - S-b1cadc33d32457fc8a74f85276c9a978
+    - S-bc3f09361b925a359c82a0307a785c2c
+    - S-fc158886d5ba5fbda6e9ae201e800bef
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-6f67998de08456f2ba7d137cc845932b
+class: decision
+statement: Select (t^4+t^2+3)y^3=t^2+1 to exercise division without an earlier factor
+  split. Keep the trace assertions. Selection searched for examples passing small
+  fixed modular tests.
+uncertainty: medium
+evidence_ids:
+- E-d0b98039f20d5a948ed75864614cdab8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - PR 28 d29a61d.
+    observed: {}
+  outcome:
+    name: Test design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Select (t^4+t^2+3)y^3=t^2+1 to exercise division without an earlier factor
+        split. Keep the trace assertions. Selection searched for examples passing
+        small fixed modular tests.
+  provenance:
+    evidence_ids:
+    - E-d0b98039f20d5a948ed75864614cdab8
+    source_ids:
+    - S-0b497d67919252f392768654a5f982de
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - work/ScaleSearch/pick{,2,3,4,5}.py, benchmarks/integrality.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

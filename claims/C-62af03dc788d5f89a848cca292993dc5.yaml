@@ -1,0 +1,41 @@
+id: C-62af03dc788d5f89a848cca292993dc5
+class: hypothesis
+statement: Formalize adaptive26 using a state machine that either returns a Boolean
+  answer or requests a positive modulus and branches on the three canonical residues.
+  For every finite accepting run on a compatible family, there should be an accepting
+  run on a nonlifting compatible family.
+uncertainty: medium
+evidence_ids:
+- E-376d568c6c8f50ea935ad632e2d5cde7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All seven, plus soluble controls 3 and 6. No termination assumption. Only
+        residue answers observed.
+    observed: {}
+  outcome:
+    name: Observer theorem
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Formalize adaptive26 using a state machine that either returns a Boolean
+        answer or requests a positive modulus and branches on the three canonical
+        residues. For every finite accepting run on a compatible family, there should
+        be an accepting run on a nonlifting compatible family.
+  provenance:
+    evidence_ids:
+    - E-376d568c6c8f50ea935ad632e2d5cde7
+    source_ids:
+    - S-993ad6c9893a58dca53897ec9d273913
+    derivation:
+      kind: calculated
+      method: Induction on a finite run gives the product of queried moduli. Apply
+        the density theorem.
+      inputs:
+      - Planned godel/Observer.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

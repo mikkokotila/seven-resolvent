@@ -1,0 +1,11 @@
+id: E-4ee87493cd5754428b18da5a8de82c82
+kind: statement
+summary: Results by export, case, status and theorem · [["audit15","390","PROVED","Independent.local390"]]
+source_ids:
+- S-44559a9819035c19984c38f7ca1f2747
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-e226b308767c5ade9ed7d8a36ea43255

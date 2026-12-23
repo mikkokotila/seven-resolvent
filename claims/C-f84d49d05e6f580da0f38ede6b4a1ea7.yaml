@@ -1,0 +1,40 @@
+id: C-f84d49d05e6f580da0f38ede6b4a1ea7
+class: derived_inference
+statement: A generic proof of class number one can use a small bound B and factorizations
+  of every rational prime up to B into elements of prime norm, up to units. Every
+  small prime ideal contains a rational prime in range and one of the factors, hence
+  equals its span.
+uncertainty: medium
+evidence_ids:
+- E-d5502d3010e75b13a1c09bb7669a0f1c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed sufficient condition for number fields where the selected factors
+        have prime absolute norm.
+    observed: {}
+  outcome:
+    name: Cubic base plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A generic proof of class number one can use a small bound B and factorizations
+        of every rational prime up to B into elements of prime norm, up to units.
+        Every small prime ideal contains a rational prime in range and one of the
+        factors, hence equals its span.
+  provenance:
+    evidence_ids:
+    - E-d5502d3010e75b13a1c09bb7669a0f1c
+    source_ids:
+    - S-241952d92679596aafdc8f6814f240a9
+    derivation:
+      kind: calculated
+      method: Apply maximality to a factor in a prime ideal
+      inputs:
+      - ClassCoverage.generate and compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: R-86cdcaca05c35cbe90a7b37af94a78ef
+from: C-2705800ce48c55aeb3fc7e2a1d9bea7a
+to: C-5902482d08065ad7b36acd13a26cd280
+type: dependency
+spec: structural:strong:outward
+reason: C05 is needed for the explicit mathematical inference in C17. Use F(T)=T^3-3
+  in the integral multiplication determinant with a=b=1,c=0; the determinant is 4.
+  The element is a unit since v_L(pi)>0. This is an exact algebraic calculation, not
+  an empirical study result.
+uncertainty: medium
+evidence_ids:
+- E-a038300d8d345c55941ce7be9e285e0f
+state: active

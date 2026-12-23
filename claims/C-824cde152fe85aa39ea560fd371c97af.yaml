@@ -1,0 +1,38 @@
+id: C-824cde152fe85aa39ea560fd371c97af
+class: observed_fact
+statement: For their two-color Pythagorean refutation on integers 1 through 7825,
+  Heule, Kullmann and Marek (2016) validate exhaustiveness through an additional proof
+  that the negation of the cubes’ disjunction is unsatisfiable.
+uncertainty: medium
+evidence_ids:
+- E-19ac5c89fe1e5e5b9e31b1a2c6bfbc31
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For their two-color Pythagorean refutation on integers 1 through 7825,
+        Heule, Kullmann and Marek (2016) validate exhaustiveness through an additional
+        proof that the negation of the cubes’ disjunction is unsatisfiable.
+  provenance:
+    evidence_ids:
+    - E-19ac5c89fe1e5e5b9e31b1a2c6bfbc31
+    source_ids:
+    - S-9cf784a7d5c156eca01291272cabd059
+    - S-e2673297ba7a52c49cad2e42b497f1e2
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

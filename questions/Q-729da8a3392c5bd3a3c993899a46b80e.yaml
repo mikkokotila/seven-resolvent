@@ -1,0 +1,10 @@
+id: Q-729da8a3392c5bd3a3c993899a46b80e
+question: Test general integer affine image generation by reversible row and column
+  transformations and Lean verification, and check the two one-sided covers?
+claim_ids:
+- C-137524beec8950b6a5f6b8a7422c68f8
+- C-3f530e591e125b9fa2533a668c49330d
+- C-6d028f1069d95d2eb75064fd079a4a60
+- C-bb55dcaea55d5f42a3e96a9b4117632a
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

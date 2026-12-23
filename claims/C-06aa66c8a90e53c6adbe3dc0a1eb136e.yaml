@@ -1,0 +1,36 @@
+id: C-06aa66c8a90e53c6adbe3dc0a1eb136e
+statement: Adynatos recorded PROVED for Trials.Residual 921 48 [(2, [1]), (3, [0]),
+  (5, [0, 1, 2, 4])]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-46a508f4384d54a8b94502894781150f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for window921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trials.Residual 921 48 [(2, [1]), (3, [0]),
+        (5, [0, 1, 2, 4])]
+  provenance:
+    evidence_ids:
+    - E-46a508f4384d54a8b94502894781150f
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    - S-da3eb71dd142584ab696a92d3c2e1b49
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6ef6c246ad31378564cdd60fbe305829e384875116b13a7e7f9d7193a204ee0b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

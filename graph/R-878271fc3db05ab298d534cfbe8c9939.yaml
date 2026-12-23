@@ -1,0 +1,12 @@
+id: R-878271fc3db05ab298d534cfbe8c9939
+from: C-c5c7d408e2f453adaa854dd51d6d670b
+to: C-f5c2a8d49d3e568e8b77f1d9d78f25a3
+reason: The recorded equivalent product supplies this component of the result for
+  390. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-baab8fa3fb9e5ec09bcf2702250f75dc
+- E-483456cd52615fca85e89bbaffbc2706
+state: active

@@ -1,0 +1,39 @@
+id: C-2813c0e1c50853d3934ee1cb115bfee6
+class: derived_inference
+statement: For 3 and 6 there exist compatible families with actual integer lifts,
+  yet every finite observation from each such family can be matched by a compatible
+  family that does not lift.
+uncertainty: medium
+evidence_ids:
+- E-b90967d0692f58aba9b20d2c63652f7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.dense3 and Checked.dense6, separate replay 6393 declarations, nine
+        roots.
+    observed: {}
+  outcome:
+    name: Soluble controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 3 and 6 there exist compatible families with actual integer lifts,
+        yet every finite observation from each such family can be matched by a compatible
+        family that does not lift.
+  provenance:
+    evidence_ids:
+    - E-b90967d0692f58aba9b20d2c63652f7d
+    source_ids:
+    - S-6ef5e69264e45340b6a8426ad6e9d20f
+    derivation:
+      kind: calculated
+      method: Checked rational witnesses (10,-18,17)/3 and (31,-26,-23)/2, actual
+        witnesses and nonlift patch
+      inputs:
+      - godel/density/Case7.lean and Case8.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

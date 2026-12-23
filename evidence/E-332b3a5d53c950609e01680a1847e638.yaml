@@ -1,0 +1,12 @@
+id: E-332b3a5d53c950609e01680a1847e638
+kind: derivation
+summary: The full projection package for each pair is equivalent to s dividing z^3-k
+  at all seven targets, formally validating limit13.
+source_ids:
+- S-313ecfbdee185c0db73c721d59f17aea
+independent: false
+limitations:
+- It reformulates a known constraint. It does not strengthen it.
+premise_claim_ids: []
+claim_ids:
+- C-41f2b01cf670564c94507944bde69b24

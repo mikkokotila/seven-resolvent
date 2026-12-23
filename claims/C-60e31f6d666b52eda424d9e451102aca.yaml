@@ -1,0 +1,35 @@
+id: C-60e31f6d666b52eda424d9e451102aca
+class: derived_inference
+statement: For all seven and each M>0 and B natural there are d>B coprime to M and
+  z,s,q,w with s nonzero, s q=k d³−z³, 4q=s²+3w², s and w same parity, and gcd(d,|(s+w)/2|)=1.
+uncertainty: medium
+evidence_ids:
+- E-01224b3c7a015824b6ee30ca1fbdf92f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Exact conditions hold simultaneously at primitive rational scale.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For all seven and each M>0 and B natural there are d>B coprime to M and
+        z,s,q,w with s nonzero, s q=k d³−z³, 4q=s²+3w², s and w same parity, and gcd(d,|(s+w)/2|)=1.
+  provenance:
+    evidence_ids:
+    - E-01224b3c7a015824b6ee30ca1fbdf92f
+    source_ids:
+    - S-efdcdacc9e09570d8067ad6edf9bac5d
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+      inputs:
+      - checks/Boundary.lean, Pass, scaled, seven
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

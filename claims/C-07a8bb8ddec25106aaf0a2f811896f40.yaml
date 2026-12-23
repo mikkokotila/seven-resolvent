@@ -1,0 +1,40 @@
+id: C-07a8bb8ddec25106aaf0a2f811896f40
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, n.Prime → ¬ 0 < n.sqrt
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-afec22e163b35f2bb3f23884e2ab2529
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for positive_sqrt
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, n.Prime → ¬ 0 < n.sqrt
+        → False'
+  provenance:
+    evidence_ids:
+    - E-afec22e163b35f2bb3f23884e2ab2529
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4addfb2e14cc2b7d1c9a10b0f150fc2ac97957bba59693672371617665d0213f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

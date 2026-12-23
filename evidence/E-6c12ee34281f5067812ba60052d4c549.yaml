@@ -1,0 +1,11 @@
+id: E-6c12ee34281f5067812ba60052d4c549
+kind: statement
+summary: Which quality check catches an accidental mismatch of benchmark equations?
+source_ids:
+- S-9e7ce2555d8859599ab72a65424fd7f2
+independent: false
+limitations:
+- Historical response to move 99. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1589678d444c5ce1a50eaa8b82a69500

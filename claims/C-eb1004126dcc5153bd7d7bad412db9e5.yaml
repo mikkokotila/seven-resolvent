@@ -1,0 +1,36 @@
+id: C-eb1004126dcc5153bd7d7bad412db9e5
+statement: 'Adynatos 2af9aef · feat: certify joint norm cancellation and the Cassels–Guy
+  affine exclusion (#49)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-502a7021b955526a808100ff54275761
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 2af9aef · feat: certify joint norm cancellation and the Cassels–Guy
+        affine exclusion (#49)'
+  provenance:
+    evidence_ids:
+    - E-502a7021b955526a808100ff54275761
+    source_ids:
+    - S-2d022eaff45d5e52b1aa4b49a83b26b4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2af9aef2b489747cc5b249526f908eae58338925
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

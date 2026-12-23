@@ -1,0 +1,11 @@
+id: E-9d428718087e55bfa08f17b22b4f5ac6
+kind: statement
+summary: What exact condition must be preserved in the residual statement?
+source_ids:
+- S-72dc3097acfe5d13b17267c9ff6f8835
+independent: false
+limitations:
+- Historical response to move 89. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-14f3dbe85d855d63a771e49031d00ac2

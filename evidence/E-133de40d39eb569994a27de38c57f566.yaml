@@ -1,0 +1,19 @@
+id: E-133de40d39eb569994a27de38c57f566
+kind: external
+summary: The product of the integer rings Z_p makes simultaneous polynomial solvability
+  coordinatewise; this is the bridge from all p-adic integer solutions to one profinite
+  solution.
+source_ids:
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L09 correctly uses C03''s product
+  of integer rings for C10''s coordinatewise local roots. The row reuses the named
+  source construction/example rather than adding an independent investigation. Its
+  source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-84607ea6fdbd57b989c363cf369c7886
+claim_ids: []

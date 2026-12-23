@@ -1,0 +1,36 @@
+id: C-2196a4946fd6536599860ce9a2267c8b
+statement: 'Adynatos 9c29f8c · test: add a frozen transfer benchmark for integer impossibility
+  proofs (#29)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-733693d8bbc15b2f94de142144ce3327
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 9c29f8c · test: add a frozen transfer benchmark for integer
+        impossibility proofs (#29)'
+  provenance:
+    evidence_ids:
+    - E-733693d8bbc15b2f94de142144ce3327
+    source_ids:
+    - S-429002be969c56c3825b3cbba9db6019
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 9c29f8cc09af0268c66322405d0d605e3db0b00c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

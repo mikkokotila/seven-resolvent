@@ -1,0 +1,39 @@
+id: C-3ffed23c01f655559ba41a3343e15cc0
+statement: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ ∀ i ∈ Trials.cells 5 7,
+  ((Trials.incident (Trials.placements 5 7) i).map (Adynatos.Refutation.values f)).sum=1'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a00a73b173605533b06b59085b1082b2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for board
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ ∀ i ∈ Trials.cells 5
+        7, ((Trials.incident (Trials.placements 5 7) i).map (Adynatos.Refutation.values
+        f)).sum=1'
+  provenance:
+    evidence_ids:
+    - E-a00a73b173605533b06b59085b1082b2
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    - S-f1cf6c026a2b5be0b03ef49f0c4d0cb6
+    - S-1c42aca4968b5f90a62a0e71ec3f2cc7
+    - S-da3eb71dd142584ab696a92d3c2e1b49
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ba4dd1d785156667d865aa5b50620d6e4950c2498fbebb639e06e46af2dc6030
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

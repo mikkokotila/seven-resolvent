@@ -1,0 +1,35 @@
+id: C-c802d047aca652849e23d22b8267720d
+statement: 'Adynatos recorded IMPOSSIBLE for ∀ x y z : ℤ, x + y = (-241) → x^3+y^3+z^3
+  ≠ 921'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-67fea20de7dd55d6ad657438f179c308
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded IMPOSSIBLE for ∀ x y z : ℤ, x + y = (-241) → x^3+y^3+z^3
+        ≠ 921'
+  provenance:
+    evidence_ids:
+    - E-67fea20de7dd55d6ad657438f179c308
+    source_ids:
+    - S-3ad0b9bcfc0957c7947bf6a491c5cf29
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0493f7ee12f808f8bb066399b18ad13ee223bb06134ed3ff136140228eee0911
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

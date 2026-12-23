@@ -1,0 +1,43 @@
+id: C-23a4ea92c2fe52409408773e8436e461
+class: derived_inference
+statement: At PR 37 revision be1e17a6a57a56ba12405c5647ca634e65a7a7a4 the expanded
+  control 13abc=13(a+b+c)^3+1 was first reduced to two unbounded sign cases. Both
+  were proved. Checked.close_chain ends by applying the two branch proofs to the certified
+  implication and is a proof of the original impossibility over all integers. Lean
+  and Nanoda independently checked each stage with 3677, 2899 and 4830 declarations.
+uncertainty: medium
+evidence_ids:
+- E-dbb514a24f035772b6e94970ee4d9379
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - One designed composition control, independent of the source labels.
+    observed: {}
+  outcome:
+    name: Composition verified
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At PR 37 revision be1e17a6a57a56ba12405c5647ca634e65a7a7a4 the expanded
+        control 13abc=13(a+b+c)^3+1 was first reduced to two unbounded sign cases.
+        Both were proved. Checked.close_chain ends by applying the two branch proofs
+        to the certified implication and is a proof of the original impossibility
+        over all integers. Lean and Nanoda independently checked each stage with 3677,
+        2899 and 4830 declarations.
+  provenance:
+    evidence_ids:
+    - E-dbb514a24f035772b6e94970ee4d9379
+    source_ids:
+    - S-4e5a2ecda241570d99c9db15c76cd46d
+    derivation:
+      kind: calculated
+      method: Inspected checked source, initial and both subsequent audits and repeated
+        Nanoda replay.
+      inputs:
+      - reductions/linked/next/closed/Case0.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

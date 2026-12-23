@@ -1,0 +1,39 @@
+id: C-e227cb47d3a559d5a058fc3b0aeab7ee
+class: derived_inference
+statement: The Soviet Russian account of Delone and Faddeev describes effective reduction
+  for particular cubic equations via arithmetic structure. This is motivation for
+  studying what forms can be recovered, not an algorithm for arbitrary ternary inhomogeneous
+  equations.
+uncertainty: medium
+evidence_ids:
+- E-53c47b7566b953858ea7f1e5d88517f4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical account, Russian text printed p.190
+    observed: {}
+  outcome:
+    name: Russian mathematical chronicle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Soviet Russian account of Delone and Faddeev describes effective reduction
+        for particular cubic equations via arithmetic structure. This is motivation
+        for studying what forms can be recovered, not an algorithm for arbitrary ternary
+        inhomogeneous equations.
+  provenance:
+    evidence_ids:
+    - E-53c47b7566b953858ea7f1e5d88517f4
+    source_ids:
+    - S-1014eb8324ff5864bb3088589b04cf62
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.190, discussion of cubic equations
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

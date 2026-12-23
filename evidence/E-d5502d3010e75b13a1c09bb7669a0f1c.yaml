@@ -1,0 +1,15 @@
+id: E-d5502d3010e75b13a1c09bb7669a0f1c
+kind: derivation
+summary: A generic proof of class number one can use a small bound B and factorizations
+  of every rational prime up to B into elements of prime norm, up to units. Every
+  small prime ideal contains a rational prime in range and one of the factors, hence
+  equals its span.
+source_ids:
+- S-241952d92679596aafdc8f6814f240a9
+independent: false
+limitations:
+- Not necessary, ignores inert prime factors of higher residue degree. Need prove
+  the numerical bound for each field.
+premise_claim_ids: []
+claim_ids:
+- C-f84d49d05e6f580da0f38ede6b4a1ea7

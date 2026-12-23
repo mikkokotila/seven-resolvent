@@ -1,0 +1,12 @@
+id: R-37b71d4eeb615353a66f4e8789da2c6c
+from: C-b7e15d0f05c15377800372962edd7265
+to: C-b7e04fde16695e2f8a4b5841c7332e37
+reason: The archived implementation commit fixes the version of the method described
+  in the development report. Its scope limits reproduction of that comparison.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-5de93ff9103a5da89c4765d2de410623
+- E-91fdbbe77f0d526a89debdb0b5e2711d
+state: active

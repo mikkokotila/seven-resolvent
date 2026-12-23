@@ -1,0 +1,11 @@
+id: E-5e7a593b6b745190a94bce53f0f8215f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit117","offsetneg390","PROVED","Checked.offsetneg390"]]
+source_ids:
+- S-4c17d7f8a2cd52e4aa75c875f4bff1b5
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a85543a7a49459b9a27d001aa79a1424

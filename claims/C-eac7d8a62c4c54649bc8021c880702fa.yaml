@@ -1,0 +1,35 @@
+id: C-eac7d8a62c4c54649bc8021c880702fa
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^2+25=221*y^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4101f6e434675c988bf87992dd857eef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_221
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^2+25=221*y^2 → False'
+  provenance:
+    evidence_ids:
+    - E-4101f6e434675c988bf87992dd857eef
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ac80822c82377a22708888a26727e8346c4612d4cb91716f4fc75fc5913cfcf0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

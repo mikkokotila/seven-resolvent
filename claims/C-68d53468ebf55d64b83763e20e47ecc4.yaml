@@ -1,0 +1,39 @@
+id: C-68d53468ebf55d64b83763e20e47ecc4
+class: observed_fact
+statement: Canary transfer round 0 audited 24 records over four papers. 11 were supported
+  and 13 flagged for correction. The audit flags a coordinate problem in the printed
+  map for 8.11. The source caveat does not itself settle the theorem. Round one corrections
+  are live.
+uncertainty: medium
+evidence_ids:
+- E-65cc02e0a20a53508255fc8d6b8aff0b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Initial audit metadata only
+    observed: {}
+  outcome:
+    name: Canary audited first round
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary transfer round 0 audited 24 records over four papers. 11 were supported
+        and 13 flagged for correction. The audit flags a coordinate problem in the
+        printed map for 8.11. The source caveat does not itself settle the theorem.
+        Round one corrections are live.
+  provenance:
+    evidence_ids:
+    - E-65cc02e0a20a53508255fc8d6b8aff0b
+    source_ids:
+    - S-8bdc7b61bc4a5872a65a6578c94eda69
+    derivation:
+      kind: calculated
+      method: Verified immutable research and audit digests and complete ID coverage
+      inputs:
+      - godel/sources/transfer-audit.json C02,C03,C04 and canary/round-zero.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

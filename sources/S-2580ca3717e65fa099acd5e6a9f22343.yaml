@@ -1,0 +1,10 @@
+id: S-2580ca3717e65fa099acd5e6a9f22343
+kind: reasoning
+title: Conditional gap and its scope
+uri: null
+date: null
+locator: research/coupled/Survivors.lean and Windows.lean
+excerpt: Standalone Lean verified the conditional moving gap and conditional unbounded
+  exact-divisibility survivors both inside and outside it. Both use a single quotient.
+  The shift of h by 3u times a multiple of the modulus preserves Q modulo that modulus.
+access: inspected

@@ -1,0 +1,22 @@
+id: E-620a410485c55aeca575539256d55cb2
+kind: external
+summary: This recommendation follows from the formal certificate requirements and
+  the narrower hypothesis of the critical-extension lemma. No strategy is certified
+  here merely because many partial assignments or critical total assignments exist.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-f4e5adeb5fd250888a0ed56e8060961a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The recommendation compares
+  S-AD’s family obligations with S-U’s narrower extension lemma, using C02 and C10
+  as recorded premises. It is a source-based recommendation, not an independent experiment
+  or verified instance.'
+premise_claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13
+- C-ecfb149aafe35149968e55025dd849eb
+claim_ids:
+- C-4b0312dd089c5c6f8e3ae1dc438e857b

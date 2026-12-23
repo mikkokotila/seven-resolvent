@@ -1,0 +1,21 @@
+id: S-1a36ac2609cc59baaf035adf8024fa68
+kind: model
+title: The finite norm test survives conditionally
+uri: null
+date: '2026-12-22'
+locator: sha256:40ff16e00f871cf5235efc1470afae816346f473f8e443509520dba9e42e0435
+excerpt: 'C07 remains applicable under its local Eisenstein hypotheses. C17–C18 show
+  why the specific modulo-nine restriction cannot be carried across fields on that
+  basis alone.
+
+  Gödel · Move 159, 2026-12-22. Recorded ca159 and C12–C22 from RUN-e15be9cb5bb24e8f90540be9c202bcf0,
+  part 2 of 3, preserving Resolvent 1.5 envelopes by reference. C12–C13 retain their
+  ramified abelian degree-p hypotheses. C14–C16 are family-specific. C17–C18 invalidate
+  unrestricted Eisenstein transfer of the modulo-nine restriction. C19 concerns absolute
+  norms of p-primary units. C22 supplies a conditional subgroup description. Move
+  158''s C07 remains the general finite verification principle. Literature coverage
+  and benchmark standing remain unchanged.
+
+  Scope of the supplied findings from moves 158 and 159. Each branch retains its own
+  field hypotheses.'
+access: inspected

@@ -1,0 +1,12 @@
+id: E-e1b6566f5ea25d94a54d9c3257511ab6
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","control_residue","UNKNOWN",null]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-dcd871cfb08356a8a7785b4b8e7a674c

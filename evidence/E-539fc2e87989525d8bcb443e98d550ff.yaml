@@ -1,0 +1,16 @@
+id: E-539fc2e87989525d8bcb443e98d550ff
+kind: statement
+summary: Results by export, case, status and theorem · [["audit12","even_odd","UNKNOWN",null],["audit13","even_odd","PROVED","AdynatosClaim_even_odd"],["audit50","even_odd","PROVED","AdynatosClaim_even_odd"],["audit51","even_odd","PROVED","AdynatosClaim_even_odd"],["audit185","even_odd","PROVED","AdynatosClaim_even_odd"]]
+source_ids:
+- S-0129c4f9960e5fefacd2521eff5c29c3
+- S-09ca4a0f21d65c3098921401a6e00dc3
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-f6c6cfb39d985c6c998acc927928768f

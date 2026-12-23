@@ -1,0 +1,37 @@
+id: C-eca31d88049c5e70bc196254302c0b8c
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, (x+1)^3+2*y^3+4*z^3=0 → x≠0
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6fe27cf5cfb654e0903a8eccc092ced8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_translated
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, (x+1)^3+2*y^3+4*z^3=0 → x≠0
+        → False'
+  provenance:
+    evidence_ids:
+    - E-6fe27cf5cfb654e0903a8eccc092ced8
+    source_ids:
+    - S-7aeeaa02fb97582c8795f389dee4f344
+    - S-4830ffd165335f04b625a28b6c54d879
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5915fd69c15936b60e223b7b05c5707b5f94c1f444ddd4a304aa12595995dad3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

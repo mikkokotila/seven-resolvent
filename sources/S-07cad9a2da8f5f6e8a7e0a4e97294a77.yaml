@@ -1,0 +1,10 @@
+id: S-07cad9a2da8f5f6e8a7e0a4e97294a77
+kind: reasoning
+title: Reopening boundary
+uri: null
+date: null
+locator: godel/Scope.lean
+excerpt: The checked reuse lemma transports a block to new premises when the very
+  same compatible family satisfies those premises. This supplies a precise sufficient
+  condition for reuse.
+access: inspected

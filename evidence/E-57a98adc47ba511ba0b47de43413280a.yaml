@@ -1,0 +1,16 @@
+id: E-57a98adc47ba511ba0b47de43413280a
+kind: derivation
+summary: Final parity-screened export passed Lean and Nanoda and independent recheck.py,
+  16 roots and 18393 declarations. Across the seven targets it verifies unbounded
+  exclusions with compatible local answers, and one explicit exclusion apiece with
+  residues pinned modulo 27k. For 114, z=66407583497327836883 forces signed sum −71379712406811738311
+  and fails modulo 5. Final smallest witness moduli are 5,7,13,11,13,19,19. This updates
+  screen44 where 13 also works at 114. All seven original obligations are UNKNOWN.
+source_ids:
+- S-a6174671c51c5d469e6600d17b3e3dda
+independent: false
+limitations:
+- Local compatibility with prescribed residues does not supply an integer point.
+premise_claim_ids: []
+claim_ids:
+- C-674e26dd676c52d9a80125541a4d05a4

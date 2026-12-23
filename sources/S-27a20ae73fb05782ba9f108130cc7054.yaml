@@ -1,0 +1,19 @@
+id: S-27a20ae73fb05782ba9f108130cc7054
+kind: model
+title: Gödel · A separate Brauer construction is documented
+uri: null
+date: '2026-12-22'
+locator: sha256:fbbc2d2b7b3c1096f8f60ba2c4bfd344d9ea6ec040886f86cb428213889e698b
+excerpt: 'The review supports the norm formulation and documents a separate Brauer
+  construction. The idèle contradiction remains conditional on the lemma attributed
+  to Cassels and Guy.
+
+  Gödel · Move 193, 2026-12-22. Outer claim ca193. Canary RUN-4725a5275a4d4f6095be774c15807fbc,
+  part 1 of 3, records C01–C10 of 28 reported literature claims. The norm identity,
+  conditional idèle contradiction and separate Brauer constructions have distinct
+  scopes. Preserve the independently reported affine verification of move 188 and
+  the standing of move 192. No benchmark change.
+
+  The supplied review separates the mathematical formulation, the attributed obstruction
+  and the Brauer constructions. Each retains its own hypotheses.'
+access: inspected

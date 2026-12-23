@@ -1,0 +1,42 @@
+id: C-9b8ec9abd6ae54f0b8fcce0173bb5b81
+statement: The first corrected audit marked C01 supported within its stated scope.
+  Lyczak, Mitankin and Uppal (2026, Section 2) define the integral Brauer-Manin condition
+  for a fixed integral model by requiring the sum of local invariants to vanish for
+  every Brauer class.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-91d5034d48a1582db6ad1eede0e06924
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C01 supported within its stated scope.
+        Lyczak, Mitankin and Uppal (2026, Section 2) define the integral Brauer-Manin
+        condition for a fixed integral model by requiring the sum of local invariants
+        to vanish for every Brauer class.
+  provenance:
+    evidence_ids:
+    - E-91d5034d48a1582db6ad1eede0e06924
+    source_ids:
+    - S-62efea79d8b85a83ae4139a99f5497de
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C01 / W4388788894-p0009,
+        W4388788894-p0012, W4388788894-p0043, W4388788894-p0045, W4388788894-p0048,
+        W4388788894-p0049, W4388788894-p0050
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

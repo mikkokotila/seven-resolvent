@@ -1,0 +1,11 @@
+id: S-302c50ebc015543bbce1c340db26ba33
+kind: reasoning
+title: Rerun
+uri: null
+date: null
+locator: global-cubics/audit_tests.py and post3.log
+excerpt: The current test ledger shows 197 passes from 31 modules. Three module runner
+  labels marked FAIL because a PASS line followed the unittest OK line. Direct inspection
+  confirms all 31 OK and zero skips. Updated depth 3 replay verified 72029 declarations.
+  The larger table and depth 6 rerun are in progress.
+access: inspected

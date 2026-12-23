@@ -1,0 +1,39 @@
+id: C-04d9406f970d5a4e99d86b730ad17a70
+class: observed_fact
+statement: Frozen depth three improved from eight to twelve proofs of the seventeen
+  known impossibilities with zero of seven represented controls closed. AdynatosClaim_equalA,
+  AdynatosClaim_equalB, AdynatosClaim_equalC and AdynatosClaim_fermat use the new
+  steps. Lean and Nanoda passed all twelve roots.
+uncertainty: medium
+evidence_ids:
+- E-60cd546f5a1b5bcd9e01eaeb020f3985
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Frozen cases.json unchanged at a30b1a8. Working branch feat/transport-refutations.
+    observed: {}
+  outcome:
+    name: Checked benchmark
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Frozen depth three improved from eight to twelve proofs of the seventeen
+        known impossibilities with zero of seven represented controls closed. AdynatosClaim_equalA,
+        AdynatosClaim_equalB, AdynatosClaim_equalC and AdynatosClaim_fermat use the
+        new steps. Lean and Nanoda passed all twelve roots.
+  provenance:
+    evidence_ids:
+    - E-60cd546f5a1b5bcd9e01eaeb020f3985
+    source_ids:
+    - S-a4e412a936e15caaab3cf26fdcf86f8a
+    derivation:
+      kind: calculated
+      method: Inspect search traces, lean and nanoda checks for all original roots
+      inputs:
+      - global-cubics/benchmark/audit.json and Claims.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

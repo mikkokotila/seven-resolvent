@@ -1,0 +1,11 @@
+id: E-7b25e523e20251c5a5c1da10529bfda0
+kind: statement
+summary: Identify a falsification test for this proposed quantifier claim.
+source_ids:
+- S-8edb8e6682a45b8693bf1d17519eb978
+independent: false
+limitations:
+- Historical response to move 48. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-9c855872afa959ecaf6df2d69beae3ca

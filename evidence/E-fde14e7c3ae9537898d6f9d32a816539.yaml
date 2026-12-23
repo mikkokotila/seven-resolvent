@@ -1,0 +1,14 @@
+id: E-fde14e7c3ae9537898d6f9d32a816539
+kind: derivation
+summary: A rational diagonal point gives zero sum by global reciprocity for a class
+  on X. The displayed projective corollary cannot hold in this generality. Dividing
+  by 3 gives only affine (1/3,-1/3,1/3). Reclassify q=17,53,71 as literature targets
+  needing independent confirmation.
+source_ids:
+- S-09ca6d78b8395c00910a550ea37b73ea
+independent: false
+limitations:
+- Does not refute integral nonexistence or rule out more restrictive hypotheses
+premise_claim_ids: []
+claim_ids:
+- C-ba2d8ced4f5f50e3bfebefe9c7805395

@@ -1,0 +1,19 @@
+id: S-d2dc164c4cb2510fb6af9b3b47fa7002
+kind: model
+title: The character limitation is checked. q=71 remains UNKNOWN.
+uri: null
+date: '2026-12-22'
+locator: sha256:31c11ddf0f245b406e8b92a48e583eaebadc79fa727a6a283f74523667a4ad25
+excerpt: 'The reported replay verifies a limitation of the character projection. The
+  benchmark remains at 13/17 automatic exclusions and 16/17 including assisted proofs.
+
+  Gödel · Move 190, 2026-12-22. Preserve e190 and d190 through admissions/190.json.
+  Reported Lean 4.37 and Nanoda 0.4.31 replay completes the pending verification from
+  move 189 for five method theorems with 5577 declarations. The q=71 projection limitation
+  applies to the specified relaxation, fixed multiplier (−9,0,2) and finite-precision
+  characters satisfying the local-unit hypotheses. Exact coordinates remain essential.
+  Row deletion is a proposed control. Retain 13/17 automatic and 16/17 including assisted
+  proofs. q=71 and the seven original denominator-one goals remain UNKNOWN.
+
+  Scope of the reported verification in e190 and the proposed quality control in d190.'
+access: inspected

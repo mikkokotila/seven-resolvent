@@ -1,0 +1,36 @@
+id: C-4eec3d4634f95bdeb69dc859a7f6f5f3
+statement: Research report a31 · The next step was to derive exhaustive alternatives
+  and require a checked cover before closing a goal.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-917b1c4e2492584aa644c847097b68ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a31
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a31 · The next step was to derive exhaustive alternatives
+        and require a checked cover before closing a goal.
+  provenance:
+    evidence_ids:
+    - E-917b1c4e2492584aa644c847097b68ea
+    source_ids:
+    - S-8dc7292729ab565f9993fe416de529ef
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T20:55:56.736Z / a31
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

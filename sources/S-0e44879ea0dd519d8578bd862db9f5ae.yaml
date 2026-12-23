@@ -1,0 +1,10 @@
+id: S-0e44879ea0dd519d8578bd862db9f5ae
+kind: reasoning
+title: First prototype
+uri: null
+date: null
+locator: engine/power_transport.py and global-cubics/power.log
+excerpt: Test pullback of a checked nonzero power obstruction using signed integral
+  monomials, with exact content cancellation, uneven exponents, permutations and dropped
+  nonzero premises.
+access: inspected

@@ -1,0 +1,11 @@
+id: Q-843fcb6a53ae5513b23018878a39ef27
+question: Can a checked witness invalidate an entire class of arguments and guide
+  the next proof step without implying axiomatic independence?
+claim_ids:
+- C-a69fff00d2e55a189e1c5db5e17cac91
+- C-82783c12f14053a79bdd72df46e12a9c
+- C-763e8bc1d766593f81e30efae6c5d91e
+- C-2ae25aa1c2f65dc3867cd3919f78a39f
+- C-eb14486cfe6f50aa93f07a2cfeb75390
+- C-4295201acb315493962c5edb0d477eff
+state: open

@@ -1,0 +1,15 @@
+id: E-800589eae0b758da957fb69c1cfab68b
+kind: derivation
+summary: Default theorem search checked the new signed product rule on three transformed
+  true claims and left a represented control open. The finite proof API passed Nanoda.
+  Lean rejected both a missing child and the x=0 leaf reused to exclude the valid
+  x=1 branch. 128 independent three-bit truth tables agreed and 343 represented signed
+  factor triples stayed open.
+source_ids:
+- S-71a1d794a02855ac8801ca7bb3cd33f3
+independent: false
+limitations:
+- Full regression and learned-tree benchmark replay pending. Unbounded seven UNKNOWN.
+premise_claim_ids: []
+claim_ids:
+- C-15406e56753d51baaf478270856a4acd

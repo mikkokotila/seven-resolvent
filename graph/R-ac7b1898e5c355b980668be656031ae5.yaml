@@ -1,0 +1,12 @@
+id: R-ac7b1898e5c355b980668be656031ae5
+from: C-6f3bca1e8a35549b8387cd16d5789d8b
+to: C-8121d09574815a3fb50f41209172c2a0
+reason: Proposed by the unfinished source review. The explicit pure cubic norm polynomial
+  is the algebraic prerequisite of both displayed binary norm identities.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7bfc771057845ebe988916e68da2d3c4
+- E-aed1342f31115a1981adb04869d68ae6
+state: active

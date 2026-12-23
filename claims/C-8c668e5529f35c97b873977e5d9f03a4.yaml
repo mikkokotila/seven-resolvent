@@ -1,0 +1,49 @@
+id: C-8c668e5529f35c97b873977e5d9f03a4
+class: derived_inference
+statement: 'For a fixed finite system f₁,…,f_s ∈ Z[x₁,…,x_d] simultaneously solvable
+  modulo every positive integer, the closed sets C_m = {a ∈ Ẑ^d : f_i(a) ≡ 0 mod
+  m for every i} have the finite intersection property, by applying the inverse-limit
+  framework of Cégielski, Grigorieff and Guessarian (2015).'
+uncertainty: medium
+evidence_ids:
+- E-be528f1e841b5a248f60b68213544e57
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For a fixed finite system f₁,…,f_s ∈ Z[x₁,…,x_d] simultaneously solvable
+        modulo every positive integer, the closed sets C_m = {a ∈ Ẑ^d : f_i(a) ≡
+        0 mod m for every i} have the finite intersection property, by applying the
+        inverse-limit framework of Cégielski, Grigorieff and Guessarian (2015).'
+  provenance:
+    evidence_ids:
+    - E-be528f1e841b5a248f60b68213544e57
+    source_ids:
+    - S-6c5b652d04915c3cb2db2b9747351dc5
+    - S-73e5bf809335564f952140e3c420c08b
+    - S-1ec9c355474e55b289fbb6fa1195f9ab
+    - S-673564a8942c5389afd5ae949b33e1f6
+    - S-e045c734ea7455b384e6a6d4303c98d2
+    - S-b1bf67e19d885e3a8a1e9c315ed45275
+    - S-000c3498b0805aa68714c2457bfc7e8c
+    - S-59c6e3d4df2350a2a05e50b81ac12733
+    - S-60c9f568c58752adafef384d18e2bdff
+    - S-84c299ff3fbe5fa49689a3e48430c70a
+    - S-6ee0ddf5a1b25df7a7e132e563751bad
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

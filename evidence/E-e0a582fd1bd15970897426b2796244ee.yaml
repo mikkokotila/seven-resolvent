@@ -1,0 +1,12 @@
+id: E-e0a582fd1bd15970897426b2796244ee
+kind: external
+summary: The equal coefficient family has no integral points by the integral Brauer-Manin
+  obstruction in section 6.
+source_ids:
+- S-4df9fc9a4850501c9b355d6f52fad58d
+independent: false
+limitations:
+- No evidence yet for any new Lean proof.
+premise_claim_ids: []
+claim_ids:
+- C-5ff40780a4cf539e95241966802bd6ad

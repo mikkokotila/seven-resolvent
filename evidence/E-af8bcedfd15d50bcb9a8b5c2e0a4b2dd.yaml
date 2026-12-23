@@ -1,0 +1,11 @@
+id: E-af8bcedfd15d50bcb9a8b5c2e0a4b2dd
+kind: statement
+summary: Results by export, case, status and theorem · [["audit90","rational","PROVED","Check.rationalBase"]]
+source_ids:
+- S-3b1369e511b45effb7716f4c6f58963a
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-91a8a3ec5a29594d80f66d218d4fa0be

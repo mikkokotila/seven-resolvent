@@ -1,0 +1,10 @@
+id: S-b53160764756566399fa47aa578bc968
+kind: reasoning
+title: Second case
+uri: null
+date: null
+locator: global-cubics/cg.py
+excerpt: If 5x³+9y³+10z³=12 then x,z=2 mod 3, y=2 mod 5 and y odd. Let B=(b²-3y)/(27+15b+8b²),
+  A=(x+az)/(1+a). B is integral and adj(B) primitive since adj(b²-3y)=(9y²,6,3y) and
+  N(B) prime to 3. N(A)=N(B). The new character sum is 2 on every such residue class.
+access: inspected

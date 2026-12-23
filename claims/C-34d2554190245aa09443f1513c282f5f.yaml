@@ -1,0 +1,39 @@
+id: C-34d2554190245aa09443f1513c282f5f
+class: derived_inference
+statement: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q, identified
+  by Sato (2014), existence of a projective Q-point is equivalent to existence of
+  a nonzero integer quadruple satisfying the homogeneous equation, without fixing
+  any coordinate to 1.
+uncertainty: medium
+evidence_ids:
+- E-f734690ace555fd5adf583f992d3a6de
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C6 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q,
+        identified by Sato (2014), existence of a projective Q-point is equivalent
+        to existence of a nonzero integer quadruple satisfying the homogeneous equation,
+        without fixing any coordinate to 1.
+  provenance:
+    evidence_ids:
+    - E-f734690ace555fd5adf583f992d3a6de
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

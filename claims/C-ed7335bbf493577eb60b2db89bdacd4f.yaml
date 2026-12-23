@@ -1,0 +1,34 @@
+id: C-ed7335bbf493577eb60b2db89bdacd4f
+statement: Adynatos recorded PROVED for Controls.Local (fun t v => 4*(t^2+1)*v*(v+t)-(t^2+1)*(t^4+14*t^2+1))
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3724704723d45a5bab4190423e87ebe2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quarticLocal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Controls.Local (fun t v => 4*(t^2+1)*v*(v+t)-(t^2+1)*(t^4+14*t^2+1))
+  provenance:
+    evidence_ids:
+    - E-3724704723d45a5bab4190423e87ebe2
+    source_ids:
+    - S-024cfe167bf753c59ff311f72b81c6d3
+    - S-b62f9d710615578eb246a7ddf5434b36
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e4bec691e9c17cc48231319c035e2c65a29b194ecb5c3ed40f22cadf8f6c9903
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

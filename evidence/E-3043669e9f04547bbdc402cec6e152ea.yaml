@@ -1,0 +1,19 @@
+id: E-3043669e9f04547bbdc402cec6e152ea
+kind: statement
+summary: 'Source fidelity: the introduction fixes nonzero integer coefficients, gcd(a1,a2,a3)=1
+  and the Z-model defined by the displayed equation. Standalone wording retains the
+  integer representation endpoint and exact normalization. E22 is direct documentary
+  evidence. The outgoing L20/L21 use the equation in the two norm rewrites; they do
+  not assert that every coefficient quadruple in those deductions must satisfy this
+  normalization. Freshness: historical policy, source as_of 2026-06-01, null review_after,
+  correction trigger and rationale are consistent with the inspected edition; no reassessment
+  date has passed.'
+source_ids:
+- S-a36083abfe7e51a08d56e90dcabc024b
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-ce44324dcf9c52f1873aa94014f7f41f

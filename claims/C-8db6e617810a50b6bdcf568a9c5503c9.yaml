@@ -1,0 +1,44 @@
+id: C-8db6e617810a50b6bdcf568a9c5503c9
+class: observed_fact
+statement: Lean compiled the universal cubic-order lift. A cubic order with positive
+  d has a finite table of required lifts up to 6d as a premise, together with a no-root
+  modulus. A box collision supplies a small nonzero multiplier. Mixed adjugates and
+  a common factor lemma give a strictly smaller multiplier for each excess prime,
+  preserving AB=ZD. The result gives N(C)=m, AB³=Z³C for a primitive input with N(A)=m
+  Z³.
+uncertainty: medium
+evidence_ids:
+- E-1d694e2d8efa582c869bd798d313a800
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos.Pure.lift under all its hypotheses in scratch Lean work
+    observed: {}
+  outcome:
+    name: Cubic order lift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled the universal cubic-order lift. A cubic order with positive
+        d has a finite table of required lifts up to 6d as a premise, together with
+        a no-root modulus. A box collision supplies a small nonzero multiplier. Mixed
+        adjugates and a common factor lemma give a strictly smaller multiplier for
+        each excess prime, preserving AB=ZD. The result gives N(C)=m, AB³=Z³C for
+        a primitive input with N(A)=m Z³.
+  provenance:
+    evidence_ids:
+    - E-1d694e2d8efa582c869bd798d313a800
+    source_ids:
+    - S-3d03d4f3fc405725a33b877e4b82e8bb
+    derivation:
+      kind: calculated
+      method: Compile all six stages with pinned Lean.
+      inputs:
+      - global-cubics/PureRing, PureCommon, PureFactor, PureLift, PureReduce and PureBox
+        lean files and compilation logs
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,21 @@
+id: S-c8ebe1eac413572ebb3f7cf0d8e592dd
+kind: model
+title: Projected-generator cancellation needs an admissible quotient theorem
+uri: null
+date: '2026-12-22'
+locator: sha256:f3091ef72fd7c5ebdcd76f721b644504c301ac2dfb023234ec202a0afdb2d32d
+excerpt: 'The proposed descent can avoid assigning characters to every ideal. Its
+  decisive obligation is proving that division produces admissible generators in the
+  actual target orders, with the required character sum preserved.
+
+  Gödel · Move 140, 2026-12-22. Preserve e140 and d140 through admissions/140.json.
+  Local compilation reportedly establishes the two norm-power congruences and character
+  vanishing in the specified coordinates. Projected-generator cancellation is proposed
+  as an alternative to global character assignment. Exact quotient admissibility,
+  unit adjustment, inverse-class coverage and universal root correspondence remain
+  outstanding. Retain 13 reported engine proofs among 17 frozen targets, q=71 as the
+  obstruction control and all seven original denominator-one goals as UNKNOWN.
+
+  Proposed proof structure for d140. The local norm result supports the principal
+  step. The remaining implications require separate certificates.'
+access: inspected

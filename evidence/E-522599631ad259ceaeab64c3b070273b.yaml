@@ -1,0 +1,29 @@
+id: E-522599631ad259ceaeab64c3b070273b
+kind: external
+summary: 'C17 supplies a prerequisite used in the deduction of C18: Compare the explicitly
+  identified families only: 4 is outside the stated residue set. The determinant method
+  still applies to both settings; the stronger subgroup restriction needs additional
+  hypotheses.'
+source_ids:
+- S-8843aaf71e3850328978b521f8a9531a
+- S-ac2c466708265b74be9045704656308f
+- S-49435e20225f5553b017f31936beba66
+- S-0f44e1bc2ad45ff2b0596f600387ce8b
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C18. It documents
+  a logical prerequisite, not a second study or independent corroboration of C18.
+  Multiple reports here supply complementary algebraic prerequisites or context. Their
+  explicit shared classical ancestry precludes treating the source count alone as
+  independent support.'
+premise_claim_ids:
+- C-970362fac10154998f023a5477735ccc
+- C-2705800ce48c55aeb3fc7e2a1d9bea7a
+claim_ids: []

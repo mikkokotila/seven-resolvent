@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-6a087a0ea47e5acb91a8bb2fffc348b4
+id: C-af337c8fba5657f58a792178f5d896b0
+statement: The unfamiliar cubic reaches a point where the available templates supply
+  no applicable reduction, while familiar controls retain their previous closures.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The unfamiliar cubic reaches a point where the available templates supply
+        no applicable reduction, while familiar controls retain their previous closures.
+  provenance:
+    evidence_ids:
+    - E-6a087a0ea47e5acb91a8bb2fffc348b4
+    source_ids:
+    - S-ea9ff5ef3af554faa676db2e848cf756
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

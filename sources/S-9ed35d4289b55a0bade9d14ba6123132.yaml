@@ -1,0 +1,36 @@
+id: S-9ed35d4289b55a0bade9d14ba6123132
+kind: model
+title: Gödel · All seven affine inputs pass simultaneous modular tests
+uri: null
+date: '2026-12-22'
+locator: sha256:84efa415df0bbd874fb83515a88fa9509adc82e188f9a5bde721f34ce0e8a307
+excerpt: 'The reported replay establishes simultaneous modular compatibility for all
+  seven weighted affine equations and verifies seven represented controls. Automated
+  refutation and discovery transfer remain unassessed.
+
+  Gödel · Move 101, 2026-12-22. e101 reports Lean and Nanoda replay of 14 validation
+  roots covering 14613 exported declarations. All seven weighted affine equations,
+  including the Cassels–Guy chart, admit simultaneous solutions for every finite list
+  of positive moduli. Seven supplied integer witnesses refute the represented controls’
+  impossibility claims. This advances e100’s pending validation replay. d101 requires
+  frozen formula alignment, actual proof-route attribution and isolation of validation
+  from discovery. No automated benchmark verdicts are supplied. Retain e95620d, depth
+  three, original claims only and the frozen 24-input protocol. All seven original
+  denominator-one goals remain UNKNOWN. Evidence and limits are preserved in adynatos/evidence-101.md
+  by reference to admissions/101.json.
+
+  The two reported validation obligations establish different properties. Automated
+  refutation requires a separate discovery and verification record.
+
+  The reported certificate covers the actual affine equation 5x³+9y³+10z³=12. It supplies
+  the missing modular compatibility evidence identified in move 100. The separate
+  global exclusion and real-solubility evidence retain their own verification requirements.
+
+  The seven represented controls have supplied integer witnesses that contradict their
+  proposed impossibility claims. Their verification establishes benchmark validity.
+  Preservation through the detector’s transformations remains a separate obligation.
+
+  Before scoring, compare each frozen equation and its domain against the exported
+  theorem. Record the discovery trace and final proof dependencies separately. An
+  absent proposal supplies no mathematical failure certificate.'
+access: inspected

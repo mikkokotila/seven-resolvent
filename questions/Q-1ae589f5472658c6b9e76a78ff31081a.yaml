@@ -1,0 +1,10 @@
+id: Q-1ae589f5472658c6b9e76a78ff31081a
+question: Which exact identity, test of strictness against compatible prior models,
+  and fail-fast soluble controls should we use? Prioritize an actual proof over reformulations.
+claim_ids:
+- C-e076061d08bf5f32bf4bd5ba93009a7e
+- C-cc0b8b6d34b5553e81e3260320f1981b
+- C-268d0c1869d85a91bf3af02c08694dd3
+- C-bddabbde0dba55619b65c0ee76c74528
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

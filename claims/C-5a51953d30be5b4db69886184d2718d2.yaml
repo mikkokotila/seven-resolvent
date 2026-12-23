@@ -1,0 +1,37 @@
+id: C-5a51953d30be5b4db69886184d2718d2
+class: observed_fact
+statement: Development Lean accepts both character laws, reducing the mod 9 product
+  to normalization by units and 9^4 digit cases. The unit orbit proof applies on the
+  full infinite norm ±1 sets using the positive units (5,4,3) and (109,60,33).
+uncertainty: medium
+evidence_ids:
+- E-a40e211a035d5558a73b22fd33107aac
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Rules 2 3 two and Rules 6 3 six for the benchmark cubic orders.
+    observed: {}
+  outcome:
+    name: Character verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts both character laws, reducing the mod 9 product
+        to normalization by units and 9^4 digit cases. The unit orbit proof applies
+        on the full infinite norm ±1 sets using the positive units (5,4,3) and (109,60,33).
+  provenance:
+    evidence_ids:
+    - E-a40e211a035d5558a73b22fd33107aac
+    source_ids:
+    - S-a61c6a298c195e50a5e82ad8e31fde5a
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/{Product,CharacterLaws,SurfaceUnits}.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-1978249b4cae5ca5a36b69b7e24383da
+kind: statement
+summary: Which finite check should the reusable engine generate so a bad witness cannot
+  certify a false implication?
+source_ids:
+- S-c31e7fba63d8508db1717d9521eedd98
+independent: false
+limitations:
+- Historical response to move 177. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-6b532e1f213a5eaf96646a47926f3675

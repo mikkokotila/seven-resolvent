@@ -1,0 +1,10 @@
+id: S-4b704c5cc26058de9109dcc035d62eda
+kind: reasoning
+title: Nietslov README
+uri: null
+date: null
+locator: README.md lines 3–25
+excerpt: Current Nietslov documentation includes discovery of representations, solving
+  and certificates including some exclusions. Distinguish the engines by the goal
+  and proof obligation, not by whether either ever proves an exclusion.
+access: inspected

@@ -1,0 +1,37 @@
+id: C-de2b27d8986c53f0b6f2f82d664eef60
+statement: Milfoil guidance at move 118 — Yes, conditionally. First establish character
+  cancellation on principal ideals of the compositum. This determines whether ordinary
+  ideal classes suffice or a ray class certificate is needed.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e4c144fb522d5fe5b9d6200739ae9d5a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 118. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A finite class certificate could cover primes above 97
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 118 — Yes, conditionally. First establish character
+        cancellation on principal ideals of the compositum. This determines whether
+        ordinary ideal classes suffice or a ray class certificate is needed.
+  provenance:
+    evidence_ids:
+    - E-e4c144fb522d5fe5b9d6200739ae9d5a
+    source_ids:
+    - S-b5072fa457465b4d8dd13406b6dac402
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2f2ec77a1c456abccb57836fb02a07d6c0cf93b5f9b67edf16413b6a014c60e9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

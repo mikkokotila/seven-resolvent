@@ -1,0 +1,41 @@
+id: C-9bcf1dee082a5e51933af273853258e7
+class: decision
+statement: Use the exact predicate d*Q=r and w^2=s^2+4Q, for integer monic quadratics
+  after extracting the common divisor d. Prove the integer equivalence including parity
+  and d=0. Search both polynomial tails by division or polynomial square approximation,
+  then check every remaining argument with its own quotient. Reject any uncovered
+  point.
+uncertainty: medium
+evidence_ids:
+- E-833f9836374759509dcfd55517b6e3bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Unbounded polynomial families and the residuals from the previous release.
+    observed: {}
+  outcome:
+    name: Coupled plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use the exact predicate d*Q=r and w^2=s^2+4Q, for integer monic quadratics
+        after extracting the common divisor d. Prove the integer equivalence including
+        parity and d=0. Search both polynomial tails by division or polynomial square
+        approximation, then check every remaining argument with its own quotient.
+        Reject any uncovered point.
+  provenance:
+    evidence_ids:
+    - E-833f9836374759509dcfd55517b6e3bd
+    source_ids:
+    - S-ac6f7a2ece95531bbb0f55a9df74c477
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/84.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-d528ae6fbc9e5538a507dcce1ad83b2e
+class: observed_fact
+statement: Proof record archive has 237 members with digest 4195a8620aeefcc43b58460a4c5c8ab606342935c52998f279cb9e60e829e251.
+  Rechecked statements, root lists, axioms, manifests and ZIP CRC. Four replayable
+  directories, one UNKNOWN-only follow-up.
+uncertainty: medium
+evidence_ids:
+- E-e37cb91b777657ee96ba86182fe12039
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Automatic archive
+    observed: {}
+  outcome:
+    name: Verified archive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Proof record archive has 237 members with digest 4195a8620aeefcc43b58460a4c5c8ab606342935c52998f279cb9e60e829e251.
+        Rechecked statements, root lists, axioms, manifests and ZIP CRC. Four replayable
+        directories, one UNKNOWN-only follow-up.
+  provenance:
+    evidence_ids:
+    - E-e37cb91b777657ee96ba86182fe12039
+    source_ids:
+    - S-08d89e37d31054f6a264cc5335df3ad1
+    derivation:
+      kind: calculated
+      method: Archive verification
+      inputs:
+      - Adynatos_Automatic/Adynatos-automatic.zip and transfer/bundle.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

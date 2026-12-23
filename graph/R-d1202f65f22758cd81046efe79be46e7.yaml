@@ -1,0 +1,11 @@
+id: R-d1202f65f22758cd81046efe79be46e7
+from: C-c0a0ce3e4bb5520e8fa34bcde54596f9
+to: C-485ea2d1cef35a0e868bf785ce9fb51c
+type: dependency
+spec: structural:strong:outward
+reason: The boundary-variable lemma turns that balanced support set into at least
+  e(G) literals in a clause.
+uncertainty: medium
+evidence_ids:
+- E-2b18088f04e35e779378cd9f9057ce29
+state: active

@@ -1,0 +1,12 @@
+id: Q-5848572dd0ef54769a971708ccec26a9
+question: What test of additional information would prevent equivalent reformulations
+  from being mistaken for stronger exclusions?
+claim_ids:
+- C-b22d7c43a94d50379b5dba674901ffd1
+- C-bc6bfd60ee2952dd89da40dedccad80a
+- C-41f2b01cf670564c94507944bde69b24
+- C-6cec607d86555fcc8fadaedaffdc4b3b
+- C-7f1c4821f8895093b1d80672cb2121f1
+- C-c8180bc4e47254d2874835bf0d0127b6
+- C-4295201acb315493962c5edb0d477eff
+state: open

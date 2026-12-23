@@ -1,0 +1,36 @@
+id: C-363c8b0bd4ca54ea80392d8570f9344b
+statement: 'Adynatos 513e2db · feat: discover intermediate premises and prove modular
+  contradictions (#1)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-25ff4996975d5e32b27b00937ea715e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 513e2db · feat: discover intermediate premises and prove modular
+        contradictions (#1)'
+  provenance:
+    evidence_ids:
+    - E-25ff4996975d5e32b27b00937ea715e0
+    source_ids:
+    - S-3f89317aa96f5acca27c594bf9b43bd7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 513e2db1bd19496eafabeb10eeb26c22bf942ddd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

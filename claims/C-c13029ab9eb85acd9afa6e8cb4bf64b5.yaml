@@ -1,0 +1,37 @@
+id: C-c13029ab9eb85acd9afa6e8cb4bf64b5
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2+23*y^2=29 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c52e5d0b18a25470a9625e689290fc9e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quadratic_form
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2+23*y^2=29 → False'
+  provenance:
+    evidence_ids:
+    - E-c52e5d0b18a25470a9625e689290fc9e
+    source_ids:
+    - S-1c412aff4c9057679bbd1f70127fef82
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-116c2959c80056f28e5ea6a0372b5d6e
+    - S-4a7c7fd9beb35021a986558723270945
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 33afc10ba314e790b24950647ba7af476db53783f08966d22a0ce6469ecf41cd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

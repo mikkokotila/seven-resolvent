@@ -1,0 +1,37 @@
+id: C-ade8b92ccc735c6699ce0f1d419cf3ad
+class: observed_fact
+statement: The Stanford Encyclopedia reports Mal'tsev's extension of compactness to
+  arbitrary signatures and its application to groups, followed by independent rediscovery
+  by Henkin and Robinson.
+uncertainty: medium
+evidence_ids:
+- E-e87a96ad44bc5bf8b60292092bc320ce
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical reception.
+    observed: {}
+  outcome:
+    name: First-order Model Theory
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Stanford Encyclopedia reports Mal'tsev's extension of compactness
+        to arbitrary signatures and its application to groups, followed by independent
+        rediscovery by Henkin and Robinson.
+  provenance:
+    evidence_ids:
+    - E-e87a96ad44bc5bf8b60292092bc320ce
+    source_ids:
+    - S-c57c141838a1558b83cd185e1d203c8f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - section 3.1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

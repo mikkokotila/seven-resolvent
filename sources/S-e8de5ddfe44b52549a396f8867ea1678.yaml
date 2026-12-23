@@ -1,0 +1,10 @@
+id: S-e8de5ddfe44b52549a396f8867ea1678
+kind: reasoning
+title: Relative prime release
+uri: null
+date: null
+locator: local-norm/joint/audit.json, joint.rechecked, prime45.log and t45.log
+excerpt: PR 45 merged as c6fbaa0 with authorized bit-mis self-approval. Two fresh
+  replays passed eight roots with Nanoda checking 71736 declarations. Four new tests
+  and six local norm regressions passed.
+access: inspected

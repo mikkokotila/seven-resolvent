@@ -1,0 +1,18 @@
+id: Q-c8fea9a83d285ad5920637eb7ecc7a7e
+question: Does the audited evidence exclude x³ + y³ + z³ = 627 for arbitrary signed
+  integers?
+claim_ids:
+- C-c271b305cccd5cd1b212d2eaef5d9296
+- C-0191ba43bdea5d53bc4c4b4822e374c3
+- C-89926562c9ad5a94a166a0c1bada3471
+- C-fe7ce70387aa5f88a392075bcae0208b
+- C-c0d46fe4f13052c4abc5b7cd1cb2c76c
+- C-34042c436eff58ac9eaccae4bf94cfe9
+- C-62aca5cf42035a57b15bbfd53d3845ca
+- C-4f16f2ab649558ac8b0db55a8f157d33
+- C-40716806cf365472b22aef8e3bba6561
+- C-61801460257c597b8f56c8b535f652fe
+- C-c39d667ecb1158feabea9840732587ac
+- C-9b375308f92359bd9973e04f54285fb6
+- C-33e3df9f686d5d9386b2d6afb0b980d1
+state: open

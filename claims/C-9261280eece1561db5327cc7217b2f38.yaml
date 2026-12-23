@@ -1,0 +1,38 @@
+id: C-9261280eece1561db5327cc7217b2f38
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, (x^2+2)*z+x*y=(x^2+1)^2+x^3
+  → y=x^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-498e877a6e965cdd9b42b0ebfa961c56
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for hiddenGap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, (x^2+2)*z+x*y=(x^2+1)^2+x^3
+        → y=x^2 → False'
+  provenance:
+    evidence_ids:
+    - E-498e877a6e965cdd9b42b0ebfa961c56
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 760927e86701ca09dabe7a051e265e5abddd662cbfb2d7ab27c50e77643a33e5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

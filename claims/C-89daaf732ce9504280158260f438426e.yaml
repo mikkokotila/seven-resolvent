@@ -1,0 +1,34 @@
+id: C-89daaf732ce9504280158260f438426e
+statement: 'Adynatos 917616b · feat: discover and certify polynomial reductions (#37)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7085bdfbb5905181b1bb8096b834b501
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 917616b · feat: discover and certify polynomial reductions (#37)'
+  provenance:
+    evidence_ids:
+    - E-7085bdfbb5905181b1bb8096b834b501
+    source_ids:
+    - S-e6014294dd6c5ceda7e3ab50e3d956e7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 917616b3d08ff8f82fbdccd13776e6e18b060611
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

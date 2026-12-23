@@ -1,0 +1,13 @@
+id: E-2d3a076bace95a31af781d5482c7840e
+kind: statement
+summary: Implement the signed quotient argument for all integer pairs on each chosen
+  z, with machine checked same-slice separation. Challenge on genuinely represented
+  controls. Run the full repository suite.
+source_ids:
+- S-8c15b200972c56f59afc448513143d78
+independent: false
+limitations:
+- This is not yet a full exclusion of all shifts or all r.
+premise_claim_ids: []
+claim_ids:
+- C-a96375edadac5751931915bd9614a75b

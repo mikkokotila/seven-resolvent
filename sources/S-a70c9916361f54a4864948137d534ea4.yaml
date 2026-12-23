@@ -1,0 +1,18 @@
+id: S-a70c9916361f54a4864948137d534ea4
+kind: model
+title: Gödel · PR 36 merged, seven goals remain UNKNOWN
+uri: null
+date: '2026-12-22'
+locator: sha256:6a9dcd8dd4011fbe32f448c1700ae6853e84bea8969e3ff332f6cdb142aa6300
+excerpt: 'The release receipt reports 157 passing local tests. The proved method limit
+  remains distinct from the unresolved exact unbounded remainder.
+
+  Gödel · Move 66, 2026-12-22. Release v66 reports PR 36 merged at a1fe5642bc11f93290e25a5f6b2a70f2d3624e6d,
+  with 157 local tests passing. Protocol c66 reports 21 supported statements admitted
+  exactly once across moves 64–65 and nine withheld. Both receipts and their limitations
+  are recorded in adynatos/evidence-66.md. The proved finite-projection method limit
+  retains its scope. All seven unrestricted integer goals remain UNKNOWN.
+
+  The supplied protocol receipt c66 reports the disposition of the partial Canary
+  edition following its initial audit and two dependency rechecks.'
+access: inspected

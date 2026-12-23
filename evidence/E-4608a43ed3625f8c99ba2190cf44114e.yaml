@@ -1,0 +1,28 @@
+id: E-4608a43ed3625f8c99ba2190cf44114e
+kind: external
+summary: 'Direct comparison of source equations, without a claim-level prerequisite:
+  set a = E10, b = E01, c = E11, l = L, u = E21, v = E12 and D = a² + b². Equations
+  (4.10)–(4.11) give au + bv = R and −bu + av = S, where R = c(a² + b² + 3l²)/4 −
+  abl² and S = (a⁴ − b⁴ − 6a²l² + 8b²l² − 3l⁴)/8. For D ≠ 0 their unique solution
+  has v = (bR + aS)/D. Multiplying this expression by 8D gives 2a²bc + 2b³c + 6bcl²
+  + a⁵ − ab⁴ − 6a³l² − 3al⁴. The complete numerator printed in (5.2) is its negative:
+  ab⁴ − 2b³c − 2a²bc − a⁵ + 6a³l² − 6bcl² + 3al⁴. This polynomial comparison uses
+  neither F = 0 nor C1’s implication from original lengths. Formula (5.1) gives u
+  = (aR − bS)/D. The comparison is local to these printed formulas and does not verify
+  the remaining kernel equations.'
+source_ids:
+- S-ca923e041b0e5bff86f14695cf3f9cd1
+- S-8347f027957557c5ab1f3e3014766742
+- S-04ded54b60a852159087749c37f6b609
+- S-cc5f43ebe5355dd4abeb2561890ac9f1
+- S-0aead67565f25e278542d49687d85a76
+- S-5fb11be8d4b0563cbee97d4e32208727
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. E4 compares formulas inside
+  the same v1 report underlying E1-E3. Exact re-solving is a verification of that
+  shared formula set, not independent original-source corroboration.'
+premise_claim_ids: []
+claim_ids:
+- C-d29dee421a1b58bd82ac1595e8e42a23

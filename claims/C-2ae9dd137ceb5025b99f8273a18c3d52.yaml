@@ -1,0 +1,36 @@
+id: C-2ae9dd137ceb5025b99f8273a18c3d52
+class: observed_fact
+statement: Cassels credits Guy with the initial screening of surfaces and Conway with
+  bringing this example to him, then describes proving absence of a global point.
+uncertainty: medium
+evidence_ids:
+- E-6d4b254a478256659df22c9025cec260
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 1966 example as recalled by Cassels
+    observed: {}
+  outcome:
+    name: J. W. S. Cassels, Computer-aided serendipity, 1995
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cassels credits Guy with the initial screening of surfaces and Conway
+        with bringing this example to him, then describes proving absence of a global
+        point.
+  provenance:
+    evidence_ids:
+    - E-6d4b254a478256659df22c9025cec260
+    source_ids:
+    - S-a151ff321656531085fc0e67eeda455f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.195
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

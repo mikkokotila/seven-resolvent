@@ -1,0 +1,44 @@
+id: C-751a91f57b04550ab25e559acbc4d49a
+class: observed_fact
+statement: For the affine model v0^3+5*q*v2^3+4*q*v3^3=−2 with prime q≡8 (mod 9),
+  Lyczak, Mitankin and Uppal (2026, Proposition 8.3) show that evaluation of a generator
+  of Br(U)/Br(Q)≅Z/3Z on U(Z_5) is surjective onto {0,1/3,2/3}.
+uncertainty: medium
+evidence_ids:
+- E-4723aba99c1458a7a9902f0a3fc8ab3a
+- E-c31af6f7208f52609c603bae0a2d01d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the affine model v0^3+5*q*v2^3+4*q*v3^3=−2 with prime q≡8 (mod 9),
+        Lyczak, Mitankin and Uppal (2026, Proposition 8.3) show that evaluation of
+        a generator of Br(U)/Br(Q)≅Z/3Z on U(Z_5) is surjective onto {0,1/3,2/3}.
+  provenance:
+    evidence_ids:
+    - E-c31af6f7208f52609c603bae0a2d01d1
+    - E-4723aba99c1458a7a9902f0a3fc8ab3a
+    source_ids:
+    - S-59dbdfff059a5c1180fc794254efe7d7
+    - S-ed816e468eef52de94f4a4bd35c4826f
+    - S-ddd787936d0b5298bc8a610ff17ed7dd
+    - S-8d4a0f7bb1805b27ad02ceed4150040d
+    - S-4f657465c48959a9b475a4aba8ccc994
+    - S-a8dd28cd9323587f8fa30a06e06aba60
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

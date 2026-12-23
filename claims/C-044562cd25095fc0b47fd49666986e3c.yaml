@@ -1,0 +1,43 @@
+id: C-044562cd25095fc0b47fd49666986e3c
+class: decision
+statement: Discover polynomial frames by restricting the input to small integral affine
+  hyperplanes and grouping the restrictions that collapse to the same univariate polynomial
+  in a discovered parameter. Recover a common sum by solving a linear relation, then
+  check the full product identity from the original polynomial. Use a growth bound
+  on nonzero integer factors for a global refutation, and test the surviving unrestricted
+  region when growth fails.
+uncertainty: medium
+evidence_ids:
+- E-e514b5a9181951d08e6fe5aa8801431a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Small integral coefficient grammar, originally expanded polynomial equations
+    observed: {}
+  outcome:
+    name: Frame design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Discover polynomial frames by restricting the input to small integral
+        affine hyperplanes and grouping the restrictions that collapse to the same
+        univariate polynomial in a discovered parameter. Recover a common sum by solving
+        a linear relation, then check the full product identity from the original
+        polynomial. Use a growth bound on nonzero integer factors for a global refutation,
+        and test the surviving unrestricted region when growth fails.
+  provenance:
+    evidence_ids:
+    - E-e514b5a9181951d08e6fe5aa8801431a
+    source_ids:
+    - S-9e7f20e25c155b8db3002c082d71e966
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Prospective discovery experiment after a1fe564
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

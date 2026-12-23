@@ -1,0 +1,34 @@
+id: C-62677f58ebed5b1fb8d80ce2d09e73c0
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Limits (1,1,1) (114) 2
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-06fa52ffb9275c4d8973b30ca6be7c33
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Limits (1,1,1) (114) 2
+  provenance:
+    evidence_ids:
+    - E-06fa52ffb9275c4d8973b30ca6be7c33
+    source_ids:
+    - S-f9397e981a82500a9e60a343e51e5aaf
+    - S-7cd12ccd3faa5f14846b1b39157242bb
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 2bfb64af0b8951b5054ff0283f448c4f4dbf1f267155ac47941cfe87941a50dd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

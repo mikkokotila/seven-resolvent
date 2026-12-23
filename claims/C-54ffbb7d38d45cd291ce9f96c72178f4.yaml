@@ -1,0 +1,39 @@
+id: C-54ffbb7d38d45cd291ce9f96c72178f4
+statement: Milfoil guidance at move 76 — Yes. A quantified survival proof would establish
+  that no finite collection of the specified fixed modular tests and exact inequalities
+  can eliminate both tails. A failed search establishes only that its particular configuration
+  found no proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-3e6c42cfcbcb5c76ac459d370805899f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 76. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · A proof could establish a genuine modular limitation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 76 — Yes. A quantified survival proof would establish
+        that no finite collection of the specified fixed modular tests and exact inequalities
+        can eliminate both tails. A failed search establishes only that its particular
+        configuration found no proof.
+  provenance:
+    evidence_ids:
+    - E-3e6c42cfcbcb5c76ac459d370805899f
+    source_ids:
+    - S-47d77457483c59c7b368d43dd9419dff
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b3e958eae883daaab59406b0d3ffae400191c1f41066210c1c292a93a3bcea8f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

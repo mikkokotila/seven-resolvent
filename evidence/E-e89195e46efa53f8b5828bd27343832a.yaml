@@ -1,0 +1,12 @@
+id: E-e89195e46efa53f8b5828bd27343832a
+kind: external
+summary: 'feat: certify divisibility and squareness on the same quotient (#39)'
+source_ids:
+- S-1f15d62ebcf25ed5b2045b829583ff36
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-cf2b8fb4dc16551dac36e38c1453202c

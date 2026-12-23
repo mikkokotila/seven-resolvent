@@ -1,0 +1,14 @@
+id: E-df0075587aae5c96b40b169b43f566fd
+kind: derivation
+summary: Use T itself as common generator on both sides. h=a+a² satisfies h³=6+6h,
+  h=b(T+1), a=h²-h-4. Hence T³=-3T²+(b-3)T+b over the second field. Its shift recurrence
+  has integral coefficients as on the first side. Verify the same index powers in
+  both bases from this recurrence.
+source_ids:
+- S-94f91552e8f451f9a8261184e989c9c1
+independent: false
+limitations:
+- Need basis and exact norm checking.
+premise_claim_ids: []
+claim_ids:
+- C-b39b522405665344bc707629a712095b

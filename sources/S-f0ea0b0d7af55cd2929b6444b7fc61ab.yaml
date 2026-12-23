@@ -1,0 +1,22 @@
+id: S-f0ea0b0d7af55cd2929b6444b7fc61ab
+kind: model
+title: Gödel · Keep the product and square tied to one exact quotient
+uri: null
+date: '2026-12-22'
+locator: sha256:88af5952d5d1ae727fa54c81a03af6687febffeb9fb1200699a723f3e5c254d8
+excerpt: 'Retain exact product divisibility and require its very same integer quotient
+  to produce an exact square. The reported survival theorem already accounts for simultaneous
+  modular tests of both identities.
+
+  Gödel · Move 78, 2026-12-22. e78 reports independently replayed simultaneous modular
+  survival with all exact band inequalities on both signs for all seven targets, across
+  14 relaxed branches and 3638 declarations. This advances h76 within its stated relaxation.
+  m78 reports successful rejection of the corrected type-mismatch mutation and passage
+  of the other 13 tests. Both records retain medium uncertainty and their original
+  envelopes in adynatos/evidence-78.md. Recommended next obligation is exact product
+  and square coupling through the same integer quotient. No independent replay here.
+  All seven original denominator-one goals remain UNKNOWN.
+
+  Proposed obstruction using the original pair-sum formulation from move 62. Its correspondence
+  with the precise signed branches still requires verification.'
+access: inspected

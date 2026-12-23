@@ -1,0 +1,13 @@
+id: E-9568eb2740aa5d8ca48e2677752730a4
+kind: statement
+summary: The offline CPython benchmark reported 5,382 questions on 18 systems or workloads
+  and 21,528 runs with no wrong decisions.
+source_ids:
+- S-71c04cd6434154949d46dbb38f532040
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-5125b9c7c5a45d1eb1c6474d28c5b4b3

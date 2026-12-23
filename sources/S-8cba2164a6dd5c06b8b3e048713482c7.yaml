@@ -1,0 +1,10 @@
+id: S-8cba2164a6dd5c06b8b3e048713482c7
+kind: reasoning
+title: Integration
+uri: https://github.com/Arithmology/Adynatos/pull/48
+date: null
+locator: local-norm/classes.log and batch48.log
+excerpt: PR 48 updated at c71f37b1204c679b23221e4e699097420a9d32cb including the four
+  exception witnesses. Lean compiled all nine roots conditional only on a Linked Tower
+  for 17,53. Independent rechecks are pending.
+access: inspected

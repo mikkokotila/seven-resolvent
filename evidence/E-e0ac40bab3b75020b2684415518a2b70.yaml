@@ -1,0 +1,14 @@
+id: E-e0ac40bab3b75020b2684415518a2b70
+kind: derivation
+summary: PR 48 updated at 2971cf2722812fc5099cea2c7bb6515274895ee7. The stage before
+  field construction passed independent replay for 72036 declarations. The depth-three
+  archive also passed a new Nanoda replay, 72029 declarations, 13 of 17 and all seven
+  controls unknown. The final linked replays are running.
+source_ids:
+- S-cca8a161aee4542083a37070fe2f11c1
+independent: false
+limitations:
+- The earlier replay is not evidence that the final unconditional exports passed.
+premise_claim_ids: []
+claim_ids:
+- C-dff4d5502a7457ca98edd5cf84c4efba

@@ -1,0 +1,17 @@
+id: S-454f83f6181e59abbcfc8c5cc8a81063
+kind: model
+title: Excluded primes still need class certificates
+uri: null
+date: '2026-12-22'
+locator: sha256:f086e3f866c04bb39bcd11cae3bc01b46362e7f07189527638fb3ee4cd688612
+excerpt: 'Require a certified zero-character representative of every bounded prime
+  ideal''s class or inverse class, including excluded primes. Removing the sole witness
+  must block certification.
+
+  Gödel · Move 129, 2026-12-22. Records e129 and d129 preserved through admissions/129.json.
+  Generic class coverage reportedly compiles in Lean. Numerical cutoff certification
+  remains proposed. Nanoda, both field applications and universal compatibility remain
+  pending. All seven denominator-one goals remain UNKNOWN.
+
+  Proposed acceptance rule for every prime ideal within the certified norm bound.'
+access: inspected

@@ -1,0 +1,34 @@
+id: C-cdca31ebea135a57b2b8d6d6f3914d4d
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, 2*y^2=(8*x^2-3)^3-93 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bc3b327c24645835819fb1d17361b03d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_scale
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, 2*y^2=(8*x^2-3)^3-93 → False'
+  provenance:
+    evidence_ids:
+    - E-bc3b327c24645835819fb1d17361b03d
+    source_ids:
+    - S-b1fb820da9ee50c6a75646c5b353fa04
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5061c990b4f8c164265d9d711b020e725eaba9db683b43231f07c7e65d7a9345
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

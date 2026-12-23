@@ -1,0 +1,24 @@
+id: E-3097be8ae5b4580981d2b1cad8829356
+kind: external
+summary: 'This is a derived weakening of the global-tautology premise used in the
+  publications: any hypothetical model of F reaches a listed case and contradicts
+  its refutation. It assumes the same F and the complete case list; disjointness is
+  not needed for this inference.'
+source_ids:
+- S-001a45d69b21592d82b64ed6df1b0e5c
+- S-b671b86743d25900bdc5de94e5b67a8a
+- S-e2673297ba7a52c49cad2e42b497f1e2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a source-bound synthesis
+  of already retained results from the identified families, not a new independent
+  study or replication. The underlying original-source family identities were checked,
+  rather than inferred from URLs, author counts or this audit session. Source support
+  and premise correctness are assessed separately in the associated claim check.'
+- 'Original evidence premises excluded: C15. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-824cde152fe85aa39ea560fd371c97af
+claim_ids:
+- C-047c17ef218751fc82ee99f46b0d81ac

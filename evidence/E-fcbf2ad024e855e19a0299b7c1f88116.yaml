@@ -1,0 +1,12 @@
+id: E-fcbf2ad024e855e19a0299b7c1f88116
+kind: statement
+summary: The saved exclusion for 13 uses residue 4 modulo 9. Summing three cube residues
+  from {0, 1, −1} cannot give it.
+source_ids:
+- S-74dc52237f6d519282385417067f1b90
+independent: false
+limitations:
+- Original 1–99 signed-integer control panel, with zero and repetitions allowed.
+premise_claim_ids: []
+claim_ids:
+- C-6539b18047245fe4979769af41320196

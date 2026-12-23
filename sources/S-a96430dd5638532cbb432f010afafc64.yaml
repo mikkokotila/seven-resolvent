@@ -1,0 +1,21 @@
+id: S-a96430dd5638532cbb432f010afafc64
+kind: model
+title: Use the multiplication characteristic polynomial to certify integrality
+uri: null
+date: '2026-12-22'
+locator: sha256:0e9810a443c65d7a59bf74fcee344232f6e6981860e502ee33e33626d034d923
+excerpt: 'Certify that every added generator has a monic polynomial over ℤ. This establishes
+  lattice integrality and permits a separate discriminant reduction without requiring
+  maximality.
+
+  Gödel · Move 156, 2026-12-22. Preserve e156 and d156 with their original evidence,
+  sources and Resolvent 1.5 envelopes through admissions/156.json. Both PR 46 generator
+  replays reportedly passed with 71899 Nanoda declarations. Five new tests passed
+  and 127 archived files were verified. Existing regressions remain pending. The scratch
+  tower discriminant theorem supplies the raw product discriminant. Recommend monic
+  integral polynomial certificates for every added lattice generator, followed by
+  verified index and strict Minkowski cutoff certificates. No new benchmark closure.
+
+  Separate the algebraic integrality obligation from the index calculation and the
+  numerical class bound. The proposed enlargement remains unverified.'
+access: inspected

@@ -1,0 +1,35 @@
+id: C-d5cb419b08d85fc6ababf6e77802ba04
+statement: Adynatos recorded PROVED for ¬ (Adynatos.Assigned 2 3 10 ∨ Adynatos.Assigned
+  2 7 6 → False)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c55e1045a34d5819a349a5ad738fc7c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_assignment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for ¬ (Adynatos.Assigned 2 3 10 ∨ Adynatos.Assigned
+        2 7 6 → False)
+  provenance:
+    evidence_ids:
+    - E-c55e1045a34d5819a349a5ad738fc7c7
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1c698cf42505d5883b6c5e8367d742e08ad654b90d9360e28e8983b3bd17a317
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

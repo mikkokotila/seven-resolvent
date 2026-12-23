@@ -1,0 +1,37 @@
+id: C-9190955380ec50a091f8f7fdac9bb689
+class: decision
+statement: Verify a corrupted plan fails at the finite cover check. Preserve all unrestricted
+  goals as UNKNOWN and report the quantifier gap. Test a route to covering ALL shifts
+  via the control data before merging.
+uncertainty: medium
+evidence_ids:
+- E-272a4d95b6c459afa63dca5df15e9326
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Research protocol check.
+    observed: {}
+  outcome:
+    name: Test request
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Verify a corrupted plan fails at the finite cover check. Preserve all
+        unrestricted goals as UNKNOWN and report the quantifier gap. Test a route
+        to covering ALL shifts via the control data before merging.
+  provenance:
+    evidence_ids:
+    - E-272a4d95b6c459afa63dca5df15e9326
+    source_ids:
+    - S-5adb21a2ac1657f78039bac8427cb608
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/43.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

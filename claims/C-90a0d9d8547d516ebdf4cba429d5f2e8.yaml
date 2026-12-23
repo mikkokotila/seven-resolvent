@@ -1,0 +1,33 @@
+id: C-90a0d9d8547d516ebdf4cba429d5f2e8
+statement: 'Adynatos recorded PROVED for ∀ k : ℤ, k%9=3 ∨ k%9=6 → Trial.bounded k'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8e020dff9b875ebf90d185163c532b2e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for all
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ k : ℤ, k%9=3 ∨ k%9=6 → Trial.bounded k'
+  provenance:
+    evidence_ids:
+    - E-8e020dff9b875ebf90d185163c532b2e
+    source_ids:
+    - S-c03347dda0145255837988566847e218
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 393696e4cd83c4c75d50e943fbfea99e838454f3bde4d42bdba333bf7cc2dd55
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

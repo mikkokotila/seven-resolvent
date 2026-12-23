@@ -1,0 +1,17 @@
+id: E-c3393e7fead25732b8ed0a009c7b593f
+kind: external
+summary: The displayed identity is read with the totally ramified setting established
+  on p. 1.
+source_ids:
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-ca98c8865fa75468bfa4bcdc3b96905a

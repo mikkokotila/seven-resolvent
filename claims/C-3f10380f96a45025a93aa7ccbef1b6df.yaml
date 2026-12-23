@@ -1,0 +1,38 @@
+id: C-3f10380f96a45025a93aa7ccbef1b6df
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b c d : ℤ, a^4-17*b^4=2*(c*d+a*b)^2
+  → b≠0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-163018e97ee251b7a459452481e18eda
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for moving_leading
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b c d : ℤ, a^4-17*b^4=2*(c*d+a*b)^2
+        → b≠0 → False'
+  provenance:
+    evidence_ids:
+    - E-163018e97ee251b7a459452481e18eda
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    - S-815e0cba4f8753398951af31c115606f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e0c4296bbe65211208c8805669888996b814f458dddd82f40ef402b7c0aba693
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

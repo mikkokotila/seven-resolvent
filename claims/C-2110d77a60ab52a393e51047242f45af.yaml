@@ -1,0 +1,38 @@
+id: C-2110d77a60ab52a393e51047242f45af
+statement: Milfoil guidance at move 167 — The reported Lean proofs for q=17 and 53
+  establish a promising reusable family rule. Independent replay and exact statement
+  verification remain pending, and automatic discovery retains its existing score.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0aae8ab9d82c5fb7a79316cb346bf3e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 167. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Two assisted Lean exclusions reach the original equations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 167 — The reported Lean proofs for q=17 and 53
+        establish a promising reusable family rule. Independent replay and exact statement
+        verification remain pending, and automatic discovery retains its existing
+        score.
+  provenance:
+    evidence_ids:
+    - E-0aae8ab9d82c5fb7a79316cb346bf3e0
+    source_ids:
+    - S-ad3df2ea931a59139ee57b505112cc26
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:ab97d5340431a9931849a7aeb34fda77492ea9d3f0867b9ff901e04a3a9702f3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

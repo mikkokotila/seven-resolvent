@@ -1,0 +1,39 @@
+id: C-c8180bc4e47254d2874835bf0d0127b6
+statement: Milfoil guidance at move 14 — Fix the complete prior conditions B for each
+  target. Require Lean and Nanoda to certify that every integer solution satisfies
+  a proposed condition C and that some triple passes B but fails C under every permitted
+  auxiliary choice. Audit (−91,−79,74) for 114 first.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f28c47461fb95bb3ae501d3c8ff6f53c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 14. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The reported projections add no exclusions beyond divisibility
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 14 — Fix the complete prior conditions B for
+        each target. Require Lean and Nanoda to certify that every integer solution
+        satisfies a proposed condition C and that some triple passes B but fails C
+        under every permitted auxiliary choice. Audit (−91,−79,74) for 114 first.
+  provenance:
+    evidence_ids:
+    - E-f28c47461fb95bb3ae501d3c8ff6f53c
+    source_ids:
+    - S-a5c1120933615a01a8a9b78ec35fb2e2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1393c6557b2c21d4c98b665793e6e570a1983ccf1ea05b10ad84028dde643bd9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

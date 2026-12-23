@@ -1,0 +1,37 @@
+id: C-bbcd6895d8355a7f8f8bfc0eb6a67d59
+statement: Milfoil guidance at move 185 — The selected character cancels at 71. The
+  reported relaxed witness loses an integral coordinate constraint, while the projective
+  witness normalizes to fractions. Neither settles the integer question.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e81a6c547959524fafcfcbfb721c3d5d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 185. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Keep q=71 UNKNOWN and audit the projection first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 185 — The selected character cancels at 71. The
+        reported relaxed witness loses an integral coordinate constraint, while the
+        projective witness normalizes to fractions. Neither settles the integer question.
+  provenance:
+    evidence_ids:
+    - E-e81a6c547959524fafcfcbfb721c3d5d
+    source_ids:
+    - S-736f8669e53a5b08b06d601d7d30bd62
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:fb3af96772580823d80d98e2d25515a80676de034cc88cfcf4095ead9fdf0262
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

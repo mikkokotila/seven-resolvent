@@ -1,0 +1,39 @@
+id: C-0e060991c2465493b4a25f82bcd57efc
+class: observed_fact
+statement: Lean compiled the universal unit orbit reduction and a hand-instantiated
+  application to the exact Selmer statement. It used the real embedding, a norm-one
+  multiplier, 10 small prime-root certificates and a finite signed box. TestPure reports
+  propext, Classical.choice and Quot.sound.
+uncertainty: medium
+evidence_ids:
+- E-a754da7acdb156eb9b04294ced5d857e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scratch work in global-cubics, original 3x³+4y³+5z³=0 and z nonzero
+    observed: {}
+  outcome:
+    name: Lean test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled the universal unit orbit reduction and a hand-instantiated
+        application to the exact Selmer statement. It used the real embedding, a norm-one
+        multiplier, 10 small prime-root certificates and a finite signed box. TestPure
+        reports propext, Classical.choice and Quot.sound.
+  provenance:
+    evidence_ids:
+    - E-a754da7acdb156eb9b04294ced5d857e
+    source_ids:
+    - S-94c0bbf847105cabaa21b02ad2950e80
+    derivation:
+      kind: calculated
+      method: 'Compile with the pinned Lean and mathlib and read #print axioms'
+      inputs:
+      - global-cubics/PureBound.lean, PureRule.lean, TestPure.lean and TestPure.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,46 @@
+id: C-a4d1d1adaba952f585613c56e587fb6f
+class: derived_inference
+statement: For a finite separable totally ramified cubic extension L/K of a complete
+  discretely valued field with perfect residue field of characteristic 3, Keating’s
+  bound implies that r>=max(m,3m-2-i_0) is sufficient for N_L/K(1+p_L^r) to be contained
+  in 1+p_K^m, where i_0 is the first index of inseparability and m>=1.
+uncertainty: medium
+evidence_ids:
+- E-c173ab9f3ef05578aba9ae1e3747d756
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C11 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a finite separable totally ramified cubic extension L/K of a complete
+        discretely valued field with perfect residue field of characteristic 3, Keating’s
+        bound implies that r>=max(m,3m-2-i_0) is sufficient for N_L/K(1+p_L^r) to
+        be contained in 1+p_K^m, where i_0 is the first index of inseparability and
+        m>=1.
+  provenance:
+    evidence_ids:
+    - E-c173ab9f3ef05578aba9ae1e3747d756
+    source_ids:
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-938bcb469b765f92893e5ea1163574f0
+    - S-62ca8c306d495df79da8f2d210a8e84e
+    - S-3127125362555bd7b6d03dd5cd86e6f7
+    - S-95174044177b5a5fad07944ca9631a18
+    - S-083fb95cd1b150bc90b0e5bbc931a956
+    - S-8e6d0a9b64c0500ebd3194f90a52e40c
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

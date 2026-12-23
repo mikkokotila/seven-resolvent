@@ -1,0 +1,12 @@
+id: E-b41d8cbf4089528fb448c0faeb497178
+kind: statement
+summary: Results by export, case, status and theorem · [["audit116","gappos627","PROVED","Checked.gappos627"],["audit119","gappos627","PROVED","Checked.gappos627"]]
+source_ids:
+- S-024cfe167bf753c59ff311f72b81c6d3
+- S-b62f9d710615578eb246a7ddf5434b36
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-deda81f310d7584dbe4a70ccc447648f

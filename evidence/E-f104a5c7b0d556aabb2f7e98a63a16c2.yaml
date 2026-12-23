@@ -1,0 +1,12 @@
+id: E-f104a5c7b0d556aabb2f7e98a63a16c2
+kind: derivation
+summary: Trial also verifies exact equivalence with a cube or Pass k 1 and arbitrarily
+  large Pass k d for d coprime to arbitrary M>0.
+source_ids:
+- S-b9dc7a5a34ab5a82bacb69ab968bc4bc
+independent: false
+limitations:
+- Scaled witnesses do not force d=1.
+premise_claim_ids: []
+claim_ids:
+- C-7794e3a9922f54c1b1a612d2e9f93c6c

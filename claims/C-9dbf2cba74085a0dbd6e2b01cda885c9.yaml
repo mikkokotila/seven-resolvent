@@ -1,0 +1,33 @@
+id: C-9dbf2cba74085a0dbd6e2b01cda885c9
+statement: Adynatos recorded PROVED for SignedCubes.RootTrial.Trial 921
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-09adaf6d6c4a52c8a7fec40ec740dc43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.RootTrial.Trial 921
+  provenance:
+    evidence_ids:
+    - E-09adaf6d6c4a52c8a7fec40ec740dc43
+    source_ids:
+    - S-da014100e8505980ae25c782ddcdfe52
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 16f46b7945166fe274a1d793e2aa57d9210c5082b73f99d572e07933d7d40c42
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

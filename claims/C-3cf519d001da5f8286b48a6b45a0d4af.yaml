@@ -1,0 +1,37 @@
+id: C-3cf519d001da5f8286b48a6b45a0d4af
+class: derived_inference
+statement: The related pure cubic tests with coefficients 29 and 41 have prime coefficient
+  congruent to 2 or 5 modulo nine. The engine includes a dedicated descent rule for
+  this type and some prime squares.
+uncertainty: medium
+evidence_ids:
+- E-d8224b4c8614503a987666c08660d515
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Known methods
+    observed: {}
+  outcome:
+    name: Dasgupta and Voight
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The related pure cubic tests with coefficients 29 and 41 have prime coefficient
+        congruent to 2 or 5 modulo nine. The engine includes a dedicated descent rule
+        for this type and some prime squares.
+  provenance:
+    evidence_ids:
+    - E-d8224b4c8614503a987666c08660d515
+    source_ids:
+    - S-0e66d9cf456c5f22bfe37b26ab402d85
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Sylvester’s problem and mock Heegner points, introduction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

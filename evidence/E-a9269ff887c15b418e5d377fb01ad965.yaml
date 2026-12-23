@@ -1,0 +1,15 @@
+id: E-a9269ff887c15b418e5d377fb01ad965
+kind: derivation
+summary: Lean and Nanoda verified 10 additional roots over 7786 declarations. For
+  each of the seven, no pure modular refutation exists for either ordered or plain
+  tests. For the plain tests, existence of a compatible family admitting a common
+  ordinary integer lift is equivalent to existence of an integer cube solution.
+source_ids:
+- S-3993cbb12fa55a46b97da3bdf919bd11
+independent: false
+limitations:
+- This is a characterization. Neither liftability nor non-liftability is established
+  for any of the seven. All remain UNKNOWN.
+premise_claim_ids: []
+claim_ids:
+- C-16bccfff9d855558bfa6de1b62c1d19f

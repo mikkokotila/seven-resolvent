@@ -1,0 +1,65 @@
+id: S-d7ebdf2264bb531b87d0fd337463ef9a
+kind: conversation
+title: Adynatos research history · a10
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T16:37:20.185Z / a10
+excerpt: 'Assistant report a10
+
+  **We proved seven genuine mathematical impossibility theorems**, independently verified
+  by Lean and Nanoda.
+
+
+  For example, for 114, we proved that
+
+
+  \[
+
+  x^3+y^3+z^3=114
+
+  \]
+
+
+  is impossible whenever \(x+y=61\), regardless of how large the integers are.
+
+
+  We established equivalent results for all seven targets.
+
+
+  | Target | Provably impossible whenever |
+
+  |---:|---:|
+
+  | 114 | \(x+y=61\) |
+
+  | 390 | \(x+y=-277\) |
+
+  | 627 | \(x+y=67\) |
+
+  | 633 | \(x+y=-73\) |
+
+  | 732 | \(x+y=-181\) |
+
+  | 921 | \(x+y=-241\) |
+
+  | 975 | \(x+y=-397\) |
+
+
+  Each theorem eliminates infinitely many candidate triples.
+
+
+  **What remains open** is whether we can eliminate *every possible value* of \(x+y\)
+  for any target.
+
+
+  We have demonstrated that Adynatos can produce independently machine-verified impossibility
+  proofs over infinite domains. That is a meaningful milestone in its development.
+
+
+  Whether these particular theorems are mathematically novel remains to be established.
+
+  Earlier observations in this exchange
+
+  p53 · I’ll check the exact theorem statements so I can explain what we proved and
+  what remains open.'
+access: inspected

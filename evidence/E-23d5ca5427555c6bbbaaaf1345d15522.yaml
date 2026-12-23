@@ -1,0 +1,11 @@
+id: E-23d5ca5427555c6bbbaaaf1345d15522
+kind: statement
+summary: Which residual claim must be avoided in the final description?
+source_ids:
+- S-2b5c3cf9e31e5300816ce32d3652ace1
+independent: false
+limitations:
+- Historical response to move 210. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-69cd24780ed0530ebd47af9ffac8c633

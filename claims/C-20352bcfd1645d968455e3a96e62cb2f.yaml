@@ -1,0 +1,39 @@
+id: C-20352bcfd1645d968455e3a96e62cb2f
+class: observed_fact
+statement: Canary first corrected audit now marks 24 of 26 records supported. Two
+  documentary statements C02 and C03 still require dependency links for scope caveats.
+  C25 verifies by substitution the mismatch of the printed map. Waiting for the final
+  supported bundle to keep the chain of premises intact.
+uncertainty: medium
+evidence_ids:
+- E-f1fd7160744b5b94b2f81ce8ef8685a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Canary correction round one metadata
+    observed: {}
+  outcome:
+    name: Corrected source trace
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary first corrected audit now marks 24 of 26 records supported. Two
+        documentary statements C02 and C03 still require dependency links for scope
+        caveats. C25 verifies by substitution the mismatch of the printed map. Waiting
+        for the final supported bundle to keep the chain of premises intact.
+  provenance:
+    evidence_ids:
+    - E-f1fd7160744b5b94b2f81ce8ef8685a8
+    source_ids:
+    - S-09f1f4df45055c329d34888db3dce081
+    derivation:
+      kind: calculated
+      method: Verified SHA-256, audit completion flag and counts
+      inputs:
+      - transfer/audit1.json C02,C03,C25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

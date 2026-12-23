@@ -1,0 +1,13 @@
+id: E-13de7763ea425d44820bb9a23e5e3ad7
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-24d9d07b0c1b5319a206f0fd0bb664e2
+source_ids:
+- S-aa1e036e6f5c5085925b6f33a2827bff
+summary: The retained branch passes its arithmetic checks, but the incomplete coverage
+  claim is rejected.
+claim_ids:
+- C-ce52d83fdba35244a678c655e57f043b

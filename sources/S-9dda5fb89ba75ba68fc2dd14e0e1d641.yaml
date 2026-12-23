@@ -1,0 +1,11 @@
+id: S-9dda5fb89ba75ba68fc2dd14e0e1d641
+kind: conversation
+title: Prototype log
+uri: null
+date: null
+locator: godel/replay.py and reception20
+excerpt: For the Lean research experiment, replaced an unavailable optional finite-product
+  import with Fintype.Pi and renamed a reserved binder. Kept the entire experiment
+  outside merged code. Correct bibliographic title of reception20 is Sharpened Lower
+  Bounds for Cut Elimination, by Samuel R. Buss.
+access: inspected

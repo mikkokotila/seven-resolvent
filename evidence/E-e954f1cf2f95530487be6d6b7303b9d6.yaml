@@ -1,0 +1,11 @@
+id: E-e954f1cf2f95530487be6d6b7303b9d6
+kind: statement
+summary: Hold source conclusions pending the final supported bundle.
+source_ids:
+- S-5c65c45d1b115b54887ed4e2f355efa4
+independent: false
+limitations:
+- Historical response to move 212. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-28364903428b5e60b47927278417b942

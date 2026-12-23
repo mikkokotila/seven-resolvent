@@ -1,0 +1,12 @@
+id: E-25ff4996975d5e32b27b00937ea715e0
+kind: external
+summary: 'feat: discover intermediate premises and prove modular contradictions (#1)'
+source_ids:
+- S-3f89317aa96f5acca27c594bf9b43bd7
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-363c8b0bd4ca54ea80392d8570f9344b

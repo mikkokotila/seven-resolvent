@@ -1,0 +1,8 @@
+id: Q-89c44a0c76e85f11849b1f0a0ffd9142
+question: Which quality check catches an accidental mismatch of benchmark equations?
+claim_ids:
+- C-e0aea80d93c45ed5914b4b103f347e31
+- C-2f945b85d00358d7b274b291471fc029
+- C-1589678d444c5ce1a50eaa8b82a69500
+- C-f84cce2345cc5e94a38227df0e5e489c
+state: open

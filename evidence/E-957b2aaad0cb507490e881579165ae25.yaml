@@ -1,0 +1,22 @@
+id: E-957b2aaad0cb507490e881579165ae25
+kind: external
+summary: In the article K is finite over Q_p. A ramified degree-p extension in Lemma
+  5.3 is totally ramified, so the residue fields coincide. With Gal(L/K) generated
+  by sigma and N(pi_L)=pi_K, the critical congruence is N(1+alpha pi_L^v)=1+(alpha^p-epsilon^(p-1)alpha)pi_K^v
+  modulo p_K^(v+1). Reducing the coefficient gives the stated graded map on the common
+  residue field; it is not the full multiplicative norm.
+source_ids:
+- S-b438a1f9bc4e564ab02e1ae2a2e2e838
+- S-8e6d0a9b64c0500ebd3194f90a52e40c
+- S-a1f0581d6ebf5a42b322c6cdfa5c8964
+- S-a5fd6f97c195591fb2f158aef72d60d7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-2a14e719a5cd558d8580094a127c63bd

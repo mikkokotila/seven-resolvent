@@ -1,0 +1,16 @@
+id: E-46c6a94efe7a5c1e934c4acd50814135
+kind: derivation
+summary: PR 43 at 82aad4a contains a general proof for a ring endomorphism fixing
+  ω, sending b to ω²b, and ε=x+yb+zb² with rational coefficients. If the three orbit
+  terms have product −pq and prime p does not divide q then ε cannot be fixed. Lean
+  checked the proof and 22 source validation claims including its specialization at
+  5.
+source_ids:
+- S-6429870c26b856119684b1f86d23b646
+independent: false
+limitations:
+- The algebraic implication is conditional on the specified action and orbit product.
+  The proof does not compute any Hilbert symbol. Nanoda still pending.
+premise_claim_ids: []
+claim_ids:
+- C-19b53fc770835054be9d20cd46989863

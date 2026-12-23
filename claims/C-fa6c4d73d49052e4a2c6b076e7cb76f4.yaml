@@ -1,0 +1,38 @@
+id: C-fa6c4d73d49052e4a2c6b076e7cb76f4
+statement: Milfoil guidance at move 163 — Isolate one prime P above each exceptional
+  p. Require a second principal relation covering every prime above p, with at most
+  one further prime occurring to the first power after removing P’s contribution.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a31398f3ed3f568eaa8656c94da22e14
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 163. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Two support certificates could replace a splitting theorem
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 163 — Isolate one prime P above each exceptional
+        p. Require a second principal relation covering every prime above p, with
+        at most one further prime occurring to the first power after removing P’s
+        contribution.
+  provenance:
+    evidence_ids:
+    - E-a31398f3ed3f568eaa8656c94da22e14
+    source_ids:
+    - S-6593d65ceee3581d9f58926cbab8a5f7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:64e7a65e7d34f83e68ad710e3662f0445dc58dce8746a14a42122315300b82e5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-04466805e5d05a0b89f49da0ee1695f2
+class: observed_fact
+statement: PR 46, fb7f5ed, contains the order adjustment, small-field discriminant
+  and class certificates, and two Single proofs. All eight final statements compiled
+  in the fresh run. The index-two example uses T³=2 with generator T², independently
+  of the index-three case.
+uncertainty: medium
+evidence_ids:
+- E-d9a6f7763022583d907601f8aa9ff235
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local run and remote head
+    observed: {}
+  outcome:
+    name: Generator release candidate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 46, fb7f5ed, contains the order adjustment, small-field discriminant
+        and class certificates, and two Single proofs. All eight final statements
+        compiled in the fresh run. The index-two example uses T³=2 with generator
+        T², independently of the index-three case.
+  provenance:
+    evidence_ids:
+    - E-d9a6f7763022583d907601f8aa9ff235
+    source_ids:
+    - S-b9865bf7567158448313fc0372ef2339
+    derivation:
+      kind: calculated
+      method: Inspect exact Lean claims
+      inputs:
+      - local-norm/generators.log and PR 46
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

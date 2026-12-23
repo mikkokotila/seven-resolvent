@@ -1,0 +1,12 @@
+id: E-9b375d2c809a51a6bade27591975a6d9
+kind: external
+summary: 'feat: rule out integer solutions using quadratic divisors (#14)'
+source_ids:
+- S-3009ee4d6732576398314c048f091fb2
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-94573052076c5c5096de9d3ae392f1fb

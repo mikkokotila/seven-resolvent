@@ -1,0 +1,14 @@
+id: E-c15879a2f3a75140a9b9c1879889f902
+kind: derivation
+summary: The updated three-round run returned the same statuses on the exact same
+  25 formulas, with only 4 and 5 proved. All 14 generated sign cases and all seven
+  originals remain open. No global exclusion is inferred.
+source_ids:
+- S-f65718b63e055b9ca9ceb353e85bd61f
+independent: false
+limitations:
+- A scoped search result. The independently certified survival result is only for
+  the two modularized identities.
+premise_claim_ids: []
+claim_ids:
+- C-ef25bb9af03b59bc89893cad4044b3bf

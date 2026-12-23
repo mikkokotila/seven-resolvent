@@ -1,0 +1,13 @@
+id: E-816d3fd4b75b59a5946085f2c76cdb28
+kind: derivation
+summary: Merge 44 reconfirmed at ten minutes. PR 45, d113e94, is open with the common
+  prime lift. The prior 14 local norm inputs and generated proofs are exactly unchanged
+  across the driver refactor.
+source_ids:
+- S-5c4c225d80c75739a98d2521f629513c
+independent: false
+limitations:
+- Replay of PR 45 running.
+premise_claim_ids: []
+claim_ids:
+- C-acec11f3b2e2506381fba61b07634431

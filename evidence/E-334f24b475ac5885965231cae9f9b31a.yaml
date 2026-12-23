@@ -1,0 +1,12 @@
+id: E-334f24b475ac5885965231cae9f9b31a
+kind: statement
+summary: What should be tested for universal transfer and where can false closures
+  occur?
+source_ids:
+- S-705be5c4a5f259c99913177a1dd29e96
+independent: false
+limitations:
+- Historical response to move 107. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-e0a1a084a3f9573797c22f368a664e0c

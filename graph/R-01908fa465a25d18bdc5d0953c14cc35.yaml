@@ -1,0 +1,13 @@
+id: R-01908fa465a25d18bdc5d0953c14cc35
+from: C-9e7c873b2ed45c97ad0a387caceb1f5b
+to: C-4d7ab455fd1e5138adf92b2fea3ddf1f
+type: dependency
+spec: structural:strong:outward
+reason: C2’s sufficiency and automatic parity require the exact integer quotient and
+  the specific coefficients defined by C1; equation (3) and the explicit square equivalence
+  provide the source basis. A separately chosen quotient would not meet these premises.
+uncertainty: medium
+evidence_ids:
+- E-33f924dd97c55d2689e665263bed8510
+- E-e8133691f11050f48cb723f54c6967e2
+state: active

@@ -1,0 +1,28 @@
+id: E-205b35e45dff57f29b3e73907a461506
+kind: external
+summary: C11 supplies a root at every modulus; C07 supplies a compatible profinite
+  root. C12 rules out a rational root and hence an integer root. Thus ∀m≥1 ∃a_m∈Z,
+  F(a_m)≡0 mod m is compatible with ¬∃a∈Z, F(a)=0. Compactness changes the existence
+  domain to the completion; it does not interchange these quantifiers to produce one
+  ordinary integer.
+source_ids:
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-9ddd9d40f3b956beb5328a568f6642ec
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This deduction combines the
+  existing quadratic-product family with the existing compactness framework. E13 correctly
+  lists C07, C11 and C12; it is not an independently observed counterexample.'
+premise_claim_ids:
+- C-840f0547cc77519180b30face36cc43b
+- C-59d8893c5d0c58558255ac9b5a35a211
+- C-c0f3e36063585bf0818b89160bd56092
+claim_ids:
+- C-6c5f48b3ede450deba41e6f21c7e1ef1

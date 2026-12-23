@@ -1,0 +1,11 @@
+id: S-8d5cc0d413a850a3b6417c97b52b0100
+kind: reasoning
+title: Local and remote checks
+uri: null
+date: null
+locator: offsets/pr34-confirmation.json
+excerpt: 145 tests with zero skips, renewed 6 affected tests, 8 legacy roots and 13
+  final adaptive roots passed and both saved exports replayed. PR 34 merged as b065d945c64a262005564cb57f63afaf75e96091
+  after explicit bit-mis self-approval. Squash tree equals tested tree, clean local
+  main synchronized. PR 33 also confirmed merged at the ten minute recheck.
+access: inspected

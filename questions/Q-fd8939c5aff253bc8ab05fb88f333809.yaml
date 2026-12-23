@@ -1,0 +1,9 @@
+id: Q-fd8939c5aff253bc8ab05fb88f333809
+question: Which finite check should the reusable engine generate so a bad witness
+  cannot certify a false implication?
+claim_ids:
+- C-6255e2ad06e35d348a35505d533cb000
+- C-740fc84de6a75b45b65074e3318be06a
+- C-6b532e1f213a5eaf96646a47926f3675
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

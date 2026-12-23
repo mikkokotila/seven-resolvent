@@ -1,0 +1,11 @@
+id: S-62b61c7e6b96531fbaab7dfa4e9233e7
+kind: reasoning
+title: General limit rule
+uri: null
+date: null
+locator: refutation/verified/Refutation.lean
+excerpt: Adynatos.Refutation.survives is now checked for arbitrary witness and filter
+  types. If each finite positive query list has a common model arbitrarily high, any
+  finite family of filters respecting those queries has a simultaneous survivor above
+  any bound.
+access: inspected

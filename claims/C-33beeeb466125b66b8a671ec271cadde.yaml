@@ -1,0 +1,58 @@
+id: C-33beeeb466125b66b8a671ec271cadde
+statement: Canary export reciprocity carried 5 supported claims and withheld 3 candidates.
+  The source ledger retains 5 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1c39fa6de12c5e4db400e368602f3a60
+- E-4abe3247c5e952b2887be903f3306d8c
+- E-690a5b970cb4516ea20409e1c754284d
+- E-879d6c742797518c983b14d78b64b3c6
+- E-d7b2b9e5cfc3505d9d05d585ec6bdb43
+- E-fe158c59abc15932b462829f5d331ec0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · reciprocity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export reciprocity carried 5 supported claims and withheld 3 candidates.
+        The source ledger retains 5 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-4abe3247c5e952b2887be903f3306d8c
+    source_ids:
+    - S-2c901e0f39525691a47fc5545a0019b8
+    - S-50e6796a2c305a24a63941e4f4feb67e
+    - S-127f967c575c58bc84c9960a51ac86dd
+    - S-fa021504187a59ae86c178b2029e1739
+    - S-17064d14f4bd5a3c85c3f68a482cbdce
+    - S-411c63478eb955f28b5f816043cb2e7c
+    - S-3a63db69251e51feac354350c68d1406
+    - S-3fb737e2202a504192ff8cc4bf14147c
+    - S-d1f70067012e584cba4ca23ed2ea3ab9
+    - S-7098cad8d15f545c8872f6986d0b5836
+    - S-1cf0cb00fe965a9ab3344a71b15d6cc2
+    - S-25ea5d82dffa5c9ca7fd89c9da971cbd
+    - S-538b21eb0fd6524cb1814761a405e086
+    - S-b371b2a162795792ab6d7f4e93a958da
+    - S-3681dc49b9b75350b51054a2cd57bd72
+    - S-f7ece6cfe8955cfeb174ada5337fedbc
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-37b7c5a452ac4e11a1d9674fc53685ba / abe0ed2a23b8fcee15d81eeecdb4d84921662cccd321e237191d4a2dc72f5a16
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

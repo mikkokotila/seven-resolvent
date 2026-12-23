@@ -1,0 +1,39 @@
+id: C-cf00fdf129a559f0960b05f4d1da3f3d
+class: derived_inference
+statement: Colliot-Thélène and Wittenberg’s (2012) Lemma 4.5 gives real and p-adic
+  integral solutions to x³+y³+z³=a for every integer a except at p=3 when a≡±4 mod
+  9.
+uncertainty: medium
+evidence_ids:
+- E-f91f7ccd9d755669a43bb945d81dba8b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C11 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Colliot-Thélène and Wittenberg’s (2012) Lemma 4.5 gives real and p-adic
+        integral solutions to x³+y³+z³=a for every integer a except at p=3 when a≡±4
+        mod 9.
+  provenance:
+    evidence_ids:
+    - E-f91f7ccd9d755669a43bb945d81dba8b
+    source_ids:
+    - S-9809b6b5bd105274904ac2254704f949
+    - S-9a5282b18e6a58a48960d0e231d4385b
+    - S-99b26509790b519e8cf70004b60e940c
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,22 @@
+id: E-4e39b3c94bb05e8daf2a8cd1ccb80488
+kind: external
+summary: Remark 1.10 says the original ratio is not a representing Brauer function
+  over its compositum, which is an evidential reason to verify rather than infer the
+  requested arithmetic character mechanism.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L24 supplies the source-bound
+  C08 -> C22 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-baad2a568a915a41be0100b1c3347710
+claim_ids: []

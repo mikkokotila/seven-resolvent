@@ -1,0 +1,11 @@
+id: Q-9bdb7dd451025eb88240f8d2198c1602
+question: Do all seven universal inequalities and the simultaneous false positives
+  validate in both proof checkers?
+claim_ids:
+- C-636e56e75eae570bb41276b70a58d00f
+- C-5a26ac861e8158adaefa037921cc8ea9
+- C-0cffd80222f45ebeaa553bddb7947bfd
+- C-d65e6358f5985e2c99c6f9c62f8dce28
+- C-3bbe4771f6a95458a1ae8dcae95a0eb2
+- C-4295201acb315493962c5edb0d477eff
+state: open

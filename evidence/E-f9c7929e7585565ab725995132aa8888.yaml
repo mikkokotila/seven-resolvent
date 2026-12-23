@@ -1,0 +1,12 @@
+id: E-f9c7929e7585565ab725995132aa8888
+kind: external
+summary: Tseitin distinguishes proof measures and specifies regularity of resolution
+  trees by restrictions on variable elimination along a branch.
+source_ids:
+- S-5f7caeb56ec55ceaa5c5f8ffa2d5e4ca
+independent: false
+limitations:
+- No universal limit for automation.
+premise_claim_ids: []
+claim_ids:
+- C-ea34d7b041ac505ba52b95cde49e3e55

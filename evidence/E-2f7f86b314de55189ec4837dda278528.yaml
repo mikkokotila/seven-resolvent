@@ -1,0 +1,16 @@
+id: E-2f7f86b314de55189ec4837dda278528
+kind: derivation
+summary: The full depth-three 47-case run proved only controls 4 and 5, with 45 UNKNOWN.
+  All 56 individual sign probes completed successfully at depths three and six, 28
+  per depth, each with depth zero and no proof. Across both depths, no original, equivalent
+  product or remaining branch was refuted for any seven. Both depth-specific 19-case
+  runs also pass prior statement checks.
+source_ids:
+- S-481dc80be9b15804a68e6f18fb7768ca
+independent: false
+limitations:
+- No integer solutions supplied. UNKNOWN is not a theorem. Six-round batch ran in
+  parts, same commands verified against combined requests.
+premise_claim_ids: []
+claim_ids:
+- C-9b375308f92359bd9973e04f54285fb6

@@ -1,0 +1,18 @@
+id: E-701bbdfe726b59b8bee74b5160545288
+kind: external
+summary: The historical text supplies a representation equivalence before discussing
+  refutation rules; the top negation was visually checked.
+source_ids:
+- S-8ac14493c3a85cc58d5cc78e12e0248d
+- S-e069f495ef475ef595f3c03faa2a30ce
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-72116541712152099b8d16a8775c2b3f

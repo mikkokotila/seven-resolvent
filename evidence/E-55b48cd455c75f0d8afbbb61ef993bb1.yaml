@@ -1,0 +1,13 @@
+id: E-55b48cd455c75f0d8afbbb61ef993bb1
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","image_chain","PROVED","AdynatosClaim_image_chain"],["audit51","image_chain","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-2dab087af652573b97d2d1ab8572a941

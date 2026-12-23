@@ -1,0 +1,47 @@
+id: C-4849406de0115be48d42a5f0509ec3b4
+class: derived_inference
+statement: 'For X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over k = Q(zeta), zeta = exp(2
+  pi i/3), v = (sqrt(-3)) and L_v = k_v(cuberoot(2/3)), Kresch and Tschinkel (2008;
+  inspected 2006 preprint), §9, place every value g_1(P)/sqrt(-3), P in X(k_v) normalised
+  to x = 1, in zeta N_{L_v/k_v}(L_v^*), where g_1 = F/x^3 and F = (2zeta-2)x^3 - 3zeta
+  x^2 y - 8zeta x^2 z - 9zeta^2 x y^2 + 24zeta xyz + 4zeta xz^2 + (-6zeta-21)y^3 -
+  12zeta yz^2 + (-18zeta-14)z^3 + (4zeta-4)t^3 is their polynomial (6.10).'
+uncertainty: medium
+evidence_ids:
+- E-2e7e9322a675541f8f2c21b34c96d636
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over k = Q(zeta), zeta = exp(2
+        pi i/3), v = (sqrt(-3)) and L_v = k_v(cuberoot(2/3)), Kresch and Tschinkel
+        (2008; inspected 2006 preprint), §9, place every value g_1(P)/sqrt(-3), P
+        in X(k_v) normalised to x = 1, in zeta N_{L_v/k_v}(L_v^*), where g_1 = F/x^3
+        and F = (2zeta-2)x^3 - 3zeta x^2 y - 8zeta x^2 z - 9zeta^2 x y^2 + 24zeta
+        xyz + 4zeta xz^2 + (-6zeta-21)y^3 - 12zeta yz^2 + (-18zeta-14)z^3 + (4zeta-4)t^3
+        is their polynomial (6.10).'
+  provenance:
+    evidence_ids:
+    - E-2e7e9322a675541f8f2c21b34c96d636
+    source_ids:
+    - S-63c4ad09228157be85280ccf83c33c81
+    - S-bf4b6c6c98345b64b925e3872fdf703f
+    - S-a878d5b2f967522f9262eed28a1b2995
+    - S-84cd60b46877525ab7f01cc27592d493
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: R-8bb98783d5fb5c9f8f9a2541e0694a31
+from: C-826d8195989052cc8d20f6aaf1fcb13f
+to: C-40716806cf365472b22aef8e3bba6561
+reason: The modular limit constrains what the catalogue can establish by fixed congruences
+  alone.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2e03674cb00655cc8b779b4b21799fe3
+- E-878ad468f61e580aac3204a14a33b7cc
+state: active

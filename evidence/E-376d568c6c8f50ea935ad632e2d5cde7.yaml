@@ -1,0 +1,15 @@
+id: E-376d568c6c8f50ea935ad632e2d5cde7
+kind: assumption
+summary: Formalize adaptive26 using a state machine that either returns a Boolean
+  answer or requests a positive modulus and branches on the three canonical residues.
+  For every finite accepting run on a compatible family, there should be an accepting
+  run on a nonlifting compatible family.
+source_ids:
+- S-993ad6c9893a58dca53897ec9d273913
+independent: false
+limitations:
+- This would block positive lift certification for this interface only. An explicit
+  integer witness is extra information.
+premise_claim_ids: []
+claim_ids:
+- C-62af03dc788d5f89a848cca292993dc5

@@ -1,0 +1,23 @@
+id: E-515ef519441254c0956daff9dc4e0f9d
+kind: external
+summary: In the section 6 vanishing argument, Lemma 5.5 reduces a unit first entry
+  at primes p≡2 mod 3 to the cube case of Lemma 5.3; its proof explicitly uses the
+  triviality on cube entries in equation (4.1).
+source_ids:
+- S-e02d4fca9ce653deae0f882164ac6f20
+- S-ffbaee64ea5259ceb64c132566e60176
+- S-740b1cf8ae035b349266431a22a82752
+- S-3df3fb6a54295f709b7b2fd0c666031e
+- S-714a368599e9523e8ca679e61e14b490
+- S-8c4a51218a6257f1b0b0335714fb6fe9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L23, C18 -> C05. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-e0b4359a13205afca11ffb378da09367
+claim_ids:
+- C-39ae7e1b8de651febd876f59f32c819d

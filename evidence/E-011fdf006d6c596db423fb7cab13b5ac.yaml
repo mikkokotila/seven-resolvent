@@ -1,0 +1,13 @@
+id: E-011fdf006d6c596db423fb7cab13b5ac
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-5c974232b4ec5b37b1875d66c187ba71
+source_ids:
+- S-85b2199cdc315deda530bf1a0c0cf461
+summary: The joint rule certifies a strictly smaller residual domain or closes a previously
+  open source through a checked dependency on the new exclusion.
+claim_ids:
+- C-d69c9967b78f5861b1be5bdc291e8ec3

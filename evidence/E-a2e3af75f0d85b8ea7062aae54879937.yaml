@@ -1,0 +1,12 @@
+id: E-a2e3af75f0d85b8ea7062aae54879937
+kind: external
+summary: Adynatos has an escape theorem for any finite list of positive moduli and
+  sparse rays assuming local solvability.
+source_ids:
+- S-749d6086c01b57c385a2c4671d393cd1
+independent: false
+limitations:
+- A modular witness need not solve the integer equation.
+premise_claim_ids: []
+claim_ids:
+- C-6e0d8e2271ec5192bd51c4f118851aab

@@ -1,0 +1,10 @@
+id: S-f65718b63e055b9ca9ceb353e85bd61f
+kind: reasoning
+title: Repeated outcome
+uri: null
+date: null
+locator: reductions/replay/audit.json
+excerpt: The updated three-round run returned the same statuses on the exact same
+  25 formulas, with only 4 and 5 proved. All 14 generated sign cases and all seven
+  originals remain open. No global exclusion is inferred.
+access: inspected

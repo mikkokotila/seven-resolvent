@@ -1,0 +1,12 @@
+id: R-e608cce6d4ef577da15db2f64bee9faf
+from: C-a9edf2881b2d538598902d81da0a94f2
+to: C-34d2554190245aa09443f1513c282f5f
+type: dependency
+spec: structural:strong:outward
+reason: The denominator-clearing equivalence concerns unrestricted nonzero integer
+  homogeneous tuples, so it does not restrict the fourth coordinate to the affine
+  normalization 1.
+uncertainty: medium
+evidence_ids:
+- E-2b0744c5aace58d4bc6ebf7eca2c9c49
+state: active

@@ -1,0 +1,35 @@
+id: C-5d86881e00a85c96a0af34abea580239
+statement: 'Adynatos ffc6bae · feat: certify exact integer images of affine maps (#51)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-307165e5e5e25bbba12dc4c4ff40a9ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos ffc6bae · feat: certify exact integer images of affine maps
+        (#51)'
+  provenance:
+    evidence_ids:
+    - E-307165e5e5e25bbba12dc4c4ff40a9ae
+    source_ids:
+    - S-4fef35e3830e5a4c9355c41d9908aba8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - ffc6bae104b4e050211bc1b3792719ef48d91fcd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

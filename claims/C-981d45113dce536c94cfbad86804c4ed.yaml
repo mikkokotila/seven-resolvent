@@ -1,0 +1,38 @@
+id: C-981d45113dce536c94cfbad86804c4ed
+class: derived_inference
+statement: A common residue-map theorem might extend a root evaluation to the full
+  ring of integers by controlling the relative discriminant over one base field. This
+  could preserve degree one even at primes ramifying only in that base.
+uncertainty: medium
+evidence_ids:
+- E-7a381177022b5ee18776d0863c09a3d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed generic split prime transport when the relative order discriminant
+        is a unit at the base prime.
+    observed: {}
+  outcome:
+    name: Relative discriminant approach
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A common residue-map theorem might extend a root evaluation to the full
+        ring of integers by controlling the relative discriminant over one base field.
+        This could preserve degree one even at primes ramifying only in that base.
+  provenance:
+    evidence_ids:
+    - E-7a381177022b5ee18776d0863c09a3d5
+    source_ids:
+    - S-05e70c817e4f56e8b497cbb26942df23
+    derivation:
+      kind: calculated
+      method: Compare separate and common evaluations
+      inputs:
+      - compatibility.md and Milfoil response 145
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

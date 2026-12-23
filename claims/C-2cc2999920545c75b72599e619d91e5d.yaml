@@ -1,0 +1,37 @@
+id: C-2cc2999920545c75b72599e619d91e5d
+statement: Milfoil guidance at move 41 — The test goes further only if the excluded
+  slice also admits a pair (d,z) satisfying the full published reciprocity conditions.
+  That comparison remains unverified.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-23ef976b83f1531b905bde614e6f4b49
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 41. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Reciprocity remains an open condition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 41 — The test goes further only if the excluded
+        slice also admits a pair (d,z) satisfying the full published reciprocity conditions.
+        That comparison remains unverified.
+  provenance:
+    evidence_ids:
+    - E-23ef976b83f1531b905bde614e6f4b49
+    source_ids:
+    - S-43811c2a0dd25f1590737c86e493947c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:a541e98b31c4b65f108c51653c239886b46ae3fd52e39d9a34a4e4cf6cd2e01c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

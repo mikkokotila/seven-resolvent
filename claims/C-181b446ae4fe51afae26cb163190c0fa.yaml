@@ -1,0 +1,36 @@
+id: C-181b446ae4fe51afae26cb163190c0fa
+class: observed_fact
+statement: Selmer is proved in the exposition via a primitive lift to X³+6Y³=10Z³,
+  principal ideals, units modulo cubes and divisibility descent on an absent coefficient.
+uncertainty: medium
+evidence_ids:
+- E-da78bc3457d550919a8b8623fba12d5e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Keith Conrad exposition of Cassels after Selmer
+    observed: {}
+  outcome:
+    name: Selmer example
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Selmer is proved in the exposition via a primitive lift to X³+6Y³=10Z³,
+        principal ideals, units modulo cubes and divisibility descent on an absent
+        coefficient.
+  provenance:
+    evidence_ids:
+    - E-da78bc3457d550919a8b8623fba12d5e
+    source_ids:
+    - S-23a5f1121aff5d45b1eeb9559e620f70
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Section 3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

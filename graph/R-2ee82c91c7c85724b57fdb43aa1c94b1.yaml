@@ -1,0 +1,14 @@
+id: R-2ee82c91c7c85724b57fdb43aa1c94b1
+from: C-a4d1d1adaba952f585613c56e587fb6f
+to: C-16ee51e008715da78ed6cd83d7c00b9c
+type: dependency
+spec: structural:strong:outward
+reason: C10 is needed for the explicit mathematical inference in C11. Expand N(1+z)=1+E_1(z)+E_2(z)+E_3(z).
+  For n=p=3, the three sufficient valuations are ceiling((i_0+r)/3), ceiling((i_0+2r)/3)
+  and r because i_1=0. The proposed bound makes each at least m. This is a sufficient
+  unit bound; neither optimality nor an all-elements bound at this smaller precision
+  is claimed.
+uncertainty: medium
+evidence_ids:
+- E-6068ae8cada4521991e24a6c9355ccc0
+state: active

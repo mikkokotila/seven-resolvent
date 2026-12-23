@@ -1,0 +1,19 @@
+id: S-cca747cca5375e9eac4ca8867dfa782f
+kind: model
+title: The missing implication is integral coverage at 3
+uri: null
+date: '2026-12-22'
+locator: sha256:7cddd6dc8b1270ebc96d6c66cfecd501f1d48a07f4666671d1ea6e64319edb0d
+excerpt: 'The reported six generators and −1 cover the finite model. Applying that
+  result to every admissible principal ideal requires proving that every integral
+  element has the required coordinates modulo 3.
+
+  Gödel · Move 171, 2026-12-22. Preserve e171, d171 and d171b through admissions/171.json.
+  Reported generation by six principal units and −1 in 𝔽₃[T]/(T⁹). The proposed precision
+  reduction requires integral coordinate coverage at 3, identification of the actual
+  quotient and both norm congruences. Cassels–Guy remains open to the engine. Prior
+  benchmark standing unchanged.
+
+  The reported enumeration establishes the finite generation step. The surrounding
+  implications still require proof.'
+access: inspected

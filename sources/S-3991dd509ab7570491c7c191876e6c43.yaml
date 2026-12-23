@@ -1,0 +1,147 @@
+id: S-3991dd509ab7570491c7c191876e6c43
+kind: conversation
+title: Adynatos research history · a59
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T09:20:30.296Z / a59
+excerpt: 'Assistant report a59
+
+  **Exhaustive refutation is implemented and merged into [Adynatos](https://github.com/Arithmology/Adynatos/pull/36).**
+
+
+  The same engine proved six unrelated impossibility problems across geometry, additive
+  combinatorics, graph coloring, parity, tiling and integer factorization. It also
+  proved two infinite families of impossible three-cube targets.
+
+
+  **The seven remain open.** However, we proved something important about all seven
+  simultaneously. No finite combination of increasing the tested interval and adding
+  fixed-modulus projections of this kind can eliminate every candidate.
+
+
+  Adynatos can now certify both impossibility and the limitations of a proposed impossibility
+  argument. The mathematical reductions still require guidance.
+
+
+  | Verification | Result |
+
+  |---|---:|
+
+  | Lean and Nanoda verified theorems | 25 |
+
+  | Checked declarations | 4,564 |
+
+  | Tests passed | 157/157 |
+
+  | Canary claims admitted to Milfoil | 21 |
+
+  | Claims withheld | 9 |
+
+
+  The research protocol was followed in the same Milfoil thread. The PR used authorized
+  self-approval.
+
+
+  [Research report] · [Verified proof package]
+
+  Earlier observations in this exchange
+
+  p404 · I’ll check the latest Adynatos code and research record, then use Milfoil
+  and Canary to define a test for exhaustive refutation across unrelated problems.
+
+  p405 · I’m separating two proof obligations. Adynatos must prove that every possible
+  solution enters a case, then prove that every case fails. I’ll test whether it rejects
+  missing branches and keeps the original problem open when only a restricted family
+  is excluded.
+
+  p406 · Lean checked the general proof rule. It applies to arbitrary witness types,
+  including unbounded integers. I’ll now test the search that builds those proofs
+  and deliberately remove parts of its certificates to check that verification fails.
+
+  p407 · The same search produced candidate refutations for graph coloring, monochromatic
+  sums, parity constraints and domino tiling. The larger board hit its first budget
+  and stayed open. I’ll now check that Lean derives each result from the original
+  mathematical statement.
+
+  p408 · The integer tests now cover all signs and orderings of three factors. For
+  the seven, I’m testing a bound on the total \(x+y+z\) while leaving each coordinate
+  unbounded. A soluble control just outside the bound will check that the engine keeps
+  the remaining cases open.
+
+  p409 · The first full replay passed Lean and Nanoda. It proves six benchmark impossibilities.
+  For each of the seven cube targets, it also proves that any solution must have \(|x+y+z|>48\).
+  All seven unrestricted equations remain open.
+
+  p410 · The new rule now runs through Adynatos’s normal theorem search. It proved
+  three signed sum-and-product cases and left a soluble control open. I’ll test whether
+  a contradiction learned in one branch can ever be reused outside the assumptions
+  that justify it.
+
+  p411 · Lean rejected both deliberately broken proofs. One omitted a branch. The
+  other reused a contradiction where a known solution was allowed. The search also
+  matched independent truth tables on 128 small problems.
+
+  p412 · I’m checking the unbounded remainder directly. The engine found residue classes
+  it can exclude at every size. I’ll compare the seven with two known impossible cube
+  families to verify that it closes a whole problem only when no case remains.
+
+  p413 · The first replay passed Lean and Nanoda, and all 145 existing tests passed.
+  I’m now testing whether the same proof mechanism can distinguish a fully excluded
+  infinite family from one with cases still open.
+
+  p414 · The engine found a complete obstruction for both control families, all targets
+  congruent to 4 or 5 modulo 9. Each of the seven retained cases. I’ll now have Lean
+  verify both the complete exclusions and the exact statement of what remains open.
+
+  p415 · Lean and Nanoda verified 18 theorems. Six close unrelated problems completely,
+  and two cover the infinite control families. For the seven, the proofs show exactly
+  where a solution would still have to lie. All seven remain open.
+
+  p416 · I’m testing a stronger question for the seven. Could increasing the bound
+  and adding more fixed moduli ever finish the proof? If Lean can rule that out for
+  every finite choice, we can retire that strategy for these cases.
+
+  p417 · Lean accepted the general argument. If every finite set of observations has
+  a common model at arbitrarily large height, any filters justified solely by those
+  observations must leave cases open. I’m checking that result against the actual
+  proof trees for all seven.
+
+  p418 · **The limit is proved for all seven.** For any finite bound and any finite
+  collection of these fixed-modulus filters, arbitrarily large totals survive. Lean
+  and Nanoda verified the result. Those totals pass the filters, but they may still
+  fail the original equation.
+
+  p419 · The proof sources match the files Nanoda checked. I’ve also added a test
+  that deliberately erases a surviving residue, so we can verify that the checker
+  rejects a false claim of exhaustive coverage. I’m preparing the PR while the final
+  tests run.
+
+  p420 · [PR #36](https://github.com/Arithmology/Adynatos/pull/36) is open. All 157
+  tests passed with none skipped, including the erased-residue test. I’m rerunning
+  the earlier integration tests against the final code and checking Canary’s evidence
+  before merging.
+
+  p421 · I’ve packaged the Lean sources, Nanoda export, and open obligations into
+  one archive. All 43 files listed in its checksum manifest matched after extraction.
+  The PR has no review comments or conflicts.
+
+  p422 · Canary’s first audit covered five papers. It supported 21 claims and flagged
+  nine for correction. I stopped the optional correction round and will admit only
+  the supported claims to the existing Milfoil thread.
+
+  p423 · Canary rechecked two conclusions after removing their disputed premises.
+  Both held. Its final export contains 21 supported claims, and I’m verifying that
+  each enters the same Milfoil thread exactly once.
+
+  p424 · Milfoil’s ledger now contains all 21 supported claims exactly once, with
+  all nine withheld claims excluded. Five of the six integration reruns have passed.
+  The earlier exhaustive arithmetic suite is still running.
+
+  p425 · The 24-claim arithmetic regression passed Lean and Nanoda. The last rerun
+  checks that the older cube coverage proof still leaves both 114 and the represented
+  control 282 open.
+
+  p426 · [PR #36](https://github.com/Arithmology/Adynatos/pull/36) is merged. All
+  157 tests passed, including the final reruns. Local `main` matches GitHub and the
+  tested code. I’m recording the merge and verification receipts in Milfoil.'
+access: inspected

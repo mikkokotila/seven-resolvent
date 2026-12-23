@@ -1,0 +1,39 @@
+id: C-c703a604ee9359bab8d93596088c38de
+statement: Milfoil guidance at move 139 — Freeze the general norm theorem and require
+  it to establish principal-ideal character vanishing through both local mechanisms.
+  The decisive control weakens the ramified congruence from w² to w and checks that
+  unsupported vanishing is rejected.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ca577d062f295f888437431c6328df48
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 139. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Test one norm theorem at two distinct primes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 139 — Freeze the general norm theorem and require
+        it to establish principal-ideal character vanishing through both local mechanisms.
+        The decisive control weakens the ramified congruence from w² to w and checks
+        that unsupported vanishing is rejected.
+  provenance:
+    evidence_ids:
+    - E-ca577d062f295f888437431c6328df48
+    source_ids:
+    - S-95fe1463c0fb56e0918774676a231ab7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1733cb5903ff760f4004949c9e738879f87edd139b2d59633e2dbc8a1a6d0b2b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

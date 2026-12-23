@@ -1,0 +1,12 @@
+id: R-39c7c8020c2c511cb00bfd19886a11a8
+from: C-92a9d4ccf34e5bd79cd4477f2d35d873
+to: C-5ee19c5d0bbe5c96b960f82cfa8dc09e
+reason: The recorded second signed branch supplies this component of the result for
+  921. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-d8070741a7135268a594db6c8fb0aabd
+- E-3049d22349675df4aee85f683831be30
+state: active

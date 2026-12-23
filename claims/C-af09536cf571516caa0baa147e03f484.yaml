@@ -1,0 +1,38 @@
+id: C-af09536cf571516caa0baa147e03f484
+statement: Milfoil guidance at move 101 — The reported replay establishes simultaneous
+  modular compatibility for all seven weighted affine equations and verifies seven
+  represented controls. Automated refutation and discovery transfer remain unassessed.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-46e4a1a8816457edbc09c4df50823134
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 101. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · All seven affine inputs pass simultaneous modular tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 101 — The reported replay establishes simultaneous
+        modular compatibility for all seven weighted affine equations and verifies
+        seven represented controls. Automated refutation and discovery transfer remain
+        unassessed.
+  provenance:
+    evidence_ids:
+    - E-46e4a1a8816457edbc09c4df50823134
+    source_ids:
+    - S-9ed35d4289b55a0bade9d14ba6123132
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:84efa415df0bbd874fb83515a88fa9509adc82e188f9a5bde721f34ce0e8a307
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

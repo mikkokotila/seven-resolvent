@@ -1,0 +1,38 @@
+id: C-b5d79bb4fb7c5d54865126c174842676
+class: derived_inference
+statement: The corrupted 114 leaf failed at the intended Lean boolean check. All control
+  permutations preserved the guarded rule, though these small controls can fall outside
+  the height guard. All 143 local tests in 23 modules passed with no skips.
+uncertainty: medium
+evidence_ids:
+- E-380770bb680e5e0dbb700ba3b67db145
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Regression on base 8798f95. New research entry points separately replayed.
+    observed: {}
+  outcome:
+    name: Release tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The corrupted 114 leaf failed at the intended Lean boolean check. All
+        control permutations preserved the guarded rule, though these small controls
+        can fall outside the height guard. All 143 local tests in 23 modules passed
+        with no skips.
+  provenance:
+    evidence_ids:
+    - E-380770bb680e5e0dbb700ba3b67db145
+    source_ids:
+    - S-79f8bd8e93905103a839e69f75d1a86f
+    derivation:
+      kind: calculated
+      method: Discovery audit and mutation
+      inputs:
+      - offsets/negative.txt and offsets/regression.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

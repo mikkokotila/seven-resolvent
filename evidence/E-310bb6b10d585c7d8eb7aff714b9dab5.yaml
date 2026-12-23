@@ -1,0 +1,12 @@
+id: E-310bb6b10d585c7d8eb7aff714b9dab5
+kind: external
+summary: 'feat: discover and verify exhaustive arithmetic cases (#10)'
+source_ids:
+- S-78c6388485f55ec588f7bc515353822b
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-41d09b5c10ef56af8643b8ff98bcdfc7

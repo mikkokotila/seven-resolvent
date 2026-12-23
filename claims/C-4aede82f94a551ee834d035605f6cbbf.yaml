@@ -1,0 +1,38 @@
+id: C-4aede82f94a551ee834d035605f6cbbf
+class: derived_inference
+statement: Lean and Nanoda accepted 30 roots over 10345 declarations. Seven source
+  implications, fourteen gap exclusions, seven both-sign inside and outside survivor
+  theorems, two local controls. All fourteen residual exact obligations are open.
+uncertainty: medium
+evidence_ids:
+- E-fad5d920fdf6516eaca7aa29996c37d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Seven original inputs and signed necessary conditions
+    observed: {}
+  outcome:
+    name: Full pilot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda accepted 30 roots over 10345 declarations. Seven source
+        implications, fourteen gap exclusions, seven both-sign inside and outside
+        survivor theorems, two local controls. All fourteen residual exact obligations
+        are open.
+  provenance:
+    evidence_ids:
+    - E-fad5d920fdf6516eaca7aa29996c37d5
+    source_ids:
+    - S-18798c26f2395cfb87d2233f061a940d
+    derivation:
+      kind: calculated
+      method: Lean plus exported proof verification
+      inputs:
+      - coupled/proof/audit.json and obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

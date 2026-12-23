@@ -1,0 +1,11 @@
+id: E-4ef46ee1b4ad561896f4111554dec390
+kind: statement
+summary: Results by export, case, status and theorem · [["audit125","3","PROVED","Checked.surviving3"]]
+source_ids:
+- S-88f067dcf3db5a60b37b77d6a3c108cd
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-cd93c6f104fb5c6194baef8af174cde5

@@ -1,0 +1,11 @@
+id: S-30fe03a9f5235cc89ae861f0232ad78f
+kind: reasoning
+title: Cubic residue lower bound
+uri: null
+date: null
+locator: research/known_cubics/cassels.md and local-norm/InverseIdeal.lean
+excerpt: Every prime over 7 in the proposed second tower contains one of the three
+  norm-7 first-field lifts. Its norm divides 343. Its residue field contains a cube
+  root of 2, which excludes cardinalities 7 and 49 via Frobenius. It therefore has
+  norm 343 and equals the principal ideal of that lift, leaving the identity representative.
+access: inspected

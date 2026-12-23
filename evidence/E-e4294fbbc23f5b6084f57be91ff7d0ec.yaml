@@ -1,0 +1,11 @@
+id: E-e4294fbbc23f5b6084f57be91ff7d0ec
+kind: statement
+summary: Results by export, case, status and theorem · [["audit101","size","PROVED","Check.surfaceSize"]]
+source_ids:
+- S-adad3220140a5417adf25d9ea3413dc4
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-1b68495ced94532eb5c32d365bb2723a

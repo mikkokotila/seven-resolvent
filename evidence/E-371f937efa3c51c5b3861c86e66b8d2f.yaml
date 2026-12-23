@@ -1,0 +1,13 @@
+id: E-371f937efa3c51c5b3861c86e66b8d2f
+kind: statement
+summary: The e9b51d4 retest closed none of the seven original inputs. The paired substitution
+  fails its coefficient test for equal coefficients.
+source_ids:
+- S-e2dbb3fb1f67539e8998f507f78c1843
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-c11a3b1636e8563a827c9e6b76aafd5b

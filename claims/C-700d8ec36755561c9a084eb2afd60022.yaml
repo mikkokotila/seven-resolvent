@@ -1,0 +1,38 @@
+id: C-700d8ec36755561c9a084eb2afd60022
+class: derived_inference
+statement: Urquhart (1987) attributes graph-based resolution examples to G. S. Tseitin’s
+  1968 work and describes Tseitin’s square-grid lower bound as applying to regular
+  resolution.
+uncertainty: medium
+evidence_ids:
+- E-a5750802de2f569cac36cd7768b1b610
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C21 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Urquhart (1987) attributes graph-based resolution examples to G. S. Tseitin’s
+        1968 work and describes Tseitin’s square-grid lower bound as applying to regular
+        resolution.
+  provenance:
+    evidence_ids:
+    - E-a5750802de2f569cac36cd7768b1b610
+    source_ids:
+    - S-778786906c87520b9970244cee2547bc
+    - S-f79b13cae43e5c05a2d859c2c9ba044f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

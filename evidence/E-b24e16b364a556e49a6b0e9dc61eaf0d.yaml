@@ -1,0 +1,13 @@
+id: E-b24e16b364a556e49a6b0e9dc61eaf0d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","reversed","PROVED","AdynatosClaim_reversed"],["audit174","reversed","PROVED","AdynatosClaim_reversed"],["audit175","reversed","PROVED","AdynatosClaim_reversed"]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-815e0cba4f8753398951af31c115606f
+- S-4f1332dc3df2552cbe96006f807be4c2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-455283d308605e738c62971f5e18bdc9

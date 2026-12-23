@@ -1,0 +1,11 @@
+id: E-e0f20b0d3060562994a59db01247397a
+kind: statement
+summary: What minimal proof boundary should we check first for this step?
+source_ids:
+- S-f7c6d45a1d6b536ea41487ae9f911860
+independent: false
+limitations:
+- Historical response to move 174. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-04c8f85fa36a5251a21ff78d7a97e2f4

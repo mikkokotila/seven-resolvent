@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-ae3ab2da0c7f5edca4b802ef60169777
+id: C-77e78a793ad950c599dcde208448b1e9
+statement: The required offsets appear among the candidates, but reconstruction loses
+  the frame at a later constraint or bounded choice.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The required offsets appear among the candidates, but reconstruction loses
+        the frame at a later constraint or bounded choice.
+  provenance:
+    evidence_ids:
+    - E-ae3ab2da0c7f5edca4b802ef60169777
+    source_ids:
+    - S-cf3e9e92c6f45bd9b6f019c4296ed837
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

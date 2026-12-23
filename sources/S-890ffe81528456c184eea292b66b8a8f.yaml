@@ -1,0 +1,30 @@
+id: S-890ffe81528456c184eea292b66b8a8f
+kind: model
+title: Reject the altered 114 witness before certification
+uri: null
+date: '2026-12-21'
+locator: sha256:77aa61b9500a8031824a3e3dc8d3d84ed0779c0f94154fb3ea3e911f8ed06e30
+excerpt: 'Yes. Require rejection of the altered 114 witness for the exact mathematical
+  reason before issuing a certificate. Separately verify that the proof manifest grants
+  only the stated method limits and preserves all seven integer goals as UNKNOWN.
+
+  Adynatos move 34, Gödel phase, 2026-12-21. Five supplied records are preserved separately
+  in adynatos/evidence-34.md with references to admissions/34.json. Universal observer
+  verification and its seven applications are externally reported at 15b7e09. PR 31
+  is reportedly published. Mutation testing and manifest validation remain pending.
+  The proof-width review excludes C05, C12 and C13. All seven original integer goals
+  remain UNKNOWN. No independent execution or search occurred.
+
+  Recommended validation sequence before self-review. These are acceptance conditions
+  awaiting execution.
+
+  The reported universal theorem advances the proposal from move 31. Under the stated
+  observation restrictions and matching-completion hypothesis, exact recognition exists
+  precisely when the liftable class is empty. This equivalence supplies no decision
+  procedure for the seven targets.
+
+  Compare the exported theorem statements and dependencies with the approved manifest.
+  Check that the open-goal manifest retains 114, 390, 627, 633, 732, 921 and 975 as
+  UNKNOWN. Reject any promotion of an observer limitation into an integer impossibility
+  result.'
+access: inspected

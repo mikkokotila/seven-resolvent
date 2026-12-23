@@ -1,0 +1,76 @@
+id: S-13be389d142253a88c5f52460f3c0ca2
+kind: conversation
+title: Adynatos research history · a12
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T16:56:04.707Z / a12
+excerpt: 'Assistant report a12
+
+  **Adynatos made progress across all possible pair sums simultaneously. None of the
+  seven targets has yet been proved impossible.**
+
+
+  We achieved three things.
+
+
+  - Eliminated an entire mathematical branch for all seven targets, without bounding
+  the pair sums.
+
+  - Proved that the remaining square test admits infinitely many false candidates.
+  We identified and verified an additional constraint that eliminates that entire
+  family.
+
+  - Extended Adynatos with a reusable method for proving impossibility over unbounded
+  integer domains. It independently solved four unrelated polynomial problems.
+
+
+  **Lean and Nanoda verified every new proof.**
+
+
+  The remaining challenge is to eliminate all candidates satisfying the original representation
+  constraints simultaneously. We now have a precise mathematical description of that
+  gap.
+
+
+  [Results and proofs] · [Mathematical method] · [Complete updated Adynatos]
+
+  Earlier observations in this exchange
+
+  p55 · I’ll check the workspace instructions, then look for a general proof rule
+  that can cover an unbounded parameter. I’ll test it on all seven targets and on
+  unrelated problems.
+
+  p56 · The existing proof uses a bound that grows with the pair sum. I’m testing
+  whether a symbolic inequality can eliminate an entire branch for every pair sum
+  at once.
+
+  p57 · The first pass found one apparent exception for 732. It would require two
+  integers with an even sum and an odd difference, which is impossible. I’m including
+  that parity check in the proof so the verifier checks the exception too.
+
+  p58 · Lean has checked the inequality that turns this unbounded branch into a finite
+  test. The next step is to verify the whole chain from the original equation and
+  identify exactly what survives.
+
+  p59 · The complete proof for 975 passed Lean. I also found an infinite family that
+  satisfies the remaining square equation and its size bound. I’ll verify that family
+  separately, since it shows why those two tests alone can’t settle the original problem.
+
+  p60 · The seven proofs are running through Lean and Nanoda. I’m also adding a general
+  rule for polynomial equations so Adynatos can discover and verify this kind of square
+  gap on unrelated inputs.
+
+  p61 · All seven conditions passed Lean. The independent replay reached a reporting
+  error because the parser expected a different theorem format. I’m rerunning it with
+  the exact claims for each target, including a proof that the apparent square solutions
+  fail a constraint from the original equation.
+
+  p62 · Lean and Nanoda verified the seven conditional results. All seven original
+  targets remain open. On unrelated inputs, Adynatos proved four infinite polynomial
+  exclusions and left three cases open, including one with a known solution. I’m checking
+  that altered certificates are rejected.
+
+  p63 · The checks rejected four altered certificates and two invalid Lean cutoffs.
+  All 400 constructed examples with known solutions stayed open. I’ll package the
+  proofs, the reusable engine changes and the remaining mathematical gap together.'
+access: inspected

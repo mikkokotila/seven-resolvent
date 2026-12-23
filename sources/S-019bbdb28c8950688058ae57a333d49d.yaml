@@ -1,0 +1,9 @@
+id: S-019bbdb28c8950688058ae57a333d49d
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/rebuild.sh, verification logs
+excerpt: All local Lean research modules rebuilt against both 1d928d2 and e18f3d1
+  of Arithmology/Adynatos.
+access: inspected

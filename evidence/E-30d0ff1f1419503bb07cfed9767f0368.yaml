@@ -1,0 +1,19 @@
+id: E-30d0ff1f1419503bb07cfed9767f0368
+kind: statement
+summary: 'Source fidelity: Lemma 3.4 and the proof of Proposition 3.3 remove p-primary
+  class-group torsion to principalize the displayed ideal power. The claim asserts
+  this particular class-group inference, without confusing it with unique factorization
+  of elements or class number one. The field, prime and divisibility domain are explicit.
+  E08 is direct evidence, and L02 supplies the appropriate prerequisite for C09. Freshness:
+  historical policy, source as_of 2020-07-15, null review_after, correction trigger
+  and rationale are consistent with the inspected edition; no reassessment date has
+  passed.'
+source_ids:
+- S-54feeeb1a82e508d8836983f9de6b016
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-de90b857e04658ff84d811df1a190347

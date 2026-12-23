@@ -1,0 +1,23 @@
+id: E-544369e6d5d15f7f8629900c3c611a1a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","primeB","UNKNOWN",null],["audit69","primeB","UNKNOWN",null],["audit71","primeB","UNKNOWN",null],["audit72","primeB","UNKNOWN",null],["audit76","primeB","UNKNOWN",null],["audit78","primeB","UNKNOWN",null],["audit82","primeB","UNKNOWN",null],["audit83","primeB","UNKNOWN",null],["audit88","primeB","PROVED","Check.primeB"],["audit91","primeB","PROVED","AdynatosClaim_primeB"],["audit150","primeB","PROVED","Check.primeB"],["audit155","primeB","PROVED","Check.primeB"]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-466b83b894d85fb99029931dcd00bdba
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+- S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+- S-7f9727f4af385bc89267fc3af0cc4d55
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-4fbecebc9d8958cf8ef209977f3922fe

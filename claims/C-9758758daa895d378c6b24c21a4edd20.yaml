@@ -1,0 +1,40 @@
+id: C-9758758daa895d378c6b24c21a4edd20
+class: observed_fact
+statement: Lean accepted standalone certificates for targets -2, -2, 2 in (0,0,-13),
+  (-3,0,3), (0,0,7) respectively. Lean independently rejected the depth-two transfer
+  at norm 4 for (0,0,3), omission of index prime 3 for (0,0,2), and attempted exclusion
+  of norm 1 for (0,0,7).
+uncertainty: medium
+evidence_ids:
+- E-c62f465bd1165e3ea6ea4b9b4eefb812
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Each valid statement quantifies over all nonzero integer denominators. Invalid
+        proofs fail on their arithmetic side conditions.
+    observed: {}
+  outcome:
+    name: Mutation tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted standalone certificates for targets -2, -2, 2 in (0,0,-13),
+        (-3,0,3), (0,0,7) respectively. Lean independently rejected the depth-two
+        transfer at norm 4 for (0,0,3), omission of index prime 3 for (0,0,2), and
+        attempted exclusion of norm 1 for (0,0,7).
+  provenance:
+    evidence_ids:
+    - E-c62f465bd1165e3ea6ea4b9b4eefb812
+    source_ids:
+    - S-961d84d4a4005b08b1e94cdf4d211a31
+    derivation:
+      kind: calculated
+      method: Compile generated certificates and falsified variants directly
+      inputs:
+      - local-norm/Valid{0,1,2}.lean and Broken{List,Wild,Target}.lean plus logs
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

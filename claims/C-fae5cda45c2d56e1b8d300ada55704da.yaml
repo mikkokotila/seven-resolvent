@@ -1,0 +1,40 @@
+id: C-fae5cda45c2d56e1b8d300ada55704da
+class: derived_inference
+statement: No finite collection of eventually periodic predicates of the signed norm
+  alone can separate these two norm sets in any such branch, even with arbitrary finite
+  exceptions. Take the product of their periods as M and exceed all thresholds. This
+  includes all fixed residue and cutoff tests.
+uncertainty: medium
+evidence_ids:
+- E-49e01567ab1651a385dd3b3ac23cfd04
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Separate classifiers of one norm value, on the two exact shape images in the
+        branch
+    observed: {}
+  outcome:
+    name: Periodic separation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No finite collection of eventually periodic predicates of the signed norm
+        alone can separate these two norm sets in any such branch, even with arbitrary
+        finite exceptions. Take the product of their periods as M and exceed all thresholds.
+        This includes all fixed residue and cutoff tests.
+  provenance:
+    evidence_ids:
+    - E-49e01567ab1651a385dd3b3ac23cfd04
+    source_ids:
+    - S-8d9d9ae4d2655f26a44483b317762a3b
+    derivation:
+      kind: calculated
+      method: Common multiple of periods and common upper threshold
+      inputs:
+      - admissions/197.json e197
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

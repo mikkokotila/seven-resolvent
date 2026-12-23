@@ -1,0 +1,15 @@
+id: E-db844eb407fb5a5a94a11c302ee37b62
+kind: statement
+summary: Results by export, case, status and theorem · [["audit114","translated","UNKNOWN",null],["audit121","translated","UNKNOWN",null],["audit115","translated","PROVED","AdynatosClaim_translated"],["audit120","translated","PROVED","AdynatosClaim_translated"]]
+source_ids:
+- S-2f132b44e861519d816aa78afd8a6097
+- S-3fa8a2edb3c95390a3d9adf1df86e854
+- S-faa4edc14492539a8ddea1330630fc57
+- S-201720e2a34b5b2c91a9e14b11ab43e4
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-0f50c48290aa5d2ca1bc8dcdcab0ac7a

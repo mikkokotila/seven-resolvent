@@ -1,0 +1,50 @@
+id: E-eb3190d42d7955c98ab11e8d3aa66b2d
+kind: external
+summary: 'The original four quadratics generate polynomial consequences: every factor
+  polynomial is an explicit combination of them. Invariant coordinates are the integer-coefficient
+  polynomials (2.1)–(2.2). Eliminate E20 = (E10² − L²)/2 and E02 = E01²/2 − L²; then
+  E03 = −E21/3 − E01E10²/6 − 5E01L²/6 + E01³/6 + E10E11/3 and E30 = −E12/3 − E10E01²/6
+  − E10L²/2 + E10³/6 + E01E11/3. If G6 and G7 denote left-hand sides of (3.5) and
+  (3.6) after those substitutions, exact expansion gives F = −2(G6 + G7). The constant
+  divisors 2, 3 and 6 are nonzero over the rationals. No assumption D ≠ 0 is used.
+  Thus original positive integer cuboid → integer invariant point with F = 0; by contraposition,
+  proving no positive rational F-point would exclude integer cuboids. A proposed identity
+  found by automation earns this implication through exact algebra, not numerical
+  fit or the discovery procedure’s success message. Investigator arithmetic checked
+  the source equations; no generated verification output is cited as a source.'
+source_ids:
+- S-16946a9b0bc3513dbc1e72b5c038ce99
+- S-306f20867a755ead9b0905c021ab0710
+- S-49d775760e0853279a51ebdc9632d1fb
+- S-7122656d5f835bc3849867e7fd9d6715
+- S-f7f487f5db8457289ea88fb80d97b451
+- S-711d15edb0745321a4f373c0841e7bb5
+- S-7bb545d86cf0503ea9029973d58768e2
+- S-a95dbb3a2ff956899f37e33a609e3fca
+- S-1a1a889bc5df51c89a5274b8028601ee
+- S-1bf986b0c9a95cc8877bbfd434c868f7
+- S-a2f3d36866755f139bff13aa5e300b50
+- S-2790415121f15741ab14a4de14cf722e
+- S-ca923e041b0e5bff86f14695cf3f9cd1
+- S-8347f027957557c5ab1f3e3014766742
+- S-e4d3f4675f5d531384e30dfdff5d1e4d
+- S-098d66aa8c3e5201bc90b564d8c501ee
+- S-e95f5713deef5366b48f8442edbcd321
+- S-0987bf339b2e57699262778a57797abd
+- S-5f24b06c49e5570cb4b688f8a9e0ed4a
+- S-ddd207b0063c5666b5d46f079baab8f9
+- S-c591477961e853b3a4bb64b56104c8b2
+- S-9f29379a023150c8a87871d3fc61e78c
+- S-5ad6186ad3f85b39ba2097f04270a253
+- S-e6e95b7a962b5851bd85a6d04a7ff76f
+- S-9ea85932a4645732af6b862e693f1d6d
+- S-c88c9f6168bf5704a152c2723f96aae4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The same Sharipov v1 reduction
+  supplies the original equations, invariant definitions and necessary identity used
+  by E2-E5; E1 is not an independent replication of those records.'
+premise_claim_ids: []
+claim_ids:
+- C-659ed39f2fb05d438c33911530304dde

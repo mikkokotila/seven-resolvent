@@ -1,0 +1,39 @@
+id: C-8349d2b5d12f5d84a4f08b771a9c2354
+statement: Milfoil guidance at move 102 — The frozen engine reportedly proved eight
+  of 17 known impossibilities. If depth six reproduces the same outcomes, the evidence
+  supports stable coverage within these budgets while generalization to the weighted
+  cubics remains unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-5bec045d129c52368bddebff4008d565
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 102. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Eight proofs leave broader transfer unestablished
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 102 — The frozen engine reportedly proved eight
+        of 17 known impossibilities. If depth six reproduces the same outcomes, the
+        evidence supports stable coverage within these budgets while generalization
+        to the weighted cubics remains unestablished.
+  provenance:
+    evidence_ids:
+    - E-5bec045d129c52368bddebff4008d565
+    source_ids:
+    - S-dac4ab00ed6750f69bb9e08149764fd5
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,48 @@
+id: C-768df8bc467c50de84ba1f7a0b25e702
+class: derived_inference
+statement: For the question of excluding all signed integer solutions of x³+y³+z³=k
+  with cubefree k≡±3 (mod 9), comparison of Booker (2019), Section 3, with Booker–Sutherland
+  (2021 publication; acquired arXiv v4, 2026), Lemma 3.2, footnote 2 and Algorithm
+  3.5, shows that necessary residue-class admissibility and a null search within a
+  finite coordinate bound do not, by themselves, establish global nonexistence.
+uncertainty: medium
+evidence_ids:
+- E-31694fa3d7615ed58d357a199d1e808f
+- E-78712abce3d351a7998fe1384dfe193d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C7 of RUN-37b7c5a452ac4e11a1d9674fc53685ba
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C7
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the question of excluding all signed integer solutions of x³+y³+z³=k
+        with cubefree k≡±3 (mod 9), comparison of Booker (2019), Section 3, with Booker–Sutherland
+        (2021 publication; acquired arXiv v4, 2026), Lemma 3.2, footnote 2 and Algorithm
+        3.5, shows that necessary residue-class admissibility and a null search within
+        a finite coordinate bound do not, by themselves, establish global nonexistence.
+  provenance:
+    evidence_ids:
+    - E-31694fa3d7615ed58d357a199d1e808f
+    - E-78712abce3d351a7998fe1384dfe193d
+    source_ids:
+    - S-21a8250ddd8553998a166e4c93e41a0d
+    - S-3f55813b34d45f2ea33e20873679fef2
+    - S-538b21eb0fd6524cb1814761a405e086
+    - S-b371b2a162795792ab6d7f4e93a958da
+    - S-50e6796a2c305a24a63941e4f4feb67e
+    - S-40cb3d18c4415840ba55fb8f7c1236c0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

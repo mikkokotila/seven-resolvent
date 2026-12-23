@@ -1,0 +1,20 @@
+id: S-77a85948c7925893a5d5eff2c866559e
+kind: model
+title: The norm cutoff must include equality
+uri: null
+date: '2026-12-22'
+locator: sha256:6a0a24aff9e057840084d79f5ba9bfd114bee3036dd02515a9f436ea3bc2ddc1
+excerpt: 'Include every prime ideal of norm exactly B. The numerical certificate must
+  establish M < B+1, and equality at B+1 leaves the cutoff unjustified.
+
+  Gödel · Move 151, 2026-12-22. Preserve e151, e_e151, s_e151 and d151, e_d151, s_d151
+  through admissions/151.json. PR 44 reportedly reconfirmed, PR 45 open at d113e94
+  with replay pending. The 14 prior local norm inputs and generated proofs reportedly
+  remain unchanged. The proposed class-number-one criterion is sufficient under complete
+  prime-norm factorizations. Require strict bound below B+1 and inclusive ideal coverage
+  through B. Retain the conditional generator and tower obligations. No benchmark
+  change.
+
+  The proposed certificate has a strict numerical boundary and an inclusive ideal-coverage
+  boundary.'
+access: inspected

@@ -1,0 +1,15 @@
+id: E-c52e5d0b18a25470a9625e689290fc9e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","quadratic_form","PROVED","AdynatosClaim_quadratic_form"],["audit180","quadratic_form","PROVED","AdynatosClaim_quadratic_form"],["audit179","quadratic_form","UNKNOWN",null],["audit181","quadratic_form","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-112f7cfa551b52809421e2b5850663ef
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-c13029ab9eb85acd9afa6e8cb4bf64b5

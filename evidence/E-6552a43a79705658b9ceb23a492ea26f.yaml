@@ -1,0 +1,19 @@
+id: E-6552a43a79705658b9ceb23a492ea26f
+kind: statement
+summary: 'Source fidelity: q=71 is an admissible prime and substitution gives precisely
+  355 and 284, with coefficient 125 retained. Code checked primality, the residue
+  8 modulo 9 and both products. Standalone wording inherits the explicit verification
+  limit without identifying this model with the coefficient-1 chart. E04 and L01 correctly
+  record C02 as the actual premise. The family theorem and this specialization are
+  not duplicates. Freshness: historical policy, source as_of 2026-06-01, null review_after,
+  correction trigger and rationale are consistent with the inspected edition; no reassessment
+  date has passed.'
+source_ids:
+- S-c6bf7b6093b556a8b8d63cec666f0670
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-b1748a669f0055b1a2e4875b82bc7d36

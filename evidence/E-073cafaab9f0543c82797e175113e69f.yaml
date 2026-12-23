@@ -1,0 +1,13 @@
+id: E-073cafaab9f0543c82797e175113e69f
+kind: derivation
+summary: Development Lean accepts ShiftData.cancel, which recomputes both sequences
+  by shift and determinants from two supplied relations for the same integral generator.
+  No table of prior computations is trusted.
+source_ids:
+- S-237506645f7d5ab29dd7421904a26322
+independent: false
+limitations:
+- Requires models, characters and precision hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-7d2f289aaab95b4bb868911027d83d2c

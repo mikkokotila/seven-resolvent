@@ -1,0 +1,11 @@
+id: E-ca6f4c204a0357c5a51b25737cdddfb5
+kind: statement
+summary: Keep the count of verified exclusions at five new proofs.
+source_ids:
+- S-8451d018ce7953198ef42d1f2d2a60c9
+independent: false
+limitations:
+- Historical response to move 127. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-cb9b9ee3cacd5ceda713cb87487d3b8e

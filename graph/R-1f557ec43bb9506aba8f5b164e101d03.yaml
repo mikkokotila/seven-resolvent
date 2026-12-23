@@ -1,0 +1,12 @@
+id: R-1f557ec43bb9506aba8f5b164e101d03
+from: C-7ca543f46b4656a3a6c17caabd12d5a2
+to: C-791fbb3dde2a53dead0ce94981ffa22a
+reason: Both examine substitution into the printed projective equation. A coordinate
+  defect limits the cited proof without disproving its conclusion.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-70f71a90926a5b519361c32aa2c66c4c
+- E-fce2951416e254068a4d812b7749a5dc
+state: active

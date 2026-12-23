@@ -1,0 +1,33 @@
+id: C-e5dec02d65ff5433a5f67cd78c1b57ef
+statement: Adynatos recorded PROVED for Trial.Packed (-627) [(8,17099,427,0,[]),(8,11051,343,1,[474271]),(8,20555,468,0,[]),(8,14579,394,2,[160843119877009388725794615]),(80,20123,1465,0,[]),(83,5834,804,0,[]),(83,20774,1516,0,[]),(89,20726,1568,0,[]),(89,9512,1062,0,[]),(95,4028,714,0,[])]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e5af0bf337495b62b7986388f7fda857
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for all627_neg_2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trial.Packed (-627) [(8,17099,427,0,[]),(8,11051,343,1,[474271]),(8,20555,468,0,[]),(8,14579,394,2,[160843119877009388725794615]),(80,20123,1465,0,[]),(83,5834,804,0,[]),(83,20774,1516,0,[]),(89,20726,1568,0,[]),(89,9512,1062,0,[]),(95,4028,714,0,[])]
+  provenance:
+    evidence_ids:
+    - E-e5af0bf337495b62b7986388f7fda857
+    source_ids:
+    - S-73c49d87c1f95c38a6ecaf24b5988f17
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7b66abf139f143c34e53aa4a92460f57ee9b7403dee514c7b089f870cab897ca
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

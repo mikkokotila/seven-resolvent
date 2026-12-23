@@ -1,0 +1,11 @@
+id: Q-1e5e662654db5d6f99c1d41aa8f33484
+question: How can an integer quadratic in a Diophantine problem be excluded by requiring
+  the exact quotient for the same variable divisor to have a square discriminant?
+  Focus on one explicit published reduction, possible parity or exceptional cases
+  and whether it is sufficient. Include Soviet or Russian work if available.
+claim_ids:
+- C-4d7ab455fd1e5138adf92b2fea3ddf1f
+- C-9e7c873b2ed45c97ad0a387caceb1f5b
+- C-448cffb230a75dac915d5a171eee3c6d
+- C-cafade2c9e885fd3aa55bdaeb657857a
+state: open

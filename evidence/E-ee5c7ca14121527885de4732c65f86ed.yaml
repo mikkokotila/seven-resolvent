@@ -1,0 +1,12 @@
+id: E-ee5c7ca14121527885de4732c65f86ed
+kind: external
+summary: Lecture 5 introduces elimination using polynomial relations. A relation with
+  explicit polynomial multipliers supplies a one-way consequence without division.
+source_ids:
+- S-8020af90de665234b8059578b0f5436a
+independent: false
+limitations:
+- The proposed searches need only identities. No completeness assertion.
+premise_claim_ids: []
+claim_ids:
+- C-7a7e60f2ce26543fac4fc2a43322eb83

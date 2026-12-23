@@ -1,0 +1,40 @@
+id: C-4e35464ef3d055859357aff280938c4e
+class: observed_fact
+statement: PR 42 merged into main b8e286282bdc6b58bc104279b1ede636976afe74 after explicit
+  bit-mis self-approval and no outstanding comments, checks or conflicts. Local tree
+  equals reviewed head. Bundled both searches, validation, prime-pair and conditional
+  class certificates with verified file digests into a local replay zip.
+uncertainty: medium
+evidence_ids:
+- E-75a98baaf7b1524cac4b48053f49f4c0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos, this thread only
+    observed: {}
+  outcome:
+    name: Reviewed merge and archive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 42 merged into main b8e286282bdc6b58bc104279b1ede636976afe74 after
+        explicit bit-mis self-approval and no outstanding comments, checks or conflicts.
+        Local tree equals reviewed head. Bundled both searches, validation, prime-pair
+        and conditional class certificates with verified file digests into a local
+        replay zip.
+  provenance:
+    evidence_ids:
+    - E-75a98baaf7b1524cac4b48053f49f4c0
+    source_ids:
+    - S-f881e917a426570594992fb794528ddc
+    derivation:
+      kind: calculated
+      method: GitHub REST, tree diff, SHA256 and zip test
+      inputs:
+      - global-cubics/Adynatos-cubic-certificates.zip, ideals/pr42-confirmed.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

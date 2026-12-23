@@ -1,0 +1,9 @@
+id: Q-7b3338b1453559c2ba0ee01bd9a1a68b
+question: Confirm that the final ledger separates a source assertion, fully verified
+  exclusion, automatic discovery, and the finite experiment for the second family.
+claim_ids:
+- C-b4c0caf61410587db99f4fdd48c79307
+- C-0d61baf6ba6452bdb6df412ea2354ae4
+- C-6ac760a6769e53dba40ce64f222fdcf4
+- C-de690d76614956df8d78c75087638646
+state: open

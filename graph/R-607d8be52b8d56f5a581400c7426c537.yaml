@@ -1,0 +1,11 @@
+id: R-607d8be52b8d56f5a581400c7426c537
+from: C-78010aeeb336590d8da3f395c8a6b499
+to: C-e0b4359a13205afca11ffb378da09367
+type: dependency
+spec: structural:strong:outward
+reason: Equation (4.1) supplies bilinearity and antisymmetry, which justify reducing
+  valuation/unit decompositions to the displayed elementary symbol formulas.
+uncertainty: medium
+evidence_ids:
+- E-4f88837b67a450dca1d9d15b99c4001a
+state: active

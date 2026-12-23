@@ -1,0 +1,10 @@
+id: Q-0dfdca873cf858458b3b0d5b2d4926aa
+question: Can the same rule certify a whole congruence family while retaining every
+  unproved branch on a control with a known solution just outside the parameter interval?
+claim_ids:
+- C-1410ad22d54d5a12a565efbc7564b3ec
+- C-fd073ef5b06a57e2a50194bc179cfb66
+- C-e013aeef1854538a8458a6bb8c2b5396
+- C-9ff2aadb3c305b069c8e0bd8c80ae4a5
+- C-c47937bae51d5d83a007991a8cd0adff
+state: open

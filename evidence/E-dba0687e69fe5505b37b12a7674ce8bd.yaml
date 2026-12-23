@@ -1,0 +1,21 @@
+id: E-dba0687e69fe5505b37b12a7674ce8bd
+kind: external
+summary: Definition 3.1 supplies the two ordinary congruences and three character
+  tests. Lemma 3.2 proves that an actual solution supplies witnesses for this candidate-pair
+  test; the first two conditions follow from direct arithmetic and the third from
+  cubic reciprocity.
+source_ids:
+- S-40cb3d18c4415840ba55fb8f7c1236c0
+- S-9a047dcf69d5533098fe8d9756211bed
+- S-21a8250ddd8553998a166e4c93e41a0d
+- S-a5220bfea2ce5fcd88b93f62689ab5ed
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The admissibility result incorporates
+  the same character proof used in E3 and E16 and the same direct step used in E1.'
+premise_claim_ids:
+- C-e0170b0fecbd587cb0a6829845210fd6
+- C-17323b9d78275207918ea530b0691fe9
+claim_ids:
+- C-e91920e1c3d75c37a10104cbc1aaf75d

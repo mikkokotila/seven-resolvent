@@ -1,0 +1,35 @@
+id: C-a3a421df04d759039e3c74e8222f6564
+statement: 'Adynatos recorded PROVED for ¬ (∀ (s t : Set ℕ), (s ∪ t).Nonempty → s
+  = ∅ → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9ae40589ae4451f3b40758596f12048d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_union
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ (s t : Set ℕ), (s ∪ t).Nonempty → s
+        = ∅ → False)'
+  provenance:
+    evidence_ids:
+    - E-9ae40589ae4451f3b40758596f12048d
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 65381de02571185234a73fb3e3b81fd5f115653bf7d1ac06a321064477846856
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

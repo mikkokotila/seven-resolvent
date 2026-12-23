@@ -1,0 +1,37 @@
+id: C-66ceba508b685b09920c49e38c6f7744
+class: observed_fact
+statement: Development Lean accepts the universal character collapse. On a pure cubic
+  order, any ZMod 3 character additive on all p-units with finite p-power precision
+  reads at most two digits at 3 and one at all other primes.
+uncertainty: medium
+evidence_ids:
+- E-f71b7e6841be50cd96dd793f8ef53f52
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Character laws on the full local unit domain
+    observed: {}
+  outcome:
+    name: Universal precision bounds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts the universal character collapse. On a pure cubic
+        order, any ZMod 3 character additive on all p-units with finite p-power precision
+        reads at most two digits at 3 and one at all other primes.
+  provenance:
+    evidence_ids:
+    - E-f71b7e6841be50cd96dd793f8ef53f52
+    source_ids:
+    - S-ef4fc132d09154c7abbd9aa65afa7a40
+    derivation:
+      kind: calculated
+      method: Lean development compile
+      inputs:
+      - cassels/CharacterPrecision.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

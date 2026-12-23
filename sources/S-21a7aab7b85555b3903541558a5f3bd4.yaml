@@ -1,0 +1,11 @@
+id: S-21a7aab7b85555b3903541558a5f3bd4
+kind: reasoning
+title: Density of nonlifting models
+uri: null
+date: null
+locator: godel/Density.lean, godel/density/audit.json
+excerpt: For every one of the seven, plain compatible families exist. For every such
+  family and every M>0, a compatible family with no ordinary lift agrees on all divisors
+  of M. The new family also satisfies m<y<x<−z for its representative at every positive
+  level m.
+access: inspected

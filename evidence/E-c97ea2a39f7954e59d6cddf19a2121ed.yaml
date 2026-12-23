@@ -1,0 +1,13 @@
+id: E-c97ea2a39f7954e59d6cddf19a2121ed
+kind: external
+summary: 'feat: discover solution-dependent partitions and certify exact coverage
+  (#19)'
+source_ids:
+- S-f6e9d78f4e885da795892a9b619d2380
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-cbfd84f411925c2699ac79cf00fcdd3e

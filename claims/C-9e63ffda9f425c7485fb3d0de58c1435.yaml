@@ -1,0 +1,58 @@
+id: C-9e63ffda9f425c7485fb3d0de58c1435
+statement: Canary export compact carried 14 supported claims and withheld 0 candidates.
+  The source ledger retains 4 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-01cc8b5bd81d5b0b86e3c0e084f422f0
+- E-130b29a1a47553088e391a1ab16fa0c1
+- E-2363a86daf3d57f18ad501ceb7e23367
+- E-822bbeb3de8053359b58fba40a79d43c
+- E-dda63632477952e1af79f1be61510075
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · compact
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export compact carried 14 supported claims and withheld 0 candidates.
+        The source ledger retains 4 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-2363a86daf3d57f18ad501ceb7e23367
+    source_ids:
+    - S-5d46452c57dd5c3995ddb538b6d79277
+    - S-661c00a05ebd5843a69336e7d61c61b5
+    - S-83d9a0064ebc524480de5da46cd71ece
+    - S-209a557c72f857538734860ee1ccdb6b
+    - S-61b97c349fe255ca8ef3c37c41a6538c
+    - S-84c299ff3fbe5fa49689a3e48430c70a
+    - S-1e49956e564652f8a99ee7a073c93a06
+    - S-6c5b652d04915c3cb2db2b9747351dc5
+    - S-73e5bf809335564f952140e3c420c08b
+    - S-1ec9c355474e55b289fbb6fa1195f9ab
+    - S-9468ee8a4ada560fa0b4dd015ff67432
+    - S-5718957cc76951b889d085eeb8646135
+    - S-c30d50844dd85c5d80e529c935bda4b2
+    - S-e385465321415afcbc9bea2eeb9c6222
+    - S-f97d295922a45b3493e86b3c65c518b3
+    - S-c6a628cd167450378ce78499a780691e
+    - S-469ea851bbb95c5da28b4659c22d4775
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-0f6a026a43a34d309ad9e901df1921a0 / 5405bdd30070fb5654366a04df8a2d5595d5c2eb746499d2b3ff49007edc9682
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

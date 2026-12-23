@@ -1,0 +1,11 @@
+id: S-3c26b376222652feb021201d5ca68c61
+kind: reasoning
+title: Release record
+uri: https://github.com/Arithmology/Adynatos/pull/40
+date: null
+locator: known-cubics/Adynatos-known-cubics.zip and test-summary.txt
+excerpt: PR 40 merged as a30b1a81d0255bdb998e85cd316e49f75a136469 after explicit self-approval.
+  All 190 tests passed with no skips. Local main matches remote. Independent archive
+  checksum 14546c030704b75c08c711ab83b1238c9c542e882c52edea6d738d7483260ac3. Engine
+  unchanged.
+access: inspected

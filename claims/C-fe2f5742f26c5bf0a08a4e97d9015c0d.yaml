@@ -1,0 +1,37 @@
+id: C-fe2f5742f26c5bf0a08a4e97d9015c0d
+statement: Adynatos recorded PROVED for (((-2330):ℤ)^3+(2158)^3+(1375)^3=687 ∧ Adynatos.ExactPartition.Eqn
+  (⟨[-687,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact, SHA-256
+  227d627d3d6318cb826fe7e92583f6ed86a70e9eb310207e83ee868d27a1a975]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c901624cd0df535db56f911e0b7af58e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 96
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-2330):ℤ)^3+(2158)^3+(1375)^3=687 ∧ Adynatos.ExactPartition.Eqn
+        (⟨[-687,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact,
+        SHA-256 227d627d3d6318cb826fe7e92583f6ed86a70e9eb310207e83ee868d27a1a975]
+  provenance:
+    evidence_ids:
+    - E-c901624cd0df535db56f911e0b7af58e
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 227d627d3d6318cb826fe7e92583f6ed86a70e9eb310207e83ee868d27a1a975
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-8d72139a9b5159de809ba6f92315e36d
+kind: external
+summary: 'The Soviet survey describes Mal''tsev''s local theorem: satisfiability in
+  first-order logic is controlled by finite subsystems. It notes his application of
+  the local method to group theory.'
+source_ids:
+- S-ca17c3e8bc7f5067b2e4ece894cbcff6
+independent: false
+limitations:
+- A historical source, not a proof of the particular modular compatibility theorem.
+premise_claim_ids: []
+claim_ids:
+- C-91336183a345561ebc39464361a07f13

@@ -1,0 +1,36 @@
+id: C-9cee5889f8ea511b9956197ae2d91f5e
+class: derived_inference
+statement: The ten-minute follow-up verified PR 28 remains MERGED, zero review threads
+  and remote main contains b7835f2. The completed one-shot polling task was removed.
+uncertainty: medium
+evidence_ids:
+- E-7410e596c4fe5e2e908a37a8870cc7eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - GitHub readback 20:06:38–46 UTC.
+    observed: {}
+  outcome:
+    name: Post-merge verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The ten-minute follow-up verified PR 28 remains MERGED, zero review threads
+        and remote main contains b7835f2. The completed one-shot polling task was
+        removed.
+  provenance:
+    evidence_ids:
+    - E-7410e596c4fe5e2e908a37a8870cc7eb
+    source_ids:
+    - S-88e2dfd2c5115f418b53bb639c180459
+    derivation:
+      kind: calculated
+      method: GitHub REST, GraphQL and git ancestry
+      inputs:
+      - GitHub PR 28
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

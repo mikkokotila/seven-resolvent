@@ -1,0 +1,37 @@
+id: C-66a2702edd0352dd91ba789032c3256b
+statement: 'Adynatos recorded UNKNOWN for ∀ t v : ℤ, 4*t*v*(v+1)=t^3-3*t+10 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6b002eeb5c2d510caef1c39f599c4e75
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for represented
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t v : ℤ, 4*t*v*(v+1)=t^3-3*t+10 → False'
+  provenance:
+    evidence_ids:
+    - E-6b002eeb5c2d510caef1c39f599c4e75
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-201720e2a34b5b2c91a9e14b11ab43e4
+    - S-3fa8a2edb3c95390a3d9adf1df86e854
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - da125d13b2312e71d92f87bc0cd592418fc195ec69d08eed926edfaf0b1dd4cf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

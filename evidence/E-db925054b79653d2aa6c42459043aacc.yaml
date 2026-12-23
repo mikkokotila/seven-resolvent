@@ -1,0 +1,14 @@
+id: E-db925054b79653d2aa6c42459043aacc
+kind: derivation
+summary: Preserving the actual chart and determining which operations descend to an
+  equivalence class are separate proof obligations. This matters when comparing field
+  points and integral points in the source audit. PR 41 head dd5eb94 records Manin,
+  scope boundaries and the prime conditions.
+source_ids:
+- S-43e5d0ff71825a5e88f6bdaf8cac8e96
+independent: false
+limitations:
+- No implication that the displayed relation was derived from the Soviet papers
+premise_claim_ids: []
+claim_ids:
+- C-530f5f15c68a5447a49b52714812c801

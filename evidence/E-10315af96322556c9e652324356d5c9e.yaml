@@ -1,0 +1,14 @@
+id: E-10315af96322556c9e652324356d5c9e
+kind: derivation
+summary: If the homogeneous form has no rational root, the scaled inequalities WITH
+  the transformed divisibility are equivalent to the initial divisibility. Necessity
+  follows by the common-factor lemma. For the converse use m=0, n=g=1.
+source_ids:
+- S-33d3cf9820c0550f933ed3326a7c84e2
+independent: false
+limitations:
+- Can re-express an existing constraint for efficient exclusion, cannot reject candidates
+  already satisfying the input divisibility.
+premise_claim_ids: []
+claim_ids:
+- C-0cffd80222f45ebeaa553bddb7947bfd

@@ -1,0 +1,35 @@
+id: C-72e1a1745acb5ea89fe62d43b44b8f3f
+class: derived_inference
+statement: Selmer cubic 3x³+4y³+5z³=0 has no nontrivial rational zero. The test uses
+  z≠0.
+uncertainty: medium
+evidence_ids:
+- E-24d7ec0cf7d25bc19d8792c05c5a6120
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Homogeneous comparison
+    observed: {}
+  outcome:
+    name: Conrad, Selmer’s Example
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Selmer cubic 3x³+4y³+5z³=0 has no nontrivial rational zero. The test uses
+        z≠0.
+  provenance:
+    evidence_ids:
+    - E-24d7ec0cf7d25bc19d8792c05c5a6120
+    source_ids:
+    - S-5bc89486c1735ff8bdfeef56aa0642e3
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Theorem 1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,33 @@
+id: C-225d695f3ba35f48b5af199312e7f725
+statement: Adynatos recorded PROVED for Trials.Residual 732 48 5 [0, 1, 2, 3]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9a9a364d56d95d959991a5e625556050
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for window732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trials.Residual 732 48 5 [0, 1, 2, 3]
+  provenance:
+    evidence_ids:
+    - E-9a9a364d56d95d959991a5e625556050
+    source_ids:
+    - S-1c42aca4968b5f90a62a0e71ec3f2cc7
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 615b29e72b4dc0b6e4985cc965fc0955861f8a069077ebecaa9b84716b81cb98
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

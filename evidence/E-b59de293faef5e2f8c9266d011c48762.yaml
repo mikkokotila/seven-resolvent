@@ -1,0 +1,18 @@
+id: E-b59de293faef5e2f8c9266d011c48762
+kind: external
+summary: Adding all vertex equations cancels every edge variable twice, giving 0=1
+  for odd charge; the converse is proved by charge transfers when the total charge
+  is even.
+source_ids:
+- S-fb589370b7155bfaa81f6935a4672c38
+- S-723aa1ca73715f1e9e3349a29000ee2f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Urquhart’s Lemma 4.1 directly
+  supplies the parity criterion in S-U. Critical-extension rows and the later S-BW
+  proof reuse this mathematical background; URL or report differences do not establish
+  independence.'
+premise_claim_ids: []
+claim_ids:
+- C-7ab4b7acbb1d5b22839d0e4fb2de10dc

@@ -1,0 +1,45 @@
+id: C-915ff6b5e33159c7a66d50793caa7712
+class: derived_inference
+statement: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over k
+  = Q(zeta_3), zeta_3 = exp(2 pi i/3), Kresch and Tschinkel (2008; inspected 2006
+  preprint), §9, compute zero local invariant at every point of X(k_2) for the fixed
+  global class A constructed in their §§6–8 using k(cuberoot(2/3))/k and its compatible
+  cyclic representatives.'
+uncertainty: medium
+evidence_ids:
+- E-5aa6ec71be4c551a9a605560a63d3e5c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C14 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over k
+        = Q(zeta_3), zeta_3 = exp(2 pi i/3), Kresch and Tschinkel (2008; inspected
+        2006 preprint), §9, compute zero local invariant at every point of X(k_2)
+        for the fixed global class A constructed in their §§6–8 using k(cuberoot(2/3))/k
+        and its compatible cyclic representatives.'
+  provenance:
+    evidence_ids:
+    - E-5aa6ec71be4c551a9a605560a63d3e5c
+    source_ids:
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    - S-bf4b6c6c98345b64b925e3872fdf703f
+    - S-a878d5b2f967522f9262eed28a1b2995
+    - S-304baf17fd345f4eaedd8810883be6f9
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

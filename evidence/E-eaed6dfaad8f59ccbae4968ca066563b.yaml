@@ -1,0 +1,13 @@
+id: E-eaed6dfaad8f59ccbae4968ca066563b
+kind: statement
+summary: The proportional-root method exposed arbitrarily long gaps at fixed quotient
+  while leaving isolated roots possible.
+source_ids:
+- S-b545f7673a2352c6910c8b3babddb754
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-af137e9e1fdd5e9c8599b4a8a860985d

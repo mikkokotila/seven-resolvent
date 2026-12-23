@@ -1,0 +1,105 @@
+id: S-3ede7b5899045d60a1e5322798fd1d9b
+kind: conversation
+title: Adynatos research history · a35
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T22:34:53.597Z / a35
+excerpt: 'Assistant report a35
+
+  **Adynatos eliminated further classes of coprime factorizations. All seven unrestricted
+  problems remain open.**
+
+
+  For every target, Lean and Nanoda verified that:
+
+
+  - Any solution must have **all three absolute values above 1,000**.
+
+  - Every prime power with prime \(p\equiv2\pmod3\) in the normalized product must
+  belong to the linear factor.
+
+  - Arbitrarily large third coordinates can be excluded completely.
+
+
+  In the finite pilot, 813 candidate factorizations survived the initial filters.
+  The new prime restriction eliminated 546. All remaining 267 failed the exact square
+  test.
+
+
+  **The remaining gap** is extending that square exclusion to every admissible factorization
+  at unbounded coordinates.
+
+
+  The engine remains universal. The same machinery also proved fifth- and seventh-power
+  exclusions.
+
+
+  All 77 tests passed. All 39 theorems independently verified. [PR #11](https://github.com/Arithmology/Adynatos/pull/11)
+  was self-approved through `bit-mis` and merged.
+
+
+  [Download the complete proof evidence]
+
+  Earlier observations in this exchange
+
+  p198 · I’ll check the latest Adynatos code and proofs, then look for a general way
+  to rule out the remaining factorizations across all seven targets.
+
+  p200 · I found a way to rule out every factor assignment for certain third bases
+  at once. Some prime divisors force \(x+y\) to be a multiple of their product. If
+  that product is too large for the exact sum of cubes, no assignment can work. I’ll
+  check whether this excludes arbitrarily large candidates for every target.
+
+  p201 · Lean checked the general argument for constructing arbitrarily large excluded
+  coordinates. Each residual still has a nontrivial coprime split, so the earlier
+  factor test alone would leave it open. I’m now checking the seven targets and testing
+  whether the same rule works for fifth and seventh powers.
+
+  p202 · Lean and Nanoda verified the new exclusion theorem for all seven cube targets
+  and for fifth- and seventh-power examples. It rules out arbitrarily large third
+  coordinates for each target. I’m now testing cases where the size bound alone leaves
+  possible factorizations.
+
+  p203 · I found two cases per target that pass every modulus from 2 through 256 and
+  still admit a coprime split within the size bound. For 114 with \(z=-94\), one split
+  is \(830698=22\times37759\). I’m checking that Adynatos can rule out every possible
+  pair for each of those 14 cases.
+
+  p204 · All 14 fixed-coordinate exclusions passed Lean and Nanoda, with no bound
+  on the other two integers. The same method proved the fifth- and seventh-power cases
+  and left all three solvable controls open. I’m now connecting a stronger prime-factor
+  restriction to the earlier proof that covers every possible solution.
+
+  p205 · The stronger restriction passed both checkers for all seven targets. After
+  removing the pair’s common factor, every prime power whose prime is \(2\bmod 3\)
+  must go entirely into the linear factor. The 14 examples still have splits that
+  obey this rule, so they test the extra step needed to reject them.
+
+  p206 · In a computation over \(|z|\le 1{,}000\), 813 coprime splits passed the initial
+  filters. The new prime rule removed 546, and all 267 survivors failed the square
+  test. I’m checking how much of that finite calculation can be certified directly
+  in Lean.
+
+  p207 · The first batch replayed successfully in Nanoda. I’m scaling the check to
+  all 14,007 target-coordinate pairs. The proof will need to establish that the divisor
+  list is complete, including cases the preliminary filters skipped.
+
+  p208 · Lean checked the coverage argument. For each fixed \(z\), the proof derives
+  a bound on \(|x+y|\) from the equation and verifies every possible divisor up to
+  that bound. The other two integers remain unrestricted. I’ll now run the full interval
+  through both checkers.
+
+  p209 · Lean and Nanoda verified the entire interval. For each of the seven targets,
+  any solution would need **all three absolute values above 1,000**. That’s a certified
+  test of Adynatos’s coverage, not a new search record. The unrestricted problems
+  remain open.
+
+  p210 · All 77 tests passed, including checks that reject missing divisors and altered
+  proofs. [PR #11](https://github.com/Arithmology/Adynatos/pull/11) is up to date
+  and has no review comments. I’m replaying the four proof exports from the ZIP before
+  merging.
+
+  p211 · PR #11 is merged and local `main` matches GitHub. All 39 theorems replayed
+  from the packaged evidence. I used the authorized `bit-mis` account and labeled
+  the review as self-approval.'
+access: inspected

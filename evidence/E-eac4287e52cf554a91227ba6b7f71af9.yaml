@@ -1,0 +1,11 @@
+id: E-eac4287e52cf554a91227ba6b7f71af9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit45","627","PROVED","FamilyAudit.case2"]]
+source_ids:
+- S-7d68210303845520b79c8fdbbc941a2b
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-10c6db5c42de5beca793739559acdf97

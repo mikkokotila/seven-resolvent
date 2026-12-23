@@ -1,0 +1,15 @@
+id: R-ca10b840f23b51e3a0d34238bb3de22a
+from: C-970362fac10154998f023a5477735ccc
+to: C-4a591d2a53055618a242003287bcf59c
+type: dependency
+spec: structural:strong:outward
+reason: C15 is needed for the explicit mathematical inference in C16. A nonzero norm
+  has valuation s>=0 and equals (3*4^k)^s times a unit in the closed subgroup generated
+  by -1 and 64. If s=0 the residue is +/-1; if s=1 it is +/-3 because 4^k=1 modulo
+  3; if s>=2 it is 0. Zero is also allowed. This deduction is universal for these
+  three specified fields. Exhaustive determinant reduction on 9^3 coordinate classes
+  for each k checked the arithmetic, but the code output is not cited as a source.
+uncertainty: medium
+evidence_ids:
+- E-103a5297fb2e5d99b593a7761c4d3055
+state: active

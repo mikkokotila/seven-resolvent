@@ -1,0 +1,19 @@
+id: S-c31e7fba63d8508db1717d9521eedd98
+kind: model
+title: Gödel · Reject any residue counterexample
+uri: null
+date: '2026-12-22'
+locator: sha256:0fb6a8f891966a27efa34c0764c8bb2899d74c7d1f5eee89be3ca4765842e9b4
+excerpt: 'Generate an exhaustive counterexample check for both residue implications.
+  The checker must determine coverage independently of the supplied witness.
+
+  Gödel · Move 177, 2026-12-22. Preserve e177 and d177 through admissions/177.json.
+  Development Lean reportedly accepts odd-precision interpolation, relation-valued
+  annihilation and joint principal-square transfer. Recommend exhaustive verification
+  of both residue implications over independently defined domains. Concrete generators,
+  surface application and Nanoda replay remain outstanding. Retain 13 reported automatic
+  exclusions among 17 frozen targets and 15 including assisted proofs.
+
+  Proposed acceptance conditions for the two remaining residue gates. Both require
+  certified coverage.'
+access: inspected

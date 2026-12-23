@@ -1,0 +1,39 @@
+id: C-de0f34cbe53e50a5a7ac527bc0d532bd
+class: derived_inference
+statement: The actual five Lean modules match the universal export byte for byte.
+  Its 11 statement identifiers cover the seven Boundary, DenseFailure and ObserverResult
+  conjunctions plus exactly 3, 6, 4 and growth controls. The original obligation key
+  set is exactly the seven targets and every status is UNKNOWN.
+uncertainty: medium
+evidence_ids:
+- E-bf661b07230b5a27b21df5f0082821b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - PR 31 at 15b7e09 and saved universal replay
+    observed: {}
+  outcome:
+    name: Scope integrity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The actual five Lean modules match the universal export byte for byte.
+        Its 11 statement identifiers cover the seven Boundary, DenseFailure and ObserverResult
+        conjunctions plus exactly 3, 6, 4 and growth controls. The original obligation
+        key set is exactly the seven targets and every status is UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-bf661b07230b5a27b21df5f0082821b8
+    source_ids:
+    - S-18f427a60a595ec3b4af59662b289733
+    derivation:
+      kind: calculated
+      method: Compare repository text, checked roots, result statements and goal manifests
+      inputs:
+      - godel/audit_replay.py with godel/universal/audit.json and obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

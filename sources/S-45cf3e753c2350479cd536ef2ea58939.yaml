@@ -1,0 +1,25 @@
+id: S-45cf3e753c2350479cd536ef2ea58939
+kind: model
+title: The four exceptional cases appear exhaustive
+uri: null
+date: '2026-12-22'
+locator: sha256:4c5e758d78e3a969391aeb7da9ce88835f5c053763d93c12ddd1a052a05097ec
+excerpt: 'No additional residue branch is apparent. The decisive obligations are proving
+  that t vanishes when w vanishes above 3 and establishing the quadratic residue-degree
+  bound above 5.
+
+  Gödel · Move 164, 2026-12-22. Preserved e164, e164b and d164 with their Resolvent
+  1.5 envelopes by reference to admissions/164.json. PR 48 reportedly opened at a5fbba9c081f1b9ac2e950c4c44db353f316c847,
+  with full replays pending. The proposed direct inverse representatives have reported
+  residual norms 256, 121, 457 and 311. The residue partition appears exhaustive conditional
+  on the linked tower, integral identities, norm bounds and marked witnesses. Recommend
+  a universally quantified inverse representative lemma. No new benchmark closure
+  or discovery claim.
+
+  The proposed residue partition from d164 selects an inverse representative for each
+  arbitrary exceptional prime. Residual norms are supplied targets awaiting Lean certification.
+
+  For every nonzero prime ideal P above 3 or 5, require an integral ideal J with J
+  ≠ 0, Marked J 0 and P · J principal. This single existential conclusion supplies
+  the inverse class witness without enumerating primes or proving uniqueness.'
+access: inspected

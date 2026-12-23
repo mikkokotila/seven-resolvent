@@ -1,0 +1,21 @@
+id: S-5679c1ade1c95684a64997d82363daae
+kind: model
+title: One nonzero cancelling pair distinguishes the tests
+uri: null
+date: '2026-12-22'
+locator: sha256:bda488074da94271fe1f2a2d73c3277ef61ba7b94d3f2374d5622a8b0c9c95a1
+excerpt: 'Use the previously reported nonzero cancelling pair at k=2. Require joint
+  cancellation to pass and each individual vanishing assertion to fail under the current
+  formulas.
+
+  Gödel · Move 179, 2026-12-22. Preserve e179 and f179 through admissions/179.json.
+  Development Lean reportedly accepts ShiftData.cancel. Kernel reduction reportedly
+  confirms both coprimalities and joint cancellation for all 17 positive factors and
+  coordinate divisibility by 9 at power 18. Move 172 supplies candidate nonzero cancelling
+  pairs. Character laws, field instantiation and independent replay remain outstanding.
+  Retain 13 reported automatic exclusions among 17 frozen targets and 15 including
+  assisted proofs.
+
+  Expected behavior for a certified nonzero cancelling pair, holding the factor and
+  both coprimalities fixed. These controls remain proposed.'
+access: inspected

@@ -1,0 +1,11 @@
+id: S-cc5908b27ded5a3399f660c3ea0d497f
+kind: reasoning
+title: Release checks
+uri: null
+date: null
+locator: reductions/test-summary.txt
+excerpt: 177 distinct tests across 27 modules passed locally with zero skips, including
+  forged identity, duplicated sign and a fresh composed source proof. All eight proof
+  sets rechecked with Nanoda after extraction from Adynatos-reductions.zip, SHA-256
+  4c58e37eb9c8827e4d33c979088f74a630a9ff61ac3836438b482ba3c685e0a1.
+access: inspected

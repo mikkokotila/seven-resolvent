@@ -1,0 +1,12 @@
+id: E-836f3886d6c15607a359f4c9fb0c138a
+kind: external
+summary: 'feat: size Vieta descent from the remaining search budget (#30)'
+source_ids:
+- S-f322567bd6df5a2dad826fc495e78f03
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-d93c1c130eeb530496dd7264a9f23eba

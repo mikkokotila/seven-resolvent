@@ -1,0 +1,13 @@
+id: S-bdf0934d397a5f8181b4900d9e53015b
+kind: conversation
+title: Proof replay decision
+uri: null
+date: null
+locator: Forward.lean, theorems.py
+excerpt: Fixed a standalone replay regression by suppressing imports of unused intermediate
+  proof modules. All four standalone tests passed on rerun. The preliminary mod-13
+  chain spent over thirteen minutes in the elaborator. Stopped the exploratory execution
+  after a controlled trial showed the kernel could check the same reflected proof
+  quickly. Replaced these two internal checks with kernel checking and launched new
+  full replays.
+access: inspected

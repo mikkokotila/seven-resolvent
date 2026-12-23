@@ -1,0 +1,12 @@
+id: E-1ab53c25fa445d30823d91fc559c255c
+kind: statement
+summary: Results by export, case, status and theorem · [["audit38","633","PROVED","SignedCubes.secant_633"],["audit190","633","PROVED","SignedCubes.secant_633"]]
+source_ids:
+- S-24a755d49ac958548e7185edbab1626f
+- S-63e0fea1958e5c7d91bc139111d30e20
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3571dcddc8ff59eb954b92dbe3c7ea8d

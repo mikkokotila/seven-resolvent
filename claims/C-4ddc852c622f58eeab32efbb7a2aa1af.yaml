@@ -1,0 +1,40 @@
+id: C-4ddc852c622f58eeab32efbb7a2aa1af
+class: derived_inference
+statement: Increasing from three to six rounds yielded the same eight named roots
+  and proof methods among the identical 24 claims. Zero of seven weighted global cases
+  closed, neither Selmer nor Fermat closed, seven represented controls stayed open.
+  Three success types were direct mod 9, built-in descent, and growth.
+uncertainty: medium
+evidence_ids:
+- E-b8e2b65e6f805a9e96fbf71460e9d63c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Sensitivity check
+    observed: {}
+  outcome:
+    name: Independent audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Increasing from three to six rounds yielded the same eight named roots
+        and proof methods among the identical 24 claims. Zero of seven weighted global
+        cases closed, neither Selmer nor Fermat closed, seven represented controls
+        stayed open. Three success types were direct mod 9, built-in descent, and
+        growth.
+  provenance:
+    evidence_ids:
+    - E-b8e2b65e6f805a9e96fbf71460e9d63c
+    source_ids:
+    - S-19923722bf1f53db9edcf2b182d809f8
+    derivation:
+      kind: calculated
+      method: Check exact inputs and proof names plus Lean and Nanoda replay
+      inputs:
+      - known-cubics/audit.py, score.txt and deeper/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-e013aeef1854538a8458a6bb8c2b5396
+class: decision
+statement: Test moduli 2 through 9 with the identical parameter projection on controls
+  4,5 and all seven, exposing a universal family claim only on verified empty residue
+  cover. For open problems preserve the full original equation in both directions
+  of the residual equivalence.
+uncertainty: medium
+evidence_ids:
+- E-443d0899bba253859eddeb3f27e66716
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Signed triples and target classes
+    observed: {}
+  outcome:
+    name: Protocol decision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test moduli 2 through 9 with the identical parameter projection on controls
+        4,5 and all seven, exposing a universal family claim only on verified empty
+        residue cover. For open problems preserve the full original equation in both
+        directions of the residual equivalence.
+  provenance:
+    evidence_ids:
+    - E-443d0899bba253859eddeb3f27e66716
+    source_ids:
+    - S-086bd05db2a25e73817f8a8b1ceebf0a
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/refutation/Bridges.lean and replay.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

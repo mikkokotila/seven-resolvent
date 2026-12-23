@@ -1,0 +1,13 @@
+id: S-1a1f4f86023b5371940e2c4e25bc4d67
+kind: reasoning
+title: Prime power character proposal
+uri: null
+date: null
+locator: lean/PairedNorm.lean and lean/OrderAdjustment.lean
+excerpt: We can try to bypass ideal residue degrees entirely. For norm p use transfer
+  via primitivity from the prime norm. For p to higher powers use an arbitrary common
+  character value per prime on one side and its negative on the other, vacuous for
+  empty root lists. Iterate the complementary quadratic, linear and scalar element
+  factorizations already in rightPower. Adjust principal generators of the projected
+  ideals to the suborders while preserving norm.
+access: inspected

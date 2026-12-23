@@ -1,0 +1,13 @@
+id: E-502a7021b955526a808100ff54275761
+kind: external
+summary: 'feat: certify joint norm cancellation and the Cassels–Guy affine exclusion
+  (#49)'
+source_ids:
+- S-2d022eaff45d5e52b1aa4b49a83b26b4
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-eb1004126dcc5153bd7d7bad412db9e5

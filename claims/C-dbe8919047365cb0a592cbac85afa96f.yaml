@@ -1,0 +1,39 @@
+id: C-dbe8919047365cb0a592cbac85afa96f
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, Odd n → Even (n^3 +
+  2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d525ce58e3a8580794be25d33717bf6f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for odd_cube
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, Odd n → Even (n^3 +
+        2) → False'
+  provenance:
+    evidence_ids:
+    - E-d525ce58e3a8580794be25d33717bf6f
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 40dcfe12cf309f6f23fb9fb5d1cddeaf016e1b88eba69f9675f3a2b0913b5f99
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

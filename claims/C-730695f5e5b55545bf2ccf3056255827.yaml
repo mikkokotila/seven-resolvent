@@ -1,0 +1,37 @@
+id: C-730695f5e5b55545bf2ccf3056255827
+class: derived_inference
+statement: Lean accepted all nine finite shift plans including uniform progressions,
+  1373 leaves across the seven and two additional represented controls. Independent
+  Nanoda replay underway.
+uncertainty: medium
+evidence_ids:
+- E-b29d5c8bd79c5adfbf183fa1ee0b25b4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - First generated export at base 8798f95. Periods 189 or 12285 for seven.
+    observed: {}
+  outcome:
+    name: Plans in working source
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted all nine finite shift plans including uniform progressions,
+        1373 leaves across the seven and two additional represented controls. Independent
+        Nanoda replay underway.
+  provenance:
+    evidence_ids:
+    - E-b29d5c8bd79c5adfbf183fa1ee0b25b4
+    source_ids:
+    - S-cff7fbe84bff5aa88ab67d9f7c10ea35
+    derivation:
+      kind: calculated
+      method: Lean 4.37 checked the generated claims
+      inputs:
+      - research/offsets/replay.py and ../plans.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,46 @@
+id: C-bb7a6ab05f2557cdb1f831bfd01fd176
+class: derived_inference
+statement: Pauli (2006), Lemma 5.3, p. 640, states that the additive endomorphism
+  a -> a^p-bar(epsilon)^(p-1)a of the common residue field kappa=O_K/p_K=O_L/p_L has
+  a kernel of p elements for a ramified abelian degree-p extension L/K with p prime,
+  K finite over Q_p, Gal(L/K)=<sigma> and uniformizers satisfying N_L/K(pi_L)=pi_K,
+  where v=v_L(sigma(pi_L)/pi_L-1), v_L(pi_L)=1 and bar(epsilon) in kappa^* is the
+  residue of (sigma(pi_L)/pi_L-1)/pi_L^v.
+uncertainty: medium
+evidence_ids:
+- E-9c499e4920645c509dcff4f3609bcfcb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C13 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pauli (2006), Lemma 5.3, p. 640, states that the additive endomorphism
+        a -> a^p-bar(epsilon)^(p-1)a of the common residue field kappa=O_K/p_K=O_L/p_L
+        has a kernel of p elements for a ramified abelian degree-p extension L/K with
+        p prime, K finite over Q_p, Gal(L/K)=<sigma> and uniformizers satisfying N_L/K(pi_L)=pi_K,
+        where v=v_L(sigma(pi_L)/pi_L-1), v_L(pi_L)=1 and bar(epsilon) in kappa^* is
+        the residue of (sigma(pi_L)/pi_L-1)/pi_L^v.
+  provenance:
+    evidence_ids:
+    - E-9c499e4920645c509dcff4f3609bcfcb
+    source_ids:
+    - S-8e6d0a9b64c0500ebd3194f90a52e40c
+    - S-a1f0581d6ebf5a42b322c6cdfa5c8964
+    - S-b438a1f9bc4e564ab02e1ae2a2e2e838
+    - S-a5fd6f97c195591fb2f158aef72d60d7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C13
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,21 @@
+id: E-3436bf7725605275a92bdaf6b1183eb1
+kind: external
+summary: 'This is a derived algebraic recasting: on t=1 eliminate s using s=r², obtaining
+  the sourced quartic equation. At t=0 the equations force r=0 and s²+y²+z²=0, so
+  no real or rational projective point lies outside this chart. It is not asserted
+  to reproduce the original 1971 notation. The projective model has singular points
+  [r:s:y:z:t]=[0:0:1:±i:0] over Q(i), so it must not be conflated with a smooth complete
+  intersection of two quadrics; the Châtelet terminology uses a smooth proper model.'
+source_ids:
+- S-a093ce117d945798b052fa5c520bcab5
+- S-b9f4933ebbb157dfa5da1fb89929d5e7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The algebraic chart reconstruction
+  uses the exact equation already represented by E01. A new algebraic manipulation
+  is not a new source family.'
+premise_claim_ids:
+- C-445d86df02425419953496adb1782f3b
+claim_ids:
+- C-e7d14614bad45db9858c5a1701461d71

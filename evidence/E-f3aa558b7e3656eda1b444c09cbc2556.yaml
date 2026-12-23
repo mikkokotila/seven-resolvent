@@ -1,0 +1,12 @@
+id: E-f3aa558b7e3656eda1b444c09cbc2556
+kind: statement
+summary: Report the exact proof for z=-937 separately from the prime obstruction on
+  selected unbounded splits and the unproved assertion about all possible splits.
+source_ids:
+- S-67b22433c3d0561986eaf006caebef7f
+independent: false
+limitations:
+- No claim of global impossibility, undecidability, independence or research priority.
+premise_claim_ids: []
+claim_ids:
+- C-f3cf2b9687e359fcb37672ad1b891a7f

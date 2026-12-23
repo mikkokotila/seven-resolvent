@@ -1,0 +1,37 @@
+id: C-2dd70d97a71e54e5b4756b1e0f969490
+statement: Milfoil guidance at move 131 — Both paired applications require χ((α))=0
+  for every admissible nonzero principal ideal. Proving this would connect their local
+  character calculations to the general class coverage rule.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-08360be5a438502981cba681f4528934
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 131. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Principal-ideal vanishing is the shared gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 131 — Both paired applications require χ((α))=0
+        for every admissible nonzero principal ideal. Proving this would connect their
+        local character calculations to the general class coverage rule.
+  provenance:
+    evidence_ids:
+    - E-08360be5a438502981cba681f4528934
+    source_ids:
+    - S-6f7406fa8c4a52a6986403e3c3097035
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f5bb5f8e53d570b7e323d31ce7a262a2521b2644ab028757ffdf7b83a35b320c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

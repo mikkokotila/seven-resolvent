@@ -1,0 +1,11 @@
+id: S-473c0c0723eb5c9aa0818332fcce6a15
+kind: conversation
+title: Development direction
+uri: null
+date: null
+locator: engine/refutation.py and theorems.py
+excerpt: Integrate the signed fixed sum-product adapter in default proof search. Add
+  explicit partial coverage checking, learn reusable local exclusions where sufficient
+  observations are available and reject incomplete trees in negative tests. Re-run
+  the public path and all source-level proofs.
+access: inspected

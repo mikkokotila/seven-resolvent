@@ -1,0 +1,12 @@
+id: S-02bf67afc21856a78af0e7e65af24165
+kind: conversation
+title: Proposed local discriminator
+uri: null
+date: null
+locator: admissions/37.reply.json
+excerpt: Test the exact local criterion for x³+y³=N. At p=7 and p=3 require representability
+  mod 7 and 9 respectively, then lift. For p=3s+1 and s>1, if a is not represented
+  then (a+t³)^(2s)+(a+t³)^s+1 vanishes for all t. Sum over the field with weights
+  1 and t^(3(s−1)). The coefficients should force 5a^s+4=0 and then 21=0. Other primes
+  use power permutations.
+access: inspected

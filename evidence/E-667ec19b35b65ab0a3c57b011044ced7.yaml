@@ -1,0 +1,15 @@
+id: E-667ec19b35b65ab0a3c57b011044ced7
+kind: derivation
+summary: The coverage principle already has specialized implementations such as FamilyCover.close.
+  The square theorem applies to any nonnegative integer. The signed factorization
+  criterion is specific to binary cubes, and the opt-in replay leaves the original
+  seven UNKNOWN.
+source_ids:
+- S-96911d28902f5ab99f876dd4845990d1
+independent: false
+limitations:
+- Does not establish automatic discovery of an exhaustive refutation for arbitrary
+  constraints.
+premise_claim_ids: []
+claim_ids:
+- C-c0799394500d5434b9b60998d90a4bca

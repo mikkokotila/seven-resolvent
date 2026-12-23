@@ -1,0 +1,38 @@
+id: C-b819b657c6c259f7980753b0b5127247
+statement: Milfoil guidance at move 4 — The reported external verification discharges
+  the conditional proof plan for all seven targets. I would prioritize an exact integer
+  divisor and square condition because it requires the original, unscaled target k.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-fe63e4e5266f5ae68aa48bab50f7ec15
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 4. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Finite prime avoidance is settled. Denominator one remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 4 — The reported external verification discharges
+        the conditional proof plan for all seven targets. I would prioritize an exact
+        integer divisor and square condition because it requires the original, unscaled
+        target k.
+  provenance:
+    evidence_ids:
+    - E-fe63e4e5266f5ae68aa48bab50f7ec15
+    source_ids:
+    - S-0e0ab345c2105c48889d223496f93eb6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:88dc09214ab7086998556ca44c7b40871a2b3e67727687fe2cd67f8dfc7224b1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

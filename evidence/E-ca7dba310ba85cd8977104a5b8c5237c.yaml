@@ -1,0 +1,13 @@
+id: E-ca7dba310ba85cd8977104a5b8c5237c
+kind: derivation
+summary: 'Canary compact supported claims in this batch: C01, C02, C03, C04, C05,
+  C06, C07, C08, C09, C10, C11, C12. Withheld identifiers, excluded from evidence:
+  none.'
+source_ids:
+- S-921181d13baf543487640809a44b7a12
+independent: false
+limitations:
+- Reports about the reviewed sources only. No independence or proof of a target.
+premise_claim_ids: []
+claim_ids:
+- C-4ca477a0ba955d39a0b695d05bc3fd73

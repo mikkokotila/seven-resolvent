@@ -1,0 +1,19 @@
+id: E-57af307ce5d65caa9e4d0461786f7e04
+kind: external
+summary: This states the relevant database hypergraph acyclicity convention through
+  its join-tree characterization.
+source_ids:
+- S-7614a002d7775738b09ad6d149a2884b
+- S-621ab286539a54a29fed5c624e42d81a
+- S-2447cd6abeff574ba8112102cd336472
+- S-4e2c839e56c0598689ab6db6d949b3a3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-58b0ae0a6da65828b37d22d865245753

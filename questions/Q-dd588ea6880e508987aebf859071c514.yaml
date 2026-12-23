@@ -1,0 +1,10 @@
+id: Q-dd588ea6880e508987aebf859071c514
+question: Is there a test involving exact coefficients which preserves universality
+  without seeking solutions?
+claim_ids:
+- C-10b16e94a6c25faaad3cca88ee46f675
+- C-7fd506abf3975fd4a2199561dbdf872d
+- C-5524f5d8ff915d6eb1c6d471dd90b1bd
+- C-b26ded4a33bf5657b0609396ee937b10
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

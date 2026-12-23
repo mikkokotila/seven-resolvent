@@ -1,0 +1,17 @@
+id: E-78712abce3d351a7998fe1384dfe193d
+kind: external
+summary: The existence limitation is attributed to Booker–Sutherland’s Section 3 discussion
+  and footnote 2. The original Colliot-Thélène–Wittenberg analysis cited there was
+  not acquired or independently reviewed.
+source_ids:
+- S-40cb3d18c4415840ba55fb8f7c1236c0
+- S-3f55813b34d45f2ea33e20873679fef2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The same Section 3 discussion
+  and footnote already appear in E7. Repeating that attribution supplies no independent
+  verification of the cited Brauer–Manin analysis.'
+premise_claim_ids: []
+claim_ids:
+- C-768df8bc467c50de84ba1f7a0b25e702

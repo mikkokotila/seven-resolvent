@@ -1,0 +1,42 @@
+id: C-be6053d1d03652a2934717b15a8ec32e
+class: observed_fact
+statement: Atserias and Kolaitis’s 2021 proof of the exact bag characterization uses
+  a Tseitin-inspired modular construction to produce pairwise consistent bags without
+  a global bag witness on cyclic obstructions.
+uncertainty: medium
+evidence_ids:
+- E-905d1a52efdd5b3fadc01cdd33305ae0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C21 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis’s 2021 proof of the exact bag characterization uses
+        a Tseitin-inspired modular construction to produce pairwise consistent bags
+        without a global bag witness on cyclic obstructions.
+  provenance:
+    evidence_ids:
+    - E-905d1a52efdd5b3fadc01cdd33305ae0
+    source_ids:
+    - S-65cf4659243650cf84557927f59fca5e
+    - S-222563aa16ce5e2a8abe80777d3dce40
+    - S-aebb890c4999544d8e20953e47839c84
+    - S-f40938e9232f56a59bed2236bbc2e717
+    - S-5818062108a75b02ad581368141458d3
+    - S-7e04ba4d39cd5d88b4ea49b48731fdbf
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

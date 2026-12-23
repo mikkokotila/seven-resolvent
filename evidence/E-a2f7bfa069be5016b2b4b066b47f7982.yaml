@@ -1,0 +1,14 @@
+id: E-a2f7bfa069be5016b2b4b066b47f7982
+kind: derivation
+summary: No procedure that sees only finitely many residue answers on a particular
+  compatible family can soundly certify that this family lifts, even with adaptive
+  choice of the queried moduli.
+source_ids:
+- S-db3a86847e145b548e1fb45422babb78
+independent: false
+limitations:
+- This corollary is an interpretation, not a formal machine theorem. It does not prevent
+  exhibiting an integer solution by another method.
+premise_claim_ids: []
+claim_ids:
+- C-2b345cc8a7265f5da7c3dd0834773175

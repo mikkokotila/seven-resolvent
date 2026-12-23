@@ -1,0 +1,38 @@
+id: C-37b8b4821653560087e61401a486b875
+statement: Research report a39 · The initial unbounded-square comparisons were four
+  explicit equations of moderate difficulty. Their coefficients are in the research
+  record.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-18f0a2749c2853ffb30c9c9a75b32479
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a39
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a39 · The initial unbounded-square comparisons were four
+        explicit equations of moderate difficulty. Their coefficients are in the research
+        record.
+  provenance:
+    evidence_ids:
+    - E-18f0a2749c2853ffb30c9c9a75b32479
+    source_ids:
+    - S-53245432f5f25870ac6d3157208cb2a6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-21T09:33:55.674Z / a39
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

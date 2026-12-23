@@ -1,0 +1,13 @@
+id: R-104492f7fdea58108a00e37f4f767128
+from: C-4cb9cb5c204054828f3379dc1e9bcb91
+to: C-d958c70559d75ccda76712f656ef29c1
+reason: Proposed by the unfinished source review. Even complete separate norm classifications
+  yield the recommended nonrepresentation proof only if shared-coordinate compatibility
+  is excluded; C14 is the logical criterion for that final step.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-84b550cec9385679ab3e210b0cd6b8a0
+- E-d4aa1220363c525491a6bdac57ab521c
+state: active

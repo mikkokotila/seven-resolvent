@@ -1,0 +1,11 @@
+id: E-73748f679b005081a601890e5a39158e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit9","control_even","PROVED","reject_control_even"]]
+source_ids:
+- S-b3e3098374635b9bb12dadbbe411f578
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-7d2ac9e0b6a05472ac121983cb005b83

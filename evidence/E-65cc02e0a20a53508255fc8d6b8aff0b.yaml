@@ -1,0 +1,15 @@
+id: E-65cc02e0a20a53508255fc8d6b8aff0b
+kind: derivation
+summary: Canary transfer round 0 audited 24 records over four papers. 11 were supported
+  and 13 flagged for correction. The audit flags a coordinate problem in the printed
+  map for 8.11. The source caveat does not itself settle the theorem. Round one corrections
+  are live.
+source_ids:
+- S-8bdc7b61bc4a5872a65a6578c94eda69
+independent: false
+limitations:
+- Pending final supported connector. No flagged assertion is admitted as mathematical
+  evidence and this is not independent proof.
+premise_claim_ids: []
+claim_ids:
+- C-68d53468ebf55d64b83763e20e47ecc4

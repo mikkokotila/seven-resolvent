@@ -1,0 +1,18 @@
+id: E-1293fe385de35d77a4715f84b8fac8e8
+kind: derivation
+summary: For every target and 282, arbitrary sizes admit coprime splits N=s*q with
+  no nontrivial power-permutation divisor and a compatible family at all m whose sums
+  equal s modulo (lcm(1,...,343)*abs(N))^m. A prime p>343 outside N detects fixed-sum
+  failure at p^e dividing T^2 for 3*T=4q-s^2. The universal criterion covers zero,
+  both signs and noncoprime splits. Twelve roots passed Lean, Nanoda, and recheck
+  with 19452 declarations.
+source_ids:
+- S-b7f29a6fa63d5396b358451ac46d26c6
+independent: false
+limitations:
+- No proof that every split has such a failure. The first combined wrapper failed
+  due to equality versus iff and rewriting. Final proof uses forall_congr prime and
+  omega.
+premise_claim_ids: []
+claim_ids:
+- C-52d8d123df6f55329262b15cc7d4ab18

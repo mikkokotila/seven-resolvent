@@ -1,0 +1,36 @@
+id: C-856a06b13de6564db6b1f7743c86559b
+statement: Research report a10 · A fixed pair sum adds a hypothesis. The verified
+  exclusions quantify over all other choices with that hypothesis.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-22306ceb9301563ea903cd368ef25f4f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a10 · A fixed pair sum adds a hypothesis. The verified
+        exclusions quantify over all other choices with that hypothesis.
+  provenance:
+    evidence_ids:
+    - E-22306ceb9301563ea903cd368ef25f4f
+    source_ids:
+    - S-d7ebdf2264bb531b87d0fd337463ef9a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T16:37:20.185Z / a10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

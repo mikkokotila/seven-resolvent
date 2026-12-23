@@ -1,0 +1,13 @@
+id: Q-7e75351294895a46bb6bb66d83c7c353
+question: Does the projection cover every solution for every n,m? Test noncube descent,
+  arbitrary common divisor and recombination with soluble controls.
+claim_ids:
+- C-78ba45de93cf584c88d755bc129a5bef
+- C-c19ac094a0e45fd893bf2fc01c3aae58
+- C-7794e3a9922f54c1b1a612d2e9f93c6c
+- C-dc39c1da40605560a39ec9bb6bb70f8a
+- C-b515b04c9f1954df82a0c7d78226cc52
+- C-712aa07d875c5b0b91f891560db72835
+- C-4e2c7881f3b750ae9752c9be3261775a
+- C-4295201acb315493962c5edb0d477eff
+state: open

@@ -1,0 +1,10 @@
+id: S-abfae2c798ae5ce5b257d7f7ea9eb2df
+kind: reasoning
+title: Archive preparation
+uri: null
+date: null
+locator: global-cubics/pack_global.py and Adynatos-cubic-certificates.zip
+excerpt: Updated archive of five certificate bundles has SHA256 10c7af44849eab5b31034963e6f61e15472e6d46fc3fe33b2598ee79435dccd3.
+  All member hashes, testzip and original input comparisons pass. Replaying a freshly
+  extracted archive as a final check.
+access: inspected

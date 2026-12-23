@@ -1,0 +1,38 @@
+id: C-9e88d7d009755d8d8ff10b2b00c616da
+statement: 'Adynatos recorded PROVED for (∀ a b c : ℤ, (-114) + 1*a^3 + 1*b^3 + 1*c^3
+  = 0 → (∃ w : ℤ, 0≤w ∧ (1*a + 1*b + 1*c)=(1*(14+w)) ∧ Ad… [full statement in long-statement
+  artifact, SHA-256 cb75bcb51735a8e9c7d190192eeec92a40c74d1f80a63a7c50f10787a1b49b9f]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-257bdaa2916d5d869f1584a9b2a5db18
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for reduce_k114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for (∀ a b c : ℤ, (-114) + 1*a^3 + 1*b^3 + 1*c^3
+        = 0 → (∃ w : ℤ, 0≤w ∧ (1*a + 1*b + 1*c)=(1*(14+w)) ∧ Ad… [full statement in
+        long-statement artifact, SHA-256 cb75bcb51735a8e9c7d190192eeec92a40c74d1f80a63a7c50f10787a1b49b9f]'
+  provenance:
+    evidence_ids:
+    - E-257bdaa2916d5d869f1584a9b2a5db18
+    source_ids:
+    - S-1bd3df5ae6c15e2fae57572f85a9b184
+    - S-7a015488f7815c3d8fa5cb53643cb035
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cb75bcb51735a8e9c7d190192eeec92a40c74d1f80a63a7c50f10787a1b49b9f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

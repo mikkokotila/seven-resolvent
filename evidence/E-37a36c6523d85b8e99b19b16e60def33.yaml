@@ -1,0 +1,13 @@
+id: E-37a36c6523d85b8e99b19b16e60def33
+kind: statement
+summary: The integrality phase excluded infinite families and identified limits of
+  adaptive local arguments for all seven targets.
+source_ids:
+- S-516e3d86a81056ff92c57547c892c3c7
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-4295201acb315493962c5edb0d477eff

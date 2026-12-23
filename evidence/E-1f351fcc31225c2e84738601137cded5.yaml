@@ -1,0 +1,18 @@
+id: E-1f351fcc31225c2e84738601137cded5
+kind: external
+summary: The elementary factor argument depends on the specific adjacent factors x²−2
+  and 3−x², whose homogenizations add to n².
+source_ids:
+- S-a093ce117d945798b052fa5c520bcab5
+- S-b9f4933ebbb157dfa5da1fb89929d5e7
+- S-603beeed1cc45bfcb62a1df98dd5ef8f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E05. The reconstructed proof uses the same
+  fixed example and local norm criterion reused in E07 and E08. It does not create
+  independent empirical or historical evidence.'
+premise_claim_ids:
+- C-445d86df02425419953496adb1782f3b
+claim_ids: []

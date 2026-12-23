@@ -1,0 +1,41 @@
+id: C-d52007e221075eb79ea692706b7c86c0
+class: derived_inference
+statement: Colliot-Thélène and Wittenberg’s (2012) Theorem 4.1(a) proves that x³+y³+z³=a
+  has no integral Brauer–Manin obstruction to existence for every nonzero integer
+  a with a≢±4 mod 9.
+uncertainty: medium
+evidence_ids:
+- E-4337425b855f55e5a2a410ed95716398
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C14 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Colliot-Thélène and Wittenberg’s (2012) Theorem 4.1(a) proves that x³+y³+z³=a
+        has no integral Brauer–Manin obstruction to existence for every nonzero integer
+        a with a≢±4 mod 9.
+  provenance:
+    evidence_ids:
+    - E-4337425b855f55e5a2a410ed95716398
+    source_ids:
+    - S-ede1db0049715c39989981950010f53b
+    - S-c4b8b98c99ec5df78ddebb871fa36131
+    - S-b07602857dfd58d2a2bfa1b6914d701d
+    - S-00fde5dd98c755a4a79bb1878dc95f50
+    - S-e2019dd119af560f8cdb1616d55c4ffe
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

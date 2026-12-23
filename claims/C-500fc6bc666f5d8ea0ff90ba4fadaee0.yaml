@@ -1,0 +1,37 @@
+id: C-500fc6bc666f5d8ea0ff90ba4fadaee0
+class: observed_fact
+statement: PR 51 remained merged at the ten-minute follow-up. All 22 integration tests
+  in the five affected modules passed together without skips on main ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+  The fresh automatic export independently replayed. The local main was clean.
+uncertainty: medium
+evidence_ids:
+- E-a3fb2dc678a65f0e889ae22c02e8cc88
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Test set and GitHub merge confirmation
+    observed: {}
+  outcome:
+    name: Integrated verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 51 remained merged at the ten-minute follow-up. All 22 integration
+        tests in the five affected modules passed together without skips on main ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+        The fresh automatic export independently replayed. The local main was clean.
+  provenance:
+    evidence_ids:
+    - E-a3fb2dc678a65f0e889ae22c02e8cc88
+    source_ids:
+    - S-66e5bd4046de554eb1b5a80e68da0352
+    derivation:
+      kind: calculated
+      method: Check integrated unittest and replay results and the merge commit
+      inputs:
+      - cassels/integration52.log, cassels/automatic51.recheck and GitHub PR 51
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

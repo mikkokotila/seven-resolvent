@@ -1,0 +1,37 @@
+id: C-dbc066a87b465b09aa25e7534fce3f5f
+class: observed_fact
+statement: All 26 final audited Canary claim envelopes were admitted once, recorded
+  in evidence files 120-122, linked to the original archive with SHA256, and checked
+  by verify.py.
+uncertainty: medium
+evidence_ids:
+- E-6eeb9f8fdb8f5dd092447770badb7f5e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Existing thread, single publication
+    observed: {}
+  outcome:
+    name: Admission check
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 26 final audited Canary claim envelopes were admitted once, recorded
+        in evidence files 120-122, linked to the original archive with SHA256, and
+        checked by verify.py.
+  provenance:
+    evidence_ids:
+    - E-6eeb9f8fdb8f5dd092447770badb7f5e
+    source_ids:
+    - S-388d6e3c1b81501097c3eaf152581391
+    derivation:
+      kind: calculated
+      method: verify digest and claim IDs
+      inputs:
+      - World.json and canary/global-cubics.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

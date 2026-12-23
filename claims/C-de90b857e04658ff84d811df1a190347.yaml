@@ -1,0 +1,43 @@
+id: C-de90b857e04658ff84d811df1a190347
+statement: The first corrected audit marked C08 supported within its stated scope.
+  Hirakawa and Shimizu (2022, proof of Proposition 3.3; acquired 2020 version) use
+  p coprime to the class number of K=Q(P^(1/3)) to infer that an ideal w^(n/p^i) is
+  principal from the principality of w^n, when p is odd, P is p or 2p with P not congruent
+  to plus or minus 1 modulo 9, and p^i divides n.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-30d0ff1f1419503bb07cfed9767f0368
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C08 supported within its stated scope.
+        Hirakawa and Shimizu (2022, proof of Proposition 3.3; acquired 2020 version)
+        use p coprime to the class number of K=Q(P^(1/3)) to infer that an ideal w^(n/p^i)
+        is principal from the principality of w^n, when p is odd, P is p or 2p with
+        P not congruent to plus or minus 1 modulo 9, and p^i divides n.
+  provenance:
+    evidence_ids:
+    - E-30d0ff1f1419503bb07cfed9767f0368
+    source_ids:
+    - S-54feeeb1a82e508d8836983f9de6b016
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C08 / W3063500270-p0005,
+        W3063500270-p0007, W3063500270-p0032, W3063500270-p0035, W3063500270-p0037
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-b60ea5da81925863920e4aa25de24fe4
+kind: statement
+summary: Given the conditional class bound, check which exceptional prime can be removed
+  entirely by its principal witness.
+source_ids:
+- S-e03b781ca30556599c93da850f9adde7
+independent: false
+limitations:
+- Historical response to move 182. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-fe9da585a32e53eca08381f4bb65768f

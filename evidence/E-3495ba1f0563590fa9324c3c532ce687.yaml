@@ -1,0 +1,13 @@
+id: E-3495ba1f0563590fa9324c3c532ce687
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","shifted_norm","PROVED","AdynatosClaim_shifted_norm"],["audit156","shifted_norm","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-de2aace464745f1d9ea0378ec72979c2

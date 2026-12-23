@@ -1,0 +1,50 @@
+id: C-a5658ed4155e530c9bd29a24d2894feb
+statement: The first corrected audit marked C07 supported within its stated scope.
+  In Hirakawa and Shimizu (acquired 2020 arXiv v2 associated with the 2022 publication,
+  proof of Lemma 2.3), a primitive integer solution, gcd(X,Y,Z)=1, of (X^3+aY^3) product_(j=1)^((n-3)/2)(b_j^2
+  X^2+b_j c_j XY+c_j^2 Y^2)=LZ^n forces gcd((X^3+aY^3)L,b_j^2 X^2+b_j c_j XY+c_j^2
+  Y^2)=1 for each j=1,...,(n-3)/2 when n>=3 is odd, a,b_j,c_j are integers for j=1,...,(n-3)/2,
+  L is a positive integer supported on primes ell congruent to 2 modulo 3 with v_ell(L)<n,
+  each a b_j^3+c_j^3 is prime congruent to 2 modulo 3 and prime to a, and gcd(L,b_j
+  c_j)=1.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fd08f58329ee5f5a886a60d0c6eb5fcb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C07 supported within its stated scope.
+        In Hirakawa and Shimizu (acquired 2020 arXiv v2 associated with the 2022 publication,
+        proof of Lemma 2.3), a primitive integer solution, gcd(X,Y,Z)=1, of (X^3+aY^3)
+        product_(j=1)^((n-3)/2)(b_j^2 X^2+b_j c_j XY+c_j^2 Y^2)=LZ^n forces gcd((X^3+aY^3)L,b_j^2
+        X^2+b_j c_j XY+c_j^2 Y^2)=1 for each j=1,...,(n-3)/2 when n>=3 is odd, a,b_j,c_j
+        are integers for j=1,...,(n-3)/2, L is a positive integer supported on primes
+        ell congruent to 2 modulo 3 with v_ell(L)<n, each a b_j^3+c_j^3 is prime congruent
+        to 2 modulo 3 and prime to a, and gcd(L,b_j c_j)=1.
+  provenance:
+    evidence_ids:
+    - E-fd08f58329ee5f5a886a60d0c6eb5fcb
+    source_ids:
+    - S-87d4a32bdc7e5ab3b5944bc5fda637e1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C07 / W3063500270-p0005,
+        W3063500270-p0007, W3063500270-p0026, W3063500270-p0028, W3063500270-p0029,
+        W3063500270-p0030, W3063500270-p0031, W3063500270-p0033
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-50356dc2f3c35ee496ace61f8a405a98
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-baad2a568a915a41be0100b1c3347710
+type: dependency
+spec: structural:strong:outward
+reason: The source’s statement that the original ratio is not a representing Brauer
+  function over E prevents equating the two constructions.
+uncertainty: medium
+evidence_ids:
+- E-3b8fffae86d15a508441dbe09c436d1a
+state: active

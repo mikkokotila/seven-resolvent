@@ -1,0 +1,20 @@
+id: E-d3aa025edbd85050b2f3a285b4d94d2d
+kind: external
+summary: The separately constructed cyclic extension and global Brauer class identify
+  the comparator mechanism over Q(zeta_3).
+source_ids:
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-84cd60b46877525ab7f01cc27592d493
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L32 supplies the source-bound
+  C10 -> C22a relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-250cf4cf0ecf59cea08837b40f739ea2
+claim_ids: []

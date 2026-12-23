@@ -1,0 +1,13 @@
+id: E-2005284ba3475da29c6561b2b939b1ee
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","unit_product","PROVED","AdynatosClaim_unit_product"],["audit156","unit_product","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-b0bb0bb3885657a2b9dd3b97e2e3d737

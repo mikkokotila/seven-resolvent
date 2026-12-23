@@ -1,0 +1,35 @@
+id: C-0e1ff701d1f35be2b64c6c0ac6773938
+statement: 'Adynatos recorded PROVED for ∀ k i j : ℤ, 1060*j^3 + 848*k^3 + 500*i^3
+  = 8 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3e3c30b976375c2b81297ce2d0ae6675
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for multiple
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ k i j : ℤ, 1060*j^3 + 848*k^3 + 500*i^3
+        = 8 → False'
+  provenance:
+    evidence_ids:
+    - E-3e3c30b976375c2b81297ce2d0ae6675
+    source_ids:
+    - S-00c095ddc3a35856be3a139ba477f530
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e58f5a8316d2918690ae8aaf54d4948265e08778685afd641e26bdf7c8ceb43d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

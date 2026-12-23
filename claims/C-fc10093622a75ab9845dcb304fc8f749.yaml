@@ -1,0 +1,33 @@
+id: C-fc10093622a75ab9845dcb304fc8f749
+class: observed_fact
+statement: Canary arithmetic literature review admitted C01,C03,C04,C05,C09,C10,C11,C12,C13,C14,C16,C18,C20.
+uncertainty: medium
+evidence_ids:
+- E-cb9a78c008e85ccab02fb827301bb634
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Source-audited partial edition, how-does-the-elementary-factor-and-sum-o-202612211822.
+    observed: {}
+  outcome:
+    name: Canary review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary arithmetic literature review admitted C01,C03,C04,C05,C09,C10,C11,C12,C13,C14,C16,C18,C20.
+  provenance:
+    evidence_ids:
+    - E-cb9a78c008e85ccab02fb827301bb634
+    source_ids:
+    - S-86b12b0e86bd5270925e763a12e0a429
+    derivation:
+      kind: reported
+      method: Read audited connector and verify provenance
+      inputs:
+      - canary/arithmetic.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

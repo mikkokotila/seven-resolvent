@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-d38d888e236358198b6eeef6827601cb
+id: C-dea1e487a0e75dfda95282d0a87845af
+statement: Every original goal closed with the hooks enabled also closes with them
+  disabled, although the proof dependencies may differ.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every original goal closed with the hooks enabled also closes with them
+        disabled, although the proof dependencies may differ.
+  provenance:
+    evidence_ids:
+    - E-d38d888e236358198b6eeef6827601cb
+    source_ids:
+    - S-4853199ca2c75f3aa76c100d7a7567f3
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

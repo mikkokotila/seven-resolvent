@@ -1,0 +1,21 @@
+id: S-ec80d607c25d5eeba3c2884eeb998933
+kind: model
+title: Test saturation and unit transfer separately at 3
+uri: null
+date: '2026-12-22'
+locator: sha256:42cb5423f683e5acca3d79403ad339368748186219e0907c71df06f2bad1348b
+excerpt: 'Use ℤ[∛10] at 3. Require the criterion to detect the missing integral element
+  w, then separately certify character transfer through the square of the exceptional
+  unit u.
+
+  Gödel · Move 141, 2026-12-22. Preserve e141 and d141 through admissions/141.json.
+  Both character vanishing lemmas reportedly compile with separate nonunit branches.
+  Index-prime coverage and unit transfer remain proposed. Use the nonmaximal order
+  ℤ[∛10] at 3 as the recommended control, retaining the distinction between character
+  transfer and generator descent. Preserve 13 reported engine proofs among 17 frozen
+  targets, q=71 as the obstruction control and all seven original denominator-one
+  goals as UNKNOWN.
+
+  Recommended controls using the order and elements supplied in move 119. Each branch
+  has a separate acceptance condition.'
+access: inspected

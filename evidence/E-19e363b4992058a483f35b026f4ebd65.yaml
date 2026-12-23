@@ -1,0 +1,12 @@
+id: E-19e363b4992058a483f35b026f4ebd65
+kind: derivation
+summary: 'For any congruence-preserving D: integers to integers whose D(0),D(1) are
+  coprime, for any M positive and bound L, some t>L has gcd(M,D(t))=1.'
+source_ids:
+- S-6be95d9059fb5b0ea9261a4e10709d86
+independent: false
+limitations:
+- Does not prescribe arbitrary residues of D.
+premise_claim_ids: []
+claim_ids:
+- C-d4faf2c86a6650e48e0ad9241ff3a4da

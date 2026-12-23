@@ -1,0 +1,12 @@
+id: E-99694cad2e035897a46910952c4cf5ec
+kind: external
+summary: Kresch and Tschinkel describe the class group method in the original article
+  and compute a total local invariant of two thirds using cyclic algebras.
+source_ids:
+- S-359187747f745c75bd7565826860126c
+independent: false
+limitations:
+- Distinct argument from the affine Lean certificate.
+premise_claim_ids: []
+claim_ids:
+- C-b731a9c732c352e489e85b7aa8ba3e70

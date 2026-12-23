@@ -1,0 +1,37 @@
+id: C-9aa24d89b65d549b9038378a4a7d8c9f
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 5*(x+y)*(y+z)*(z+x)=4*(x+y+z)+3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-96f8a253f55d514ba95cdee947fc2d0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for moved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 5*(x+y)*(y+z)*(z+x)=4*(x+y+z)+3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-96f8a253f55d514ba95cdee947fc2d0c
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-9faf23fdb536552992b0e6eafc237dd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ed421c18065a0b9f1ecfc98aff7dbb2b020ae49ea16b426a8ceec54ce98cf36f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

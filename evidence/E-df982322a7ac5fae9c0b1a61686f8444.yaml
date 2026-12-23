@@ -1,0 +1,14 @@
+id: E-df982322a7ac5fae9c0b1a61686f8444
+kind: statement
+summary: Repeat all 24 at depth six with the same unchanged input. Keep the primary
+  result separate. Verify omitted historical Milfoil evidence ledgers by previously
+  confirmed checksums when the CLI no longer includes them.
+source_ids:
+- S-6fd58b3830505c49b06792e561c47eac
+independent: false
+limitations:
+- Evidence-02 appeared as a verified file through move 100 and was absent from bounded
+  active view 101. No implied loss of the stored file.
+premise_claim_ids: []
+claim_ids:
+- C-4f7d27b16e7851baad74852094036c1e

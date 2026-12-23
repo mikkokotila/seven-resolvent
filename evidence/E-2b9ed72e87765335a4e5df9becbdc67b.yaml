@@ -1,0 +1,12 @@
+id: E-2b9ed72e87765335a4e5df9becbdc67b
+kind: statement
+summary: Model reuse will require a proof that the raised hypotheses and each new
+  inference preserve a common model. No heuristic matching of names.
+source_ids:
+- S-c5d5d826eb1b55ffbc8e52060d398595
+independent: false
+limitations:
+- Extra integral premises trigger a new check.
+premise_claim_ids: []
+claim_ids:
+- C-fed1b556b6825030aad5d572db144b30

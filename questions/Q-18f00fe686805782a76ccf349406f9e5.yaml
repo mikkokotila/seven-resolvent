@@ -1,0 +1,9 @@
+id: Q-18f00fe686805782a76ccf349406f9e5
+question: Which exact inputs, check results and undecided cases occur in work/Shared/descent/audit.json?
+claim_ids:
+- C-08f7cb41d3c9516797781b92e82cbf17
+- C-c508c1a745f7529abae74486f0200a8a
+- C-9f347de8f93558e7819242b8e1e292e8
+- C-bf24f78dc0495ea59327a2b015441ea8
+- C-4248eeb42fc45c8b8176d0efced131ef
+state: open

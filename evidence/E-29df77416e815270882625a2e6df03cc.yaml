@@ -1,0 +1,15 @@
+id: E-29df77416e815270882625a2e6df03cc
+kind: derivation
+summary: The same parameter theorem excludes 89,107,197,233,251,269. At 179 and 71
+  the character vanishes on the selected witnesses. The extra sample passed 72125
+  declarations for 14 roots including auxiliary roots. The second-tower class result
+  passed 64971 declarations for 6 roots including five bounds.
+source_ids:
+- S-9477b4bee57f5458b2fe71e75886ef10
+independent: false
+limitations:
+- The additional sample is not included in the benchmark score. Zero character is
+  inconclusive. The class theorem does not prove the full Cassels–Guy equation impossible.
+premise_claim_ids: []
+claim_ids:
+- C-3a2baf8a10ab539d8139a7f8c71ccdce

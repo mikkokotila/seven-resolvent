@@ -1,0 +1,12 @@
+id: E-dc4d5759b530529d8dad4be1b6f7eaca
+kind: external
+summary: 'feat: certify descent through repeating quadratic forms (#24)'
+source_ids:
+- S-dbfaf3f066315c35a0fb1137c55a0932
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-aae813887b55578e8ff49fbf8d47ec2b

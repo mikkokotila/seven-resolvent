@@ -1,0 +1,18 @@
+id: E-34e3f2f3ba065745b45f936ef07ba1f7
+kind: external
+summary: The Tseitin width proof uses the connected-graph parity criterion to show
+  every proper subset of vertex constraints is satisfiable, so the empty clause needs
+  all n constraints.
+source_ids:
+- S-e47a9eb8dfdf56009fbb37cdaf82e1fc
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Section 6.1 of S-BW uses the
+  parity criterion to satisfy every proper subset of vertex constraints, supporting
+  C09→C14. The manuscript attributes that criterion to Urquhart 1995; this row is
+  not independent original evidence for the parity criterion.'
+premise_claim_ids:
+- C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+claim_ids: []

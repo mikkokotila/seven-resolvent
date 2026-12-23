@@ -1,0 +1,33 @@
+id: C-eb9694df4a8759e79e391c4c92540e0c
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 867 2 [(0,1,-1),(0,1,2),(0,2,1),(1,-1,0),(1,0,-1),(1,0,2),(1,1,1),(1,2,0),(2,0,1),(2,1,0)]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2d5c9dc03af554cda90bb894aba33398
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 867
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 867 2 [(0,1,-1),(0,1,2),(0,2,1),(1,-1,0),(1,0,-1),(1,0,2),(1,1,1),(1,2,0),(2,0,1),(2,1,0)]
+  provenance:
+    evidence_ids:
+    - E-2d5c9dc03af554cda90bb894aba33398
+    source_ids:
+    - S-679813fd8828545590eef100473e5b6d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0f70d04da765303b1731d3ab89758046cd9b828104a72dd4a4f7081b1658e585
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

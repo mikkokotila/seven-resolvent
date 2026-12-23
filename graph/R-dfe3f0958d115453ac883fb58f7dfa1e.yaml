@@ -1,0 +1,12 @@
+id: R-dfe3f0958d115453ac883fb58f7dfa1e
+from: C-2890d14aa4615852b26369560788466b
+to: C-84607ea6fdbd57b989c363cf369c7886
+type: dependency
+spec: structural:strong:outward
+reason: The product of the integer rings Z_p makes simultaneous polynomial solvability
+  coordinatewise; this is the bridge from all p-adic integer solutions to one profinite
+  solution.
+uncertainty: medium
+evidence_ids:
+- E-133de40d39eb569994a27de38c57f566
+state: active

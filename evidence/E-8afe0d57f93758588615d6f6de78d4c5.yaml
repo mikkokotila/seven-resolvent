@@ -1,0 +1,15 @@
+id: E-8afe0d57f93758588615d6f6de78d4c5
+kind: derivation
+summary: 'After fresh extraction of the archive and SHA256 comparison, independent
+  replay passed: 23 validation roots/15516 declarations, 5 prime-pair/18722, 5 conditional
+  ideal coverage/64816, 13 at depth 3/72029 and 13 at depth 6/72029. The post-merge
+  check at 16:42:44 confirmed PR42 on main. The PR43 merge was confirmed and its delayed
+  check is scheduled.'
+source_ids:
+- S-9fa9b4910e955d5fab8bd4d8f7fd085d
+independent: false
+limitations:
+- The two depths are repeated copies of the same 13 successes, not 26 original cases
+premise_claim_ids: []
+claim_ids:
+- C-3bb00d86f2585a2f98cf6f9bf42d832e

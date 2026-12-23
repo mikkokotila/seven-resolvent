@@ -1,0 +1,39 @@
+id: C-530f5f15c68a5447a49b52714812c801
+class: derived_inference
+statement: Preserving the actual chart and determining which operations descend to
+  an equivalence class are separate proof obligations. This matters when comparing
+  field points and integral points in the source audit. PR 41 head dd5eb94 records
+  Manin, scope boundaries and the prime conditions.
+uncertainty: medium
+evidence_ids:
+- E-db925054b79653d2aa6c42459043aacc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Engineering lesson from the chart discrepancy
+    observed: {}
+  outcome:
+    name: Domain obligations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Preserving the actual chart and determining which operations descend to
+        an equivalence class are separate proof obligations. This matters when comparing
+        field points and integral points in the source audit. PR 41 head dd5eb94 records
+        Manin, scope boundaries and the prime conditions.
+  provenance:
+    evidence_ids:
+    - E-db925054b79653d2aa6c42459043aacc
+    source_ids:
+    - S-43e5d0ff71825a5e88f6bdaf8cac8e96
+    derivation:
+      kind: calculated
+      method: compare chart definitions
+      inputs:
+      - research/known_cubics/arguments.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

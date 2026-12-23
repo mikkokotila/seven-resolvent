@@ -1,0 +1,12 @@
+id: E-cf5345cf633f52608de4452425554a68
+kind: statement
+summary: Verify the three adjacent offsets allowed by divisibility and exhaust their
+  integral divisors with an exact square proof on each entire half-line.
+source_ids:
+- S-ba33f89ac2905f1abdacf68d5ce3f83f
+independent: false
+limitations:
+- No step extrapolates past proved coverage.
+premise_claim_ids: []
+claim_ids:
+- C-33ab5f20667259048c4e8c3d053b79d8

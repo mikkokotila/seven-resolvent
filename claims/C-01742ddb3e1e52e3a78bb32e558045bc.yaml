@@ -1,0 +1,36 @@
+id: C-01742ddb3e1e52e3a78bb32e558045bc
+statement: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Windows.Inside (633) h u
+  → Adynatos.Coupled.Joint (3*u) (2*h+u) (h^3-(633)) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ec2a16ff4ef2510e9d862c4839cdfb1c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for gappos633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Windows.Inside (633) h
+        u → Adynatos.Coupled.Joint (3*u) (2*h+u) (h^3-(633)) → False'
+  provenance:
+    evidence_ids:
+    - E-ec2a16ff4ef2510e9d862c4839cdfb1c
+    source_ids:
+    - S-024cfe167bf753c59ff311f72b81c6d3
+    - S-b62f9d710615578eb246a7ddf5434b36
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ecce3a44b55340ec875e28727344a7ff1a3ee0104e9a37ade9c29f8ae633593b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

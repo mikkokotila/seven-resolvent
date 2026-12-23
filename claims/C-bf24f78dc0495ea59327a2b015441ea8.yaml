@@ -1,0 +1,39 @@
+id: C-bf24f78dc0495ea59327a2b015441ea8
+statement: 'Adynatos recorded UNKNOWN for ∀ a b c k : ℤ, 0<a → 0<b → 0<c → 3≤k → a^2+b^2+c^2=k*a*b*c
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-004e1215af7c590ca6f51bfe51f5bfc2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_markov
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b c k : ℤ, 0<a → 0<b → 0<c → 3≤k →
+        a^2+b^2+c^2=k*a*b*c → False'
+  provenance:
+    evidence_ids:
+    - E-004e1215af7c590ca6f51bfe51f5bfc2
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-d26074cd3055561494ce941b0de84970
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 89261028fdb36ef3a8afc1468bac682ecbbe5945ab3b2f6f72e0744da12b75a9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

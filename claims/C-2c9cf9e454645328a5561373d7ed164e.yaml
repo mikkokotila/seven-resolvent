@@ -1,0 +1,33 @@
+id: C-2c9cf9e454645328a5561373d7ed164e
+statement: 'Adynatos recorded PROVED for ∃ v : ZMod 2, v ≠ 0 ∧ v + v = 0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bbdd2d29b4df5406b66249fb4923b15f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for doublingGuard
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∃ v : ZMod 2, v ≠ 0 ∧ v + v = 0'
+  provenance:
+    evidence_ids:
+    - E-bbdd2d29b4df5406b66249fb4923b15f
+    source_ids:
+    - S-597a2d77fc4a5efb8c58c65955ae76b6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 90baa9f848c0b633e2f2c36e99c7c557a08ff8a2c194fee7d943b69a482df0cd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-ccd1e4188d3358d7b5a31430fd4be6d7
+class: decision
+statement: Test pullback of a checked nonzero power obstruction using signed integral
+  monomials, with exact content cancellation, uneven exponents, permutations and dropped
+  nonzero premises.
+uncertainty: medium
+evidence_ids:
+- E-c53302c5cc755a4d85061db1b2e2c60c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three monomials of degree up to eight, cubics and quartics
+    observed: {}
+  outcome:
+    name: First prototype
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test pullback of a checked nonzero power obstruction using signed integral
+        monomials, with exact content cancellation, uneven exponents, permutations
+        and dropped nonzero premises.
+  provenance:
+    evidence_ids:
+    - E-c53302c5cc755a4d85061db1b2e2c60c
+    source_ids:
+    - S-0e44879ea0dd519d8578bd862db9f5ae
+    derivation:
+      kind: calculated
+      method: Check exponent vectors and signed content
+      inputs:
+      - engine/power_transport.py and global-cubics/power.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

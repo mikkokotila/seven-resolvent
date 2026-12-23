@@ -1,0 +1,12 @@
+id: R-aa475e3fcd7d5f4ea9ad60386a0adeac
+from: C-4054068160e1584cad5d130b7fc75c9b
+to: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+reason: The later review withdraws the blanket certainty for q = 71. Eight of the
+  nine initial misses have checked exclusions.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e315b3d7650052cb97c3146cee7954af
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+state: active

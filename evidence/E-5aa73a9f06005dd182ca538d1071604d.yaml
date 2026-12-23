@@ -1,0 +1,11 @@
+id: E-5aa73a9f06005dd182ca538d1071604d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit23","parameters","PROVED","RootSpacingClaim3"]]
+source_ids:
+- S-682cae4ae1685094921b3382275d9089
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-fdc9aa03cbea537e8ef744871a2db87a

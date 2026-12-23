@@ -1,0 +1,39 @@
+id: C-d47c10cfe11455848b2671ebb03eff4a
+class: derived_inference
+statement: At depth three, two impossible controls were proved and the represented
+  neighbor and all fourteen exact signed residual branches remained unknown. No original
+  cube target refuted. For 114, h=57, u=19 gives Q=3247 with discriminant 30677 between
+  175² and 176².
+uncertainty: medium
+evidence_ids:
+- E-13780b55b3325d509b9863d05e51b60e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Search outcome plus a checked fixed-offset illustration
+    observed: {}
+  outcome:
+    name: Residual run
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At depth three, two impossible controls were proved and the represented
+        neighbor and all fourteen exact signed residual branches remained unknown.
+        No original cube target refuted. For 114, h=57, u=19 gives Q=3247 with discriminant
+        30677 between 175² and 176².
+  provenance:
+    evidence_ids:
+    - E-13780b55b3325d509b9863d05e51b60e
+    source_ids:
+    - S-bf2ef46b17395242b714417bedda2174
+    derivation:
+      kind: calculated
+      method: Check output statuses and exact arithmetic
+      inputs:
+      - coupled/residual/audit.json coupled/offsets/inputs.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

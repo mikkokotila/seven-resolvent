@@ -1,0 +1,11 @@
+id: S-69c6cea15dd15b7eb166577b60a0365b
+kind: reasoning
+title: Integer tests for the Minkowski bound
+uri: null
+date: null
+locator: global-cubics/ideals/ClassCoverage.lean
+excerpt: The class coverage proof and general strict cutoff now compile under Lean
+  for arbitrary number fields. The cutoff takes degree n, number of complex pairs
+  r and an upper bound d on absolute discriminant and checks (400^r n!)² d < ((B+1)314^r
+  n^n)². It uses pi > 3.14.
+access: inspected

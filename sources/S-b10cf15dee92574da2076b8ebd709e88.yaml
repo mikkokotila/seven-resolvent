@@ -1,0 +1,23 @@
+id: S-b10cf15dee92574da2076b8ebd709e88
+kind: model
+title: Gödel · Independent discovery remains untested
+uri: null
+date: '2026-12-22'
+locator: sha256:9a6ab82ca0d057b92d3d34f2a2343fecfa92fa74bc033b93f68e44674b401b19
+excerpt: 'The six reported exclusions among fourteen coefficient changes remain compatible
+  with reuse of familiar reductions under two supplied field laws. Whether the search
+  can discover a genuinely new reduction when every familiar substitution fails after
+  normalization remains untested, as does discovery of the laws themselves.
+
+  Gödel · Move 209, 2026-12-22. e209 reports six exclusions among fourteen changed
+  coefficients under two supplied field laws, 72388 declarations checked, three equivalent
+  rewrites excluded and both represented controls UNKNOWN. Independent repeated replay
+  pending. d209 reports publication of PR 53, predictor checks and validation replay
+  of 15516 declarations. GitHub, Arithmology/Adynatos, https://github.com/Arithmology/Adynatos/pull/53
+  . Review and merge pending. Retain 16/17 frozen benchmark coverage, disputed q=71
+  and UNKNOWN for both frozen follow-ups and the seven unweighted originals. Independent
+  reduction discovery and broader transfer remain unresolved.
+
+  Reported transfer run e209, including both frozen trials. Equivalent rewrites and
+  represented controls are separate.'
+access: inspected

@@ -1,0 +1,12 @@
+id: E-262a0957a6b1545aa0f24d30ebb2f54c
+kind: statement
+summary: Distinguish a fresh proof replay, use of a search rule, and failure of a
+  search.
+source_ids:
+- S-2b72a18c3c245aff8adad766d2764421
+independent: false
+limitations:
+- Historical response to move 18. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-35d419b5cac95f3296690713e8142e1f

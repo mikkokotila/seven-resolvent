@@ -1,0 +1,11 @@
+id: Q-8139d42204ec5f4ea5eccb8fa52b56d8
+question: Compare the two reported growth proofs and their generation traces against
+  the pre-freeze methods and development cases. Check the original integer domains,
+  prior exposure and actual proof dependencies. A missing provenance record leaves
+  attribution unresolved.
+claim_ids:
+- C-c4019e5e275853548815c51ecd18f4b9
+- C-19042f671db95dd698cf1244a52dde5b
+- C-0faf8b8c03575bd4b6382329ff9529f8
+- C-49ec76e7e2015ebdbb8b88e717407812
+state: open

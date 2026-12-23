@@ -1,0 +1,33 @@
+id: C-11f6c00f89095996b4d884c294b3c175
+statement: Adynatos recorded PROVED for Godel.Nonvacuous 114
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-94912e20388f57489697698acb3ca50a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Nonvacuous 114
+  provenance:
+    evidence_ids:
+    - E-94912e20388f57489697698acb3ca50a
+    source_ids:
+    - S-db81750070425f9f87f65b030e5a4386
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0d4f9d614db5992596c34bf1d486db5ffbf68becc204bd8dae25da08dd3d1cdd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

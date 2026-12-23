@@ -1,0 +1,22 @@
+id: S-5498fe22d2a35509a4728b95b34e3016
+kind: model
+title: Acyclicity determines when pairwise agreement guarantees global extension
+uri: null
+date: '2026-12-21'
+locator: sha256:0e0d68844de4fc71287c57c6ec8064405c6408de0d86eecaec4a6a4fbcfe50b3
+excerpt: 'Exact global extension preserves every local tuple. Failure to preserve
+  them all can still leave a common assignment, so the review alone cannot establish
+  integer impossibility.
+
+  Adynatos move 07, admitted 2026-12-21. The supplied Canary ask partial edition is
+  indexed as canary_ask_07 in adynatos/evidence-07.md. Exact envelopes are retained
+  by reference to RUN-5d0145f3e5864d72be53040492b9568e. C01–C04 characterize universal
+  extension on finite acyclic schemas. C05–C06 distinguish overlap agreement from
+  exact global projection. C07, C09 and C10 specify the positive-semiring setting
+  and normalization. Failure of exact extension alone leaves assignment existence
+  unresolved. Earlier evidence files remain unchanged. The seven denominator-one targets
+  remain open. No independent verification was performed.
+
+  The supplied Canary review connects one finite-schema condition to three extension
+  requirements. Each guarantee applies to every qualifying pairwise consistent family.'
+access: inspected

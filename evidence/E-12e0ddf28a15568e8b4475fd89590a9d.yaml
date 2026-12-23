@@ -1,0 +1,16 @@
+id: E-12e0ddf28a15568e8b4475fd89590a9d
+kind: derivation
+summary: The four exported stages all replayed independently from the first zip. Updated
+  five-stage package matched 16 exact statements to 17 targets, with three assisted,
+  seven controls unknown and no new exclusion at 71. A second package replay has started.
+  Canary RUN-4725a5275a4d4f6095be774c15807fbc delivered 28 supported claims into this
+  world exactly once. Its original-source coverage is partial.
+source_ids:
+- S-76b30ea99ee85e18bccb1f9874972558
+independent: false
+limitations:
+- The original 1966 paper was not obtained by Canary. Its reconstruction is not used
+  as a proof dependency.
+premise_claim_ids: []
+claim_ids:
+- C-a904810e972c5da8941007b1fefd9c72

@@ -1,0 +1,14 @@
+id: E-783f0f15d4575cfea891c88b2adf2de8
+kind: derivation
+summary: For a^3=2, c^3=5, w^3=w^2+3w+3, r=wt with r^3=3r^2+9r+9 and s=r^2/3, a bounded
+  search found four exceptional candidates. Independent exact 9 by 9 multiplication
+  determinants are N(t-w)=-768, N(w-2r-1+s)=363, N(c-2-a)=-2285, N(a^2-2a-1+(a-a^2)c)=-7775.
+  s^3=9s^2-3s+3.
+source_ids:
+- S-738ec78e8ea259679ef4c98a0d7a71eb
+independent: false
+limitations:
+- Exact arithmetic only. Not yet a Lean number field proof.
+premise_claim_ids: []
+claim_ids:
+- C-eb4a51f2dfb35b65a5b6d90980f075b3

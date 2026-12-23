@@ -1,0 +1,14 @@
+id: R-4be1692c0f2e5252b2e2c19cb819274c
+from: C-f11f777fb10d5e7dbbea44f562d29f32
+to: C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+type: dependency
+spec: structural:strong:outward
+reason: C06 is needed for the explicit mathematical inference in C07. The norm-integrality
+  equivalence makes the domain exactly O_L; the determinant reduction makes every
+  element and its coordinate representative have the same norm residue. Consequently
+  full finite image containment is both sufficient and necessary for this specified
+  modular assertion.
+uncertainty: medium
+evidence_ids:
+- E-265ea95b4935571ea9dd6dcfc385bc50
+state: active

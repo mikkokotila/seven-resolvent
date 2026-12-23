@@ -1,0 +1,38 @@
+id: C-14ebffb4cbf65fb9b6b83527b4347cb7
+statement: 'Adynatos recorded UNKNOWN for ∀ x z y : ℤ, x^4-17*z^4= -1*y^2 → z≠0 →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bd95bb1bec7958f38134900df7afe4fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_nonzero
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x z y : ℤ, x^4-17*z^4= -1*y^2 → z≠0 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-bd95bb1bec7958f38134900df7afe4fd
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-815e0cba4f8753398951af31c115606f
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 897f1c8a51c03cb94873ba89a57c73458dadcd455bf29d372c8ee64df7fd6339
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,44 @@
+id: C-8bc346273489508eb652e6497e8c3aaa
+class: derived_inference
+statement: The affine chart U-prime is Q-isomorphic to U via [5x:-1:y:z]. Take R=(1,-1,1)/3
+  at all places except 3. At 3 take (u/5,-1,1) where u^3=73 in Z_3, since 73=1 mod
+  9. This changes exactly one evaluation, at a constant place, hence no reciprocity
+  sum changes for any class by Prop. 8.3. Thus the integral Brauer–Manin set at 71
+  is nonempty assuming that earlier proposition, contradicting the empty-set assertion
+  in Prop. 8.11 without any normalisation computation.
+uncertainty: medium
+evidence_ids:
+- E-039342da2fad5d4ab6ec672d03b03db8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - U-prime at 71 over Q versus Z. Constancy and reciprocity explicit hypotheses
+    observed: {}
+  outcome:
+    name: Single-place repair
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The affine chart U-prime is Q-isomorphic to U via [5x:-1:y:z]. Take R=(1,-1,1)/3
+        at all places except 3. At 3 take (u/5,-1,1) where u^3=73 in Z_3, since 73=1
+        mod 9. This changes exactly one evaluation, at a constant place, hence no
+        reciprocity sum changes for any class by Prop. 8.3. Thus the integral Brauer–Manin
+        set at 71 is nonempty assuming that earlier proposition, contradicting the
+        empty-set assertion in Prop. 8.11 without any normalisation computation.
+  provenance:
+    evidence_ids:
+    - E-039342da2fad5d4ab6ec672d03b03db8
+    source_ids:
+    - S-e9e2d4d5f7b25b578505623d373077bb
+    derivation:
+      kind: calculated
+      method: Transport all Brauer classes on the rational generic fibres, use a single
+        local integral replacement
+      inputs:
+      - v4 pp.30–34, Check.normOverlap and rational example
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,15 @@
+id: E-04f68c76383856719d9983408f512f13
+kind: derivation
+summary: Adynatos.Refutation.survives is now checked for arbitrary witness and filter
+  types. If each finite positive query list has a common model arbitrarily high, any
+  finite family of filters respecting those queries has a simultaneous survivor above
+  any bound.
+source_ids:
+- S-62b61c7e6b96531fbaab7dfa4e9233e7
+independent: false
+limitations:
+- Assumes a theorem of simultaneous arbitrarily large local models. Not a decision
+  procedure.
+premise_claim_ids: []
+claim_ids:
+- C-4bde0cc105ad5cbe9f97871094eb7b0c

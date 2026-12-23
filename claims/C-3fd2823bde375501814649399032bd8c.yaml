@@ -1,0 +1,36 @@
+id: C-3fd2823bde375501814649399032bd8c
+statement: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 4045*w^3 + 3236*u^3 = 2 - 125*v^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d08f021f8e345360b1e4ce09c7c3cad1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for one
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 4045*w^3 + 3236*u^3 = 2 -
+        125*v^3 → False'
+  provenance:
+    evidence_ids:
+    - E-d08f021f8e345360b1e4ce09c7c3cad1
+    source_ids:
+    - S-26f26ed1e3585173bd929504b5211406
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8df4b6a73ad0906876c1dedb0ecf7b05be19754289daee2c29982ce00cf100f1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

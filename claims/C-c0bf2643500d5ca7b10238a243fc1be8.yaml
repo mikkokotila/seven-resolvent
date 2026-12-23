@@ -1,0 +1,41 @@
+id: C-c0bf2643500d5ca7b10238a243fc1be8
+class: derived_inference
+statement: For N=(x+y)² modulo three, the three zero-norm classes are (0,0), (1,2)
+  and (2,1). Both equal nonzero coordinate classes give remainder one.
+uncertainty: medium
+evidence_ids:
+- E-a9d616cc8f9850e3bed234b9c57b2277
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":1,"modulus":3,"symbols":2,"width":2,"word":0}
+      - controls={"x":[0,1,2],"y":[0,1,2]}
+      - projections={"multiplier":{"offset":0,"terms":{"x":1,"y":1}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For N=(x+y)² modulo three, the three zero-norm classes are (0,0), (1,2)
+        and (2,1). Both equal nonzero coordinate classes give remainder one.
+  provenance:
+    evidence_ids:
+    - E-a9d616cc8f9850e3bed234b9c57b2277
+    source_ids:
+    - S-249201d7fec355c8888db8cb3eb4c426
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":1,"modulus":3,"symbols":2,"width":2,"word":0}
+      - controls = {"x":[0,1,2],"y":[0,1,2]}
+      - projections = {"multiplier":{"offset":0,"terms":{"x":1,"y":1}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

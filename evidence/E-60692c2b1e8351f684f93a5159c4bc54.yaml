@@ -1,0 +1,18 @@
+id: E-60692c2b1e8351f684f93a5159c4bc54
+kind: external
+summary: Lemma 5.6 explicitly uses the principal-unit formula (4.6), with b2*c1≡2
+  mod 3, to obtain the 3-adic value 2/3.
+source_ids:
+- S-705439614884590a9e88b79d785d30c2
+- S-c4a28947a20f5ff5868e81e17fdaf602
+- S-cd3e5b512ea65cc88148dd432551270f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L18, C20 -> C05. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-3cc42c8af031540385442d8a0d697bd2
+claim_ids: []

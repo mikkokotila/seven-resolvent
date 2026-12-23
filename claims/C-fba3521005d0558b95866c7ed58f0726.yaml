@@ -1,0 +1,37 @@
+id: C-fba3521005d0558b95866c7ed58f0726
+statement: Milfoil guidance at move 179 — Use the previously reported nonzero cancelling
+  pair at k=2. Require joint cancellation to pass and each individual vanishing assertion
+  to fail under the current formulas.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-00f4494aa4a45139ad07579e7dfa125f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 179. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: One nonzero cancelling pair distinguishes the tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 179 — Use the previously reported nonzero cancelling
+        pair at k=2. Require joint cancellation to pass and each individual vanishing
+        assertion to fail under the current formulas.
+  provenance:
+    evidence_ids:
+    - E-00f4494aa4a45139ad07579e7dfa125f
+    source_ids:
+    - S-5679c1ade1c95684a64997d82363daae
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:bda488074da94271fe1f2a2d73c3277ef61ba7b94d3f2374d5622a8b0c9c95a1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

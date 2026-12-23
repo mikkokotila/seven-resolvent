@@ -1,0 +1,37 @@
+id: C-b48ff519875951318bead22fdc38ed7b
+statement: Milfoil guidance at move 201 — Require the engine to discover both maps
+  from coefficients and use them in exhaustive checked proofs. At q=71 the reported
+  character sum vanishes, so this obstruction must return UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f13f0635d255531bb616bed332931ec8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 201. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Reusable discovery requires a checked contradiction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 201 — Require the engine to discover both maps
+        from coefficients and use them in exhaustive checked proofs. At q=71 the reported
+        character sum vanishes, so this obstruction must return UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-f13f0635d255531bb616bed332931ec8
+    source_ids:
+    - S-397949f48a95534d967c0bab7413e6af
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7eb018646319503a6ba7dbb8b4f39bd837df38a95ed6fb8c483bf29866607e08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

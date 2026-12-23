@@ -1,0 +1,33 @@
+id: C-1e8af9567de555e29348775a84dba901
+class: derived_inference
+statement: 'Lean and Nanoda verified impossibility: 2t³+6t+1=(4t²+12)y'
+uncertainty: medium
+evidence_ids:
+- E-0beb92b2e606583f86326b307fa829ef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All signed integers, no parameter bound.
+    observed: {}
+  outcome:
+    name: AdynatosClaim_scaled
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Lean and Nanoda verified impossibility: 2t³+6t+1=(4t²+12)y'
+  provenance:
+    evidence_ids:
+    - E-0beb92b2e606583f86326b307fa829ef
+    source_ids:
+    - S-04c99be759515bc4b16ece7d75c71dc8
+    derivation:
+      kind: calculated
+      method: Lean export, Nanoda replay
+      inputs:
+      - work/ScaleSearch/controls01/audit.json (Lean 4.37.0, Nanoda 0.4.31)
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

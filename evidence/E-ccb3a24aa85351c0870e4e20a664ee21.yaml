@@ -1,0 +1,13 @@
+id: E-ccb3a24aa85351c0870e4e20a664ee21
+kind: derivation
+summary: Lean elaborated the generic cofactor proof for every n>1 and surjective powers.
+  For coprime s,q and a square residue modulo 12V, a primitive seed pair with x+y=s
+  and y a unit modulo V also elaborated.
+source_ids:
+- S-86098d3320555b41bed15f36eae11fd9
+independent: false
+limitations:
+- This alone says nothing about unboundedly many splits or unrestricted equations.
+premise_claim_ids: []
+claim_ids:
+- C-75534ab1a6bc526ebedc116e93b19ecf

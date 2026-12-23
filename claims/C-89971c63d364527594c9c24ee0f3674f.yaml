@@ -1,0 +1,39 @@
+id: C-89971c63d364527594c9c24ee0f3674f
+class: derived_inference
+statement: Pisolkar’s acquired 2008 manuscript, Example 3.2, p. 8, shows that for
+  K=Q_3(zeta_(3^4)) and alpha in 1+9 Z_3 outside 1+27 Z_3, the 3-primary unit alpha
+  has absolute norm not congruent to 1 modulo 3^6.
+uncertainty: medium
+evidence_ids:
+- E-7ff301b97a0959ab89f12f848f62485e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pisolkar’s acquired 2008 manuscript, Example 3.2, p. 8, shows that for
+        K=Q_3(zeta_(3^4)) and alpha in 1+9 Z_3 outside 1+27 Z_3, the 3-primary unit
+        alpha has absolute norm not congruent to 1 modulo 3^6.
+  provenance:
+    evidence_ids:
+    - E-7ff301b97a0959ab89f12f848f62485e
+    source_ids:
+    - S-3944c26906285b1aac97f03fbe8fde3c
+    - S-540e7fa755ed517c8ba28a984aa6679d
+    - S-fe2ee7835b145a64b0c54f9100359800
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

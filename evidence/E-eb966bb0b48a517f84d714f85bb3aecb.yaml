@@ -1,0 +1,16 @@
+id: E-eb966bb0b48a517f84d714f85bb3aecb
+kind: derivation
+summary: PR 40 is open as a benchmark. All ten supported Canary claims were read back
+  including labels, parent identifier and hash. The archive reports the minus twelve
+  affine chart and the frozen test uses plus twelve, which agree by negating all three
+  variables. The seven closest local-survivor cases are separate from the seven original
+  open targets.
+source_ids:
+- S-0d02ea82dc8351cd9c7ebd00821bdb4f
+independent: false
+limitations:
+- Canary relies on a published historical account. No independent reproduction of
+  the global obstruction is claimed.
+premise_claim_ids: []
+claim_ids:
+- C-585c80548bb35dd7805335b04800a752

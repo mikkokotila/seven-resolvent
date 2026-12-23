@@ -1,0 +1,12 @@
+id: E-23ef976b83f1531b905bde614e6f4b49
+kind: statement
+summary: Does this explicit test carry further than locally soluble slices? Limit
+  response to caveats only.
+source_ids:
+- S-43811c2a0dd25f1590737c86e493947c
+independent: false
+limitations:
+- Historical response to move 41. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-2cc2999920545c75b72599e619d91e5d

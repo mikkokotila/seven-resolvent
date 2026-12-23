@@ -1,0 +1,17 @@
+id: Q-9dff1f5584ae5d89b5415e72062faa55
+question: Which checked limitation on inference matters most in these claims?
+claim_ids:
+- C-bf37fbc20e1253a8ab25a40512d1fca5
+- C-8b95a3065bcc5c9b854ce5e6c46e6073
+- C-d232b10963345e27bba648b8ef376416
+- C-0349611200db5497a78438eb0bb55184
+- C-172446a798a950ee9656efc8650a8b7e
+- C-c547a8ae6e2e5154a034fb36a23ea59d
+- C-71340ff737255dba82c9601dca5a6ca2
+- C-34d2554190245aa09443f1513c282f5f
+- C-d44a161cafcf532391f608351b9591c6
+- C-e9c6a7f79c3d5527bbfba35dcc2a21b3
+- C-f8a1ee2ea5045b4781e9a6591abe7afe
+- C-a9edf2881b2d538598902d81da0a94f2
+- C-f84cce2345cc5e94a38227df0e5e489c
+state: open

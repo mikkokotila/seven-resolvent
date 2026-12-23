@@ -1,0 +1,13 @@
+id: R-ab8fa11784485f9f892c33a98a62a231
+from: C-bd9940ffdc9359f18ccfca2acf79f125
+to: C-7546d55b839258b9aa00146ea060634f
+reason: Proposed by the unfinished source review. Lemma 8.7 supplies the integral
+  norm generator that Proposition 8.8 explicitly uses to control invariant values
+  away from 3 and 5, a prerequisite of the reported global sum.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4d956bfd416b5c529dc81bf7a5f95d09
+- E-b76a3625b95b5dba9607863457dc90d1
+state: active

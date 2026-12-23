@@ -1,0 +1,12 @@
+id: E-4d27a268f3f75ba6a0538b2cee5339fc
+kind: external
+summary: 'docs: add a verified quickstart, citation and MIT license (#2)'
+source_ids:
+- S-4d6ef9e892f050b3bd4dcfa354f90fe9
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-d9e4baaeaa645b5eadbe777dfe56d2c1

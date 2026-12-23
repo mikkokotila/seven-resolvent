@@ -1,0 +1,9 @@
+id: S-3616ca5f92fe51ccb5b7320750ccf703
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/pencil.py and pencil.json
+excerpt: A tangent-plane search produced four integer polynomials D,X,Y,Z per target
+  with gcd(D(0),D(1))=1. Each cubic identity passed ten sample evaluations.
+access: inspected

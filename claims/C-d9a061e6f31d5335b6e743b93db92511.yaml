@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-c1ea6a592955551f861869abbc4a57f1
+id: C-d9a061e6f31d5335b6e743b93db92511
+statement: Existing methods can close the same original goals within the fixed budget,
+  while the new proposals change which proof is selected.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Existing methods can close the same original goals within the fixed budget,
+        while the new proposals change which proof is selected.
+  provenance:
+    evidence_ids:
+    - E-c1ea6a592955551f861869abbc4a57f1
+    source_ids:
+    - S-5b288efc46cc5b7aba82ec53812b21ec
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

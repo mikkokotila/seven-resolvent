@@ -1,0 +1,11 @@
+id: E-0173bc6e934f5ea39395c59ee46c972d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit137","chain","PROVED","Checked.close_chain"]]
+source_ids:
+- S-8a80a562fe4554799c595f5048388ce8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-2cf7dc525c285e63a573dc5943c81acd

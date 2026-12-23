@@ -1,0 +1,70 @@
+id: S-f503ee36ddc1521fa72063647362af19
+kind: conversation
+title: Adynatos research history · a30
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T20:54:38.299Z / a30
+excerpt: 'Assistant report a30
+
+  **Zero directions remaining means that if a solution to 114 exists, none of our
+  49 tested transformations can turn it into another integer solution.**
+
+
+  Here is why that distinction matters. I just ran Adynatos on **282**. It also returned
+  zero remaining directions, yet we know a solution exists:
+
+
+  \[
+
+  (-5)^3+4^3+7^3=282.
+
+  \]
+
+
+  I directly checked all 49 transformations on that solution. Every one produced nonintegral
+  coordinates.
+
+
+  ### The gap for 114
+
+
+  We have proved the first statement. We need the second.
+
+
+  | Statement | Status |
+
+  |---|---|
+
+  | Any solution to 114 admits none of these transformations. | **Proved** |
+
+  | Every solution to 114 must admit at least one of these transformations. | **Missing**
+  |
+
+
+  Together, they would prove impossibility by contradiction.
+
+
+  Notice that we wouldn''t even need to prove that the transformation produces a *smaller*
+  solution anymore. Its guaranteed integrality alone would suffice.
+
+
+  ### What Adynatos needs next
+
+
+  The universal capability we are missing is **proving that a family of alternatives
+  is exhaustive**.
+
+
+  Adynatos is becoming increasingly capable of proving individual alternatives impossible.
+  It now needs to discover and prove mathematical necessities that force every hypothetical
+  solution into at least one of those alternatives.
+
+
+  That is where I would focus next, using 114 as the primary target and 282 as a safeguard
+  against invalid reasoning.
+
+  Earlier observations in this exchange
+
+  p180 · I’ll check whether a number with a known representation can also have zero
+  directions remaining. That gives a concrete test of what the result means.'
+access: inspected

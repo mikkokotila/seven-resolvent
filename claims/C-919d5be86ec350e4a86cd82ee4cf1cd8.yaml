@@ -1,0 +1,44 @@
+id: C-919d5be86ec350e4a86cd82ee4cf1cd8
+class: observed_fact
+statement: Ten-minute follow-up confirmed PR 52 merged on ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+  GitHub lists PRs 49 through 52 as merged and approved by bit-mis through disclosed
+  self-approval with zero unresolved review threads. Local main is clean and matches
+  origin/main. The final six-stage archive was preserved after checking its digest.
+  Two superseded intermediate scratch archive copies were removed after comparing
+  their exact theorem sets with the final record.
+uncertainty: medium
+evidence_ids:
+- E-911fd9cc065b5199ba637dc918135f85
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos and verified local delivery
+    observed: {}
+  outcome:
+    name: Merge and delivery verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Ten-minute follow-up confirmed PR 52 merged on ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+        GitHub lists PRs 49 through 52 as merged and approved by bit-mis through disclosed
+        self-approval with zero unresolved review threads. Local main is clean and
+        matches origin/main. The final six-stage archive was preserved after checking
+        its digest. Two superseded intermediate scratch archive copies were removed
+        after comparing their exact theorem sets with the final record.
+  provenance:
+    evidence_ids:
+    - E-911fd9cc065b5199ba637dc918135f85
+    source_ids:
+    - S-bcfd097da4c65c959e6fe1c57d297c3f
+    derivation:
+      kind: calculated
+      method: Inspect remote merge and review status, no pending threads, git state
+        and final checksum
+      inputs:
+      - GitHub reviews, ten-minute polls, git remote check and archive SHA256
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,21 @@
+id: S-372daa4874e75b0287b9c231b5aa1fbb
+kind: model
+title: Fixed eventually periodic norm tests cannot separate these images
+uri: null
+date: '2026-12-22'
+locator: sha256:ab1d8d5f5a8bad38c8a22a6b7d73a53557c030154b93674019d53f46247950ec
+excerpt: 'The deduction is sound conditional on e197. Its scope covers the two exact
+  shape images. Additional ideal-lift requirements could change the conclusion and
+  require separate proof.
+
+  Gödel · Move 197, 2026-12-22. e197 supplies an informal local collision argument
+  for the two exact shape images at q=71. f197 correctly deduces the limitation of
+  fixed finite families of eventually periodic unary norm predicates, conditional
+  on e197. Additional ideal-lift restrictions remain outside scope. g197 reports Cassels
+  and Guy bibliographic confirmation and a pending depth-three replication at ffc6bae.
+  Preserve 13/17 automatic and 16/17 including verified assisted proofs. q=71 and
+  all seven original denominator-one goals remain UNKNOWN.
+
+  The conditional deduction from e197 to f197 within any one stated branch. Each predicate
+  family is fixed before choosing the collision.'
+access: inspected

@@ -1,0 +1,39 @@
+id: C-bc6bfd60ee2952dd89da40dedccad80a
+class: derived_inference
+statement: For each of 114,390,627,633,732,921,975 and each integer triple solving
+  the original equation the bounds hold simultaneously for all three pairs, all m,
+  all nonzero n and any g dividing n and s. With s=x+y, R=(nz-ms)^3-k*n^3, s*g^2 divides
+  R and |s*g^2|<=|R|.
+uncertainty: medium
+evidence_ids:
+- E-579b1d7f84c25b0199e5fb70d7a71870
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Whole integer domain under the original equation.
+    observed: {}
+  outcome:
+    name: SignedCubes.ProjectionTrial.Result
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each of 114,390,627,633,732,921,975 and each integer triple solving
+        the original equation the bounds hold simultaneously for all three pairs,
+        all m, all nonzero n and any g dividing n and s. With s=x+y, R=(nz-ms)^3-k*n^3,
+        s*g^2 divides R and |s*g^2|<=|R|.
+  provenance:
+    evidence_ids:
+    - E-579b1d7f84c25b0199e5fb70d7a71870
+    source_ids:
+    - S-1ff0f0cabffb58d393901d6c1548ffb7
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda 0.4.31 replay
+      inputs:
+      - work/ScaleSearch/proj2/audit.json, 3704 declarations
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

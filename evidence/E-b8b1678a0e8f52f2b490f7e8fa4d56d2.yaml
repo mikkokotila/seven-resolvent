@@ -1,0 +1,13 @@
+id: E-b8b1678a0e8f52f2b490f7e8fa4d56d2
+kind: derivation
+summary: Rerun the original and equivalent forms with fresh output, exact statement
+  checks and controls. Diagnose arithmetic eligibility of the new pair laws independently
+  of search depth. Count exclusions only after full proof replay.
+source_ids:
+- S-98baa4eda8eb5f7f95458079899e8e63
+independent: false
+limitations:
+- No inference of existence from unknown.
+premise_claim_ids: []
+claim_ids:
+- C-99a329cbaed6596db6ad43d1ab2fe5fe

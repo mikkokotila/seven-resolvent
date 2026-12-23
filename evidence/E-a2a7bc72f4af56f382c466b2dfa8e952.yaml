@@ -1,0 +1,13 @@
+id: E-a2a7bc72f4af56f382c466b2dfa8e952
+kind: derivation
+summary: Enlarge the rational tensor lattice by three integral elements s=(1+a)/c,
+  a*s, s². Replace columns (0,2),(1,2),(0,1) of a^i c^j in that order. Each new diagonal
+  coordinate is 1/3 and the square root discriminant bound becomes 157464.
+source_ids:
+- S-163d3a3f869a579ca52c7e983201ff29
+independent: false
+limitations:
+- Three replacements and cutoff require formal proofs.
+premise_claim_ids: []
+claim_ids:
+- C-791d9f0e798b5b629dc5e2dfc0897ffc

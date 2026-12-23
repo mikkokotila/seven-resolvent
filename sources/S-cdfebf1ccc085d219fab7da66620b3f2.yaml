@@ -1,0 +1,11 @@
+id: S-cdfebf1ccc085d219fab7da66620b3f2
+kind: reasoning
+title: Known cubics replay
+uri: null
+date: null
+locator: global-cubics/full/audit.json, full.log
+excerpt: Frozen cases match full/inputs.json. Depth 3 search now proves 13 of 17 target
+  claims, 7 represented controls unknown. Three split norm terms, one power transport
+  and Selmer via pure_order are new compared with baseline 8. Lean and Nanoda passed.
+  Independent replay checked 72026 declarations.
+access: inspected

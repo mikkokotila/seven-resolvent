@@ -1,0 +1,38 @@
+id: C-bb1123a6a2875a8ca0cb7c40127067ae
+class: derived_inference
+statement: The old exhaustive engine already closed the original split control and
+  a variant. On the first seven inputs the new hook changes only the translated control.
+  Added two harder developmental controls with a quadratic divisor and a near neighbor.
+uncertainty: medium
+evidence_ids:
+- E-1b966dc5b2b75166bb5f48cd05e7abae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Matched three-round runs.
+    observed: {}
+  outcome:
+    name: First native comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The old exhaustive engine already closed the original split control and
+        a variant. On the first seven inputs the new hook changes only the translated
+        control. Added two harder developmental controls with a quadratic divisor
+        and a near neighbor.
+  provenance:
+    evidence_ids:
+    - E-1b966dc5b2b75166bb5f48cd05e7abae
+    source_ids:
+    - S-8c14cb71ef96599796893f66fb3cdea3
+    derivation:
+      kind: calculated
+      method: Compared each route and repeated with expanded inputs.
+      inputs:
+      - coupled/baseline/audit.json, coupled/native/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

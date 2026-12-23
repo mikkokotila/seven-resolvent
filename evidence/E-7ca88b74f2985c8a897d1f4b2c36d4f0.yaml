@@ -1,0 +1,13 @@
+id: E-7ca88b74f2985c8a897d1f4b2c36d4f0
+kind: statement
+summary: Unbounded quadratic-root exclusions eliminated new families at every target
+  and preserved the 131 controls.
+source_ids:
+- S-ac10d0557bb351f386673303dc76542b
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-730a435e31125fdab25707024fbb0086

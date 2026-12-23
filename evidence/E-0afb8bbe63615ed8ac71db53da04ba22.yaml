@@ -1,0 +1,12 @@
+id: E-0afb8bbe63615ed8ac71db53da04ba22
+kind: external
+summary: 'test: check the cubic norm assumption in the source proof (#43)'
+source_ids:
+- S-be39235bfb9e56a1808aca405c0e70f7
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-bfc729facf015b0bbf504afade88a29c

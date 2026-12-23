@@ -1,0 +1,11 @@
+id: S-631962c1f9d057dd8ddae217048e2af4
+kind: reasoning
+title: Independent modular and negative controls
+uri: null
+date: null
+locator: transfer/lift53 and transfer/tpair.log
+excerpt: Lean, Nanoda and replay validated all twelve changes against any finite list
+  of positive moduli plus the two represented controls. A deliberately false Python
+  predictor proposed exclusion of a represented equation and Lean rejected it at the
+  character test.
+access: inspected

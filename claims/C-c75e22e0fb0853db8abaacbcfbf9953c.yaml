@@ -1,0 +1,40 @@
+id: C-c75e22e0fb0853db8abaacbcfbf9953c
+class: observed_fact
+statement: Check.normOverlap and Check.normPeriodLimit establish e197 and the failure
+  of every eventually periodic separator of the two exact signed norm sets in every
+  allowed ternary branch. The translation by D makes the constant term of the divided
+  cubic divisible by 3.
+uncertainty: medium
+evidence_ids:
+- E-1adbebee0cc25aeb83f8f3304c9ef109
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All residue precisions h, r=-1,s=1 mod 3, all positive moduli, unbounded positive
+        tail
+    observed: {}
+  outcome:
+    name: All-depth limit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Check.normOverlap and Check.normPeriodLimit establish e197 and the failure
+        of every eventually periodic separator of the two exact signed norm sets in
+        every allowed ternary branch. The translation by D makes the constant term
+        of the divided cubic divisible by 3.
+  provenance:
+    evidence_ids:
+    - E-1adbebee0cc25aeb83f8f3304c9ef109
+    source_ids:
+    - S-feda9894aa635021aa63154325d4a9f3
+    derivation:
+      kind: calculated
+      method: Independent replay and compare expanded quantifiers
+      inputs:
+      - research/known_cubics/NormBranches.lean and cassels/periodic52.recheck
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

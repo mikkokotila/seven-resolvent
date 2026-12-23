@@ -1,0 +1,12 @@
+id: E-5988faa70dad59429b28918b5ce4a9b8
+kind: statement
+summary: Can the original failure and shifts exceeding the former range by orders
+  of magnitude now be recovered?
+source_ids:
+- S-55cc1f497c375637bd14bff47eb2a1d4
+independent: false
+limitations:
+- Historical response to move 73. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-ca65909f2f975e30b61746fde324e7e8

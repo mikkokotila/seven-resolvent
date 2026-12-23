@@ -1,0 +1,21 @@
+id: E-8ed281fb2e245c50bba733d3b3039222
+kind: external
+summary: Proposition 8.8 explicitly selects the Table 2 decomposition-group cases
+  and norm/Galois data from section 4.3 before evaluating its constant local maps.
+source_ids:
+- S-63abe6edf9995b21a182ffa49b453e97
+- S-4909ed302fea5fc592d2b230ec316e50
+- S-83f1ee649535506c9cdae70b8c59d6bd
+- S-9c998be428c65949b8f0e50f508be921
+- S-822243e9dd425e6887d38c555dd4ac2a
+- S-3410cacc60a75d438207c5236c31d6c0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L19, C07 -> C11. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-3a2258641bc35501a022ef6b75e385e3
+claim_ids: []

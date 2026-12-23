@@ -1,0 +1,168 @@
+id: S-d1d2d92c92aa5bec802da2f0dd5e2251
+kind: conversation
+title: Adynatos research history · a53
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T19:02:26.452Z / a53
+excerpt: 'Assistant report a53
+
+  **We have a significant new result for all seven targets, verified by Lean and Nanoda.**
+
+
+  Every target admits exact rational representations with arbitrarily large reduced
+  denominators avoiding **any prescribed finite set of primes**.
+
+
+  This eliminates an entire class of potential impossibility arguments. All seven
+  integer problems remain open.
+
+
+  ### Soviet research
+
+
+  We found three particularly useful contributions.
+
+
+  - **Vorobyev (1962)** — establishing when local consistency guarantees global consistency.
+  [Documented evidence of historical Western oversight](https://arxiv.org/pdf/2009.09488#page=2).
+
+  - **Tseitin (1968)** — constructing contradictions invisible to local reasoning.
+
+  - **Iskovskikh (1971)** — [global impossibility despite local solvability](https://www.mathnet.ru/links/5ec28dd358a64d559258445b595df3d6/mzm9711.pdf).
+  We formally verified his infinite family.
+
+
+  ### Research infrastructure
+
+
+  | Component | Status |
+
+  |---|---|
+
+  | Persistent Milfoil world | Active |
+
+  | Research admissions | 8 completed |
+
+  | Canary claims accepted | 31 |
+
+  | Claims withheld | 16 |
+
+  | Resolvent 1.5 envelopes | Verified |
+
+  | Lean and Nanoda | Passed |
+
+
+  I’ll continue using this same Milfoil thread and admission protocol for every subsequent
+  move.
+
+
+  **Our next priority** is universal machinery that identifies precisely where an
+  impossibility proof must exploit integrality. The research proofs are complete locally.
+  Engine integration remains separate work.
+
+
+  [Research report and proofs] · [Research protocol] · [Verified world-model record]
+
+  Earlier observations in this exchange
+
+  p326 · I’ll read the project and Milfoil instructions first, then locate Canary
+  and establish one thread for the research, claims, and decisions. I’ll check Russian
+  originals against later work before calling anything overlooked.
+
+  p327 · I’m using the Milfoil and world-model skills to check how to preserve the
+  same thread and record each move with its evidence.
+
+  p328 · I found a useful connection between Vorobyev’s 1962 paper and Tseitin’s 1968
+  construction. English-language researchers have already made that connection, so
+  I’ll test what Adynatos can gain from it. Canary’s first review stopped after retrieval.
+  I’ve started its full-paper workflow and will check what it actually returns.
+
+  p329 · I found a stronger test in Iskovskikh’s 1971 Russian paper. His equations
+  have solutions over the reals and every p-adic field, yet no nontrivial rational
+  solution. Adynatos already handles part of his argument. I’ll check whether we can
+  extend it to cover an arbitrary denominator.
+
+  p330 · Lean checked the general step. An arbitrary nonzero square multiplier can
+  introduce extra prime factors, but the proof removes them by descent. I’ll now check
+  the full system from Iskovskikh’s paper and a nearby case with a known solution
+  to catch overreach.
+
+  p331 · Lean checked the full five-variable family and the solvable control. It also
+  checked a limit for the seven cube targets. For any one prime we choose, each target
+  has a rational solution whose denominator avoids that prime. A proof that still
+  applies to all those rational solutions cannot settle the integer question.
+
+  p332 · Nanoda independently verified all nine theorem statements and their dependencies,
+  covering 38,022 declarations. The Russian paper’s full family also appears in Western
+  lecture notes. The useful result here is the reusable proof step and a precise test
+  for when it cannot help.
+
+  p333 · I found a documented historical gap. Atserias and Kolaitis say the authors
+  of a 1983 database paper apparently missed Vorobyev’s earlier work. In our test,
+  405 Boolean triangles agreed on shared variables. Only four had no solution, though
+  240 failed to preserve every local choice. Adynatos needs to distinguish those outcomes.
+
+  p334 · The proof package now replays from a saved export without running Lean. Canary
+  has reviewed three papers on local consistency and four on arithmetic. Its audits
+  and Milfoil’s first response are still running, so I’ll keep those findings separate
+  from the verified proofs.
+
+  p335 · Milfoil proposed a test with two quadratics that pass every modulus but differ
+  over the integers. I’ll have a local search factor both from their expanded coefficients,
+  then check the results in Lean and Nanoda. I’ll also test the trap at modulus 6,
+  where a product can vanish even though neither factor does.
+
+  p336 · Milfoil’s test passed. The search separated two impossible quadratics from
+  two solvable controls. Lean proved that all four pass every positive modulus, and
+  Nanoda verified the proofs. I’ve sent the results and their limits back to the same
+  Milfoil thread.
+
+  p337 · Milfoil’s next recommendation was to pin down what a proof must use about
+  denominator 1. I tried combining the two known rational points for each target.
+  All seven produced a third point whose denominator is coprime to both originals.
+  I’ll check how far that extends the proven limit on arguments using fixed primes.
+
+  p338 · Lean checked 32 pairwise coprime denominators for each target, 224 rational
+  witnesses in total. For any 31 primes chosen together, each target has a witness
+  avoiding all of them. That rules out a broader class of proof attempts. The witnesses
+  all use denominators greater than 1.
+
+  p339 · I found a way to try removing the 31-prime limit. The search produced a polynomial
+  family for each target whose denominator takes coprime values at two inputs. I’m
+  checking whether that lets us avoid any finite set of primes while keeping the denominator
+  in lowest terms.
+
+  p340 · **Lean and Nanoda verified the unbounded result for all seven.** Pick any
+  finite set of primes and any size bound. Each target has an exact rational representation
+  with a reduced denominator above that bound and divisible by none of those primes.
+  This rules out any argument requiring every rational denominator to meet a fixed
+  finite prime list. It leaves denominator 1 open.
+
+  p341 · All four proof exports replayed successfully. Adynatos’s main branch advanced
+  during the research, so I’m rebuilding the proofs against both the starting revision
+  and the updated one. I’ll keep Canary’s source audit separate from the formal result.
+
+  p342 · Milfoil suggested testing exact divisibility, squareness and parity together.
+  Lean and Nanoda verified that the scaled witnesses pass all three, and that the
+  square equation already forces parity. The next proof needs a step that genuinely
+  depends on the denominator being 1.
+
+  p343 · The full proof set rebuilt cleanly against both Adynatos revisions. Milfoil’s
+  saved world also contains all the research entries I’ve submitted so far. Canary
+  flagged some claims for missing assumptions and source dependencies. I’ll keep those
+  out of the evidence used for decisions unless they pass review.
+
+  p344 · Canary completed both audits. Of 47 claims, 31 passed and 16 need corrections.
+  The claims supporting this work passed. I’ll finalize the audited editions now and
+  keep the flagged claims separate, so the world model can distinguish supported findings
+  from unresolved ones.
+
+  p345 · Canary’s export uses Resolvent 1.0 and lacks claim envelopes. I preserved
+  the original export, added 1.5 envelopes in a separate copy, and checked the links
+  to the evidence and sources. I’m sending the supported claims through the same Milfoil
+  thread and verifying what it saves.
+
+  p346 · Both Canary exports passed the integrity check. All 31 supported statements
+  retained their original text and evidence links. I’m finishing the Milfoil read-back
+  to confirm that every supported claim was sent once and no withheld claim was admitted.'
+access: inspected

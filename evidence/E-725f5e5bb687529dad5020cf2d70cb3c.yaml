@@ -1,0 +1,20 @@
+id: E-725f5e5bb687529dad5020cf2d70cb3c
+kind: external
+summary: Booker (2019), Section 3, and Booker–Sutherland, Section 3, explicitly attribute
+  the common modulo 9 restriction for k=3 to Cassels (1985). Their bibliographies
+  identify Math. Comp. 44(169), 265–266. These acquired documents support attribution;
+  the original Cassels paper body was not acquired.
+source_ids:
+- S-50e6796a2c305a24a63941e4f4feb67e
+- S-07340ed3c88c58c8838f78e0522824ca
+- S-40cb3d18c4415840ba55fb8f7c1236c0
+- S-a2a333f6458e53b7a7a1fcf1c05c4074
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Both acquired reports transmit
+  the same Cassels k=3 theorem, rather than independently originating or auditing
+  its proof.'
+premise_claim_ids: []
+claim_ids:
+- C-fda2ae60ef8a5640902a48b6b11a0c78

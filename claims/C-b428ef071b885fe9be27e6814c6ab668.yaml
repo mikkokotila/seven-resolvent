@@ -1,0 +1,37 @@
+id: C-b428ef071b885fe9be27e6814c6ab668
+statement: Milfoil guidance at move 122 — C17–C21 and C23 are reported publication
+  attributions. C22 and C24 are Canary’s reported inferences. The q=71 objection remains
+  unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-cc2e9a71ca045dff905aec9a12cffc37
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 122. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Move 122 · Final Canary batch recorded
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 122 — C17–C21 and C23 are reported publication
+        attributions. C22 and C24 are Canary’s reported inferences. The q=71 objection
+        remains unresolved.
+  provenance:
+    evidence_ids:
+    - E-cc2e9a71ca045dff905aec9a12cffc37
+    source_ids:
+    - S-545f8f22c8e55ff5af6be8891d402ff0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:d51fdc8c7b50337c9cd214abf98ee563547bb835559e140a441618ae62cd86e8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

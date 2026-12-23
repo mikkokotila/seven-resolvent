@@ -1,0 +1,36 @@
+id: C-069bc72f29345a48b9f97b5a58bd418b
+statement: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 9*w^3 + 154*u^3 = 12 - 77*v^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-687c05e09600509e9fbd07c0c3ad2679
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for blind7
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ u v w : ℤ, 9*w^3 + 154*u^3 = 12 - 77*v^3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-687c05e09600509e9fbd07c0c3ad2679
+    source_ids:
+    - S-00c095ddc3a35856be3a139ba477f530
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a953303a0dbdd1243a9d97d9ea4b38527255e56cf04c4e8cf285b2453053e72f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

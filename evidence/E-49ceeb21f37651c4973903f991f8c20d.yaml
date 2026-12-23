@@ -1,0 +1,15 @@
+id: E-49ceeb21f37651c4973903f991f8c20d
+kind: derivation
+summary: Lean and Nanoda verified 72388 declarations in the new coefficient run. Every
+  theorem uses paired_forms. q=431 and a=23,41,59,131,149 are excluded. Six other
+  changed inputs and both represented controls UNKNOWN. Three equivalent rewrites
+  excluded. Including both frozen UNKNOWN trials six of fourteen changed coefficients
+  closed.
+source_ids:
+- S-c2fbeb856ab657048e739dd6bf3e525f
+independent: false
+limitations:
+- No broader generality inferred. Independent repeated replay running.
+premise_claim_ids: []
+claim_ids:
+- C-2edafa97da53589b82458848351d482a

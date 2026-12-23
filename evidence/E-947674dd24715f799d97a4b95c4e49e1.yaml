@@ -1,0 +1,13 @@
+id: E-947674dd24715f799d97a4b95c4e49e1
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-279c769dac0b5416879509a4ab4bf172
+source_ids:
+- S-83d36e8bf281549b856acd5af8490a49
+summary: The shared-divisor rule enables additional checked exclusions by exploiting
+  the dependence between exact divisibility and squareness.
+claim_ids:
+- C-8faada3dca205a55bf87bf1f1feb76ec

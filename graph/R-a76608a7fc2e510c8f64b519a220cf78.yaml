@@ -1,0 +1,11 @@
+id: R-a76608a7fc2e510c8f64b519a220cf78
+from: C-2ef4afa8217d5ed688ca2dc26b88591f
+to: C-730a435e31125fdab25707024fbb0086
+reason: The root condition arises inside the quotient partition.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3f6dbaaacd8356f6ac013952a1555dd1
+- E-7ca88b74f2985c8a897d1f4b2c36d4f0
+state: active

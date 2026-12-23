@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-ba305a7a1c765466bf84831439fe86ca
+id: C-8485aa4a04ce546cbf73dd6bc316a7cb
+statement: The checker accepts a restricted parametrization whenever its retained
+  directions satisfy the arithmetic checks.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker accepts a restricted parametrization whenever its retained
+        directions satisfy the arithmetic checks.
+  provenance:
+    evidence_ids:
+    - E-ba305a7a1c765466bf84831439fe86ca
+    source_ids:
+    - S-55f14ec185b05f21902bc8467f9451df
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

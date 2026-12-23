@@ -1,0 +1,37 @@
+id: C-e3b165667378521f8775aed609326d81
+class: derived_inference
+statement: For every k in 114,390,627,633,732,921,975 and every M>0 and bound B in
+  the naturals, there are a natural d>B and integers x,y,z with gcd(M,d)=gcd(d,|x|)=1
+  and x³+y³+z³=k d³.
+uncertainty: medium
+evidence_ids:
+- E-359395ee0ce15bb08e755c018b1080de
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Lean theorem Primitive.seven. The denominator is positive and in lowest terms.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every k in 114,390,627,633,732,921,975 and every M>0 and bound B in
+        the naturals, there are a natural d>B and integers x,y,z with gcd(M,d)=gcd(d,|x|)=1
+        and x³+y³+z³=k d³.
+  provenance:
+    evidence_ids:
+    - E-359395ee0ce15bb08e755c018b1080de
+    source_ids:
+    - S-8f6ce2bf6f635666b6625d477fd292e1
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+      inputs:
+      - checks/Pencil.lean and Seven.lean, Primitive.Unbounded and Primitive.seven
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

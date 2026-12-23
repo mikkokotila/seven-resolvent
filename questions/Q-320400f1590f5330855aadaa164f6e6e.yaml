@@ -1,0 +1,10 @@
+id: Q-320400f1590f5330855aadaa164f6e6e
+question: Retain the distinction between the verified exclusions and the exact-method
+  limitations. No further work needed for this admission.
+claim_ids:
+- C-500fc6bc666f5d8ea0ff90ba4fadaee0
+- C-c725858ce6055bcb8ab61a0fe6718753
+- C-5350abb8ef015ce9b40ded6a24be9e33
+- C-fbcf3ccf28305ba78840d683fbb2d86b
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

@@ -1,0 +1,9 @@
+id: S-4ebf82d59ec45863896e7bfb7f333e5b
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Seven.nanoda.log, seven-nanoda.json
+excerpt: Lean 4.37 and Nanoda verified 12 roots for the unrestricted theorem, with
+  4940 declarations and only propext, Classical.choice, Quot.sound allowed.
+access: inspected

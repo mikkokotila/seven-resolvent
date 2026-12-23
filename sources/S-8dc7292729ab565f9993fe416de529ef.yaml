@@ -1,0 +1,107 @@
+id: S-8dc7292729ab565f9993fe416de529ef
+kind: conversation
+title: Adynatos research history · a31
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T20:55:56.736Z / a31
+excerpt: 'Assistant report a31
+
+  I would build **exhaustiveness discovery** as a new universal capability in Adynatos.
+
+
+  The fundamental change is to search for what a hypothetical solution **must satisfy**,
+  alongside what it cannot satisfy.
+
+
+  ### 1. Discover necessary alternatives
+
+
+  Automatically generate mathematically exhaustive partitions using existing theorems.
+
+
+  - Divisibility and coprimality
+
+  - Signs and relative magnitudes
+
+  - Prime valuations
+
+  - Factorization patterns
+
+  - Algebraic identities
+
+  - Integrality conditions
+
+
+  Each partition must carry its own Lean proof of exhaustiveness.
+
+
+  ### 2. Combine alternatives
+
+
+  Allow Adynatos to discover that combining several individually weak necessities
+  produces a much stronger one.
+
+
+  For example, if every solution satisfies \(A\lor B\), and every solution satisfies
+  \(C\lor D\), Adynatos can investigate all four intersections and eliminate them
+  independently.
+
+
+  ### 3. Work backward from proven impossibilities
+
+
+  This is where our existing work becomes particularly valuable.
+
+
+  Given a collection of already excluded conditions, ask Adynatos to discover an intermediate
+  theorem establishing that every hypothetical solution must satisfy at least one
+  of them.
+
+
+  For 114, that includes investigating whether we can force one of the excluded tangent
+  transformations.
+
+
+  ### 4. Search for counterexamples to exhaustiveness
+
+
+  Use known solutions such as 282 to reject invalid generalizations early. Require
+  formal verification of every surviving coverage claim.
+
+
+  ### 5. Benchmark the capability independently
+
+
+  Test against established impossibility problems where the decisive step requires
+  combining several mathematical alternatives, including cases our current engine
+  cannot solve.
+
+
+  ### The architecture
+
+
+  | Capability | Status |
+
+  |---|---|
+
+  | Discover contradictions | Existing |
+
+  | Discover intermediate arguments | Existing |
+
+  | Discover transformations | Existing |
+
+  | Prove individual exclusions | Existing |
+
+  | Discover exhaustive families | **Next** |
+
+  | Combine exclusions into global impossibility | **Next** |
+
+
+  My recommendation is to make **exhaustiveness itself a first-class proof objective**.
+  This would benefit virtually every class of impossibility problem we have explored.
+
+
+  The important caveat is that proving coverage for 114 may itself be as difficult
+  as solving the original problem. We should allow Adynatos to discover entirely different
+  exhaustive families if the tangent approach leads nowhere.'
+access: inspected

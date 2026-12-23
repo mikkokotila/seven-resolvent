@@ -1,0 +1,48 @@
+id: C-9cd1309055765bc092cb94608f272bef
+statement: The first corrected audit marked C11 supported within its stated scope.
+  Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, Theorem 1.7)
+  imposes even beta and odd class number in the construction of locally soluble degree-n
+  plane curves without rational points when n>=8 is even, m is odd with 3<=m<n, pi^3=2u,
+  K=Q(pi), u is odd and square-free with u not congruent to plus or minus 4 modulo
+  9, and epsilon=alpha+beta pi+gamma pi^2>1 is a fundamental unit of K with integer
+  coefficients.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8422b14794fc5cf881568ea9d9b4cf2b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C11 supported within its stated scope.
+        Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, Theorem
+        1.7) imposes even beta and odd class number in the construction of locally
+        soluble degree-n plane curves without rational points when n>=8 is even, m
+        is odd with 3<=m<n, pi^3=2u, K=Q(pi), u is odd and square-free with u not
+        congruent to plus or minus 4 modulo 9, and epsilon=alpha+beta pi+gamma pi^2>1
+        is a fundamental unit of K with integer coefficients.
+  provenance:
+    evidence_ids:
+    - E-8422b14794fc5cf881568ea9d9b4cf2b
+    source_ids:
+    - S-6c79518d44d0566c8c25fa2b7618acf6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C11 / W3044071473-p0003,
+        W3044071473-p0006, W3044071473-p0013, W3044071473-p0015, W3044071473-p0028,
+        W3044071473-p0030, W3044071473-p0040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

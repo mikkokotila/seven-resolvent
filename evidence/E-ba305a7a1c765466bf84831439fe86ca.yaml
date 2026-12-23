@@ -1,0 +1,12 @@
+id: E-ba305a7a1c765466bf84831439fe86ca
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-55f14ec185b05f21902bc8467f9451df
+summary: The checker accepts a restricted parametrization whenever its retained directions
+  satisfy the arithmetic checks.
+claim_ids:
+- C-8485aa4a04ce546cbf73dd6bc316a7cb

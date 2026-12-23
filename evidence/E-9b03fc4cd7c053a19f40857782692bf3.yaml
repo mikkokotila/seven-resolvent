@@ -1,0 +1,11 @@
+id: E-9b03fc4cd7c053a19f40857782692bf3
+kind: statement
+summary: Results by export, case, status and theorem · [["audit60","all627_neg_1","PROVED","Trial.all627_neg_1"]]
+source_ids:
+- S-73c49d87c1f95c38a6ecaf24b5988f17
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-4ecda3bf2bf356d4adf9913b957a32e3

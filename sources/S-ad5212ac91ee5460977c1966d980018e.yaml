@@ -1,0 +1,10 @@
+id: S-ad5212ac91ee5460977c1966d980018e
+kind: reasoning
+title: Merged baseline
+uri: null
+date: null
+locator: global-cubics/ideals/pr48-confirmed.json and canary/cassels.log
+excerpt: PR 48 merged at 8769588 and later verified on origin/main. The two individual
+  prime family certificates remain separate from the Cassels–Guy target. Canary study
+  how-can-principal-ideal-norm-characters--202612221853 started.
+access: inspected

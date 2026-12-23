@@ -1,0 +1,12 @@
+id: E-e100fb432f735b1780b1072a098550d4
+kind: statement
+summary: The saved witness (-7, -5, 8) gives a sum of three signed cubes equal to
+  44.
+source_ids:
+- S-2522157c75cc516eb063197080a76259
+independent: false
+limitations:
+- Original 1–99 signed-integer control panel, with zero and repetitions allowed.
+premise_claim_ids: []
+claim_ids:
+- C-1bfbf1d4aeb05fc1bf60739733eabff3

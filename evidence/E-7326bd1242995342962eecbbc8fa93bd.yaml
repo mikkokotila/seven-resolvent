@@ -1,0 +1,14 @@
+id: E-7326bd1242995342962eecbbc8fa93bd
+kind: derivation
+summary: Adynatos.Pure.transfer compiled in Lean. For arbitrary d,e and character
+  rules, an equal nonzero norm prime to h with nonvanishing first adjugate at all
+  primes forces zero character sum if Compatible holds at all its prime factors. The
+  proof covers scalar, linear and complement branches without a separability hypothesis.
+source_ids:
+- S-a38dc1c29f81554894e87588a3263326
+independent: false
+limitations:
+- Conditional only. No global proof of Compatible. Nanoda pending.
+premise_claim_ids: []
+claim_ids:
+- C-cd1128d740f55f5a8611a2d7257639c2

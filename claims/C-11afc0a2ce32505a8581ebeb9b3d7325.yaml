@@ -1,0 +1,37 @@
+id: C-11afc0a2ce32505a8581ebeb9b3d7325
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z w : ℤ, x^4+2*y^4=1*z^4+8*w^4 → ¬
+  (x=0 ∧ y=0 ∧ z=0 ∧ w=0) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-77617b52eba55eb0ad1a28f3e1cd0f92
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_quartic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z w : ℤ, x^4+2*y^4=1*z^4+8*w^4 →
+        ¬ (x=0 ∧ y=0 ∧ z=0 ∧ w=0) → False'
+  provenance:
+    evidence_ids:
+    - E-77617b52eba55eb0ad1a28f3e1cd0f92
+    source_ids:
+    - S-7aeeaa02fb97582c8795f389dee4f344
+    - S-4830ffd165335f04b625a28b6c54d879
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 60866b20f150caa8ccce5e1314ee631f98d8c077c8106f1ee9bfbaca6745597b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

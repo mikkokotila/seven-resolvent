@@ -1,0 +1,37 @@
+id: C-db392e325508557cb8db8651d413c238
+class: observed_fact
+statement: Tseitin’s 1968 extension rule preserves satisfiability by requiring a fresh
+  complementary variable pair whose values can satisfy the added definition without
+  changing values in the existing clause system.
+uncertainty: medium
+evidence_ids:
+- E-ee4964c2bc585f83a58b1375a49d15a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin’s 1968 extension rule preserves satisfiability by requiring a
+        fresh complementary variable pair whose values can satisfy the added definition
+        without changing values in the existing clause system.
+  provenance:
+    evidence_ids:
+    - E-ee4964c2bc585f83a58b1375a49d15a8
+    source_ids:
+    - S-e14673fe14005797b517eec0f45f07d0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,10 @@
+id: Q-4451ebaaff3a58a2aee5504537b53f16
+question: Require an actual integer-only contradiction on controls admitting rational
+  lifts at arbitrarily many scales. Try every target, reporting exactly what conditional
+  constraints survive.
+claim_ids:
+- C-8ff8ec9a5a765752beb6e58dd74284c9
+- C-63de8218d6385351a31bac2edfdad66c
+- C-526919d9461956c6a2f4bb845a8f0618
+- C-4295201acb315493962c5edb0d477eff
+state: open

@@ -1,0 +1,9 @@
+id: S-6be95d9059fb5b0ea9261a4e10709d86
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Primitive.lean, Primitive.parameter
+excerpt: 'For any congruence-preserving D: integers to integers whose D(0),D(1) are
+  coprime, for any M positive and bound L, some t>L has gcd(M,D(t))=1.'
+access: inspected

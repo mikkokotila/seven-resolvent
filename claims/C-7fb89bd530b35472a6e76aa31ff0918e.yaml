@@ -1,0 +1,39 @@
+id: C-7fb89bd530b35472a6e76aa31ff0918e
+class: derived_inference
+statement: If b=a*c, a³=d and c³=m then for p not dividing 3dm, every pair of roots
+  t³=d and s³=dm admits the compatible choice r=s/t for c. Vanishing of projected
+  elements can be checked using their evaluations and absolute norms, avoiding a global
+  choice of generators.
+uncertainty: medium
+evidence_ids:
+- E-57b48b66cb955be9a6b7c55fcbe84e01
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate reduction from paired compatibility to separate generator existence.
+    observed: {}
+  outcome:
+    name: Common prime from compatible roots
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If b=a*c, a³=d and c³=m then for p not dividing 3dm, every pair of roots
+        t³=d and s³=dm admits the compatible choice r=s/t for c. Vanishing of projected
+        elements can be checked using their evaluations and absolute norms, avoiding
+        a global choice of generators.
+  provenance:
+    evidence_ids:
+    - E-57b48b66cb955be9a6b7c55fcbe84e01
+    source_ids:
+    - S-c8aff8fc3aed569190b5cdcc556079d3
+    derivation:
+      kind: calculated
+      method: Compose liftCube with normKernelGenerator
+      inputs:
+      - PairedNorm.Compatible, Check.Principal.Tower
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

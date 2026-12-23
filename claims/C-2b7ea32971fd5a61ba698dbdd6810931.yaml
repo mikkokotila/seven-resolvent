@@ -1,0 +1,38 @@
+class: observed_fact
+evidence_ids:
+- E-72f47029d0c95563a1273d85e5de869f
+id: C-2b7ea32971fd5a61ba698dbdd6810931
+statement: User reported “Matched depth three tests on ten claims with only the new
+  detector toggled closed three without and six with. Both rechecked, including variable
+  and quartic only with the new detector. Four represented controls remained open.”
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#report
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: User reported “Matched depth three tests on ten claims with only the new
+        detector toggled closed three without and six with. Both rechecked, including
+        variable and quartic only with the new detector. Four represented controls
+        remained open.”
+  provenance:
+    evidence_ids:
+    - E-72f47029d0c95563a1273d85e5de869f
+    source_ids:
+    - S-55d419d593eb5a749b8da240878f572e
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#report
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

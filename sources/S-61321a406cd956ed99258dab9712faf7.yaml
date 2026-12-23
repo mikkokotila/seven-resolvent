@@ -1,0 +1,19 @@
+id: S-61321a406cd956ed99258dab9712faf7
+kind: model
+title: Gödel · The missing quantifier is ∀z ∈ ℤ
+uri: null
+date: '2026-12-21'
+locator: sha256:eb9f3228b688b5c4a74f2a6cee9bd90abcc87b66233878b69eddb0827956f9f2
+excerpt: 'Even if certified, choosing one shift j for each eligible t would exclude
+  every integer pair on the selected slices, while global impossibility requires exclusion
+  for every signed z.
+
+  Gödel · Adynatos move 39, 2026-12-21. field39 reports Lean acceptance of a corrected
+  finite-field argument and sufficient local compatibility conditions. cover39 reports
+  exploratory shift covers for all seven targets. build39 records the certification
+  decision. Universal coverage of signed z remains unresolved. All seven targets remain
+  UNKNOWN. Separate original envelopes linked in adynatos/evidence-39.md. No independent
+  replay or search.
+
+  The proposed selection and the universal obligation have different quantifiers.'
+access: inspected

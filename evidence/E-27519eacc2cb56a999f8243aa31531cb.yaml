@@ -1,0 +1,12 @@
+id: E-27519eacc2cb56a999f8243aa31531cb
+kind: external
+summary: 'feat: derive global cofactor bounds from variable square divisors (#3)'
+source_ids:
+- S-1c850521a3e55bdb83e6e78ee18dd8a3
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-a8925dc92b105aaf97629bfb27e01f3a

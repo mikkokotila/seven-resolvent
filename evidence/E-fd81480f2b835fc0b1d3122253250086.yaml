@@ -1,0 +1,14 @@
+id: E-fd81480f2b835fc0b1d3122253250086
+kind: derivation
+summary: The transferable lesson is to certify which prime-power stages permit uniform
+  lift values and fall back to residue-size exclusions for an ideal if unrestricted
+  element transfer fails.
+source_ids:
+- S-a33d5a1e19425ff9941d9ba73114eb55
+independent: false
+limitations:
+- Still needs an appropriate local principal-ideal calculation at 3 for the second
+  family.
+premise_claim_ids: []
+claim_ids:
+- C-99a45036d26e53dea9b660096c97c794

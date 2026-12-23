@@ -1,0 +1,35 @@
+id: C-818f856f7a3756ec861c2ca4bcc641af
+class: observed_fact
+statement: All local Lean research modules rebuilt against both 1d928d2 and e18f3d1
+  of Arithmology/Adynatos.
+uncertainty: medium
+evidence_ids:
+- E-3a60a48927055ed3832a91ab10d38eef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Isolated research files. No changes to the engine checkout.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All local Lean research modules rebuilt against both 1d928d2 and e18f3d1
+        of Arithmology/Adynatos.
+  provenance:
+    evidence_ids:
+    - E-3a60a48927055ed3832a91ab10d38eef
+    source_ids:
+    - S-019bbdb28c8950688058ae57a333d49d
+    derivation:
+      kind: calculated
+      method: Lean 4.37 direct source build
+      inputs:
+      - checks/rebuild.sh, verification logs
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

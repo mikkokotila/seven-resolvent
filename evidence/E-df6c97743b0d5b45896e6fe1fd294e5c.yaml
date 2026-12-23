@@ -1,0 +1,14 @@
+id: E-df6c97743b0d5b45896e6fe1fd294e5c
+kind: derivation
+summary: Standalone Lean accepted a validation rule for all finite lists of moduli.
+  The checker generates the propositions directly from the seven exact frozen statements.
+  Each of seven controls has a witness supplied to a separate verification export
+  only.
+source_ids:
+- S-8102e6fef7ca57d3b65e5ba048ad0d24
+independent: false
+limitations:
+- Full replay pending. These are never fed to search.
+premise_claim_ids: []
+claim_ids:
+- C-42378a5259fa5cb5aba27cf50ba17d7c

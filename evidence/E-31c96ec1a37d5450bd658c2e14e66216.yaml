@@ -1,0 +1,14 @@
+id: E-31c96ec1a37d5450bd658c2e14e66216
+kind: derivation
+summary: Remote and local main match 21056c6. PR 43 remained merged ten minutes later.
+  Saved archive shows the same 13 proved at both depths. For a route to two actual
+  new proofs the outstanding requirements include certifying principal ideal vanishing
+  from local norm characters.
+source_ids:
+- S-06994f5d5255554fb2606890274bcf78
+independent: false
+limitations:
+- The source verification is not a solution to an original equation
+premise_claim_ids: []
+claim_ids:
+- C-e7f8663b49fc54838fef949b45a7fe0d

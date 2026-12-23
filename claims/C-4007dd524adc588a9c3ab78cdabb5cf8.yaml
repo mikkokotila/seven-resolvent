@@ -1,0 +1,37 @@
+id: C-4007dd524adc588a9c3ab78cdabb5cf8
+statement: Milfoil guidance at move 7 — Exact global extension preserves every local
+  tuple. Failure to preserve them all can still leave a common assignment, so the
+  review alone cannot establish integer impossibility.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-058fa5f3240156b3ab4f3fea24ba0b4e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 7. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Acyclicity determines when pairwise agreement guarantees global extension
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 7 — Exact global extension preserves every local
+        tuple. Failure to preserve them all can still leave a common assignment, so
+        the review alone cannot establish integer impossibility.
+  provenance:
+    evidence_ids:
+    - E-058fa5f3240156b3ab4f3fea24ba0b4e
+    source_ids:
+    - S-5498fe22d2a35509a4728b95b34e3016
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0e0d68844de4fc71287c57c6ec8064405c6408de0d86eecaec4a6a4fbcfe50b3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

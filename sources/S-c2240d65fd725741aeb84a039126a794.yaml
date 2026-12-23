@@ -1,0 +1,36 @@
+id: S-c2240d65fd725741aeb84a039126a794
+kind: model
+title: Gödel · Test discovery on unfamiliar reductions
+uri: null
+date: '2026-12-22'
+locator: sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439
+excerpt: 'The strongest test is a concealed, unfamiliar polynomial family requiring
+  a new intermediate identity. A certified uniform integer-gap argument could then
+  close an unbounded root, provided it covers every surviving case.
+
+  Gödel · Move 67, 2026-12-22. Decisions u67 and d67 shift the objective from supplied
+  mathematical reductions to their automatic discovery from unannotated integer polynomials.
+  Both records and their limits are preserved in adynatos/evidence-67.md. Recommended
+  discriminator is blind cross-family transfer with matched soluble controls and proof
+  dependency inspection. Move 62 reports a finite-projection method limit and proposes
+  an unproved uniform discriminant exclusion. All seven unrestricted integer goals
+  remain UNKNOWN. No experiment or external action occurred.
+
+  Proposed blind comparison. Familiarity and mathematical applicability vary independently.
+  The reference proofs and soluble witnesses remain hidden from the discovery engine.
+
+  Require the generated Lean proof to establish that every witness of the actual input
+  induces a witness of the reduced constraints. Inspect the final proof dependencies
+  to establish that the generated reduction contributed to closure. An alternative
+  successful proof remains valid but earns no credit for that reduction.
+
+  For each surviving signed total and eligible factor choice, derive an explicit integer
+  n≥0 and prove n²<Δ<(n+1)² whenever Δ≥0. An original witness requires Δ to be an
+  integer square. A uniform proof on both exterior tails could therefore complete
+  the existing reduction.
+
+  Move 62 reports that arbitrarily large totals survive every finite collection of
+  the specified modular projections and bounded windows. The proposed square-gap argument
+  uses exact integer order. Its uniform inequalities remain unproved, and every uncovered
+  branch must remain open.'
+access: inspected

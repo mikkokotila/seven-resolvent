@@ -1,0 +1,37 @@
+id: C-cb409b0c20d65cb79410952afad61131
+statement: Adynatos recorded PROVED for (((-212716):ℤ)^3+(212666)^3+(18932)^3=168
+  ∧ SignedCubes.RootTrial.Passes (168) 18882 193784) ∧ (((-1… [full statement in long-statement
+  artifact, SHA-256 8d67287dda652b94c04cf66254c8b4ab7c07f6f420461f1217bd083d47f475f3]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e353cc7681ca5021b77a1f0d1dcaa817
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol64
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-212716):ℤ)^3+(212666)^3+(18932)^3=168
+        ∧ SignedCubes.RootTrial.Passes (168) 18882 193784) ∧ (((-1… [full statement
+        in long-statement artifact, SHA-256 8d67287dda652b94c04cf66254c8b4ab7c07f6f420461f1217bd083d47f475f3]
+  provenance:
+    evidence_ids:
+    - E-e353cc7681ca5021b77a1f0d1dcaa817
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8d67287dda652b94c04cf66254c8b4ab7c07f6f420461f1217bd083d47f475f3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

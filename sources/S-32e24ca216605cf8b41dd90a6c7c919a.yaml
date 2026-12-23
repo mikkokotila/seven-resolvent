@@ -1,0 +1,11 @@
+id: S-32e24ca216605cf8b41dd90a6c7c919a
+kind: reasoning
+title: Verified conditional proofs
+uri: null
+date: null
+locator: global-cubics/ideals/cc1/audit.json, cc1.rechecked and tc1.log
+excerpt: Five conditional applications checked by Lean and Nanoda and replayed from
+  the saved export (64816 declarations). Three new tests passed including the boundary
+  at 100 and absence of a witness. Cumulative 203 passing tests in 33 modules across
+  the unchanged 200-test suite from PR 41 and the new module.
+access: inspected

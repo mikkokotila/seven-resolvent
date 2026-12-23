@@ -1,0 +1,9 @@
+id: S-efdcdacc9e09570d8067ad6edf9bac5d
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Boundary.lean, Pass, scaled, seven
+excerpt: For all seven and each M>0 and B natural there are d>B coprime to M and z,s,q,w
+  with s nonzero, s q=k d³−z³, 4q=s²+3w², s and w same parity, and gcd(d,|(s+w)/2|)=1.
+access: inspected

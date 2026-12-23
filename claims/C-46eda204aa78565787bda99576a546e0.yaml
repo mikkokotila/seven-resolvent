@@ -1,0 +1,35 @@
+id: C-46eda204aa78565787bda99576a546e0
+class: derived_inference
+statement: Mathlib has a theorem for exponent three of Fermat. This is a separate
+  transfer control after moving negative cubes across an equality.
+uncertainty: medium
+evidence_ids:
+- E-0aae591f45b15ebba47a4ae3bac732d8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fermat comparison
+    observed: {}
+  outcome:
+    name: Mathlib.NumberTheory.FLT.Three
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Mathlib has a theorem for exponent three of Fermat. This is a separate
+        transfer control after moving negative cubes across an equality.
+  provenance:
+    evidence_ids:
+    - E-0aae591f45b15ebba47a4ae3bac732d8
+    source_ids:
+    - S-e3520c0d383454c890112020fe6a24ce
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - fermatLastTheoremThree
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

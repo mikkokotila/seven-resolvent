@@ -1,0 +1,11 @@
+id: R-3f069d62e2a459a9820400fd0618aaf6
+from: C-6730084856655c1ebf25fe47525ddc28
+to: C-1aa2665c81bd5eceaa5a944f25440691
+type: dependency
+spec: structural:strong:outward
+reason: The source’s compatible ring-reduction maps are prerequisites for restricting
+  reduction to polynomial root sets.
+uncertainty: medium
+evidence_ids:
+- E-20eebd16f21d59bea6c2047ced60f7bf
+state: active

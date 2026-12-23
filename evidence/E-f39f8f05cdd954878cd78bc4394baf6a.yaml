@@ -1,0 +1,12 @@
+id: E-f39f8f05cdd954878cd78bc4394baf6a
+kind: external
+summary: 'feat: certify integer exclusions beyond compatible cube residues (#33)'
+source_ids:
+- S-0172a4283e835a5fa74375c55c2d3710
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-9348465623ed54d7bc96040f6e843dbb

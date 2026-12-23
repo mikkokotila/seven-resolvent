@@ -1,0 +1,16 @@
+id: E-8d3bec1251d95323ae03c8ba1c29c49f
+kind: derivation
+summary: We can prove integral saturation of a cubic power basis by testing each possible
+  index prime p with p² dividing its discriminant. Replacing a basis vector with an
+  integral element of denominator d shows d² divides the square of that coordinate
+  numerator times the discriminant. For p in the list, cancel the norm by shifting
+  to an Eisenstein generator. Then use the existing unit character proofs for the
+  full rings of integers, squaring into the smaller order if necessary.
+source_ids:
+- S-7dfea291cf475bf48327f9af5356dffe
+independent: false
+limitations:
+- Must certify that every index prime is tested and that the nonmaximal order is handled.
+premise_claim_ids: []
+claim_ids:
+- C-d0462ed175d85cd3a94457128b69a618

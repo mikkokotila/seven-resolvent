@@ -1,0 +1,12 @@
+id: E-d1b58499895f5819b4218a19ee24181f
+kind: derivation
+summary: At 3 and 6 actual solutions and nonrecognition of liftability by any state
+  machine with this interface both hold unconditionally.
+source_ids:
+- S-23cd7fc280bc50c9a759c1726e689820
+independent: false
+limitations:
+- This does not prevent finding an integer solution.
+premise_claim_ids: []
+claim_ids:
+- C-89fc7b0705a356e8a676551d403bf709

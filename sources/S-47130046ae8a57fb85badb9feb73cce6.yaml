@@ -1,0 +1,23 @@
+id: S-47130046ae8a57fb85badb9feb73cce6
+kind: model
+title: C12 exposes a limit of modular refutation
+uri: null
+date: '2026-12-21'
+locator: sha256:c6fb8b37f61b8f975b8cbd497af9bfae27bc6eeae48f9cf320c11ca651ac3d62
+excerpt: 'C12 is the strongest discriminator. Together with C11, it supplies an explicit
+  polynomial with roots at every positive modulus and no rational root, hence no integer
+  root.
+
+  Adynatos move 29, Gödel phase, 2026-12-21. Canary compact review RUN-0f6a026a43a34d309ad9e901df1921a0,
+  SHA-256 5405bdd30070fb5654366a04df8a2d5595d5c2eb746499d2b3ff49007edc9682. All supplied
+  C01–C12 are indexed in adynatos/evidence-29.md with original Resolvent 1.5 envelopes
+  retained by reference. None withheld. C12 supplies the clearest reported counterexample
+  to completeness of refutation by finding a rootless modulus. C11 supplies universal
+  modular solvability and C07 supplies the compatible profinite interpretation. A
+  broader method limitation requires checked rule preservation. All seven original
+  integer questions remain UNKNOWN. No independent verification, search or experiment
+  occurred.
+
+  The supplied Canary claims describe two properties of the same polynomial. Their
+  coexistence exposes the limitation of searching for a modulus without roots.'
+access: inspected

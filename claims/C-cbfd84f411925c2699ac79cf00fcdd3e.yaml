@@ -1,0 +1,36 @@
+id: C-cbfd84f411925c2699ac79cf00fcdd3e
+statement: 'Adynatos 8e894a1 · feat: discover solution-dependent partitions and certify
+  exact coverage (#19)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c97ea2a39f7954e59d6cddf19a2121ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 8e894a1 · feat: discover solution-dependent partitions and certify
+        exact coverage (#19)'
+  provenance:
+    evidence_ids:
+    - E-c97ea2a39f7954e59d6cddf19a2121ed
+    source_ids:
+    - S-f6e9d78f4e885da795892a9b619d2380
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 8e894a1b0e1637e98fc6919444706c8a25264691
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

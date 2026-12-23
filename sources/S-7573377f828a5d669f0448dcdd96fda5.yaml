@@ -1,0 +1,10 @@
+id: S-7573377f828a5d669f0448dcdd96fda5
+kind: reasoning
+title: Two residue gates
+uri: null
+date: null
+locator: cassels/JointProjection.lean
+excerpt: Discharge the last and zero residue gates by pushing congruences through
+  one integral coordinate system per field. For the zero gate only one failed norm
+  coprimality condition is needed.
+access: inspected

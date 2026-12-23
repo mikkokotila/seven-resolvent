@@ -1,0 +1,41 @@
+id: C-c58cadc7e6a95c80a63460e9e833ce0d
+class: derived_inference
+statement: Five of nine previous misses have original Lean proofs. Two prime-parameter
+  cases have a proposed separate ideal proof. Cassels–Guy has a classical reference
+  and our written alternative. The remaining 71 target has disputed source support
+  and demonstrable failure of this character projection. No effect on the seven ordinary
+  sums.
+uncertainty: medium
+evidence_ids:
+- E-cc66d2113a6a5819a7799a6f82b0b76a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the nine previously missed inputs
+    observed: {}
+  outcome:
+    name: Domain accounting
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Five of nine previous misses have original Lean proofs. Two prime-parameter
+        cases have a proposed separate ideal proof. Cassels–Guy has a classical reference
+        and our written alternative. The remaining 71 target has disputed source support
+        and demonstrable failure of this character projection. No effect on the seven
+        ordinary sums.
+  provenance:
+    evidence_ids:
+    - E-cc66d2113a6a5819a7799a6f82b0b76a
+    source_ids:
+    - S-8427a848478457939ebc1bcb2b17b778
+    derivation:
+      kind: calculated
+      method: compare scoped logical conclusions
+      inputs:
+      - research/known_cubics/README.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

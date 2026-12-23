@@ -1,0 +1,15 @@
+id: E-2d2de54d4aa3539fa322719e9b78d150
+kind: derivation
+summary: Native search closed 5xyz=2(x+y+z)+3 and the version on pair sums, with Nanoda
+  replay checking 4781 declarations. A represented control and 114 stayed UNKNOWN.
+  Coefficient-only combinations also proposed steps with variable multipliers into
+  binary norm and integral gap rules.
+source_ids:
+- S-9156414bffac5b65b843dce98e0d7a89
+independent: false
+limitations:
+- The transformed and original examples are related. Combinations require separate
+  checking.
+premise_claim_ids: []
+claim_ids:
+- C-82f17a85b32b5804be989b8f8ea480d6

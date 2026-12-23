@@ -1,0 +1,10 @@
+id: S-278325f44a5f5b0abbe89fc8613540e8
+kind: reasoning
+title: Unconditional family export
+uri: null
+date: null
+locator: local-norm/closed/audit.json, Case7.lean and Case8.lean
+excerpt: The first full linked export at local-norm/closed passed Lean and Nanoda
+  with 72121 declarations. primeA and primeB match the exact unrestricted integer
+  inputs, and primeCSilent states only the vanishing character.
+access: inspected

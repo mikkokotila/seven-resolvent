@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-011fdf006d6c596db423fb7cab13b5ac
+id: C-d69c9967b78f5861b1be5bdc291e8ec3
+statement: The joint rule certifies a strictly smaller residual domain or closes a
+  previously open source through a checked dependency on the new exclusion.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:167b375a296ae44a038f8945350a326ded6c3ebd9b4cc9d1ef971642843bbf31#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The joint rule certifies a strictly smaller residual domain or closes
+        a previously open source through a checked dependency on the new exclusion.
+  provenance:
+    evidence_ids:
+    - E-011fdf006d6c596db423fb7cab13b5ac
+    source_ids:
+    - S-85b2199cdc315deda530bf1a0c0cf461
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:167b375a296ae44a038f8945350a326ded6c3ebd9b4cc9d1ef971642843bbf31#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

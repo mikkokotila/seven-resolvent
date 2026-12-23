@@ -1,0 +1,14 @@
+id: E-92c2a09ef25a5b4ea835fca18a4fca8e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","coprime_left","PROVED","AdynatosClaim_coprime_left"],["audit51","coprime_left","PROVED","AdynatosClaim_coprime_left"],["audit65","coprime_left","PROVED","AdynatosClaim_coprime_left"],["audit185","coprime_left","PROVED","AdynatosClaim_coprime_left"]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-824363bec8e65683921b2038f1caf55e
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b45730f8227f515eb1259c4b63a8d82e

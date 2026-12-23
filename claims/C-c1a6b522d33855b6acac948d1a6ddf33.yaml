@@ -1,0 +1,36 @@
+id: C-c1a6b522d33855b6acac948d1a6ddf33
+statement: 'Adynatos recorded PROVED for ∀ p : ℕ, p.Prime → ¬p ∣ 15 → p ≤ 599 → Adynatos.Pure.Compatible
+  2 10 Adynatos.Pure.left Adynatos.Pure.right p'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6fbb76504d445abdbbc846704ca4d484
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for smallPrimes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ p : ℕ, p.Prime → ¬p ∣ 15 → p ≤ 599 → Adynatos.Pure.Compatible
+        2 10 Adynatos.Pure.left Adynatos.Pure.right p'
+  provenance:
+    evidence_ids:
+    - E-6fbb76504d445abdbbc846704ca4d484
+    source_ids:
+    - S-f8abc34db64057cf846de8b52e7d7da3
+    - S-f849f52ff84f53139dcaa9c8bf07bbbd
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3ca2a2b825e7787515b29692938281a4fed30643c72e2088fa23bd891d865959
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

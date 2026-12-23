@@ -1,0 +1,43 @@
+id: C-a60edda92bab5cbbb76849bd5c2178bf
+class: derived_inference
+statement: Bright (2010), arXiv:0810.3535v4 dated 14 September 2010, §3, assumes residue
+  characteristic different from 3 for the reduction-to-a-cone analysis of smooth cubic
+  surfaces over finite extensions k of Q_p whose special fibre is a cone over a smooth
+  plane cubic curve.
+uncertainty: medium
+evidence_ids:
+- E-4aa69c97bcbb5306bef9ccb7bcaf6fa8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C19 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Bright (2010), arXiv:0810.3535v4 dated 14 September 2010, §3, assumes
+        residue characteristic different from 3 for the reduction-to-a-cone analysis
+        of smooth cubic surfaces over finite extensions k of Q_p whose special fibre
+        is a cone over a smooth plane cubic curve.
+  provenance:
+    evidence_ids:
+    - E-4aa69c97bcbb5306bef9ccb7bcaf6fa8
+    source_ids:
+    - S-9cabc2bdb270558aa21d1a94f5fb4da5
+    - S-5b1f71a4756c50e1849311cb26972157
+    - S-1d1d6a134d3d560f95444162e7caf91e
+    - S-bc4ece04c6465a8ea12e8e912f88a90e
+    - S-21539eb9c0915ad3856bdb18de3760d6
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C19
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

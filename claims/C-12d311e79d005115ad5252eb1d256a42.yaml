@@ -1,0 +1,37 @@
+id: C-12d311e79d005115ad5252eb1d256a42
+statement: Milfoil guidance at move 141 — Use ℤ[∛10] at 3. Require the criterion to
+  detect the missing integral element w, then separately certify character transfer
+  through the square of the exceptional unit u.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e0ef04e415255533ba74928aa5ed1a2e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 141. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Test saturation and unit transfer separately at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 141 — Use ℤ[∛10] at 3. Require the criterion
+        to detect the missing integral element w, then separately certify character
+        transfer through the square of the exceptional unit u.
+  provenance:
+    evidence_ids:
+    - E-e0ef04e415255533ba74928aa5ed1a2e
+    source_ids:
+    - S-ec80d607c25d5eeba3c2884eeb998933
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:42cb5423f683e5acca3d79403ad339368748186219e0907c71df06f2bad1348b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

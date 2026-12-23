@@ -1,0 +1,12 @@
+id: R-84c239338a365821b3993c304f6009bc
+from: C-408233c9e2595fd59ae8e6bc69cf2cec
+to: C-22eb52b44f2350b9aa376432faf1dc63
+reason: Rational denominator avoidance bounds a class of denominator obstructions
+  without implying independence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-008e0a0a7c9c57079699d4ea139dca89
+- E-15c10682c8a155329b6c8417b524131e
+state: active

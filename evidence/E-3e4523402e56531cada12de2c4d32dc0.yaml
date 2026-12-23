@@ -1,0 +1,19 @@
+id: E-3e4523402e56531cada12de2c4d32dc0
+kind: external
+summary: Section 3 defines the Eisenstein character, and the proof of Lemma 3.2 uses
+  cubic reciprocity to rewrite it as a cubic residue symbol with numerator z³. This
+  gives membership in {0,1} for each pair, without an assumption of pairwise coprimality.
+  The denominator of the character is k/3, not k.
+source_ids:
+- S-40cb3d18c4415840ba55fb8f7c1236c0
+- S-21a8250ddd8553998a166e4c93e41a0d
+- S-a5220bfea2ce5fcd88b93f62689ab5ed
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is the same Section 3
+  character definition and Lemma 3.2 proof used by E4, E15 and E16, not independent
+  corroboration.'
+premise_claim_ids: []
+claim_ids:
+- C-17323b9d78275207918ea530b0691fe9

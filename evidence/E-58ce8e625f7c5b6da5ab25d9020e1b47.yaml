@@ -1,0 +1,12 @@
+id: E-58ce8e625f7c5b6da5ab25d9020e1b47
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","reduce_k633","PROVED","Checked.reduce_k633"],["audit139","reduce_k633","PROVED","Checked.reduce_k633"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+- S-7a015488f7815c3d8fa5cb53643cb035
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c85a661a42085b01aaa90d3a2befa0c3

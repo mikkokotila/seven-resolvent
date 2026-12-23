@@ -1,0 +1,13 @@
+id: E-b54bc9329b9d5a69bf860771084d4d23
+kind: statement
+summary: Results by export, case, status and theorem · [["audit123","390","PROVED","Checked.offset390"],["audit126","390","PROVED","Checked.offset390"],["audit127","390","PROVED","Checked.offset390"]]
+source_ids:
+- S-52b9c3f624c55bdd8f7970a29298c3d0
+- S-d01eaa3c01385fe5ba08fc7acb39e03c
+- S-1e7870e6038652d8b559d135cae9112c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-cfdeb519c4b455faa303ad002cfc2093

@@ -1,0 +1,39 @@
+id: C-48b5d8c68b245a5e9b6df1e22ba3027e
+class: observed_fact
+statement: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript, associated
+  with the 2017 publication, proves that acceptance by refute_correct implies unsatisfiability
+  of the supplied CNF for every proof oracle.
+uncertainty: medium
+evidence_ids:
+- E-7ca7de6cf17450499e68037b251514b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript, associated
+        with the 2017 publication, proves that acceptance by refute_correct implies
+        unsatisfiability of the supplied CNF for every proof oracle.
+  provenance:
+    evidence_ids:
+    - E-7ca7de6cf17450499e68037b251514b8
+    source_ids:
+    - S-2b96873fcd6458f2a34886ba6d2d1624
+    - S-da81e77ad77f5bfea8c573e9e6a58e88
+    - S-d8d54428ec41510f991dc4a0b61ca66f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

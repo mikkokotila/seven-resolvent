@@ -1,0 +1,12 @@
+id: E-ba72cc69a8515682a1e9e45a8f8e87f3
+kind: derivation
+summary: Lean checked the character product laws and triviality on all units in the
+  d=2 and d=10 orders by adapting the unit orbit bound to arbitrary stable predicates.
+source_ids:
+- S-9f8aa6f120d85479985419f1deb82bc6
+independent: false
+limitations:
+- Full application and Nanoda pending
+premise_claim_ids: []
+claim_ids:
+- C-6c765424ca32503bb8515a9d549111d0

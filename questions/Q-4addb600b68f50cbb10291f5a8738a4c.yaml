@@ -1,0 +1,18 @@
+id: Q-4addb600b68f50cbb10291f5a8738a4c
+question: Never infer integer existence or impossibility from a method boundary or
+  a literature gap.
+claim_ids:
+- C-48e87f5e69635f4e88909bec33527044
+- C-3431117a32e0517b87fded85179db415
+- C-1caaa237cb85553b8a5b1b9113e0eec4
+- C-cb30024a989f5868b4994f06f2162b5a
+- C-2acb1aa0315d5b7dae9ed704dfc0f770
+- C-cc7b3fd51e015664905027d7a4885a8a
+- C-7a8b07675e695cc0adb0b6a3a21d36a8
+- C-be6053d1d03652a2934717b15a8ec32e
+- C-8fe316d9b03f5f648f2acff5294f1cdc
+- C-29ea8c17d9635fa0bfd760c3220bd404
+- C-75232f67a50f5570b04819a63b226f42
+- C-f89f445789f656168fa875be7f844ff1
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

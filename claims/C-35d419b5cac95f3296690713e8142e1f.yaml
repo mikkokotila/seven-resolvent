@@ -1,0 +1,35 @@
+id: C-35d419b5cac95f3296690713e8142e1f
+statement: Milfoil guidance at move 18 — The synchronized regression has restarted.
+  Its outcome, fresh proof replay and actual rule selection remain unreported.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-262a0957a6b1545aa0f24d30ebb2f54c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 18. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Move 18 recorded · Regression results pending
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 18 — The synchronized regression has restarted.
+        Its outcome, fresh proof replay and actual rule selection remain unreported.
+  provenance:
+    evidence_ids:
+    - E-262a0957a6b1545aa0f24d30ebb2f54c
+    source_ids:
+    - S-2b72a18c3c245aff8adad766d2764421
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:631bd497a718edd080145758fbcd630d938cafc9b03f770f5d4ec8dd64224f0a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

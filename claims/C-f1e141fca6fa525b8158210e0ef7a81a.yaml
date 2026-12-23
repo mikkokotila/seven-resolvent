@@ -1,0 +1,33 @@
+id: C-f1e141fca6fa525b8158210e0ef7a81a
+statement: Adynatos recorded PROVED for Godel.ObserverResult 633
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b80f3aa8daab55559f0cb2234e79c061
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.ObserverResult 633
+  provenance:
+    evidence_ids:
+    - E-b80f3aa8daab55559f0cb2234e79c061
+    source_ids:
+    - S-22517c96544e5ce89cee6db8bcaf03e6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 215bc6f992e67c374b588222e40698288fe49fddfacd368ef8069c03452fd0d1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

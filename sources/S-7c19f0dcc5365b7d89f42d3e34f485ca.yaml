@@ -1,0 +1,10 @@
+id: S-7c19f0dcc5365b7d89f42d3e34f485ca
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/secants.py, seeds.json, points.json
+excerpt: A secant of the two supplied points produces a third denominator coprime
+  to both originals for each target. Repeated secants and coordinate permutations
+  supplied 32 pairwise coprime denominators per target.
+access: inspected

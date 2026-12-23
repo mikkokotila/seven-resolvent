@@ -1,0 +1,37 @@
+id: C-ccf7fa65ad2651b3a29609dd78887ae5
+class: derived_inference
+statement: Run both depths also on the 19 core and control claims alone and issue
+  identical independent probes in parallel for each sign, to avoid delaying primary
+  results behind expensive branches.
+uncertainty: medium
+evidence_ids:
+- E-b767733cd758533bb6eb081a7aa7f333
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Unchanged engine, grouped related checks
+    observed: {}
+  outcome:
+    name: Scheduling of retest
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Run both depths also on the 19 core and control claims alone and issue
+        identical independent probes in parallel for each sign, to avoid delaying
+        primary results behind expensive branches.
+  provenance:
+    evidence_ids:
+    - E-b767733cd758533bb6eb081a7aa7f333
+    source_ids:
+    - S-7144648e2a8d5802b7829d4ba6aa184f
+    derivation:
+      kind: calculated
+      method: Compare emitted Lean statements with inputs before recording results.
+      inputs:
+      - seven-e9b51d4/signed.py and primary.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

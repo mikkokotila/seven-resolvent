@@ -1,0 +1,39 @@
+id: C-2190b1f49d09529c9c3006b7113e0253
+statement: Milfoil guidance at move 67 — The strongest test is a concealed, unfamiliar
+  polynomial family requiring a new intermediate identity. A certified uniform integer-gap
+  argument could then close an unbounded root, provided it covers every surviving
+  case.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a176db67192557f78250fe0f674d44fe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 67. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Test discovery on unfamiliar reductions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 67 — The strongest test is a concealed, unfamiliar
+        polynomial family requiring a new intermediate identity. A certified uniform
+        integer-gap argument could then close an unbounded root, provided it covers
+        every surviving case.
+  provenance:
+    evidence_ids:
+    - E-a176db67192557f78250fe0f674d44fe
+    source_ids:
+    - S-c2240d65fd725741aeb84a039126a794
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

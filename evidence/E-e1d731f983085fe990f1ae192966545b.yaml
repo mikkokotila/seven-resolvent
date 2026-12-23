@@ -1,0 +1,14 @@
+id: E-e1d731f983085fe990f1ae192966545b
+kind: derivation
+summary: No finite set of primes can hit every reduced denominator of the rational
+  representations of any one of these seven targets, even beyond an arbitrarily high
+  bound.
+source_ids:
+- S-1b75df2c2988569091dbbd0368de8276
+independent: false
+limitations:
+- This blocks only a proof relying on such a hitting set. It does not preclude exact
+  integrality constraints.
+premise_claim_ids: []
+claim_ids:
+- C-f7649cd2c8975945bbc4d5ee20a9be81

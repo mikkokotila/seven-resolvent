@@ -1,0 +1,16 @@
+id: E-364f5bf7ba3256b0b16c7a759f970777
+kind: external
+summary: An x-critical assignment violates exactly the parity constraint at x. Flipping
+  the joining edge reverses exactly the two incident vertex parities.
+source_ids:
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-f4e5adeb5fd250888a0ed56e8060961a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Lemma 4.5 derives the toggle
+  effect from S-U’s critical-assignment characterization. E12 and Lemma 5.3 reuse
+  this result within the same theoretical construction.'
+premise_claim_ids: []
+claim_ids:
+- C-f5f72a1466675a18b16b268506c73050

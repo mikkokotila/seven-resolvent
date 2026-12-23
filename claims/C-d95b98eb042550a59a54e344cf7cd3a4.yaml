@@ -1,0 +1,39 @@
+id: C-d95b98eb042550a59a54e344cf7cd3a4
+class: observed_fact
+statement: Lean compiled the integer projection, the prime obstruction, a verified
+  prime table through 97 and a theorem forcing an offending prime greater than 97
+  under the nonzero sum test. Parameters q=17 and q=53 satisfy this test. q=71 does
+  not.
+uncertainty: medium
+evidence_ids:
+- E-6078ae1a72f653899365a2edd446cb7a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General q=8 mod 9 with norm q generator and conflicting character
+    observed: {}
+  outcome:
+    name: Prime table and projection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled the integer projection, the prime obstruction, a verified
+        prime table through 97 and a theorem forcing an offending prime greater than
+        97 under the nonzero sum test. Parameters q=17 and q=53 satisfy this test.
+        q=71 does not.
+  provenance:
+    evidence_ids:
+    - E-6078ae1a72f653899365a2edd446cb7a
+    source_ids:
+    - S-b963fc2784c95632943b17b136bfec97
+    derivation:
+      kind: calculated
+      method: Lean kernel
+      inputs:
+      - global-cubics/pair/Checked.lean and Projection.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,18 @@
+id: E-52600c27a9455294b1f423e6f06afd87
+kind: external
+summary: The acquired formalization article identifies EPiC Series in Computing, Volume
+  46, 2017, pages 509–522. The inspected proceedings year is used in the review despite
+  the catalog’s 2018 metadata date.
+source_ids:
+- S-775dfe795b6f54e5a399ea1c3016e8b3
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. The inspected 2017 proceedings
+  header identifies the same Coq Pythagorean follow-up already represented by E13–E18.
+  It supplies edition metadata, not an independent mathematical observation or corroborating
+  study.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-6b16354a7c4d5775bfdcbd5e95e68441

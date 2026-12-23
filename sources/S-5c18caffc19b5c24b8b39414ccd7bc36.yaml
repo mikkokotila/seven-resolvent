@@ -1,0 +1,24 @@
+id: S-5c18caffc19b5c24b8b39414ccd7bc36
+kind: model
+title: Prune only the certified modular refutation attempt
+uri: null
+date: '2026-12-21'
+locator: sha256:01be4fe8bd20bd4aef53c4c8f210e24c1c151a431fcd4177b8aeb45de78d2b23
+excerpt: 'Yes. Once a matching certificate is validated, the selector should stop
+  refutation attempts confined to Godel.Derives. Preserve modular facts for mixed
+  integer proofs and keep the original integer goal open.
+
+  Adynatos move 22, 2026-12-21. Gödel phase. All seven supplied records and their
+  Resolvent 1.5 envelope references are preserved in adynatos/evidence-22.md. The
+  external prototype reportedly establishes coherent families, preservation under
+  Godel.Derives and seven ordered modular nonderivability results. Checked.separation
+  reports the growing equation blocked in that calculus and impossible over integers
+  through AdynatosStep0. The plain controls distinguish soluble k=3 from detectable
+  k=4. Recommend certificate-scoped pruning with mixed reasoning retained. Prototype
+  integration and selector behavior remain unverified. The Buss title correction is
+  recorded. All seven original denominator-one questions remain UNKNOWN.
+
+  The supplied move 22 reports distinguish the reach of the proof system from the
+  truth of the integer problem. The soluble and detectable controls use the plain
+  calculus. The seven targets use ordered modular tests.'
+access: inspected

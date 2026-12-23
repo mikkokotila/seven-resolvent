@@ -1,0 +1,22 @@
+id: E-4fea113a484051fab64a56174aa03d67
+kind: external
+summary: Bright defines Hasse-principle failure by nonempty point sets over all completions
+  and an empty global rational-point set. C2 supplies the prime completions, C3 supplies
+  the real completion, and C4 supplies the global absence.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+- S-5eff9b00752c504ea6bbe8fb381a77f2
+- S-7fbe97a19dae524f8a394950fce73214
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The coefficient-specific part
+  reuses the C2–C4 Cassels–Guy lineage. Bright contributes an all-places definition,
+  not an original verification of that fixed equation. The mixed-source evidence row
+  therefore cannot be counted as independent corroboration of the counterexample.'
+premise_claim_ids:
+- C-0349611200db5497a78438eb0bb55184
+- C-172446a798a950ee9656efc8650a8b7e
+- C-c547a8ae6e2e5154a034fb36a23ea59d
+claim_ids:
+- C-71340ff737255dba82c9601dca5a6ca2

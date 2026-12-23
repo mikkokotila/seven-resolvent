@@ -1,0 +1,19 @@
+id: E-6221ef7378e75b249b2dce4644b8f084
+kind: statement
+summary: 'Source fidelity: a zero global sum satisfies the left-kernel condition for
+  the selected class at every integral adele. Standalone wording correctly restricts
+  the consequence to that class and assumes a nonempty adelic set; it does not assert
+  absence of obstruction from the entire Brauer group. E17 and L11 explicitly record
+  C01. The empty study_result_ids array is appropriate for this definitional deduction,
+  which is not an empirical reported_finding. Freshness: historical policy, source
+  as_of 2026-06-01, null review_after, correction trigger and rationale are consistent
+  with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-2a53c95e30a75161868bf4460498519c
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-202e233142cc53dc8a29c9ddf15ff266

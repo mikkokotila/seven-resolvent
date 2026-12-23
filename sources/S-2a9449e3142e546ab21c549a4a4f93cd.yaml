@@ -1,0 +1,70 @@
+id: S-2a9449e3142e546ab21c549a4a4f93cd
+kind: conversation
+title: Adynatos research history · a14
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T18:50:15.960Z / a14
+excerpt: 'Assistant report a14
+
+  **None of the seven is fully resolved.** Adynatos did make further progress against
+  the exact additive constraint.
+
+
+  - Eliminated the entire previously identified infinite family for **390, 627, 633,
+  921 and 975**.
+
+  - Established additional restrictions for 114 and 732.
+
+  - Excluded nine individual totals that passed every modular test from 2 through
+  256.
+
+
+  We also proved a new restriction on large divisors that applies across all seven
+  targets, without bounding the bases.
+
+
+  **Lean and Nanoda verified every exclusion.** The new general-purpose rules also
+  proved five unrelated cases impossible and passed all 14 regression tests.
+
+
+  The remaining gap is whether the surviving factors can simultaneously satisfy the
+  exact additive equality.
+
+
+  [Mathematical results] · [Updated Adynatos]
+
+  Earlier observations in this exchange
+
+  p72 · I’ll read the workspace instructions, then test whether the additive constraint
+  can rule out the families that survived the last pass. I’ll keep the general rule
+  separate from the seven applications.
+
+  p73 · The additive constraint already rules out the entire family that passed the
+  previous test for five targets. For 114 and 732, some cases survive. I’m testing
+  how the factors would have to split in those cases. All seven unrestricted equations
+  are still open in this run.
+
+  p74 · I found a way to use the additive equality twice. It forces two divisibility
+  conditions on the same factors. Together they can exclude cases where a large factor
+  lies close to a multiple of the total sum, even when the previous prime-power test
+  passes.
+
+  p75 · I’ve written the proof that tests whether a divisor can sit inside any one
+  of the three factors. It covers both ways the other two factors can satisfy the
+  additive equality. I’ll now check the unbounded range and the finite exceptions
+  in Lean.
+
+  p76 · The full equations have a surviving residue assignment for every modulus from
+  2 through 256. That rules out a proof from any one of those tests. I’m now deriving
+  a size bound that applies to all seven targets, including totals outside the earlier
+  family.
+
+  p77 · Lean and Nanoda verified the seven results. For 114 and 732, I found specific
+  totals that pass every modular test through 256 but fail the exact factor test.
+  I’ll verify those examples directly against the original three-cubes equation.
+
+  p78 · The exact test ruled out nine signed totals, with at least one for each target.
+  All nine passed every individual modulus from 2 through 256. Lean rejected a deliberately
+  shortened proof that skipped required cases. I’ll package the verified results and
+  the remaining conditions.'
+access: inspected

@@ -1,0 +1,37 @@
+id: C-54a41fd2b43d57fb8112cd2ff49d4c64
+statement: Milfoil guidance at move 187 — Require each character to obey χ(xy)=χ(x)+χ(y)
+  on every local p-unit of the actual order, with a fixed finite precision. The cubic
+  correction must stay inside that domain.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-05682796470e5316a8dd67e3640a9084
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 187. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The crucial guard is additivity on all local p-units
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 187 — Require each character to obey χ(xy)=χ(x)+χ(y)
+        on every local p-unit of the actual order, with a fixed finite precision.
+        The cubic correction must stay inside that domain.
+  provenance:
+    evidence_ids:
+    - E-05682796470e5316a8dd67e3640a9084
+    source_ids:
+    - S-f7077d42fb5855b98e0b5d8113bf8434
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c7f46b4ebea0bbccd7c20f3c8e69e05698f545a928cabdea2e975136798375d9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

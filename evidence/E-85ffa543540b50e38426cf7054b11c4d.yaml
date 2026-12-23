@@ -1,0 +1,13 @@
+id: E-85ffa543540b50e38426cf7054b11c4d
+kind: statement
+summary: Canary export known-cubics carried 10 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-e46b0286c7725502853a96332d9b8c28
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-7d76715b933a5ee19da38992181fbecf

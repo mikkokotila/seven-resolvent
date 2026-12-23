@@ -1,0 +1,13 @@
+id: E-6651ff36f50e5324af4ee4f6696f1841
+kind: statement
+summary: The isolated-root stage combined variable divisors with common-prime descent
+  for unbounded quotients.
+source_ids:
+- S-bd706422dcfb53d2bcfa42b56ab29dc4
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-9c072a2324835951aa4f754b90b1180e

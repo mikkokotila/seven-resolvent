@@ -1,0 +1,37 @@
+id: C-2bb5c435e05b58db8df2916c9f0c95ef
+statement: Milfoil guidance at move 160 — C25 preserves the finite determinant procedure
+  under the new field’s own separable Eisenstein hypotheses. C24 extends this to character
+  factorization when its conductor condition holds.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a88d0a63c2e658cc8bc54b12cdef50cf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 160. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: C25 survives the change of field conditionally
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 160 — C25 preserves the finite determinant procedure
+        under the new field’s own separable Eisenstein hypotheses. C24 extends this
+        to character factorization when its conductor condition holds.
+  provenance:
+    evidence_ids:
+    - E-a88d0a63c2e658cc8bc54b12cdef50cf
+    source_ids:
+    - S-4d340efcf55d545eb3542fb24278c6f3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:8e59ca881a4a91989a27ba2200242b7331af258c01c72d60e8c2e709fc5a7ff1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

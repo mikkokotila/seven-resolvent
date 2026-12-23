@@ -1,0 +1,13 @@
+id: E-9b9f2adf4ac95b2ca7806b1697ec0c0a
+kind: derivation
+summary: Matched depth three tests on ten claims with only the new detector toggled
+  closed three without and six with. Both rechecked, including variable and quartic
+  only with the new detector. Four represented controls remained open.
+source_ids:
+- S-17bf2f6f0fcd5fdd95b2fca8aba5e965
+independent: false
+limitations:
+- Not a rate estimate or a cube theorem
+premise_claim_ids: []
+claim_ids:
+- C-708ec108087651c0931fafd33a7ef15d

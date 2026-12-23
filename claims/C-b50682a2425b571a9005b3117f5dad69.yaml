@@ -1,0 +1,33 @@
+id: C-b50682a2425b571a9005b3117f5dad69
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(544)^3=390 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-626de05090f45ad49b0b1d2357773dca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level_390_pos
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(544)^3=390 → False'
+  provenance:
+    evidence_ids:
+    - E-626de05090f45ad49b0b1d2357773dca
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fac0f93a8a28a8bcbecac2572a809850e281b5961b01ed9cc5af595176607cfc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

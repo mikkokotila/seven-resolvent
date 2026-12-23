@@ -1,0 +1,13 @@
+id: R-8b12e705c7185f5d9ebdbb39bc91de96
+from: C-9cd1309055765bc092cb94608f272bef
+to: C-4b36257fcdeb5d01b51bb6ae6770f466
+reason: Proposed by the unfinished source review. The claimed transfer limits in the
+  review conclusion presuppose the parity, degree and class-number restrictions on
+  the even-degree construction stated in C11.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8422b14794fc5cf881568ea9d9b4cf2b
+- E-e26a97fe3cef52f487dea2969493ad5e
+state: active

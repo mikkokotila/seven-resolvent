@@ -1,0 +1,12 @@
+id: E-3db035476fc1533e8b81fee25eca2619
+kind: external
+summary: Cassels credits Mike Guy with computational screening for potential counterexamples
+  up to 50 and John Conway with carrying one candidate to Cassels, who proved it globally.
+source_ids:
+- S-d10a5fa8254d592e9264721175476a86
+independent: false
+limitations:
+- Computer bounds do not enter proof
+premise_claim_ids: []
+claim_ids:
+- C-17c4b418f1e15be79f794d0bbe6c0a8e

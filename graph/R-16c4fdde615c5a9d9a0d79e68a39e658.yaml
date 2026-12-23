@@ -1,0 +1,12 @@
+id: R-16c4fdde615c5a9d9a0d79e68a39e658
+from: C-68d53468ebf55d64b83763e20e47ecc4
+to: C-20352bcfd1645d968455e3a96e62cb2f
+reason: The first corrected audit changed the review population from 24 to 26 records
+  and reduced the flagged count from 13 to two.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-65cc02e0a20a53508255fc8d6b8aff0b
+- E-f1fd7160744b5b94b2f81ce8ef8685a8
+state: active

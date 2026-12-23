@@ -1,0 +1,37 @@
+id: C-aab369e7f0245195a1420a2021194d8f
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+2*y^3+4*z^3+4*x*y*z=0
+  → ¬ (x=0 ∧ y=0 ∧ z=0) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-59db19461cfa5d7b90b42ac5359b6251
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for mixed_cubic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+2*y^3+4*z^3+4*x*y*z=0
+        → ¬ (x=0 ∧ y=0 ∧ z=0) → False'
+  provenance:
+    evidence_ids:
+    - E-59db19461cfa5d7b90b42ac5359b6251
+    source_ids:
+    - S-7aeeaa02fb97582c8795f389dee4f344
+    - S-4830ffd165335f04b625a28b6c54d879
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b140ac73c6bea639413d4581d5b2a0051bfdcbe42697693078aca4d52c2c9d89
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

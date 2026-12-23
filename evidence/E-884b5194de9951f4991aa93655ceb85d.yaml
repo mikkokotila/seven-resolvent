@@ -1,0 +1,13 @@
+id: E-884b5194de9951f4991aa93655ceb85d
+kind: external
+summary: Cassels and Guy originally used ideal class groups. The later Kresch and
+  Tschinkel computation uses charts over the cyclotomic field with invariant sum two
+  thirds.
+source_ids:
+- S-0084d770f81c532eaebd7fc545cbc0a2
+independent: false
+limitations:
+- No formal implementation yet.
+premise_claim_ids: []
+claim_ids:
+- C-01722775568b5f8386a949681544b1b1

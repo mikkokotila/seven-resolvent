@@ -1,0 +1,37 @@
+id: C-7f8f3c1471615b86824212ab6979d6cb
+statement: Milfoil guidance at move 165 — Construct both cubic subfields inside one
+  degree-nine field. The defining equation of t then gives a short degree argument
+  establishing its relative power basis.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a1dd6920d87c5ae2a884992e1c74a2c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 165. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The relative basis follows from a quadratic relation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 165 — Construct both cubic subfields inside one
+        degree-nine field. The defining equation of t then gives a short degree argument
+        establishing its relative power basis.
+  provenance:
+    evidence_ids:
+    - E-a1dd6920d87c5ae2a884992e1c74a2c7
+    source_ids:
+    - S-b23eea9c0d94571e922dd60c022c30cd
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b15d2794d8748e515ea9dbc20738fc39952acfa833615bd260ad8beaa6ea350c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: Q-4854b96c6eea5da9beec9b77e9ae5ae5
+question: Which theorem is absent before counting any new global result as an engine
+  proof?
+claim_ids:
+- C-9761e87d3ace586fafe6860108842154
+- C-4b7a41d39118552b957e43b1f47060de
+- C-a88aa229d1ed55f58315c53d89c33966
+- C-bdb4a6b044d75beb86224b98da7f42d2
+- C-b8b3d0885c11529cb27c21b3d7b13182
+- C-74310e51215056609312c0ea2817e73e
+state: open

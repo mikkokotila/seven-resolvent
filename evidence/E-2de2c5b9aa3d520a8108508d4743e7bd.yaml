@@ -1,0 +1,11 @@
+id: E-2de2c5b9aa3d520a8108508d4743e7bd
+kind: statement
+summary: What minimal adjustment argument covers both nonzero residues mod 3?
+source_ids:
+- S-d28203de7ec5568288140b0b8d18868c
+independent: false
+limitations:
+- Historical response to move 152. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-f61a6c71171553e7adc76f86daa9b474

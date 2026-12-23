@@ -1,0 +1,38 @@
+id: C-e0443e451a6f527491087278f8513a04
+statement: 'Adynatos recorded UNKNOWN for ∀ t u v w : ℤ, (t^2+u)^4-17*(v+1)^4=2*(w+t*v)^2
+  → w≠0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-94caa02b02885ea396564156647047ad
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_shift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t u v w : ℤ, (t^2+u)^4-17*(v+1)^4=2*(w+t*v)^2
+        → w≠0 → False'
+  provenance:
+    evidence_ids:
+    - E-94caa02b02885ea396564156647047ad
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-815e0cba4f8753398951af31c115606f
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - dccc98a94420daca5bd39610a70cbd24433e3550de55d119fc9315549f194679
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

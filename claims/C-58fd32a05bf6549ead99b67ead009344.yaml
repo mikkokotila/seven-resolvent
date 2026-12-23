@@ -1,0 +1,36 @@
+id: C-58fd32a05bf6549ead99b67ead009344
+statement: Research report a27 · The capability review through PR 6 separated verified
+  descent examples from the open seven cases.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6b803a322c0a5f588d02517b301c46aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a27
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a27 · The capability review through PR 6 separated verified
+        descent examples from the open seven cases.
+  provenance:
+    evidence_ids:
+    - E-6b803a322c0a5f588d02517b301c46aa
+    source_ids:
+    - S-d07f1ec3150e53c8ba990ca473f6488d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T19:43:26.023Z / a27
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

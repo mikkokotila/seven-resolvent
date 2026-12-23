@@ -1,0 +1,38 @@
+id: C-49e2c9282b405cf8b4e06d2d564106ac
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+t)=(t^2+1)*(t^4+14*t^2+1)
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-220ab1bee63957af8b558e0bace20518
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quartic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+t)=(t^2+1)*(t^4+14*t^2+1)
+        → False'
+  provenance:
+    evidence_ids:
+    - E-220ab1bee63957af8b558e0bace20518
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8df18de735cea2978559d05bafec43680963fecb58553aa27e4b42bdda9d383c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

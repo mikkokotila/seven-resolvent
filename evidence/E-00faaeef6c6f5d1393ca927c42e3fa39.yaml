@@ -1,0 +1,21 @@
+id: E-00faaeef6c6f5d1393ca927c42e3fa39
+kind: external
+summary: Lyczak, Mitankin and Uppal (2026, section 2) exclude an integral point on
+  an affine model over Z whenever every integral adele has a nonzero sum of Brauer
+  local invariants, because evaluation at a global point obeys Albert–Brauer–Hasse–Noether
+  reciprocity.
+source_ids:
+- S-5c369283acca5968b5318115519a7470
+- S-f415bbc9a3f85856854f358da2aa1b7e
+- S-8f146a3da3595414b0811112196d708d
+- S-fbe859a0b1175c03b49d3d10a64f5e7e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the section 2 reciprocity
+  inclusion. This evidence reuses the mathematical source family LMU2026 represented
+  by E06 and EL01; it is not an independently observed or independently acquired confirmation
+  of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-e76051e90965580b906b5ddf0e82d955

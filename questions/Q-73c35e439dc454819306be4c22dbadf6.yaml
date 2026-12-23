@@ -1,0 +1,13 @@
+id: Q-73c35e439dc454819306be4c22dbadf6
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Proportional.zip!checks/audit.json?
+claim_ids:
+- C-158ef99225d15f45ac9aeefad3eb95ab
+- C-dbe8e2b9567450f49a8fe9e96610a7d6
+- C-d326a0c612855cfb83f668c5c18ab4ea
+- C-9f34adbf0a1852adaae2c8a8ce1578ea
+- C-12c059cc878d525aa230704c4bdeb1e1
+- C-cc747d4de659539d8dfb4f647739fdea
+- C-01a46e39cd86541c90e612814e794a7e
+- C-7e0c432e7aab5dca81a9aadd18b3bd7b
+- C-af137e9e1fdd5e9c8599b4a8a860985d
+state: open

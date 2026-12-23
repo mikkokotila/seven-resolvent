@@ -1,0 +1,33 @@
+id: C-48e87f5e69635f4e88909bec33527044
+class: observed_fact
+statement: Canary ask literature review admitted C12,C15,C17,C20,C21,C22,C23,C24,C26.
+uncertainty: medium
+evidence_ids:
+- E-5d25d3dafd115610a211400f7db03a9c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Source-audited partial edition, how-do-pairwise-consistency-acyclic-hype-202612211819.
+    observed: {}
+  outcome:
+    name: Canary review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary ask literature review admitted C12,C15,C17,C20,C21,C22,C23,C24,C26.
+  provenance:
+    evidence_ids:
+    - E-5d25d3dafd115610a211400f7db03a9c
+    source_ids:
+    - S-7f0c447357045adc8396480a7dbd9c1a
+    derivation:
+      kind: reported
+      method: Read audited connector and verify provenance
+      inputs:
+      - canary/ask.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

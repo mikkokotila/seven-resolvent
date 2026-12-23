@@ -1,0 +1,13 @@
+id: R-a6e4f762e99c51c0a65bd052b89c9b11
+from: C-0d811a3f91b358f0afd6e0be9dadd5b7
+to: C-d958c70559d75ccda76712f656ef29c1
+reason: Proposed by the unfinished source review. The recommended rejection of an
+  entire unit branch presupposes a criterion covering every global unit exponent;
+  C09 supplies that prerequisite under its fundamental-unit and norm-generator hypotheses.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-bb8e76412fda5b40bd5db17bdebb0a77
+- E-d4aa1220363c525491a6bdac57ab521c
+state: active

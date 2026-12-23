@@ -1,0 +1,13 @@
+id: E-f1fc46128a6f5c50a284d124947087fd
+kind: derivation
+summary: All 26 supported Canary claims appeared exactly once in the same world with
+  no quarantined claims, and no missing admission ID through 160.
+source_ids:
+- S-7c0ea3eafb9a50d7af86ef0f6edc7cc2
+independent: false
+limitations:
+- Canary coverage remains partial for the general local case and original Russian
+  sources.
+premise_claim_ids: []
+claim_ids:
+- C-5bc4daa74fa65eee913ae46c804b56d7

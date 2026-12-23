@@ -1,0 +1,11 @@
+id: S-9c0abbdedbbf52b8b5db2a61e2fc7b24
+kind: reasoning
+title: Class and norm check
+uri: null
+date: null
+locator: global-cubics/pair/arithmetic.py, research/known_cubics/compatibility.md
+excerpt: Both K and L have class number one from Minkowski bounds below 3 and 5 respectively.
+  At 3 primes (v),(w) in L are distinct with v=w-b, vw²=3. Units adjust signs. Independent
+  rational multiplication matrices verified the index 81, bound 599.3881, rational
+  norms -768 and 460 and 486 local units.
+access: inspected

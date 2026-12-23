@@ -1,0 +1,24 @@
+id: E-370d977e624156478d1de629f169778a
+kind: external
+summary: The cone theorem explicitly excludes residue characteristic 3, so its conclusion
+  cannot be imported into the surface-specific 3-adic calculation.
+source_ids:
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-5b1f71a4756c50e1849311cb26972157
+- S-1d1d6a134d3d560f95444162e7caf91e
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. L17 supplies the source-bound C19 ->
+  C20 relationship. Its direction, stated reason, structural:strong:outward specification
+  and ordinal uncertainty were checked against the cited source construction and the
+  current propositions. This packet combines the named mathematical investigations.
+  Their different constructions are addressable, but the inspected introductions and
+  historical attributions show common Cassels–Guy/CKS ancestry; the packet does not
+  establish independent corroboration of its endpoint or a new independently verified
+  arithmetic character proof.'
+premise_claim_ids:
+- C-29333502832f5a209de13006f8aea777
+- C-a60edda92bab5cbbb76849bd5c2178bf
+claim_ids: []

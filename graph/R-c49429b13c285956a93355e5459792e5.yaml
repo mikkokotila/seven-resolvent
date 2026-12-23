@@ -1,0 +1,11 @@
+id: R-c49429b13c285956a93355e5459792e5
+from: C-3212d8c0f1f259bf97d937d8791a2ca4
+to: C-826d8195989052cc8d20f6aaf1fcb13f
+reason: The theorem catalogue measures the proposed reuse of implications.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e2ac5dbb2b5b59febfe0c111b68e31bc
+- E-2e03674cb00655cc8b779b4b21799fe3
+state: active

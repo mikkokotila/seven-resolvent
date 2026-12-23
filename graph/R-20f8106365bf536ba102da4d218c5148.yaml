@@ -1,0 +1,11 @@
+id: R-20f8106365bf536ba102da4d218c5148
+from: C-8fb3093bf50e52b98f05ad7f5079ac5a
+to: C-915ff6b5e33159c7a66d50793caa7712
+type: dependency
+spec: structural:strong:outward
+reason: The zero evaluation at 2 excludes a cancelling contribution there. The source
+  also accounts for good-reduction and complex places.
+uncertainty: medium
+evidence_ids:
+- E-1c86f5e7e7ae5b21a8ca56092c4096bc
+state: active

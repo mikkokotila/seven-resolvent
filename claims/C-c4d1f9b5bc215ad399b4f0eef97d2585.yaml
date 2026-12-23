@@ -1,0 +1,40 @@
+id: C-c4d1f9b5bc215ad399b4f0eef97d2585
+class: derived_inference
+statement: For a cubic relative norm N, N(Y+3Z)=-8N(Y)+6N(Y+Z)+3N(Y-Z)+24N(Z). The
+  four coefficients of the polynomial in a scalar variable agree. This gives reduction
+  modulo 3 on integral elements without constructing an integral relative basis. The
+  first projection is fixed modulo 9 on coordinate triples modulo 3.
+uncertainty: medium
+evidence_ids:
+- E-55ab677c8d675bee8b96326cefd8c3d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Consequences of cubic norm homogeneity and mixed term divisibility.
+    observed: {}
+  outcome:
+    name: Precision identities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a cubic relative norm N, N(Y+3Z)=-8N(Y)+6N(Y+Z)+3N(Y-Z)+24N(Z). The
+        four coefficients of the polynomial in a scalar variable agree. This gives
+        reduction modulo 3 on integral elements without constructing an integral relative
+        basis. The first projection is fixed modulo 9 on coordinate triples modulo
+        3.
+  provenance:
+    evidence_ids:
+    - E-55ab677c8d675bee8b96326cefd8c3d9
+    source_ids:
+    - S-9710094f72f25c09b95f9adce3a1abd8
+    derivation:
+      kind: calculated
+      method: Compare coefficients and apply integrality of norms.
+      inputs:
+      - local-norm/Cassels-precision.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

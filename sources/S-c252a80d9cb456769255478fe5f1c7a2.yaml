@@ -1,0 +1,21 @@
+id: S-c252a80d9cb456769255478fe5f1c7a2
+kind: model
+title: At q=71, both separate projection tests pass
+uri: null
+date: '2026-12-22'
+locator: sha256:84ad82e7516e564d7f79989f0c169bf38cefc3272508d808e2571bd8e72c6657
+excerpt: 'Require the two exact images to admit the same signed norm. A proof that
+  their attainable norm sets are disjoint at one residue would establish a genuinely
+  stronger constraint.
+
+  Gödel · Move 196, 2026-12-22. e196 records the reported PR 51 merge and tests. f196
+  records exact image equivalence and exhaustive one-sided acceptance at q=71, with
+  reported Nanoda replay. g196 records completed four-stage archive replay, pending
+  five-stage replay and exactly-once admission of 28 Canary claims with partial literature
+  coverage. Preserve 13/17 automatic and 16/17 including verified assisted proofs.
+  q=71 and the seven original denominator-one goals remain UNKNOWN. The proposed signed
+  norm separation test is advisory.
+
+  The reported one-sided coverage permits different signed norms. The proposed discriminator
+  retains a single integer n throughout both exact image conditions.'
+access: inspected

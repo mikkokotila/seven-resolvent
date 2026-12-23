@@ -1,0 +1,18 @@
+id: E-690a5b970cb4516ea20409e1c754284d
+kind: external
+summary: Booker–Sutherland reports an explicit new signed solution for k=3; the source’s
+  separate searches have stated d and |z| bounds. This context does not convert an
+  earlier bounded null search into a contradictory theorem.
+source_ids:
+- S-25ea5d82dffa5c9ca7fd89c9da971cbd
+- S-f7ece6cfe8955cfeb174ada5337fedbc
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The k=3 witness and search
+  bounds belong to the later paper’s own computation, not an additional independent
+  replication of the earlier bounded null result.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

@@ -1,0 +1,37 @@
+id: C-24ba8e492e50556d8c37d0a62a0e4fe2
+statement: Milfoil guidance at move 196 — Require the two exact images to admit the
+  same signed norm. A proof that their attainable norm sets are disjoint at one residue
+  would establish a genuinely stronger constraint.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-6016e004b6c156fe9be0fe4cff15acc2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 196. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: At q=71, both separate projection tests pass
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 196 — Require the two exact images to admit the
+        same signed norm. A proof that their attainable norm sets are disjoint at
+        one residue would establish a genuinely stronger constraint.
+  provenance:
+    evidence_ids:
+    - E-6016e004b6c156fe9be0fe4cff15acc2
+    source_ids:
+    - S-c252a80d9cb456769255478fe5f1c7a2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:84ad82e7516e564d7f79989f0c169bf38cefc3272508d808e2571bd8e72c6657
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

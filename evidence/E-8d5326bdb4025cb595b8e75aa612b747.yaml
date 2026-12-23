@@ -1,0 +1,18 @@
+id: E-8d5326bdb4025cb595b8e75aa612b747
+kind: external
+summary: Equations (4.2)–(4.4) supply the finite-field exponent and negative index
+  used in the recommended tame-prime computation.
+source_ids:
+- S-294a5fee624358a9adb76118ece61a70
+- S-ff6af32af37d5cabb30add2fec43fe39
+- S-6f1f3a6d30b05c19878ca24a74d079e3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L13, C19 -> C22. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-ad0ce442b3cc50c5a2094ffb00f36dae
+claim_ids: []

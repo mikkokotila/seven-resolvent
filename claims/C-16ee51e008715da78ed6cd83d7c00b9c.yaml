@@ -1,0 +1,56 @@
+id: C-16ee51e008715da78ed6cd83d7c00b9c
+class: derived_inference
+statement: Keating's acquired arXiv:1608.07350v1 manuscript (banner 26 August 2016;
+  internal date 20 November 2021), Theorem 4.6, p. 10, proves E_h(p_L^r) is contained
+  in p_K^ceiling((i_j+h r)/n) when K is complete for a normalized discrete valuation
+  with perfect residue field of characteristic p, L/K is finite separable totally
+  ramified of degree n=u p^nu with p not dividing u, r is an integer, 1<=h<=n and
+  j=min(v_p(h),nu), where E_h is the h-th elementary symmetric function of the K-conjugates
+  and i_j is the j-th index of inseparability.
+uncertainty: medium
+evidence_ids:
+- E-4b6d9d44de7d5e55a337307d689f6594
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Keating's acquired arXiv:1608.07350v1 manuscript (banner 26 August 2016;
+        internal date 20 November 2021), Theorem 4.6, p. 10, proves E_h(p_L^r) is
+        contained in p_K^ceiling((i_j+h r)/n) when K is complete for a normalized
+        discrete valuation with perfect residue field of characteristic p, L/K is
+        finite separable totally ramified of degree n=u p^nu with p not dividing u,
+        r is an integer, 1<=h<=n and j=min(v_p(h),nu), where E_h is the h-th elementary
+        symmetric function of the K-conjugates and i_j is the j-th index of inseparability.
+  provenance:
+    evidence_ids:
+    - E-4b6d9d44de7d5e55a337307d689f6594
+    source_ids:
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-fd79d54364dd58678ed3db755e69708c
+    - S-6090bf21a875579c945ff00a1499d46b
+    - S-1526a97cf23b5807bab8f4e1242fd451
+    - S-f6e14052805d51e7a929e6b35767673b
+    - S-62ca8c306d495df79da8f2d210a8e84e
+    - S-d15478e947c25231946022b46dbc5350
+    - S-3127125362555bd7b6d03dd5cd86e6f7
+    - S-95174044177b5a5fad07944ca9631a18
+    - S-083fb95cd1b150bc90b0e5bbc931a956
+    - S-5365b798305e584995556614a78da35e
+    - S-170b979089155b5db8d6b3ec494f1a17
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-359395ee0ce15bb08e755c018b1080de
+kind: derivation
+summary: For every k in 114,390,627,633,732,921,975 and every M>0 and bound B in the
+  naturals, there are a natural d>B and integers x,y,z with gcd(M,d)=gcd(d,|x|)=1
+  and x³+y³+z³=k d³.
+source_ids:
+- S-8f6ce2bf6f635666b6625d477fd292e1
+independent: false
+limitations:
+- No conclusion of integer existence or impossibility. Arbitrarily large d does not
+  imply d=1.
+premise_claim_ids: []
+claim_ids:
+- C-e3b165667378521f8775aed609326d81

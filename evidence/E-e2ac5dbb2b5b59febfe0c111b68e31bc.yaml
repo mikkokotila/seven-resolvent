@@ -1,0 +1,13 @@
+id: E-e2ac5dbb2b5b59febfe0c111b68e31bc
+kind: statement
+summary: Theorem reuse could turn established implications into chains of necessary
+  conditions.
+source_ids:
+- S-e94cc724f467535eafbb05a2951ee4e8
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-3212d8c0f1f259bf97d937d8791a2ca4

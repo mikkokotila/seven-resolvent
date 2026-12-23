@@ -1,0 +1,37 @@
+id: C-944005e9ccba5b69bc5767d1804c366e
+statement: Milfoil guidance at move 66 — The release receipt reports 157 passing local
+  tests. The proved method limit remains distinct from the unresolved exact unbounded
+  remainder.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e8e7e323bd8e56a18573e7cab1283d24
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 66. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · PR 36 merged, seven goals remain UNKNOWN
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 66 — The release receipt reports 157 passing
+        local tests. The proved method limit remains distinct from the unresolved
+        exact unbounded remainder.
+  provenance:
+    evidence_ids:
+    - E-e8e7e323bd8e56a18573e7cab1283d24
+    source_ids:
+    - S-a70c9916361f54a4864948137d534ea4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6a9dcd8dd4011fbe32f448c1700ae6853e84bea8969e3ff332f6cdb142aa6300
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

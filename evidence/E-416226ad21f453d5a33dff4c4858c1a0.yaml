@@ -1,0 +1,13 @@
+id: E-416226ad21f453d5a33dff4c4858c1a0
+kind: derivation
+summary: Tests check candidate changes by matrix inversion up to determinant and discriminant
+  scaling, and search against represented inputs from five polynomials including denominators
+  divisible by 3 or 7.
+source_ids:
+- S-d36a14c637255721812b24c387497b9f
+independent: false
+limitations:
+- Finite negative controls only.
+premise_claim_ids: []
+claim_ids:
+- C-5005f594da615db9bbe66d52c216312d

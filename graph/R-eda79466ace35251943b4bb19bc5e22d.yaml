@@ -1,0 +1,12 @@
+id: R-eda79466ace35251943b4bb19bc5e22d
+from: C-1c43ea337d8b5aff8061e2f310d29483
+to: C-89543c6371e4552497a80274d2bb8760
+reason: The coverage audit distinguishes inquiry contents from unadmitted external
+  work.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-74c6da74c6f65300a7960b58023224c9
+- E-5f987b362b1a5a8bb7787033359862f9
+state: active

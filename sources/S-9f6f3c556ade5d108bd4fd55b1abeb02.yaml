@@ -1,0 +1,21 @@
+id: S-9f6f3c556ade5d108bd4fd55b1abeb02
+kind: model
+title: The q=71 character barrier leaves exact coordinates open
+uri: null
+date: '2026-12-22'
+locator: sha256:a04fccbe46a1200147ebb607ad8445716ea5967b15be6af6817583530de756a7
+excerpt: 'The reported coverage limits the specified character method at q=71. The
+  strongest remaining question is whether the same relaxed pair satisfies all exact
+  coordinate and norm requirements simultaneously.
+
+  Gödel · Move 189, 2026-12-22. Preserve e189 and d189 through admissions/189.json.
+  Development Lean reportedly establishes joint residue coverage at q=71 for the specified
+  relaxation and fixed multiplier (−9,0,2), extending to finite-precision additive
+  ℤ/3ℤ characters on full local unit domains. Independent replay is underway. Exact
+  coordinate restrictions, additional local information and the proposed q=17 control
+  remain separate. Retain 13/17 automatic and 16/17 including assisted proofs. q=71
+  and the seven original denominator-one goals remain UNKNOWN.
+
+  The reported method limitation covers the specified residue projections and character
+  family. Its implications for stronger information remain open.'
+access: inspected

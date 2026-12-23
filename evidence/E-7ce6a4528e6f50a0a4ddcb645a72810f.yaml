@@ -1,0 +1,17 @@
+id: E-7ce6a4528e6f50a0a4ddcb645a72810f
+kind: external
+summary: Lemma 7 states both directions and identifies their adapted join as a witness.
+source_ids:
+- S-c44881bc868853d0a2987aa08e211dea
+- S-b9777e42566559ad8cb817ea5a0e04e3
+- S-82fc8c54a8015124bbc6f2670c3ff010
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-9257353210b95b959b6066c00b12b104

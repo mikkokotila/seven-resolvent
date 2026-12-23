@@ -1,0 +1,20 @@
+id: E-272529a3b3ee5384a3bd2624d24f497c
+kind: external
+summary: Checking only selected listed resolvents is insufficient; the checker iterates
+  over the working formula and checks each relevant clause.
+source_ids:
+- S-f6e0d0c7c59e566d9bd9d3f625dad2e1
+- S-33a7a09aaa375a37ae5c237b1013056d
+- S-6d067691f5b95659ab8a322c5895a6fd
+- S-bfde094ba7435ac59b34f3162f1cbe39
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-58d532e2cb495ab782d9a297e078b04c

@@ -1,0 +1,25 @@
+id: S-ad3df2ea931a59139ee57b505112cc26
+kind: model
+title: Two assisted Lean exclusions reach the original equations
+uri: null
+date: '2026-12-22'
+locator: sha256:ab97d5340431a9931849a7aeb34fda77492ea9d3f0867b9ff901e04a3a9702f3
+excerpt: 'The reported Lean proofs for q=17 and 53 establish a promising reusable
+  family rule. Independent replay and exact statement verification remain pending,
+  and automatic discovery retains its existing score.
+
+  Gödel · Move 167, 2026-12-22. Preserve e167, e167b and d167 with their complete
+  Resolvent 1.5 envelopes through admissions/167.json. Lean reportedly compiled the
+  actual linked tower, the guarded family theorem and both unrestricted signed exclusions
+  for q=17,53. Independent Nanoda replay and exact statement comparison remain pending.
+  The supplied conditional accounting is seven of nine previous misses with assistance,
+  five automatically. Retain 13 reported automatic proofs among 17 frozen targets.
+  Character cancellation at 71 and 179 leaves those integer questions undecided by
+  this rule. Six additional proposed exclusions remain outside the benchmark. Cassels–Guy
+  and all seven original denominator-one goals remain UNKNOWN to the engine. General
+  discovery remains unresolved.
+
+  The reported family rule separates a shared mathematical proof from the certificate
+  required for each parameter. Each unsuccessful branch retains an explicit unresolved
+  status.'
+access: inspected

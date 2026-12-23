@@ -1,0 +1,11 @@
+id: E-19b815941e995272bb978186c51335ae
+kind: derivation
+summary: The plain modular calculus does refute target 4 by reading modulus nine.
+source_ids:
+- S-93f75069a3d258d3b8d3d1d15d3ea92e
+independent: false
+limitations:
+- Checks that the method can refute an input.
+premise_claim_ids: []
+claim_ids:
+- C-ef69331a391b5319a14700b095bcc959

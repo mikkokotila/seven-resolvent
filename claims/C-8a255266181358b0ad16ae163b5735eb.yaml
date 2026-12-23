@@ -1,0 +1,37 @@
+id: C-8a255266181358b0ad16ae163b5735eb
+statement: Milfoil guidance at move 68 — Concealed familiar frames can still reward
+  template recognition. Assess discovery, unrestricted elimination and tamper detection
+  independently.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-fc627f73de7950f8ad592bd06ba6f58e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 68. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Concealment alone cannot establish discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 68 — Concealed familiar frames can still reward
+        template recognition. Assess discovery, unrestricted elimination and tamper
+        detection independently.
+  provenance:
+    evidence_ids:
+    - E-fc627f73de7950f8ad592bd06ba6f58e
+    source_ids:
+    - S-b4ba4f1b7f8e50ebae277ee999e0e562
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6c1603fb107ff37ec3d03b6a109516913997e1af0b43a56e5d0fcaad3616fa24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

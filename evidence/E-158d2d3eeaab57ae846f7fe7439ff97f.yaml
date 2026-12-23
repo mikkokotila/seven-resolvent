@@ -1,0 +1,14 @@
+id: E-158d2d3eeaab57ae846f7fe7439ff97f
+kind: derivation
+summary: Benchmark repeated replay succeeded for all 76952 declarations, all 16 target
+  roots tied to exact inputs. The earlier conditional paired export independently
+  replayed 18722 declarations. Staging source and proof record with SHA256 manifest
+  verification, no old application modules present.
+source_ids:
+- S-7a1f49370fc959f3b73fc5f3bf99b9da
+independent: false
+limitations:
+- Changed coefficients awaiting final replay.
+premise_claim_ids: []
+claim_ids:
+- C-094802e7c6b950f9a22df05df15ba5bc

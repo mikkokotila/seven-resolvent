@@ -1,0 +1,12 @@
+id: E-3dd02ca7fceb5b4781133dac19e02600
+kind: external
+summary: 'feat: certify unbounded square exclusions and their limits (#13)'
+source_ids:
+- S-6ed0ae0492cb5a69850aea21460bc8c9
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-3f148a952e7852558a640b283b39be89

@@ -1,0 +1,43 @@
+id: C-9fc9dc4578375701996a4d6041e1ffdf
+class: observed_fact
+statement: In the exact finite algebra F3[T]/T^9 the element a=-1-T^3+T^6 satisfies
+  a^3=-1, a+a^2=T^3. The nine products a^i T^j for i,j below 3 span all 19683 elements.
+  The sign and six units 1+T^k for k=1,2,4,5,7,8 generate precisely the 13122 units.
+  The first two units require powers up to 8, four others up to 2. The independent
+  character calculations in characters.py still cancel on all 17 earlier generators.
+uncertainty: medium
+evidence_ids:
+- E-b959133cb0bb58afaa5748d5bbb77616
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Computational experiment with no integer solution search.
+    observed: {}
+  outcome:
+    name: Six local generators
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the exact finite algebra F3[T]/T^9 the element a=-1-T^3+T^6 satisfies
+        a^3=-1, a+a^2=T^3. The nine products a^i T^j for i,j below 3 span all 19683
+        elements. The sign and six units 1+T^k for k=1,2,4,5,7,8 generate precisely
+        the 13122 units. The first two units require powers up to 8, four others up
+        to 2. The independent character calculations in characters.py still cancel
+        on all 17 earlier generators.
+  provenance:
+    evidence_ids:
+    - E-b959133cb0bb58afaa5748d5bbb77616
+    source_ids:
+    - S-44dd237c9851592f8ec667e6361e720f
+    derivation:
+      kind: calculated
+      method: Enumerate the span and generate the full subgroup with exact arithmetic,
+        then compare sets.
+      inputs:
+      - local-norm/precision.py and precision.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

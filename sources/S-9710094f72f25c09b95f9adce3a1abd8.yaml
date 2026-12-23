@@ -1,0 +1,11 @@
+id: S-9710094f72f25c09b95f9adce3a1abd8
+kind: reasoning
+title: Precision identities
+uri: null
+date: null
+locator: local-norm/Cassels-precision.md
+excerpt: For a cubic relative norm N, N(Y+3Z)=-8N(Y)+6N(Y+Z)+3N(Y-Z)+24N(Z). The four
+  coefficients of the polynomial in a scalar variable agree. This gives reduction
+  modulo 3 on integral elements without constructing an integral relative basis. The
+  first projection is fixed modulo 9 on coordinate triples modulo 3.
+access: inspected

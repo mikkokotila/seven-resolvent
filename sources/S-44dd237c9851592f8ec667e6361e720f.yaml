@@ -1,0 +1,12 @@
+id: S-44dd237c9851592f8ec667e6361e720f
+kind: reasoning
+title: Six local generators
+uri: null
+date: null
+locator: local-norm/precision.py and precision.log
+excerpt: In the exact finite algebra F3[T]/T^9 the element a=-1-T^3+T^6 satisfies
+  a^3=-1, a+a^2=T^3. The nine products a^i T^j for i,j below 3 span all 19683 elements.
+  The sign and six units 1+T^k for k=1,2,4,5,7,8 generate precisely the 13122 units.
+  The first two units require powers up to 8, four others up to 2. The independent
+  character calculations in characters.py still cancel on all 17 earlier generators.
+access: inspected

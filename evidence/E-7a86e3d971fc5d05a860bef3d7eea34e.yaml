@@ -1,0 +1,18 @@
+id: E-7a86e3d971fc5d05a860bef3d7eea34e
+kind: external
+summary: The proofs of Lemmas 5.6 and 5.7 explicitly invoke Lemma 5.1 to pass from
+  the corestricted class to the local cyclic symbol.
+source_ids:
+- S-6753899215c05895a2d24a9f12c67b69
+- S-c4a28947a20f5ff5868e81e17fdaf602
+- S-de5bc992d7985879940f6caf1d0ae014
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L16, C17 -> C05. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-4ec21903382c54ad95c3ef4f6b6f1911
+claim_ids: []

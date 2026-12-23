@@ -1,0 +1,45 @@
+id: C-0c3f876e9891530da1b342d1f775ac45
+class: derived_inference
+statement: For P(t)=(2t−1)(3t−1), the exact grid contains an accepted residue at every
+  modulus from 2 through 6, including t=5 modulo 6. Z3 supported that neither 2t=1
+  nor 3t=1 has an integer solution. The grid alone establishes no universal modular
+  result.
+uncertainty: medium
+evidence_ids:
+- E-53c6cc350be25102aa50612728b4e56a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"symbols":100,"width":2}
+      - controls={"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - projections={"modulus":{"offset":0,"terms":{"m":1}},"multiplier":{"offset":-1,"terms":{"m":1,"t":3}},"word":{"offset":-100,"terms":{"m":100,"t":200}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For P(t)=(2t−1)(3t−1), the exact grid contains an accepted residue at
+        every modulus from 2 through 6, including t=5 modulo 6. Z3 supported that
+        neither 2t=1 nor 3t=1 has an integer solution. The grid alone establishes
+        no universal modular result.
+  provenance:
+    evidence_ids:
+    - E-53c6cc350be25102aa50612728b4e56a
+    source_ids:
+    - S-11c97c35340158d99244c5acacdcf10b
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"symbols":100,"width":2}
+      - controls = {"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - projections = {"modulus":{"offset":0,"terms":{"m":1}},"multiplier":{"offset":-1,"terms":{"m":1,"t":3}},"word":{"offset":-100,"terms":{"m":100,"t":200}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

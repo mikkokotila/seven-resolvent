@@ -1,0 +1,10 @@
+id: S-a7b5266f9eeb5ab4aa3fb3b8bdbccf0c
+kind: reasoning
+title: Coverage regression
+uri: null
+date: null
+locator: global-cubics/ideals/tc44.log, cc44.log
+excerpt: 3 existing ideal class tests passed, including absent representative and
+  cutoff tests. Five conditional coverage statements replayed in Lean and Nanoda with
+  no errors.
+access: inspected

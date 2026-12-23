@@ -1,0 +1,11 @@
+id: E-297baf4e7faf573fa38a6f1339b0e682
+kind: derivation
+summary: Lean 4.37 and Nanoda · paired
+source_ids:
+- S-f480b1e2161c51bebb2949773412d1f5
+independent: false
+limitations:
+- Split quadratics only. No engine integration.
+premise_claim_ids: []
+claim_ids:
+- C-8217f1b7674454c89a8ef4703bd10e7d

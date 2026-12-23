@@ -1,0 +1,43 @@
+id: C-52d8d123df6f55329262b15cc7d4ab18
+class: derived_inference
+statement: For every target and 282, arbitrary sizes admit coprime splits N=s*q with
+  no nontrivial power-permutation divisor and a compatible family at all m whose sums
+  equal s modulo (lcm(1,...,343)*abs(N))^m. A prime p>343 outside N detects fixed-sum
+  failure at p^e dividing T^2 for 3*T=4q-s^2. The universal criterion covers zero,
+  both signs and noncoprime splits. Twelve roots passed Lean, Nanoda, and recheck
+  with 19452 declarations.
+uncertainty: medium
+evidence_ids:
+- E-1293fe385de35d77a4715f84b8fac8e8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Completed proof replay in the local worktree
+    observed: {}
+  outcome:
+    name: Local proof audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every target and 282, arbitrary sizes admit coprime splits N=s*q with
+        no nontrivial power-permutation divisor and a compatible family at all m whose
+        sums equal s modulo (lcm(1,...,343)*abs(N))^m. A prime p>343 outside N detects
+        fixed-sum failure at p^e dividing T^2 for 3*T=4q-s^2. The universal criterion
+        covers zero, both signs and noncoprime splits. Twelve roots passed Lean, Nanoda,
+        and recheck with 19452 declarations.
+  provenance:
+    evidence_ids:
+    - E-1293fe385de35d77a4715f84b8fac8e8
+    source_ids:
+    - S-b7f29a6fa63d5396b358451ac46d26c6
+    derivation:
+      kind: calculated
+      method: Observed formal export, independent Nanoda replay, seven UNKNOWN obligations.
+      inputs:
+      - offsets/complete/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

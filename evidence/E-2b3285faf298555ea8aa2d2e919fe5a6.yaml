@@ -1,0 +1,11 @@
+id: E-2b3285faf298555ea8aa2d2e919fe5a6
+kind: statement
+summary: What minimal certificate would avoid assuming a joint lift?
+source_ids:
+- S-8969af305613548abf69b4859608dfb0
+independent: false
+limitations:
+- Historical response to move 146. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-dc0bd2a648c65cb6a269bd4ada8f38c1

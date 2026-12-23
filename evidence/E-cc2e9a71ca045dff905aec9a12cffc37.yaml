@@ -1,0 +1,11 @@
+id: E-cc2e9a71ca045dff905aec9a12cffc37
+kind: statement
+summary: Which claims are just reported attributions?
+source_ids:
+- S-545f8f22c8e55ff5af6be8891d402ff0
+independent: false
+limitations:
+- Historical response to move 122. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b428ef071b885fe9be27e6814c6ab668

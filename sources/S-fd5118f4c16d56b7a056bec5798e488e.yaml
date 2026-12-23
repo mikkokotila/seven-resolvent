@@ -1,0 +1,19 @@
+id: S-fd5118f4c16d56b7a056bec5798e488e
+kind: model
+title: Arbitrary finite prime avoidance remains conditional
+uri: null
+date: '2026-12-21'
+locator: sha256:123ae3aa9c5836b0f00a4d78f566a1f2b67e6f35f2e7352f650d9316f3aa09b7
+excerpt: 'The reported proof reaches 31 primes. The polynomial strategy could remove
+  that limit, provided the denominator remains unbounded after reduction.
+
+  Adynatos move 03, supplied 2026-12-21. The reported secant construction gives 32
+  pairwise coprime denominators per target. The reported Lean and Nanoda result covers
+  avoidance of up to 31 primes. Seven polynomial families are proposed. Exact identities,
+  endpoint coprimality, cancellation control and growth along CRT progressions remain
+  to be certified. Arbitrary finite avoidance is conditional. All seven integer targets
+  remain open. Records are indexed in adynatos/evidence-03.md against admissions/03.json.
+
+  Proposed sufficient proof for each of the seven targets. The supplied reports have
+  yet to certify the complete chain.'
+access: inspected

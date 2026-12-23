@@ -1,0 +1,39 @@
+id: C-bf29b617f24b5d5c985212a4a17c23b9
+class: derived_inference
+statement: Target a generic reduction to prime certificates. Use A=X-alpha, B=-pi_q(2z+y
+  beta)/(beta-2), alpha^3=2, beta^3=10. Norms agree, adj(A) has last coordinate 1.
+  Beta-2 of norm 2 divides the indicated factor. The right unit character simplifies
+  to (b-c)/(a+b+c) mod 3 on units.
+uncertainty: medium
+evidence_ids:
+- E-100d622f42be5b389dbf114b7b486b8c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integer chart, q admits pi_q of norm q. Norm prime to 15.
+    observed: {}
+  outcome:
+    name: Prime reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Target a generic reduction to prime certificates. Use A=X-alpha, B=-pi_q(2z+y
+        beta)/(beta-2), alpha^3=2, beta^3=10. Norms agree, adj(A) has last coordinate
+        1. Beta-2 of norm 2 divides the indicated factor. The right unit character
+        simplifies to (b-c)/(a+b+c) mod 3 on units.
+  provenance:
+    evidence_ids:
+    - E-100d622f42be5b389dbf114b7b486b8c
+    source_ids:
+    - S-8d6ba65347235101aba47fbc79daa2ab
+    derivation:
+      kind: calculated
+      method: exact identities and finite character comparison
+      inputs:
+      - global-cubics/evalpair.py and pair/Pair.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

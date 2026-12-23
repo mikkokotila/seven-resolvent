@@ -1,0 +1,12 @@
+id: R-6f0d6a38f69d596289de4de6592aeac6
+from: C-7a8173e692ab5148b87550f1b29d7c6a
+to: C-43972e81beec5eb3b81911106df502c0
+reason: The export checks this precise fixed-pair hypothesis, one of the seven restricted
+  exclusions.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-188f53743a1d5ee09e2812cd582bc4fb
+- E-abb07e5d32d2552fb722803b4e4d5c66
+state: active

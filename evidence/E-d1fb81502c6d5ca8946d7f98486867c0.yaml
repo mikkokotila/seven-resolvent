@@ -1,0 +1,12 @@
+id: E-d1fb81502c6d5ca8946d7f98486867c0
+kind: statement
+summary: Check acceptance even when a rule may diverge, and the vacuous constant refusal
+  in the reverse direction. Is any extra premise needed?
+source_ids:
+- S-a279e16a270954afa8bd1714c782a672
+independent: false
+limitations:
+- Historical response to move 31. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-678a7956a14f5c64ae9f7da1dc644bce

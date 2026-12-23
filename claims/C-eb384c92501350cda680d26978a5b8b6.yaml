@@ -1,0 +1,37 @@
+id: C-eb384c92501350cda680d26978a5b8b6
+class: derived_inference
+statement: Tseitin assigns symbols to subformulas, imposes their defining clauses
+  and asserts the negated root, retaining the relation to the original formula before
+  deriving new clauses.
+uncertainty: medium
+evidence_ids:
+- E-ff71145112b751e59a57ca7c9d626bc5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 1968 Russian paper, page 235
+    observed: {}
+  outcome:
+    name: Цейтин, О сложности вывода в исчислении высказываний
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin assigns symbols to subformulas, imposes their defining clauses
+        and asserts the negated root, retaining the relation to the original formula
+        before deriving new clauses.
+  provenance:
+    evidence_ids:
+    - E-ff71145112b751e59a57ca7c9d626bc5
+    source_ids:
+    - S-7a3abb73dd0854738b6e61c3f17583db
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.235
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-3a2baf8a10ab539d8139a7f8c71ccdce
+class: observed_fact
+statement: The same parameter theorem excludes 89,107,197,233,251,269. At 179 and
+  71 the character vanishes on the selected witnesses. The extra sample passed 72125
+  declarations for 14 roots including auxiliary roots. The second-tower class result
+  passed 64971 declarations for 6 roots including five bounds.
+uncertainty: medium
+evidence_ids:
+- E-29df77416e815270882625a2e6df03cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All eligible primes strictly between 71 and 300 in this congruence class.
+        Class result assumes displayed field data.
+    observed: {}
+  outcome:
+    name: Supplemental replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The same parameter theorem excludes 89,107,197,233,251,269. At 179 and
+        71 the character vanishes on the selected witnesses. The extra sample passed
+        72125 declarations for 14 roots including auxiliary roots. The second-tower
+        class result passed 64971 declarations for 6 roots including five bounds.
+  provenance:
+    evidence_ids:
+    - E-29df77416e815270882625a2e6df03cc
+    source_ids:
+    - S-9477b4bee57f5458b2fe71e75886ef10
+    derivation:
+      kind: calculated
+      method: Compare statements to the independently enumerated input list, check
+        hashes and run Nanoda.
+      inputs:
+      - local-norm/{extra,seven}/audit.json, extra.rechecked and seven.rechecked
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

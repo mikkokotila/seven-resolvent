@@ -1,0 +1,8 @@
+id: Q-ebb7479fd9f75a95b53f6d1d45400065
+question: Which small test should reject a missing multiplier?
+claim_ids:
+- C-1d57e9aca08050b38aaddd31b08acc41
+- C-0a640fe0522554f89f7071bce62e8bee
+- C-3c03ee37ad8252b297e29145f76076cb
+- C-de690d76614956df8d78c75087638646
+state: open

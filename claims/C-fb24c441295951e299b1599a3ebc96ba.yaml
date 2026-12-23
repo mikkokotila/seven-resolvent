@@ -1,0 +1,40 @@
+id: C-fb24c441295951e299b1599a3ebc96ba
+class: observed_fact
+statement: PR 48 self-approved by bit-mis and merged at 8769588bd832ec72b048c74a7e5a72702bba448c.
+  Local main and remote matched. All 31 affected tests passed with 227 cumulative
+  across 37 modules, no skips. The verified replay archive contains 183 files, 359413427
+  bytes, SHA256 6bc6289d8c86b5caad5f50c4bc0942d57693d17a3eb13ec4cc11e3e68aa0ad33.
+uncertainty: medium
+evidence_ids:
+- E-42862bd2a2055126bb868c681c56fcd7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Five merged PRs 44-48. Local release Adynatos-verified-cubics.zip contains
+        automatic, signed, extra and seven proof folders.
+    observed: {}
+  outcome:
+    name: Merged release and proof archive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 48 self-approved by bit-mis and merged at 8769588bd832ec72b048c74a7e5a72702bba448c.
+        Local main and remote matched. All 31 affected tests passed with 227 cumulative
+        across 37 modules, no skips. The verified replay archive contains 183 files,
+        359413427 bytes, SHA256 6bc6289d8c86b5caad5f50c4bc0942d57693d17a3eb13ec4cc11e3e68aa0ad33.
+  provenance:
+    evidence_ids:
+    - E-42862bd2a2055126bb868c681c56fcd7
+    source_ids:
+    - S-c81a7cccfe405c0882014680cc806dc4
+    derivation:
+      kind: calculated
+      method: Review status, merge exact head, compare trees and all archived bytes.
+      inputs:
+      - local-norm/ProofRecord.md, package48.log and archive checksum
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

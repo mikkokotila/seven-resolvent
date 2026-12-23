@@ -1,0 +1,12 @@
+id: E-8949765ea3e8591d8ca3caadfbb4abb5
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-342e8a26c5105c46bbbfb79721b61ef3
+summary: The imposed plane-offset bound is the only obstacle to recovering these translated
+  frames within the existing direction grammar.
+claim_ids:
+- C-f8025adaed0c538eac67be16081927df

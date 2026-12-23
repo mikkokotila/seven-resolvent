@@ -1,0 +1,13 @@
+id: E-22306ceb9301563ea903cd368ef25f4f
+kind: statement
+summary: A fixed pair sum adds a hypothesis. The verified exclusions quantify over
+  all other choices with that hypothesis.
+source_ids:
+- S-d7ebdf2264bb531b87d0fd337463ef9a
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-856a06b13de6564db6b1f7743c86559b

@@ -1,0 +1,37 @@
+id: C-b14e968fc30f5a508bab758ed468f6b3
+statement: Milfoil guidance at move 92 — The reported proofs exclude specified regions
+  on both signed branches of every target. All fourteen exact residual obligations
+  remain open, leaving existence and impossibility unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-c174e0b9e6dd581797f99fd6fa6897c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 92. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · All seven remain UNKNOWN
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 92 — The reported proofs exclude specified regions
+        on both signed branches of every target. All fourteen exact residual obligations
+        remain open, leaving existence and impossibility unresolved.
+  provenance:
+    evidence_ids:
+    - E-c174e0b9e6dd581797f99fd6fa6897c7
+    source_ids:
+    - S-5ab4f3d82e6250ca82865fb8b7f80e42
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:be7a77c177171841853aa24ca62bcfb60483d12bf3ece03c9d90638ecc9b96e7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

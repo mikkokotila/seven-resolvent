@@ -1,0 +1,13 @@
+id: R-4c3c8bed4089557b80b8ab98202bfe34
+from: C-9cd1309055765bc092cb94608f272bef
+to: C-d958c70559d75ccda76712f656ef29c1
+reason: Proposed by the unfinished source review. The recommendation requires verified
+  parity, degree and class-number restrictions before borrowing the even-degree construction;
+  C11 states those specific source prerequisites.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8422b14794fc5cf881568ea9d9b4cf2b
+- E-d4aa1220363c525491a6bdac57ab521c
+state: active

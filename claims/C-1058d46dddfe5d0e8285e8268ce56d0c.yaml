@@ -1,0 +1,35 @@
+id: C-1058d46dddfe5d0e8285e8268ce56d0c
+statement: 'Adynatos recorded PROVED for ∀ k : ℤ, 0<k → ∀ R : ℤ, SignedCubes.ExactTrial.Projection
+  k R'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d6672079b99f5f68877e0f8f0384d4cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for projection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ k : ℤ, 0<k → ∀ R : ℤ, SignedCubes.ExactTrial.Projection
+        k R'
+  provenance:
+    evidence_ids:
+    - E-d6672079b99f5f68877e0f8f0384d4cb
+    source_ids:
+    - S-ea675ae5f1fa533da274491b3bd8d127
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7f7008c0706979c3555c57a84da0bc46b3e9e19b59d631857386e6889a553145
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

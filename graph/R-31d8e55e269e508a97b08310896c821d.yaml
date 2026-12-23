@@ -1,0 +1,11 @@
+id: R-31d8e55e269e508a97b08310896c821d
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-369d6d003a1057cca2e8853562048d32
+type: dependency
+spec: structural:strong:outward
+reason: The inspection-limited joint-image gap is a specific evidential basis for
+  requiring the actual common local-unit calculation at 3.
+uncertainty: medium
+evidence_ids:
+- E-72c997f9f1b254308708da250dfefea9
+state: active

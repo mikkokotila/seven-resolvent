@@ -1,0 +1,12 @@
+id: E-e4c144fb522d5fe5b9d6200739ae9d5a
+kind: statement
+summary: Can an ideal-class computation in the compositum reduce all degree-one prime
+  obligations to a finite certificate?
+source_ids:
+- S-b5072fa457465b4d8dd13406b6dac402
+independent: false
+limitations:
+- Historical response to move 118. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-de2b27d8986c53f0b6f2f82d664eef60

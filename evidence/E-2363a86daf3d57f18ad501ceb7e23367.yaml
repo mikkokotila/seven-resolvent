@@ -1,0 +1,13 @@
+id: E-2363a86daf3d57f18ad501ceb7e23367
+kind: statement
+summary: Canary export compact carried 14 supported claims and withheld 0 candidates.
+  The source ledger retains 4 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-5d46452c57dd5c3995ddb538b6d79277
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-9e63ffda9f425c7485fb3d0de58c1435

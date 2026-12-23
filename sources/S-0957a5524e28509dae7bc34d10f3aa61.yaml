@@ -1,0 +1,9 @@
+id: S-0957a5524e28509dae7bc34d10f3aa61
+kind: reasoning
+title: Deep replay
+uri: null
+date: null
+locator: global-cubics/final6/audit.json
+excerpt: The current depth six benchmark also yields 13 of 17 proved, 7 controls unknown,
+  identical to depth three on the frozen inputs. Lean and Nanoda passed.
+access: inspected

@@ -1,0 +1,11 @@
+id: E-59a06305d7c2564486ce6de23b38468e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","local_mixed","PROVED","Checked.local_mixed"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-14c8b2c50cde5ca5b668ee02bc8b00b7

@@ -1,0 +1,35 @@
+id: C-251f5969e9925a7d8dcb6fb5cd8b4f76
+class: decision
+statement: can we find similar problems to the three cubes one, where we know they
+  are impossible, and see if adynatos can handle it
+uncertainty: medium
+evidence_ids:
+- E-4d372db03d495de48c3aaa75f851c222
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current request
+    observed: {}
+  outcome:
+    name: Request
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: can we find similar problems to the three cubes one, where we know they
+        are impossible, and see if adynatos can handle it
+  provenance:
+    evidence_ids:
+    - E-4d372db03d495de48c3aaa75f851c222
+    source_ids:
+    - S-22bddf850bda547dabe366fa0921dc92
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current user message
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

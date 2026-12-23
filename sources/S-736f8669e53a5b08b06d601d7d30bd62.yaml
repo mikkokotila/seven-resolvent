@@ -1,0 +1,20 @@
+id: S-736f8669e53a5b08b06d601d7d30bd62
+kind: model
+title: Keep q=71 UNKNOWN and audit the projection first
+uri: null
+date: '2026-12-22'
+locator: sha256:fb3af96772580823d80d98e2d25515a80676de034cc88cfcf4095ead9fdf0262
+excerpt: 'The selected character cancels at 71. The reported relaxed witness loses
+  an integral coordinate constraint, while the projective witness normalizes to fractions.
+  Neither settles the integer question.
+
+  Gödel · Move 185, 2026-12-22. Preserve e185 and d185 through admissions/185.json.
+  The assisted original signed Cassels–Guy theorem reportedly compiles in development
+  Lean. Clean regeneration and Nanoda replay remain pending. Retain 13/17 automatic
+  and 15/17 including verified assisted proofs. At q=71 the selected character cancels,
+  the relaxed witness violates v.b=2v.c and the projective witness has fractional
+  affine normalization. Integer verdict UNKNOWN. General discovery remains unestablished.
+
+  Recommended diagnostic sequence separating mathematical applicability, formal verification
+  and automatic discovery.'
+access: inspected

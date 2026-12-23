@@ -1,0 +1,39 @@
+id: C-1e25cf5d65b45ff4a74fab29381b5c6f
+class: observed_fact
+statement: 'Two failed transfer tests exposed earlier proofs: X^3+3Y^3=7Z^3 closed
+  via dilation, affine 3x^3+4y^3=5 via mod 7 despite a pure_order seed. Kept both
+  controls with explicit route checks and added new transfers with m=13 and affine
+  RHS 1715.'
+uncertainty: medium
+evidence_ids:
+- E-2f40d7e3c23e58e3802946c83215e2ef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proof usage recorded by final proof
+    observed: {}
+  outcome:
+    name: Transfer correction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Two failed transfer tests exposed earlier proofs: X^3+3Y^3=7Z^3 closed
+        via dilation, affine 3x^3+4y^3=5 via mod 7 despite a pure_order seed. Kept
+        both controls with explicit route checks and added new transfers with m=13
+        and affine RHS 1715.'
+  provenance:
+    evidence_ids:
+    - E-2f40d7e3c23e58e3802946c83215e2ef
+    source_ids:
+    - S-55170335bce9531e811a80ba88dfc5d8
+    derivation:
+      kind: calculated
+      method: inspect used theorem names
+      inputs:
+      - global-cubics/ptest2.log, test_pure_order.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

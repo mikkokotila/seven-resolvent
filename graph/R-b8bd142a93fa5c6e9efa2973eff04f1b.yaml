@@ -1,0 +1,11 @@
+id: R-b8bd142a93fa5c6e9efa2973eff04f1b
+from: C-172446a798a950ee9656efc8650a8b7e
+to: C-d232b10963345e27bba648b8ef376416
+type: dependency
+spec: structural:strong:outward
+reason: The real-point substitution uses exactly the positive coefficients 5 and 12
+  in Sato’s displayed homogeneous equation.
+uncertainty: medium
+evidence_ids:
+- E-202b40c8195d5d8b9406b208bfead723
+state: active

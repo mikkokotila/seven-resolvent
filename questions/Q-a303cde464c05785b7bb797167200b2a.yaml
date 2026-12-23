@@ -1,0 +1,11 @@
+id: Q-a303cde464c05785b7bb797167200b2a
+question: Check for any scope error in the deduction on fixed eventually periodic
+  classifiers. Preserve a clear distinction between mathematical notes and replayed
+  certificates.
+claim_ids:
+- C-e6ab0abf7b0b5f66b19e6989f960601f
+- C-fae5cda45c2d56e1b8d300ada55704da
+- C-123f4e54225f581c81e306552037f9d0
+- C-e1ed75b3aa2f587aaf3684368512121d
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

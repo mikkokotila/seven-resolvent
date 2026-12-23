@@ -1,0 +1,40 @@
+id: C-7a5972a99c0e53f083a99f471b6209bf
+statement: Milfoil guidance at move 44 — Trace every permutation of (−5,4,4) at k=3
+  and (−1,−1,2) at k=6 through the proposed all-shifts rule using z=t+jr with every
+  guard intact. Excluding a genuine witness falsifies the rule, while a witness outside
+  every eligible progression exposes a coverage gap for that control.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-efe2ab65a3e15d7d9248b4f1e3adfbff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 44. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · One excluded shift leaves the progression open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 44 — Trace every permutation of (−5,4,4) at k=3
+        and (−1,−1,2) at k=6 through the proposed all-shifts rule using z=t+jr with
+        every guard intact. Excluding a genuine witness falsifies the rule, while
+        a witness outside every eligible progression exposes a coverage gap for that
+        control.
+  provenance:
+    evidence_ids:
+    - E-efe2ab65a3e15d7d9248b4f1e3adfbff
+    source_ids:
+    - S-db9b571c216353dab3d7aca6d50a1377
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0dc657ca52e2eab4511180f708edbf14c2c6f7c1eb6960b2eaca497d75e51466
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-f4728934e9fb5b5e906c4c18639a1456
+kind: derivation
+summary: At d29a61d all four final control proofs use AdynatosStep0 through AdynatosStep3
+  respectively, all from integrality. The three soluble controls are UNKNOWN. Lean
+  and Nanoda passed; separate replay checked 4245 declarations.
+source_ids:
+- S-0792bec9be6155f3aac3bf7150d46f09
+independent: false
+limitations:
+- Use of the step does not preclude other proofs. Corrects the pending result of tracecase16.
+premise_claim_ids: []
+claim_ids:
+- C-77d1c80745fa535b97ea28bd5a4436a1

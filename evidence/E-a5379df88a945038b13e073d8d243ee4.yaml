@@ -1,0 +1,16 @@
+id: E-a5379df88a945038b13e073d8d243ee4
+kind: external
+summary: The explicit family conditions are the finite checks comprising the proposed
+  certificate; no probabilistic or search-failure criterion replaces them.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-AD’s Definition 2 determines
+  the finite family obligations for C02→C07. This is the same definition as E02, not
+  an independent verification of a candidate family.'
+premise_claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13
+claim_ids: []

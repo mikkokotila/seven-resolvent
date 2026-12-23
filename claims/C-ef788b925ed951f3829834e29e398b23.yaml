@@ -1,0 +1,36 @@
+id: C-ef788b925ed951f3829834e29e398b23
+statement: 'Adynatos a1fe564 · feat: certify exhaustive refutations across witness
+  domains (#36)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5b724e1add025cce8f54a68845c022bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos a1fe564 · feat: certify exhaustive refutations across witness
+        domains (#36)'
+  provenance:
+    evidence_ids:
+    - E-5b724e1add025cce8f54a68845c022bd
+    source_ids:
+    - S-a60bbc1988da5d30a85e083b6c96b71f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - a1fe5642bc11f93290e25a5f6b2a70f2d3624e6d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-f0daaac07bdd5e208e2ab8eaae62c8f7
+kind: external
+summary: 'feat: exclude isolated roots with variable divisors and norm descent (#23)'
+source_ids:
+- S-700d206c241f5ccd96d64abe51fc300d
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-2575f3c1fa675eeaa7f9b4673fbb15e5

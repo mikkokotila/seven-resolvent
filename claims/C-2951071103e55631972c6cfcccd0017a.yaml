@@ -1,0 +1,38 @@
+id: C-2951071103e55631972c6cfcccd0017a
+statement: The comparison 125x³ + 355y³ + 284z³ = 2 remained UNKNOWN. The archived
+  local patch and a defect in the cited map leave the published proof unresolved for
+  this project. Neither observation establishes an integer representation.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The source attribution and the unverified functorial and constancy assumptions
+        are separate from the formal local calculation.
+    observed: {}
+  outcome:
+    name: Qualification for q = 71
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The comparison 125x³ + 355y³ + 284z³ = 2 remained UNKNOWN. The archived
+        local patch and a defect in the cited map leave the published proof unresolved
+        for this project. Neither observation establishes an integer representation.
+  provenance:
+    evidence_ids:
+    - E-3208bd8b53505730872fc25babeaa035
+    source_ids:
+    - S-917c8794e4275b4c9da6a9cb8eec3626
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - transfer/report.md and bench53/audit.json / primeC
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

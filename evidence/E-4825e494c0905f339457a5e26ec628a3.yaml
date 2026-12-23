@@ -1,0 +1,12 @@
+id: E-4825e494c0905f339457a5e26ec628a3
+kind: external
+summary: 'feat: compile and verify formal problem manifests in Adynatos (#9)'
+source_ids:
+- S-166c1ed78c4957809acc1d56de35fe0a
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-5331373411845ce09af730c6c51742a8

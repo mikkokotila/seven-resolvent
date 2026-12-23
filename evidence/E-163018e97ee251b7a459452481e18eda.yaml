@@ -1,0 +1,14 @@
+id: E-163018e97ee251b7a459452481e18eda
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","moving_leading","PROVED","AdynatosClaim_moving_leading"],["audit175","moving_leading","PROVED","AdynatosClaim_moving_leading"],["audit174","moving_leading","UNKNOWN",null]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-4f1332dc3df2552cbe96006f807be4c2
+- S-815e0cba4f8753398951af31c115606f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-3f10380f96a45025a93aa7ccbef1b6df

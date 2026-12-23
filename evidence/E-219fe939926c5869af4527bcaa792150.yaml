@@ -1,0 +1,11 @@
+id: E-219fe939926c5869af4527bcaa792150
+kind: external
+summary: Sergeev separates pure cubic cases by the splitting of three in the base.
+source_ids:
+- S-7e090302de34510a8bd276361e6aac58
+independent: false
+limitations:
+- The base here is cubic.
+premise_claim_ids: []
+claim_ids:
+- C-f811b2762f995c25b7b551158e54e7bd

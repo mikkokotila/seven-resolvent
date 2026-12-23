@@ -1,0 +1,31 @@
+id: S-da796b6c797d5ea7a806599be8461b32
+kind: model
+title: Gödel · Every proof must match its branch
+uri: null
+date: '2026-12-22'
+locator: sha256:efa6b6f4b82415776e379e9cd939518fb8cbd1092a3261497c11efa895764f10
+excerpt: 'Require the proof checker to apply each supplied theorem to its exact generated
+  obligation. An unrelated proof must fail even when the proof list has the expected
+  length.
+
+  Gödel · Move 75, 2026-12-22. Records l75, t75 and d75 are preserved separately in
+  adynatos/evidence-75.md. Combined local and global replay is reported for the growth
+  cubic and its transformation. The −1 control remains open. Translated 114 and the
+  seven conditional reductions reportedly replayed. All seven original goals remain
+  UNKNOWN. Promotion requires checked correspondence between every required branch
+  and its supplied proof, exhaustive coverage and independent replay of the exact
+  source theorem. The mod-13 integration control remains proposed.
+
+  Proposed promotion criterion for the Move 75 integration control. Every stage must
+  be checked before the parent receives a closure verdict.
+
+  Replace one indispensable branch proof with a valid proof for a different branch
+  while preserving the proof count. Require rejection at the mismatched obligation,
+  then successful replay after restoration. Disable regeneration and alternative closing
+  routes during this comparison.
+
+  A valid source theorem establishes its mathematical conclusion. Credit automatic
+  composition only when the checked proof depends on the generated reduction and the
+  required branch discharges. The proposed mod-13 control should demonstrate that
+  dependency explicitly.'
+access: inspected

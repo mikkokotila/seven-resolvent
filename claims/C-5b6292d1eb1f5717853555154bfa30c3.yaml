@@ -1,0 +1,37 @@
+id: C-5b6292d1eb1f5717853555154bfa30c3
+class: derived_inference
+statement: Sonn (2009, proposition proof) states that a monic polynomial f ∈ Z[x]
+  has a root modulo every positive integer if and only if f has a root in Q_p for
+  every finite prime p.
+uncertainty: medium
+evidence_ids:
+- E-780e72fae77e5601824a6b2ed0d848f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sonn (2009, proposition proof) states that a monic polynomial f ∈ Z[x]
+        has a root modulo every positive integer if and only if f has a root in Q_p
+        for every finite prime p.
+  provenance:
+    evidence_ids:
+    - E-780e72fae77e5601824a6b2ed0d848f8
+    source_ids:
+    - S-83d9a0064ebc524480de5da46cd71ece
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

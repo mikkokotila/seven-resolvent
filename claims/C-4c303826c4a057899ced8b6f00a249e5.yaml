@@ -1,0 +1,34 @@
+id: C-4c303826c4a057899ced8b6f00a249e5
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 114 2 []
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-822d81cca7f75901b769c605f2a154ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 114 2 []
+  provenance:
+    evidence_ids:
+    - E-822d81cca7f75901b769c605f2a154ae
+    source_ids:
+    - S-9855c16c7db45efeb418915fd8508516
+    - S-45c6b8bffce65f1aa4c034d2101fd9d7
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0d1d7e02a78548bc038bff29b0f801795e9e810e53850a2041dd37433ff8cddc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

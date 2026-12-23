@@ -1,0 +1,13 @@
+id: E-7e64c54b9b4e5595aeea8a0565a13e29
+kind: derivation
+summary: Both leftZero and rightZero now compile without an assumption of being a
+  local unit. The nonunit branches are closed separately. No global class conclusion
+  follows yet.
+source_ids:
+- S-6aa2a9f426715851afb35ea00c1bbb12
+independent: false
+limitations:
+- An ideal generator may differ from that element by a unit.
+premise_claim_ids: []
+claim_ids:
+- C-f3094eff06a5574ab24b4fdf2ea630b1

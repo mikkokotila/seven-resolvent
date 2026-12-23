@@ -1,0 +1,41 @@
+id: C-b1cd4e608b7553ff8009351f1c3f43b3
+class: observed_fact
+statement: PR 49 merged at 2af9aef2b489747cc5b249526f908eae58338925 after 51 tests
+  across nine modules, bit-mis self-approval, and no open threads or configured CI.
+  Original Cassels–Guy affine statement exactly matches the benchmark and passes Lean
+  and Nanoda twice, 72107 declarations. Eight of nine initial misses are now certified,
+  five automatic and three assisted.
+uncertainty: medium
+evidence_ids:
+- E-896dff0598eb5954a92be5378a2dfc98
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Signed integer benchmark, 16/17 in total including previous results.
+    observed: {}
+  outcome:
+    name: Cassels–Guy verified
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 49 merged at 2af9aef2b489747cc5b249526f908eae58338925 after 51 tests
+        across nine modules, bit-mis self-approval, and no open threads or configured
+        CI. Original Cassels–Guy affine statement exactly matches the benchmark and
+        passes Lean and Nanoda twice, 72107 declarations. Eight of nine initial misses
+        are now certified, five automatic and three assisted.
+  provenance:
+    evidence_ids:
+    - E-896dff0598eb5954a92be5378a2dfc98
+    source_ids:
+    - S-66077a46f7545776a8395f9cc0ee7da1
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda 0.4.31 export and recheck; remote PR inspection
+      inputs:
+      - cassels/global49/audit.json, global49.recheck, audit49.py, PR49
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

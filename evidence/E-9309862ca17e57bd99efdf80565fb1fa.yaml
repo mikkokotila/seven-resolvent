@@ -1,0 +1,12 @@
+id: E-9309862ca17e57bd99efdf80565fb1fa
+kind: statement
+summary: The separate checker accepted the arithmetic invariant for Exchange-001-0
+  over 30 transition obligations and rejected all three altered controls.
+source_ids:
+- S-b149f35abd8a5b9fb42c58537778210d
+independent: false
+limitations:
+- Checker transcript for the selected benchmark instance at cap 256.
+premise_claim_ids: []
+claim_ids:
+- C-36e13d0e2e0853adaed853cd9a8c1cb0

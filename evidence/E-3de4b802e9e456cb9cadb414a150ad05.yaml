@@ -1,0 +1,13 @@
+id: E-3de4b802e9e456cb9cadb414a150ad05
+kind: statement
+summary: Canary export godel carried 19 supported claims and withheld 3 candidates.
+  The source ledger retains 3 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-75d24a8260b95cd88ecef8a3fa3cf02b
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-bc10854cded952869bd49919debbbba5

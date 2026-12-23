@@ -1,0 +1,12 @@
+id: R-3c4d78f771ab5e67bb95be7aa3d93bf6
+from: C-7d05a7fa06f05b17aed6ce439701b920
+to: C-2b231f10917053e29a018832cf06da45
+reason: The Milfoil evidence explicitly lists this premise for its forecast. The inference
+  is conditional on that premise.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-6aa72cb642bf51568aac4505bf3189c1
+- E-fac77ea2c6c05c1cafc3b0d3e1a3ed68
+state: active

@@ -1,0 +1,37 @@
+id: C-083882591a69532b97480a44b89dc5d5
+class: observed_fact
+statement: Lean accepted the generated three new substitutions in scratch after changing
+  the cast lemma and variable rendering. A full automatic run is in progress. Existing
+  Nietslov records inspected contained no matching instance.
+uncertainty: medium
+evidence_ids:
+- E-b89bd1a3e42d511f96b19113d2af6fbf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local development only
+    observed: {}
+  outcome:
+    name: Substitution compilation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted the generated three new substitutions in scratch after changing
+        the cast lemma and variable rendering. A full automatic run is in progress.
+        Existing Nietslov records inspected contained no matching instance.
+  provenance:
+    evidence_ids:
+    - E-b89bd1a3e42d511f96b19113d2af6fbf
+    source_ids:
+    - S-5d8435e2570f57189dc8f71bab8eda76
+    derivation:
+      kind: calculated
+      method: Lean on generated intermediate propositions
+      inputs:
+      - transfer/CheckPair.lean and engine/paired_forms.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

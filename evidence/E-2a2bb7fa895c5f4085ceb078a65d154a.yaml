@@ -1,0 +1,15 @@
+id: E-2a2bb7fa895c5f4085ceb078a65d154a
+kind: derivation
+summary: A trace audit of the first four valid proofs showed that two originally used
+  existing residue checks. The new scaled case used the gap rule with multiplier 4;
+  the first test had expected 2. A proof of impossibility alone would not demonstrate
+  use of the new method.
+source_ids:
+- S-7710844628ac523dacf15831cf770d0f
+independent: false
+limitations:
+- Revision preserves prior results as mathematical proofs but corrects their method
+  attribution.
+premise_claim_ids: []
+claim_ids:
+- C-d74b56c92f1d57ab969f37e8fc088c32

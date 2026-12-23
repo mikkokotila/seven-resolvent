@@ -1,0 +1,37 @@
+id: C-845c37f21f23558e9c170f981f4fc81e
+class: observed_fact
+statement: LocalFiltration.cover and lift elaborated with no diagnostics. They turn
+  an index dividing any prime, a nilpotent modulo q, and finite backward implications
+  into coverage of the full integer ring.
+uncertainty: medium
+evidence_ids:
+- E-edcc116f613f52fca756bc2c001cbe20
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Generic number field. Predicate and precision supplied by caller.
+    observed: {}
+  outcome:
+    name: Full ring cover
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: LocalFiltration.cover and lift elaborated with no diagnostics. They turn
+        an index dividing any prime, a nilpotent modulo q, and finite backward implications
+        into coverage of the full integer ring.
+  provenance:
+    evidence_ids:
+    - E-edcc116f613f52fca756bc2c001cbe20
+    source_ids:
+    - S-25b40df6a4925facbe19cd08c2fe2f80
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/LocalFiltration.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

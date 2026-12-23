@@ -1,0 +1,22 @@
+id: E-15697984ae685641a3b417510025b7ff
+kind: external
+summary: Remark 1.10 identifies the two classes over F_1 and F_2, displays their representing
+  ratios, and attributes to the 1987 CKS treatment lifts in Br(S) with opposite signs.
+  The equality is asserted only for those reported lifts, not arbitrary choices differing
+  by constant classes and not classes over the compositum E.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-2f5abe45d59659eab22cbe410d511c65
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C09; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-9ff0d23a985b5b28b7d8e8e8436c6d9d

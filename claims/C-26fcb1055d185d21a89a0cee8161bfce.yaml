@@ -1,0 +1,37 @@
+id: C-26fcb1055d185d21a89a0cee8161bfce
+statement: Milfoil guidance at move 151 — Include every prime ideal of norm exactly
+  B. The numerical certificate must establish M < B+1, and equality at B+1 leaves
+  the cutoff unjustified.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0ea3f299f19b54738d6a6533f30230a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 151. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The norm cutoff must include equality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 151 — Include every prime ideal of norm exactly
+        B. The numerical certificate must establish M < B+1, and equality at B+1 leaves
+        the cutoff unjustified.
+  provenance:
+    evidence_ids:
+    - E-0ea3f299f19b54738d6a6533f30230a9
+    source_ids:
+    - S-77a85948c7925893a5d5eff2c866559e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6a0a24aff9e057840084d79f5ba9bfd114bee3036dd02515a9f436ea3bc2ddc1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

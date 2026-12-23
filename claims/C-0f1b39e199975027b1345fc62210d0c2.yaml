@@ -1,0 +1,34 @@
+id: C-0f1b39e199975027b1345fc62210d0c2
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^3=x^6+2*x+27 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8dfa276f0f42575d8be14808b645b8dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_zero
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^3=x^6+2*x+27 → False'
+  provenance:
+    evidence_ids:
+    - E-8dfa276f0f42575d8be14808b645b8dc
+    source_ids:
+    - S-47656e828759547d818d520a39762f00
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0546a7ee0c37e46457e78b84ea374824736a67ad935e3b19d20303700863620a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

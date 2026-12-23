@@ -1,0 +1,12 @@
+id: Q-663f6e35e1485d64802e9bfaf275c3fc
+question: Does the proposed inference survive a scaled witness? Require explicit use
+  of integer structure and coverage of the original domain. A scale-sensitive step
+  alone proves nothing about global impossibility.
+claim_ids:
+- C-5b931bb7d20859b4909fd43bf852b643
+- C-60e31f6d666b52eda424d9e451102aca
+- C-8d25f5e04e2659efaacd56e6cbd9b716
+- C-818f856f7a3756ec861c2ca4bcc641af
+- C-fada177f3143537d81f4892b4c123dde
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

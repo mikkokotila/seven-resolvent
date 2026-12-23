@@ -1,0 +1,12 @@
+id: E-cb9a78c008e85ccab02fb827301bb634
+kind: statement
+summary: Canary arithmetic literature review admitted C01,C03,C04,C05,C09,C10,C11,C12,C13,C14,C16,C18,C20.
+source_ids:
+- S-86b12b0e86bd5270925e763a12e0a429
+independent: false
+limitations:
+- 'Withheld from the entire review: C02,C06,C07,C08,C15,C17,C19,C21. Original schema
+  1.0 retained. Local 1.5 envelopes added and validated. No claim of independent replication.'
+premise_claim_ids: []
+claim_ids:
+- C-fc10093622a75ab9845dcb304fc8f749

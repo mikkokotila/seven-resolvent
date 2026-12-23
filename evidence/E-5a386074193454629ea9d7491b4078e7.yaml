@@ -1,0 +1,26 @@
+id: E-5a386074193454629ea9d7491b4078e7
+kind: external
+summary: 'For a*u1^3+a*u2^3+c*u3^3=d over Q with a,c,d∈Q*, k=Q(ω), ω a fixed primitive
+  cube root, B=(d/c,(u1+ω*u2)/(u1+u2))_ω and B′=Cor_{k/Q}B, Lyczak, Mitankin and Uppal
+  (2026, section 4.3 and Lemma 5.1) compute inv_p B′ as Σ_{w|p} inv_w B: at split
+  p≡1 (mod 3), a chosen embedding k→Q_p instead evaluates (d/c,(u1+ω*u2)/(u1+ω^2*u2))_ω
+  at that place; at p=3 or p≡2 (mod 3), the sum has one place, using a chart with
+  defined, nonzero symbol entries.'
+source_ids:
+- S-491ad04c76035f0c859cfcf423a5e322
+- S-0c7148bb49fb508d8a786f459c848331
+- S-6753899215c05895a2d24a9f12c67b69
+- S-7df069fbf6da589e8bbdb64f421c0e68
+- S-88230b03016d5973858764edcb588cc9
+- S-82f38819585450f6834cba2527d8cfd0
+- S-a5f1b2be9cf755a098d78787635d1f30
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Lemma 5.1 and the
+  corestriction identity in section 4.3. This evidence reuses the mathematical source
+  family LMU2026 represented by E02, E22, EL20 and EL24; it is not an independently
+  observed or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-4ec21903382c54ad95c3ef4f6b6f1911

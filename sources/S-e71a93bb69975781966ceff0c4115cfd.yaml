@@ -1,0 +1,20 @@
+id: S-e71a93bb69975781966ceff0c4115cfd
+kind: model
+title: Certify simultaneous prime lifts first
+uri: null
+date: '2026-12-22'
+locator: sha256:397126d311f03a2176c81fd0e9bbcf6a9d9f0543bb17ee82933997d6fb732745
+excerpt: 'Require a certified common residue map for every required root pair. Separate
+  root evaluations alone leave the existence of a matching degree-one prime unproved.
+
+  Gödel · Move 145, 2026-12-22. Preserve e145 and r145 through admissions/145.json.
+  Three valid certificates and three rejected mutations are reported, alongside finite
+  represented-input regressions. Independent replay of the new work remains unconfirmed.
+  Prioritize certified simultaneous degree-one lifts for the universal compatibility
+  argument. Retain separate principal vanishing, class coverage and generator obligations.
+  Preserve 13 reported engine proofs among 17 frozen targets, q=71 as the obstruction
+  control and all seven original denominator-one goals as UNKNOWN.
+
+  Proposed proof dependencies for a required root pair. Every uncovered obligation
+  keeps the corresponding application open.'
+access: inspected

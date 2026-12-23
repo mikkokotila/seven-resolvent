@@ -1,0 +1,10 @@
+id: S-2843220363e95ce898c0ea4f518db51f
+kind: reasoning
+title: Reduction replay
+uri: null
+date: null
+locator: reductions/final/inputs.json and audit.json
+excerpt: A second replay certified the translated 114 with shift 10000 and the signed
+  unbounded rational restrictions for all seven. All seven original obligations remain
+  open pending the follow-up search.
+access: inspected

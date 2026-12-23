@@ -1,0 +1,37 @@
+id: C-8b95a3065bcc5c9b854ce5e6c46e6073
+statement: Milfoil guidance at move 103 — C10 is decisive. An integral chart exclusion
+  leaves rational coordinates with denominators and points at infinity uncovered.
+  The reported projective exclusion does imply the benchmark’s integer exclusion.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e7ac639df4d35160a7df8733a1a37a7a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 103. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · C10 limits inference from the integer chart
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 103 — C10 is decisive. An integral chart exclusion
+        leaves rational coordinates with denominators and points at infinity uncovered.
+        The reported projective exclusion does imply the benchmark’s integer exclusion.
+  provenance:
+    evidence_ids:
+    - E-e7ac639df4d35160a7df8733a1a37a7a
+    source_ids:
+    - S-f15be8a245955f50882201cc3e90796d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:857afcf221ab0251d65b277626e959fd8608f67692b7f1ae7f0227d9837bbef6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

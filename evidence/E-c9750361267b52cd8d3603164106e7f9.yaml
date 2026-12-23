@@ -1,0 +1,15 @@
+id: E-c9750361267b52cd8d3603164106e7f9
+kind: derivation
+summary: Checked.limit114, limit390, limit627, limit633, limit732, limit921 and limit975
+  now prove for all bounds and all finite lists of valid fixed-modulus projection
+  certificates that arbitrarily large positive totals survive together. Each uses
+  the earlier ThreeCubes.Passes theorem and the actual Product.projection checker.
+source_ids:
+- S-0636ce98577a5eabb01c72cbb4500168
+independent: false
+limitations:
+- This rules out a method. The remaining totals need not represent a solution. It
+  does not show independence or eliminate exact unbounded arguments.
+premise_claim_ids: []
+claim_ids:
+- C-6618ceb4db9b569086b726a9c4777cb7

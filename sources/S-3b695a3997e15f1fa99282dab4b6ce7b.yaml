@@ -1,0 +1,10 @@
+id: S-3b695a3997e15f1fa99282dab4b6ce7b
+kind: conversation
+title: Universal projection
+uri: null
+date: null
+locator: feat/scale-witnesses based on d08686c
+excerpt: Combine a discovered linear factor and its univariate residual with automatic
+  dilation descent to show the homogeneous form has no rational root. Prove the bound
+  for all common divisors and three pairs simultaneously.
+access: inspected

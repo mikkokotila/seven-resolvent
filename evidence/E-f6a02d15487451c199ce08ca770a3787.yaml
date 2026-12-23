@@ -1,0 +1,25 @@
+id: E-f6a02d15487451c199ce08ca770a3787
+kind: external
+summary: The reduction lemmas transfer locally compatible but globally impossible
+  modular systems from the minimal obstruction families to arbitrary cyclic schemas.
+source_ids:
+- S-ffe9fce6a77f55a893d09a010ce67c4b
+- S-36e616f68add5338953949d5c604bcb4
+- S-cd3e0891a7cb5e0095420600d0127b19
+- S-a89cce5957875e27b124dac26482a466
+- S-e77b452204b75eaeae362d89a8b8be61
+- S-9e6697b711865ee08edbef7dc9b02f49
+- S-45343cbf333a50c4a47efde93b7c828e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+- 'Original evidence premises excluded: C13, C14. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-cb30024a989f5868b4994f06f2162b5a
+claim_ids:
+- C-2acb1aa0315d5b7dae9ed704dfc0f770

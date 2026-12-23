@@ -1,0 +1,14 @@
+id: E-95c570f35273535fbf53dca92087758a
+kind: derivation
+summary: Local additive ZMod 3 characters on p-units that are determined by some p
+  power should factor through p if p is not three and through 9 otherwise. For x=y+p^k*v
+  correct y by u*v so its cube matches x*y² mod p^(k+1), using 3u=p^k at three or
+  inverse 3 mod p elsewhere.
+source_ids:
+- S-d90fe12d4e9a5f8ea9cade151c441985
+independent: false
+limitations:
+- No claim about arbitrary functions at larger precision or integral existence.
+premise_claim_ids: []
+claim_ids:
+- C-1f1f4b7def7e56ab8c321f68d6dc3b60

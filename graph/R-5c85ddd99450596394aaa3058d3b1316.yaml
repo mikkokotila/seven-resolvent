@@ -1,0 +1,10 @@
+id: R-5c85ddd99450596394aaa3058d3b1316
+from: C-047c17ef218751fc82ee99f46b0d81ac
+to: C-824cde152fe85aa39ea560fd371c97af
+type: dependency
+spec: structural:weak:outward
+reason: Evidence E25 records C12 as a premise for C25.
+uncertainty: high
+evidence_ids:
+- E-3097be8ae5b4580981d2b1cad8829356
+state: active

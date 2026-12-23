@@ -1,0 +1,13 @@
+id: E-c1bdd6f838ac5dff921054d99f7de710
+kind: derivation
+summary: A preliminary tangent line parameter search found candidate X/D between adjacent
+  integers on t<=0 and t>=1 for six targets. 633 failed the first search.
+source_ids:
+- S-7b7de3d5a70a576bb0582a764b157ec9
+independent: false
+limitations:
+- Python filter only. Earlier fixed charts and scaled long division probes gave only
+  tail criteria.
+premise_claim_ids: []
+claim_ids:
+- C-defab4dd71d95f5cb6732d285c20a30d

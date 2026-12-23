@@ -1,0 +1,13 @@
+id: E-a33242b9ff5a5ef381d5664a93e4c091
+kind: derivation
+summary: PR 50 merged as 0be4cf4d776801f6dd8e4c27f1508a2273946bce on top of 2af9aef
+  after bit-mis disclosed self-approval. Local main matches the reviewed tree. No
+  remote CI or unresolved threads.
+source_ids:
+- S-dee59304cf635dea892226883cbef9e6
+independent: false
+limitations:
+- Testing and approval were local and self-reviewed.
+premise_claim_ids: []
+claim_ids:
+- C-7fd506abf3975fd4a2199561dbdf872d

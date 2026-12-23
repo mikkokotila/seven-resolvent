@@ -1,0 +1,11 @@
+id: S-b07e18ec1cab5b1db55a76e6e090cd92
+kind: reasoning
+title: Character barrier checked
+uri: null
+date: null
+locator: cassels/shadow50/audit.json and shadow50.recheck
+excerpt: Both checks passed on all five exported method theorems with 5577 declarations,
+  including projectedCharacters, for arbitrary positive or zero finite exponents and
+  all functions satisfying the local-unit assumptions. The result contains no cubic
+  refutation.
+access: inspected

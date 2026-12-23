@@ -1,0 +1,37 @@
+id: C-708ec108087651c0931fafd33a7ef15d
+class: derived_inference
+statement: Matched depth three tests on ten claims with only the new detector toggled
+  closed three without and six with. Both rechecked, including variable and quartic
+  only with the new detector. Four represented controls remained open.
+uncertainty: medium
+evidence_ids:
+- E-9b9f2adf4ac95b2ca7806b1697ec0c0a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Same local build and inputs
+    observed: {}
+  outcome:
+    name: Coupled ablation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Matched depth three tests on ten claims with only the new detector toggled
+        closed three without and six with. Both rechecked, including variable and
+        quartic only with the new detector. Four represented controls remained open.
+  provenance:
+    evidence_ids:
+    - E-9b9f2adf4ac95b2ca7806b1697ec0c0a
+    source_ids:
+    - S-17bf2f6f0fcd5fdd95b2fca8aba5e965
+    derivation:
+      kind: calculated
+      method: Compare outputs after Lean and Nanoda
+      inputs:
+      - coupled/with/audit.json and coupled/without/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

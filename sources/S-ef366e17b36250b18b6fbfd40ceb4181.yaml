@@ -1,0 +1,12 @@
+id: S-ef366e17b36250b18b6fbfd40ceb4181
+kind: reasoning
+title: Proposed cubic descent
+uri: null
+date: null
+locator: global-cubics/PureRing.lean, PureCommon.lean, PureFactor.lean and pure.py
+excerpt: For a primitive A=X+Yα in a cubic order α³=d with N(A)=m Z³ and Y coprime
+  to Z, seek B of least positive norm subject to AB=ZD. Pigeonhole bounds this norm
+  by 6d Z². If Z² divides N(B) and every root at primes up to 6d has a norm-p lift,
+  try to prove N(B)=Z² by simultaneous common factor removal. Then C=A B³/Z³ should
+  be integral with norm m.
+access: inspected

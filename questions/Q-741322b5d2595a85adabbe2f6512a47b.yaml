@@ -1,0 +1,10 @@
+id: Q-741322b5d2595a85adabbe2f6512a47b
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/transfer/regression_paired/audit.json?
+claim_ids:
+- C-c1a6b522d33855b6acac948d1a6ddf33
+- C-19270af878895155b228958e1f4dd624
+- C-3e4942251b1053c68f61954c64eb7101
+- C-3a6fcbb652f05dd6b53d899e2b49a440
+- C-c0451c472a515183b34f7c9dd364304e
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

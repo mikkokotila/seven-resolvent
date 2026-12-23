@@ -1,0 +1,13 @@
+id: E-6a53e62088ad5d25b3cd3c9872c331f1
+kind: derivation
+summary: Exploratory equal norm character relation in pure cubic orders for 2 and
+  10 survived a finite sample. Proposed obstruction separates q=17,53 but does not
+  separate 71, which suggested this countercheck.
+source_ids:
+- S-7036cfde27075f3985189776e566c54a
+independent: false
+limitations:
+- No general proof of the relation or integer obstruction
+premise_claim_ids: []
+claim_ids:
+- C-2c7b7a77dcb954f4871db3f752d83f8c

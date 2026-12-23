@@ -1,0 +1,21 @@
+id: E-e26a97fe3cef52f487dea2969493ad5e
+kind: statement
+summary: 'Source fidelity: the specified sections provide a source-reported nonzero-sum
+  example with an unresolved printed map, restricted single-field arithmetic lemmas
+  and a counting comparison that assumes existence. They do not execute the displayed
+  exhaustive two-field classification. The conclusion states its own question and
+  section-level inspection scope and makes no literature-wide absence claim. E18 records
+  C03, C09, C11, C14, C16, C17, C25 and C26; L35–L40/L42/L44 preserve those dependencies.
+  Four publications is a publication count, not four independent corroborations. The
+  summary restates this claim rather than adding an unbound conclusion. Freshness:
+  historical policy and null composite source date are defensible for this fixed deduction;
+  no scheduled horizon is asserted.'
+source_ids:
+- S-573997b14a1858069e872facc65b668f
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-4b36257fcdeb5d01b51bb6ae6770f466

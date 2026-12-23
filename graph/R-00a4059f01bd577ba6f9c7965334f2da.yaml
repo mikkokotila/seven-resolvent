@@ -1,0 +1,11 @@
+id: R-00a4059f01bd577ba6f9c7965334f2da
+from: C-af137e9e1fdd5e9c8599b4a8a860985d
+to: C-9c072a2324835951aa4f754b90b1180e
+reason: Isolated roots need exclusion even when the quotient is no longer fixed.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-eaed6dfaad8f59ccbae4968ca066563b
+- E-6651ff36f50e5324af4ee4f6696f1841
+state: active

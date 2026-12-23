@@ -1,0 +1,37 @@
+id: C-a6b9fb75454b5f3cb062b6ab95272ba1
+statement: Milfoil guidance at move 154 — The size bound is the most directly generalizable
+  remaining hypothesis. Moves 130 and 152 already report the numerical cutoff and
+  discriminant ingredients needed for a reusable certificate.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2612c6f60a0f5336b5053844a8eccd67
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 154. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Generalize the size bound first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 154 — The size bound is the most directly generalizable
+        remaining hypothesis. Moves 130 and 152 already report the numerical cutoff
+        and discriminant ingredients needed for a reusable certificate.
+  provenance:
+    evidence_ids:
+    - E-2612c6f60a0f5336b5053844a8eccd67
+    source_ids:
+    - S-8eedd6f3672f5470a4f8490a1922177e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:fb78d3f8cb467d603c0bf5c679fbf15db800bce92e394744038d4c9f966abdfc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

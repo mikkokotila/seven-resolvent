@@ -1,0 +1,13 @@
+id: E-65992b1644c75b26b3002d47efb3d5ae
+kind: statement
+summary: Results by export, case, status and theorem · [["audit37","quartic","PROVED","AdynatosClaim_quartic"],["audit189","quartic","UNKNOWN",null]]
+source_ids:
+- S-7aeeaa02fb97582c8795f389dee4f344
+- S-4830ffd165335f04b625a28b6c54d879
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-7361b71e442d5c1d83fc000afe480d6b

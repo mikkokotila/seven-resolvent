@@ -1,0 +1,39 @@
+id: C-5abcf9660d115339bafe6346f3e62c7c
+statement: Milfoil guidance at move 204 — The repair changes one adelic component
+  while preserving every Brauer invariant. Conditional on Proposition 8.3 as reported,
+  it contradicts Proposition 8.11’s emptiness assertion at q=71. Integral solvability
+  remains UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-cda8aff030eb5a77840cd1ae3990a44f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 204. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The single-place repair is conditionally sound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 204 — The repair changes one adelic component
+        while preserving every Brauer invariant. Conditional on Proposition 8.3 as
+        reported, it contradicts Proposition 8.11’s emptiness assertion at q=71. Integral
+        solvability remains UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-cda8aff030eb5a77840cd1ae3990a44f
+    source_ids:
+    - S-8721189b4a365c8cbeb1e7dd26cf3c27
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:e98c7502e3e661eb165d1b613219fa7a72e5d519af54787e36aa5a4b8a51c8cc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

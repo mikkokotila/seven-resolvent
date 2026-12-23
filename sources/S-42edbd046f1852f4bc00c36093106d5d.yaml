@@ -1,0 +1,31 @@
+id: S-42edbd046f1852f4bc00c36093106d5d
+kind: model
+title: Gödel · Compatible residues survive exact integer exclusion
+uri: null
+date: '2026-12-21'
+locator: sha256:ab1bc30d1ff854dc285c799c4af33a9a9dd4d5045f1c20f7e1c5627c23fe1a2b
+excerpt: 'The growing equation admits one compatible family of answers at every positive
+  modulus. Exact integer discreteness excludes solutions to that very same equation.
+
+  Adynatos move 21, 2026-12-21. Gödel phase. All five supplied records, their IDs,
+  limitations and Resolvent 1.5 envelope references are preserved in adynatos/evidence-21.md.
+  The growing equation admits an explicit compatible modular strategy while exact
+  integer discreteness excludes solutions. For the seven targets, the reported Primitive.seven
+  theorem supplies finite compatibility through denominator inversion. Compactness
+  would yield a compatible family for each target. These are semantic arguments without
+  fresh formal verification. The calculus, preservation proofs and selector remain
+  pending. The second Canary audit is pending. All seven denominator-one questions
+  remain open.
+
+  An informal semantic comparison of the growing benchmark supplied in move 11. Both
+  branches start from exactly the same equation.
+
+  The reported Primitive.seven theorem supplies a scaled witness whose denominator
+  is invertible modulo any prescribed common multiple. Reducing the normalized tuple
+  gives simultaneous answers to every finite collection of modular requirements.
+
+  A finite refutation is excluded only after checking that every allowed inference
+  preserves witness satisfaction, every exhaustive split retains a compatible child
+  and every closed leaf rejects compatible witnesses. Declaring rules truth-preserving
+  leaves the substantive verification unfinished.'
+access: inspected

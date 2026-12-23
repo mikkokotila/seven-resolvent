@@ -1,0 +1,12 @@
+id: E-1e5886908b5553c1829fdec8061608d9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit49","control_positive","UNKNOWN",null]]
+source_ids:
+- S-47656e828759547d818d520a39762f00
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-a48f2dcfa9ca568b9658bbb500c17701

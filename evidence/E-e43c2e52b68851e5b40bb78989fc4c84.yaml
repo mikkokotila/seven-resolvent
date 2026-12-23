@@ -1,0 +1,13 @@
+id: E-e43c2e52b68851e5b40bb78989fc4c84
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-47a2fb2f81455038a328d8499851a0bf
+source_ids:
+- S-d6df3d0638d85a99b77702eebc399f1d
+summary: At least one baseline remainder produces a replayable exhaustive refutation
+  using only the frozen rules.
+claim_ids:
+- C-98a1cde5222955748652dff4231dc2c2

@@ -1,0 +1,13 @@
+id: E-ed8a9d6b8f9f501a9c3bc357e1cbd548
+kind: external
+summary: Section 4.3 defines r=st and rβ=ω²β. Table 2 retains a term involving r(ε)/ε
+  at 3. Lemma 8.7 takes ε in Q(β) with norm −5q, while the proof of Proposition 8.8
+  says r fixes ε. This fixedness is independent of the chosen local point.
+source_ids:
+- S-31b2946f3ce85a5cb4bc6f81781abaf3
+independent: false
+limitations:
+- No value for the omitted local symbol has yet been inferred
+premise_claim_ids: []
+claim_ids:
+- C-f3cf0f80b98f5b7bbab590b54eaebe58

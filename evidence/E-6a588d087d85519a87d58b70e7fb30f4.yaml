@@ -1,0 +1,13 @@
+id: E-6a588d087d85519a87d58b70e7fb30f4
+kind: derivation
+summary: All seven explicit non-solutions certified in survive14 fail a simple mod
+  7 comparison. For 114 the error is -841500, not divisible by 7. With s=-170 and
+  z=74 the required 4q-s² is -19368, negative.
+source_ids:
+- S-dc04caa37f3e5e8d8e599e9f9344c8f1
+independent: false
+limitations:
+- They show the limit of the projections alone. None survives the whole prior filter.
+premise_claim_ids: []
+claim_ids:
+- C-416a43c2ce3e50c6bea3a647cce8e63f

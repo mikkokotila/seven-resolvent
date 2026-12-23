@@ -1,0 +1,12 @@
+id: E-6c51c2ea7f3856e19487790e4c14d7c3
+kind: derivation
+summary: For every integer k the integer three-cube equation is equivalent to k being
+  a cube or there existing integer z,s,q,w with s nonzero, s q=k−z³ and 4q=s²+3w².
+source_ids:
+- S-25d559c5ff7e59f58e68832610a14bf8
+independent: false
+limitations:
+- This is a reformulation. No exclusion follows by itself.
+premise_claim_ids: []
+claim_ids:
+- C-5b931bb7d20859b4909fd43bf852b643

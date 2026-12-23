@@ -1,0 +1,12 @@
+id: E-52cae09f0cef55e6aacfba06e642bd08
+kind: statement
+summary: Do any of the unbounded reduced equations close under existing proof rules
+  when presented as fresh inputs?
+source_ids:
+- S-f2622eb4c77751858354626949112d55
+independent: false
+limitations:
+- Historical response to move 71. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-eb8524e4de31559cb23487ea4290306c

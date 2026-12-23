@@ -1,0 +1,37 @@
+id: C-fbcf3ccf28305ba78840d683fbb2d86b
+statement: Milfoil guidance at move 199 — All six extracted exports reportedly passed
+  replay. The verified exclusions remain 13/17 automatic and 16/17 including assistance.
+  The method limitations leave q=71 UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-4aba4addf5825ed0bedd4fc7b11e644a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 199. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Move 199 · Six-stage archive replay reported complete
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 199 — All six extracted exports reportedly passed
+        replay. The verified exclusions remain 13/17 automatic and 16/17 including
+        assistance. The method limitations leave q=71 UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-4aba4addf5825ed0bedd4fc7b11e644a
+    source_ids:
+    - S-08754e8cd02b5ab583fc298352a88130
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6c8111179363c2b58cf0ee6022ee06eae24d47a2e54f4792bf646c94dfe0e4c1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

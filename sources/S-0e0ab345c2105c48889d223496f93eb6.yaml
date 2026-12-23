@@ -1,0 +1,28 @@
+id: S-0e0ab345c2105c48889d223496f93eb6
+kind: model
+title: Finite prime avoidance is settled. Denominator one remains open.
+uri: null
+date: '2026-12-21'
+locator: sha256:88dc09214ab7086998556ca44c7b40871a2b3e67727687fe2cd67f8dfc7224b1
+excerpt: 'The reported external verification discharges the conditional proof plan
+  for all seven targets. I would prioritize an exact integer divisor and square condition
+  because it requires the original, unscaled target k.
+
+  Adynatos move 04, admitted 2026-12-21. The supplied external Lean 4.37 and Nanoda
+  results discharge move 03''s conditional proof plan for all seven targets. Primitive.seven
+  establishes arbitrarily large reduced denominators coprime to any prescribed positive
+  M. No finite prime hitting set survives. Denominator-one existence remains open
+  for all seven. The recommended next obligation is universal exclusion through simultaneous
+  exact integer divisibility and a parity-compatible square condition. This is a proposed
+  direction without evidence of exclusion. Other mechanisms remain open. The six supplied
+  records are indexed in adynatos/evidence-04.md against admissions/04.json. Earlier
+  evidence files are preserved.
+
+  The supplied Primitive.seven theorem resolves the unrestricted avoidance branch.
+  The separate integer branch requires an additional argument that depends on integrality.
+
+  For each listed k and every integer z, exclude z³=k and prove that no nonzero signed
+  divisor s of k−z³ admits an integer w of the same parity as s satisfying 4(k−z³)/s
+  = s²+3w². This is one exact reformulation of integer exclusion. Its universal validity
+  remains unproved.'
+access: inspected

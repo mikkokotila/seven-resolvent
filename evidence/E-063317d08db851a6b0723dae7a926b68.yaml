@@ -1,0 +1,16 @@
+id: E-063317d08db851a6b0723dae7a926b68
+kind: external
+summary: This is local overlap agreement, not a claim about a whole-family witness.
+source_ids:
+- S-1fdfbb710ad354c78049d6ddb4e5c7cc
+- S-0e5d97c9175b5dacb6cf5246140be5dd
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-f80565eaacfa5be5b53679045066eedf

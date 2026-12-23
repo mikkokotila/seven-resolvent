@@ -1,0 +1,41 @@
+id: C-0f3e51c612ef5627b9c601a9f1ac23a9
+statement: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 24<h → 0<u → 32*u<12*h →
+  3*u*Q=h^3-(732) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+  → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+  ∧ 732≤u*n^2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3d860d35d5915729ab5708eb4c08efd9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for pos732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 24<h → 0<u → 32*u<12*h →
+        3*u*Q=h^3-(732) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+        → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+        ∧ 732≤u*n^2) → False'
+  provenance:
+    evidence_ids:
+    - E-3d860d35d5915729ab5708eb4c08efd9
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6fa18af9e22118bf241fbbdc52554443104206bfecf9ae014c818e28ce9e002d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

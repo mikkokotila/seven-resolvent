@@ -1,0 +1,13 @@
+id: E-c4bc2efbe7765c0cb990908222bb3093
+kind: statement
+summary: Canary export reductions carried 4 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-e60764087fd558cdb80e125a1f5b9f2d
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-4f4ec9ef165051e39cf4bc871b40523f

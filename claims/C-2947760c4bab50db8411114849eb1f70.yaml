@@ -1,0 +1,37 @@
+id: C-2947760c4bab50db8411114849eb1f70
+statement: Milfoil guidance at move 128 — PR 41 reportedly merged as 711ccf3. The
+  first reusable theorem should establish when a finite collection of certified ideal
+  classes suffices to cover every admissible ideal.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ea7391090d125405858a00c22e3078ba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 128. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Start with the ideal subgroup lemma
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 128 — PR 41 reportedly merged as 711ccf3. The
+        first reusable theorem should establish when a finite collection of certified
+        ideal classes suffices to cover every admissible ideal.
+  provenance:
+    evidence_ids:
+    - E-ea7391090d125405858a00c22e3078ba
+    source_ids:
+    - S-9c4775160feb5cc79367b006c5367a56
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f4bcabcf8579eb6c37655a75b77b43a6dfaca03c48a0cdbc72398d3067914040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

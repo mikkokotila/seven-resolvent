@@ -1,0 +1,39 @@
+id: C-b1ae43b935c65df594d0c8f6fc4e736f
+class: observed_fact
+statement: Development Lean accepts SurfaceReduction.impossible for all signed integers
+  x,y,z and only the hypothesis 5x³+9y³+10z³=12. The projection deduces substitutions
+  from residues and proves a Bezout witness. Clean build with regenerated inputs and
+  Nanoda started.
+uncertainty: medium
+evidence_ids:
+- E-b0b1742e9494593498e749f09d7d7419
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Original Cassels–Guy affine chart exactly.
+    observed: {}
+  outcome:
+    name: Original proposition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts SurfaceReduction.impossible for all signed integers
+        x,y,z and only the hypothesis 5x³+9y³+10z³=12. The projection deduces substitutions
+        from residues and proves a Bezout witness. Clean build with regenerated inputs
+        and Nanoda started.
+  provenance:
+    evidence_ids:
+    - E-b0b1742e9494593498e749f09d7d7419
+    source_ids:
+    - S-7cb5d94fce395bb593906f8fb648f494
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/SurfaceReduction.lean and cassels/global49.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-21dc0b8773345c8d81d80bae65900f7b
+kind: derivation
+summary: We can seek the two independent norm-p generators via principal degree-one
+  ideals in smaller fields, plus adjustment of generators into the specified orders.
+source_ids:
+- S-25d9efd881555a1b88171cc562a06c4e
+independent: false
+limitations:
+- Do not identify a maximal order with a smaller one. Unit squares alone need not
+  move arbitrary generators into the order.
+premise_claim_ids: []
+claim_ids:
+- C-102be074ba0c5065aaf678e1fbb21b32

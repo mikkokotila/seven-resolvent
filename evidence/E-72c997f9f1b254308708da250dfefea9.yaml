@@ -1,0 +1,23 @@
+id: E-72c997f9f1b254308708da250dfefea9
+kind: external
+summary: The inspection-limited joint-image gap is a specific evidential basis for
+  requiring the actual common local-unit calculation at 3.
+source_ids:
+- S-63c4ad09228157be85280ccf83c33c81
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-5b1f71a4756c50e1849311cb26972157
+- S-1d1d6a134d3d560f95444162e7caf91e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. L49 supplies the source-bound C22c ->
+  C22 relationship. Its direction, stated reason, structural:strong:outward specification
+  and ordinal uncertainty were checked against the cited source construction and the
+  current propositions. This packet combines the named mathematical investigations.
+  Their different constructions are addressable, but the inspected introductions and
+  historical attributions show common Cassels–Guy/CKS ancestry; the packet does not
+  establish independent corroboration of its endpoint or a new independently verified
+  arithmetic character proof.'
+premise_claim_ids:
+- C-369d6d003a1057cca2e8853562048d32
+claim_ids: []

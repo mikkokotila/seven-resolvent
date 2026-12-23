@@ -1,0 +1,13 @@
+id: E-4323ac2184fe5c5186416242c39657a5
+kind: statement
+summary: Results by export, case, status and theorem · [["audit37","translated","PROVED","AdynatosClaim_translated"],["audit189","translated","UNKNOWN",null]]
+source_ids:
+- S-7aeeaa02fb97582c8795f389dee4f344
+- S-4830ffd165335f04b625a28b6c54d879
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-5b0fdaf6fe9555aeae5ab2450ee9345f

@@ -1,0 +1,10 @@
+id: S-9d126574f1095192af016684cd0c62fa
+kind: reasoning
+title: Scope audit
+uri: null
+date: null
+locator: cassels/bundle.py, cassels/ProofRecord.md, GitHub PR 49
+excerpt: PR 49 remained merged at the ten-minute follow-up. The four-stage archive
+  matched all counted inputs exactly and all 178 archived files passed integrity checking.
+  Replaying the extracted package started.
+access: inspected

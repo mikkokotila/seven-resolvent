@@ -1,0 +1,14 @@
+id: E-1c5f790e5cfa5d1facec694e228a121d
+kind: external
+summary: The review confirmed Selmer attribution and use of the nonzero hypotheses
+  for exponent three. The projective counterexample checked against Corollary 8.10
+  in the v4 text does not exclude integer solutions of the 71 affine chart.
+source_ids:
+- S-eaf5a86c9d005ef08c84486ffe32ca5f
+independent: false
+limitations:
+- The 1966 original was not obtained. The reciprocal sum inference remains arithmetic
+  outside Lean.
+premise_claim_ids: []
+claim_ids:
+- C-5350abb8ef015ce9b40ded6a24be9e33

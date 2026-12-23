@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-29527bf551045ac48d7e2bb215e0f47b
+id: C-8fb9d10fb5cb5d1aab846c1f68b57fcb
+statement: The frozen engine generates previously withheld reductions that enter complete
+  checked proofs across unrelated eligible families.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7eb018646319503a6ba7dbb8b4f39bd837df38a95ed6fb8c483bf29866607e08#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The frozen engine generates previously withheld reductions that enter
+        complete checked proofs across unrelated eligible families.
+  provenance:
+    evidence_ids:
+    - E-29527bf551045ac48d7e2bb215e0f47b
+    source_ids:
+    - S-213b8b1ee83d580d9d81487c5f914a9e
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7eb018646319503a6ba7dbb8b4f39bd837df38a95ed6fb8c483bf29866607e08#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

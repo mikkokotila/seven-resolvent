@@ -1,0 +1,41 @@
+id: C-568354432088517f8ba84f4a9c24cf97
+class: decision
+statement: The norm construction actually forces every prime of N to be 1 modulo 3.
+  Thus there are no nontrivial admissible permutation divisors in these examples.
+  Make that explicit. Go beyond a vacuous pass by demanding that the same candidate
+  sum agree at every power of every prime dividing the residual itself, together with
+  all primes through 343. Prescribe Q=3 mod d to handle the divisor primes.
+uncertainty: medium
+evidence_ids:
+- E-7ea6878707ce5c84b73c856896053a40
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Signed coprime splits, stronger hypothesis and resulting test
+    observed: {}
+  outcome:
+    name: Lean norm lemma and current pilot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The norm construction actually forces every prime of N to be 1 modulo
+        3. Thus there are no nontrivial admissible permutation divisors in these examples.
+        Make that explicit. Go beyond a vacuous pass by demanding that the same candidate
+        sum agree at every power of every prime dividing the residual itself, together
+        with all primes through 343. Prescribe Q=3 mod d to handle the divisor primes.
+  provenance:
+    evidence_ids:
+    - E-7ea6878707ce5c84b73c856896053a40
+    source_ids:
+    - S-68a45100e9a759789b92aea1f2b865cd
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - pilots/three_cubes/SquareFamilies.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

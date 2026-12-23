@@ -1,0 +1,17 @@
+id: E-fc15d7c7d93758c393b03154d6574488
+kind: external
+summary: Nonseparating means connectivity survives deletion of assigned edges. Choose
+  an unassigned spanning tree, set remaining non-tree edges arbitrarily, and solve
+  inward from the leaves toward the selected exceptional vertex.
+source_ids:
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-f4e5adeb5fd250888a0ed56e8060961a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Lemma 4.3 is a direct constructive
+  result of S-U, reused by E12, E13 and E22. Its nonseparating hypothesis remains
+  essential; it is not an independent check of a game strategy.'
+premise_claim_ids: []
+claim_ids:
+- C-ecfb149aafe35149968e55025dd849eb

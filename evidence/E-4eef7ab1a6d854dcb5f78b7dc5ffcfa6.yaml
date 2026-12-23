@@ -1,0 +1,12 @@
+id: E-4eef7ab1a6d854dcb5f78b7dc5ffcfa6
+kind: external
+summary: 'test: benchmark local and global obstructions for cubic equations (#40)'
+source_ids:
+- S-abcdab31bf795abcb018cd0b3847ba49
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-98acbba708ff5f87ad9e26cd1a9e7e02

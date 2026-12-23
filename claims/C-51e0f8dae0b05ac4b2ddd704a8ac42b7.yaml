@@ -1,0 +1,37 @@
+id: C-51e0f8dae0b05ac4b2ddd704a8ac42b7
+class: decision
+statement: Verify an unconditional failure of sound-and-complete classification of
+  liftability on the two soluble controls. For each of the seven, require a liftability
+  hypothesis for any statement that needs a positive input.
+uncertainty: medium
+evidence_ids:
+- E-a5d4360e3a135245b1a50e6c6545368f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite adaptive observation of one compatible family.
+    observed: {}
+  outcome:
+    name: Quantifier safeguard
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Verify an unconditional failure of sound-and-complete classification of
+        liftability on the two soluble controls. For each of the seven, require a
+        liftability hypothesis for any statement that needs a positive input.
+  provenance:
+    evidence_ids:
+    - E-a5d4360e3a135245b1a50e6c6545368f
+    source_ids:
+    - S-c3932df8cf855679bd6dbf51e1630960
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Gödel dossier
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

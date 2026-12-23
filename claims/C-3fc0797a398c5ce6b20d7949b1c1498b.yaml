@@ -1,0 +1,37 @@
+id: C-3fc0797a398c5ce6b20d7949b1c1498b
+class: derived_inference
+statement: Remaining case 71 is not a reliable known-impossible label. Audit whether
+  the same character search can cover it without losing integrality and separate verification,
+  missing conditions, and input discovery.
+uncertainty: medium
+evidence_ids:
+- E-2b32ff7389ac5663905dc85ceec8ecbd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the current nine misses.
+    observed: {}
+  outcome:
+    name: Remaining scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Remaining case 71 is not a reliable known-impossible label. Audit whether
+        the same character search can cover it without losing integrality and separate
+        verification, missing conditions, and input discovery.
+  provenance:
+    evidence_ids:
+    - E-2b32ff7389ac5663905dc85ceec8ecbd
+    source_ids:
+    - S-4c5d4614a2d75fe380e6e82ac15be6dd
+    derivation:
+      kind: calculated
+      method: Check the existing counterexample against the tested class only
+      inputs:
+      - research/known_cubics/arguments.md and compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

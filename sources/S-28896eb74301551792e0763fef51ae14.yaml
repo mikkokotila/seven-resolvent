@@ -1,0 +1,11 @@
+id: S-28896eb74301551792e0763fef51ae14
+kind: reasoning
+title: Rule-level obstruction
+uri: null
+date: null
+locator: godel/Coherent.lean
+excerpt: Induction proves that every derivable statement is true on every such family.
+  Read, reduce, pointwise consequence from two facts, and countable collection preserve
+  the model. A model therefore rules out a refutation at any derivation depth in this
+  specified calculus.
+access: inspected

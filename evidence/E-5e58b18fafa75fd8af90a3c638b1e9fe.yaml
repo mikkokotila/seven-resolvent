@@ -1,0 +1,19 @@
+id: E-5e58b18fafa75fd8af90a3c638b1e9fe
+kind: external
+summary: Theorem 2 combines the two directions; the claim uses the nontrivial range
+  k at least the input width. Pebbles bound variables remembered simultaneously, not
+  the number of rounds.
+source_ids:
+- S-f3fce47ff6bb54128ee7ced9c3a2a8e1
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+- S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Theorem 2 combines the S-AD
+  lemmas already represented by E03–E05. Two directions of one equivalence are not
+  independent studies.'
+premise_claim_ids: []
+claim_ids:
+- C-1ab52e8f77b957869d896d9c389376c1

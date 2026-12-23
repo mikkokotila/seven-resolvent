@@ -1,0 +1,12 @@
+id: E-08629b3fb6c15095945d1ed3c7e44b25
+kind: derivation
+summary: Including the negative orientation of the second vector also produced a candidate
+  for 633.
+source_ids:
+- S-56029ca7c6e1599e812f1efda9572358
+independent: false
+limitations:
+- No formal check yet.
+premise_claim_ids: []
+claim_ids:
+- C-33bfdda0c649591ea0d798c7d41f8ca1

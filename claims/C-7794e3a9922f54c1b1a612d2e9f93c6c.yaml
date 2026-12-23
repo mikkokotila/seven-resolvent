@@ -1,0 +1,35 @@
+id: C-7794e3a9922f54c1b1a612d2e9f93c6c
+class: derived_inference
+statement: Trial also verifies exact equivalence with a cube or Pass k 1 and arbitrarily
+  large Pass k d for d coprime to arbitrary M>0.
+uncertainty: medium
+evidence_ids:
+- E-f104a5c7b0d556aabb2f7e98a63a16c2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Exact scaled divisor, parity, square and reducedness.
+    observed: {}
+  outcome:
+    name: SignedCubes.ScaleTrial.integer, scaled
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Trial also verifies exact equivalence with a cube or Pass k 1 and arbitrarily
+        large Pass k d for d coprime to arbitrary M>0.
+  provenance:
+    evidence_ids:
+    - E-f104a5c7b0d556aabb2f7e98a63a16c2
+    source_ids:
+    - S-b9dc7a5a34ab5a82bacb69ab968bc4bc
+    derivation:
+      kind: calculated
+      method: Lean and Nanoda replay
+      inputs:
+      - work/ScaleSearch/trial2/ScaleTrial.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

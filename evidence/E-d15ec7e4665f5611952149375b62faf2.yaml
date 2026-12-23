@@ -1,0 +1,14 @@
+id: E-d15ec7e4665f5611952149375b62faf2
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","mod_negative","PROVED","AdynatosClaim_mod_negative"],["audit166","mod_negative","PROVED","AdynatosClaim_mod_negative"],["audit168","mod_negative","PROVED","AdynatosClaim_mod_negative"],["audit186","mod_negative","PROVED","AdynatosClaim_mod_negative"]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-b3e70fd404c45392ac90b9f9a8708057
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-4a3ed6bc60bd5d1abb89429f071f4ac2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-fbd52b5eee4f5da99e6737ac09d305cb

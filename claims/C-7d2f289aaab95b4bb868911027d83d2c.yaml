@@ -1,0 +1,37 @@
+id: C-7d2f289aaab95b4bb868911027d83d2c
+class: observed_fact
+statement: Development Lean accepts ShiftData.cancel, which recomputes both sequences
+  by shift and determinants from two supplied relations for the same integral generator.
+  No table of prior computations is trusted.
+uncertainty: medium
+evidence_ids:
+- E-073cafaab9f0543c82797e175113e69f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cubic extension over pure cubic order on either side.
+    observed: {}
+  outcome:
+    name: Shift verification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts ShiftData.cancel, which recomputes both sequences
+        by shift and determinants from two supplied relations for the same integral
+        generator. No table of prior computations is trusted.
+  provenance:
+    evidence_ids:
+    - E-073cafaab9f0543c82797e175113e69f
+    source_ids:
+    - S-237506645f7d5ab29dd7421904a26322
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/ShiftNorm.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

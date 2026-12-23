@@ -1,0 +1,12 @@
+id: E-9bf7aef66b6f54a88bcdec7ea13ddba5
+kind: statement
+summary: Fixed indentation of the generated nested dilation proof after the initial
+  replay failed. Added a checked converse via specialization.
+source_ids:
+- S-ca7ce8d7380c511e99e63567bfda5daa
+independent: false
+limitations:
+- No inference from first failed run.
+premise_claim_ids: []
+claim_ids:
+- C-b22d7c43a94d50379b5dba674901ffd1

@@ -1,0 +1,11 @@
+id: R-ffed3d4cf52c5a7497a2118faa4f64cd
+from: C-71340ff737255dba82c9601dca5a6ca2
+to: C-0349611200db5497a78438eb0bb55184
+type: dependency
+spec: structural:strong:outward
+reason: Bright’s all-completions definition requires the nonempty Q_p-point set at
+  each prime reported for the equation by Sato.
+uncertainty: medium
+evidence_ids:
+- E-4fea113a484051fab64a56174aa03d67
+state: active

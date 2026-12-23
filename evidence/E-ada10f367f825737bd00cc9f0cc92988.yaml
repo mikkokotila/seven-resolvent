@@ -1,0 +1,12 @@
+id: E-ada10f367f825737bd00cc9f0cc92988
+kind: assumption
+summary: Non-solutions satisfying all three projections and the target modulo nine
+  exist for every target. The triple (-91,-79,74) is a candidate for 114.
+source_ids:
+- S-b2bc297bef355195809ab7385408fcc2
+independent: false
+limitations:
+- The formal replay is pending.
+premise_claim_ids: []
+claim_ids:
+- C-d65e6358f5985e2c99c6f9c62f8dce28

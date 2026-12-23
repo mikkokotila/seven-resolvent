@@ -1,0 +1,9 @@
+id: S-b2bc297bef355195809ab7385408fcc2
+kind: reasoning
+title: Negative control
+uri: null
+date: null
+locator: pilots/three_cubes/projection_trial.py
+excerpt: Non-solutions satisfying all three projections and the target modulo nine
+  exist for every target. The triple (-91,-79,74) is a candidate for 114.
+access: inspected

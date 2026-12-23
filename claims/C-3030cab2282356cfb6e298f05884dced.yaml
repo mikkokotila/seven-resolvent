@@ -1,0 +1,35 @@
+id: C-3030cab2282356cfb6e298f05884dced
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x : ℤ, |2*x+1| = 0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d06bb9e433ca5ef4928b05c7bb657322
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for absequence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x : ℤ, |2*x+1| = 0 → False'
+  provenance:
+    evidence_ids:
+    - E-d06bb9e433ca5ef4928b05c7bb657322
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1a5c0f387f3008916f6d06ddeb1df98598b84044888d439096250c2a68493f99
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

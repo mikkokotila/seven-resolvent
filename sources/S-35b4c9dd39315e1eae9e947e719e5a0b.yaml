@@ -1,0 +1,10 @@
+id: S-35b4c9dd39315e1eae9e947e719e5a0b
+kind: reasoning
+title: Projection replay
+uri: null
+date: null
+locator: global-cubics/pairproof.log and final6.log
+excerpt: Deeper saved export passed 72026 declarations. Generic prime transfer with
+  cubic pilot at cutoff 97, 17/53 prime obligations, 71 cancellation and exact lost-coordinate
+  witness passed Lean and Nanoda and replay with 18704 declarations.
+access: inspected

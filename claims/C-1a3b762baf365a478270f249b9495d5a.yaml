@@ -1,0 +1,37 @@
+id: C-1a3b762baf365a478270f249b9495d5a
+class: decision
+statement: Exploit a fixed offset t in h=t+a*u*n². Since q*u must divide R(t), nonzero
+  R(t) admits only finitely many u. Require an exact nonsquare proof for every n on
+  each such fiber, with an explicit positive control.
+uncertainty: medium
+evidence_ids:
+- E-da52ab31ac8a5317b1afc3b660a9f611
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General affine total and cubic numerator
+    observed: {}
+  outcome:
+    name: Discovery extension
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Exploit a fixed offset t in h=t+a*u*n². Since q*u must divide R(t), nonzero
+        R(t) admits only finitely many u. Require an exact nonsquare proof for every
+        n on each such fiber, with an explicit positive control.
+  provenance:
+    evidence_ids:
+    - E-da52ab31ac8a5317b1afc3b660a9f611
+    source_ids:
+    - S-a05cfe821d205bacb26d8fbe98416f3b
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - engine/coupled.py moving
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

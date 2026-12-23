@@ -1,0 +1,13 @@
+id: E-d395e78537cd5d22a2f17e37a27dcf10
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","control_norm","UNKNOWN",null],["audit156","control_norm","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-ef30e86a595856b58f0dca583bd9a61d

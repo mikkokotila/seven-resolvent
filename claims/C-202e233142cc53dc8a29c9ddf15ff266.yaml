@@ -1,0 +1,42 @@
+id: C-202e233142cc53dc8a29c9ddf15ff266
+statement: The first corrected audit marked C17 supported within its stated scope.
+  Under the integral Brauer-Manin definition of Lyczak, Mitankin and Uppal (2026),
+  constant local evaluations give no exclusion from a Brauer class when their global
+  sum is zero on a nonempty integral adelic set.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6221ef7378e75b249b2dce4644b8f084
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C17 supported within its stated scope.
+        Under the integral Brauer-Manin definition of Lyczak, Mitankin and Uppal (2026),
+        constant local evaluations give no exclusion from a Brauer class when their
+        global sum is zero on a nonempty integral adelic set.
+  provenance:
+    evidence_ids:
+    - E-6221ef7378e75b249b2dce4644b8f084
+    source_ids:
+    - S-2a53c95e30a75161868bf4460498519c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C17 / W4388788894-p0009,
+        W4388788894-p0012, W4388788894-p0045, W4388788894-p0048, W4388788894-p0049,
+        W4388788894-p0050
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

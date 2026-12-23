@@ -1,0 +1,10 @@
+id: S-0a7e729e33145f778a1157c826fecf80
+kind: reasoning
+title: Prime generator replay
+uri: null
+date: null
+locator: local-norm/generators.rechecked, orders.log, Certificates.md, global-cubics/ideals/pr45-confirmed.json
+excerpt: Merge 45 confirmed ten minutes later. Both generator replays for PR 46 passed
+  including Nanoda checking 71899 declarations. Five new tests passed. Archived all
+  3 stages and verified all 127 files against the originals.
+access: inspected

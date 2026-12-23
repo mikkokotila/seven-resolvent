@@ -1,0 +1,36 @@
+id: C-55e83cf52d795067bab0faa9580d4380
+statement: 'Adynatos recorded UNKNOWN for ∀ t a b : ℤ, a*b*(a+b+6*t) = 9*t^3-14 →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d4c00533e2db593c99757e5ff72b4368
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for product_42
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t a b : ℤ, a*b*(a+b+6*t) = 9*t^3-14 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-d4c00533e2db593c99757e5ff72b4368
+    source_ids:
+    - S-78110d735715558da7d5c1b15c32bceb
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 00fbee59d8b643ea67f9adf9d213fd98f05fac4047567054049d6edbcd2e1d60
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

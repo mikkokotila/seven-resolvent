@@ -1,0 +1,12 @@
+id: E-f8f5bf20b91d51ccb7b93b8cb99f7878
+kind: external
+summary: 'feat: descend on primitive cubic norms to prove a denominator vanishes (#32)'
+source_ids:
+- S-44b4700033435b218cd6d6a51efab7db
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-bb0811a1150453f78cb1353420b2a574

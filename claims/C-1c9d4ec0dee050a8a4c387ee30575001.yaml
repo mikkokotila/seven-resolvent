@@ -1,0 +1,37 @@
+id: C-1c9d4ec0dee050a8a4c387ee30575001
+statement: Milfoil guidance at move 75 — Require the proof checker to apply each supplied
+  theorem to its exact generated obligation. An unrelated proof must fail even when
+  the proof list has the expected length.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-578d6afc3bf953bdbdffcac5dafaead4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 75. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Every proof must match its branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 75 — Require the proof checker to apply each
+        supplied theorem to its exact generated obligation. An unrelated proof must
+        fail even when the proof list has the expected length.
+  provenance:
+    evidence_ids:
+    - E-578d6afc3bf953bdbdffcac5dafaead4
+    source_ids:
+    - S-da796b6c797d5ea7a806599be8461b32
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:efa6b6f4b82415776e379e9cd939518fb8cbd1092a3261497c11efa895764f10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

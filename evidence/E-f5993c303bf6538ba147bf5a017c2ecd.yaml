@@ -1,0 +1,13 @@
+id: E-f5993c303bf6538ba147bf5a017c2ecd
+kind: statement
+summary: Results by export, case, status and theorem · [["audit134","k633","UNKNOWN",null],["audit142","cube_633","UNKNOWN",null]]
+source_ids:
+- S-5913397b5c535f41ac74549b6aa9d0f9
+- S-8a05eae581265a399758654d3664c501
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-9b185281fd1f59fba4d3c52f7a7f7410

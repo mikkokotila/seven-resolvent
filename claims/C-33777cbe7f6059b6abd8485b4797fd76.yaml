@@ -1,0 +1,35 @@
+id: C-33777cbe7f6059b6abd8485b4797fd76
+statement: Adynatos recorded PROVED for (List.range 200).all (fun i => sliceTest 114
+  (801+i)) = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a0b8c5e943665c9c870cebfcac6e5258
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for s
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (List.range 200).all (fun i => sliceTest
+        114 (801+i)) = true
+  provenance:
+    evidence_ids:
+    - E-a0b8c5e943665c9c870cebfcac6e5258
+    source_ids:
+    - S-ff1e0c4e27a85efd924a091e956c42f8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 69faeae926bf98be0df251448bdf1b531f132bac4283e59bc39cfbe928ba422c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

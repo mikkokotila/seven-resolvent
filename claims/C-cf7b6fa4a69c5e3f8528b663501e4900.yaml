@@ -1,0 +1,53 @@
+id: C-cf7b6fa4a69c5e3f8528b663501e4900
+class: derived_inference
+statement: For X:x0^3+λ*x1^3+μ*x2^3+λ*μ*ν*x3^3=0 with λ,μ,ν∈Q*, k=Q(ω), K=k(α,γ),
+  ω a fixed primitive cube root, α^3=λ, γ^3=ν, [K:k]=9 and Br(X)/Br_0(X)≅Z/3Z, Lyczak,
+  Mitankin and Uppal (2026, section 4.3, the G row of Table 2) require an additional
+  ξ(P)∈K_{w′}* satisfying ξ(P)/t(ξ(P))=g(P)/ε when Gal(K_{w′}/k_w)=Gal(K/k), equivalently
+  [K_{w′}:k_w]=9, for P∈X(Q_v), a finite rational place v, w|v in k and w′|w in K;
+  t(α)=ω*α, t(γ)=γ, ε∈K* satisfies N_{K/k(γ)}(ε)=−μ, and the auxiliary g(P) is undefined
+  in the inspected section 4.3 overview.
+uncertainty: medium
+evidence_ids:
+- E-d6be256075b75b42a3e4af805c8e7c8a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07L of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07L
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For X:x0^3+λ*x1^3+μ*x2^3+λ*μ*ν*x3^3=0 with λ,μ,ν∈Q*, k=Q(ω), K=k(α,γ),
+        ω a fixed primitive cube root, α^3=λ, γ^3=ν, [K:k]=9 and Br(X)/Br_0(X)≅Z/3Z,
+        Lyczak, Mitankin and Uppal (2026, section 4.3, the G row of Table 2) require
+        an additional ξ(P)∈K_{w′}* satisfying ξ(P)/t(ξ(P))=g(P)/ε when Gal(K_{w′}/k_w)=Gal(K/k),
+        equivalently [K_{w′}:k_w]=9, for P∈X(Q_v), a finite rational place v, w|v
+        in k and w′|w in K; t(α)=ω*α, t(γ)=γ, ε∈K* satisfies N_{K/k(γ)}(ε)=−μ, and
+        the auxiliary g(P) is undefined in the inspected section 4.3 overview.
+  provenance:
+    evidence_ids:
+    - E-d6be256075b75b42a3e4af805c8e7c8a
+    source_ids:
+    - S-63abe6edf9995b21a182ffa49b453e97
+    - S-491ad04c76035f0c859cfcf423a5e322
+    - S-4909ed302fea5fc592d2b230ec316e50
+    - S-c1bb2dea6f965087b0c1e47c7860aede
+    - S-c00f63e641875c8b9d587f5f48c1e843
+    - S-ea3041396bd1562a82ddb31e05827e82
+    - S-29f56e890c855180aac4ffe210991c3f
+    - S-ef6385d28e935f59afff782d69575df7
+    - S-44f4da858be955b59bcf2ada4b539675
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07L
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

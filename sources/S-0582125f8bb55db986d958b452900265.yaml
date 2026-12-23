@@ -1,0 +1,11 @@
+id: S-0582125f8bb55db986d958b452900265
+kind: reasoning
+title: Residual certificate · Transfers-051-1
+uri: null
+date: null
+locator: outputs/independent-audit/results.json / 51c70a035b0c2bc1a77945e7d735137549e51da3016564716103f5f604ffbd35
+excerpt: '{"id":"Transfers-051-1","method":"boxes","obligations":208,"enabled_images":208,"rejected_controls":[{"control":"add
+  direct start-to-target rule","reason":"invariant not preserved by a rule"},{"control":"start
+  at excluded target","reason":"initial state outside invariant"},{"control":"target
+  the initial state","reason":"target inside invariant"}]}'
+access: inspected

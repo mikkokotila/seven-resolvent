@@ -1,0 +1,11 @@
+id: R-79e54e14c3f15e608548ba20e2529fa1
+from: C-f5f79719168853398190fc3cdfe4e028
+to: C-4ff64eecdd735b6a9641358e942c2a13
+type: dependency
+spec: structural:strong:outward
+reason: Definition 2 supplies restriction and extension closure used explicitly in
+  Lemma 3’s induction on a resolution inference.
+uncertainty: medium
+evidence_ids:
+- E-7907e16d416d5a068310bcdce97bd8d3
+state: active

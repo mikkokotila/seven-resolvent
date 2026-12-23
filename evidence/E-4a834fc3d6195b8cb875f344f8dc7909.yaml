@@ -1,0 +1,12 @@
+id: E-4a834fc3d6195b8cb875f344f8dc7909
+kind: statement
+summary: Is a predicate preservation theorem on all admitted pairs sufficient to distinguish
+  full coordinate information from projected character data?
+source_ids:
+- S-13b16e2d694c5dd3bc2bf650bd5fa2dc
+independent: false
+limitations:
+- Historical response to move 188. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-0ca6773c21a554fcbe35b5f1d22a9988

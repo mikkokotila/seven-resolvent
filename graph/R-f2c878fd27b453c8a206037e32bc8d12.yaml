@@ -1,0 +1,11 @@
+id: R-f2c878fd27b453c8a206037e32bc8d12
+from: C-71340ff737255dba82c9601dca5a6ca2
+to: C-172446a798a950ee9656efc8650a8b7e
+type: dependency
+spec: structural:strong:outward
+reason: Bright’s all-completions definition also requires the real completion, supplied
+  by the substitution in the sourced equation.
+uncertainty: medium
+evidence_ids:
+- E-4fea113a484051fab64a56174aa03d67
+state: active

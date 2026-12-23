@@ -1,0 +1,38 @@
+id: C-e0aea80d93c45ed5914b4b103f347e31
+class: decision
+statement: Independently prove simultaneous modular solubility for the seven weighted
+  inputs, including the precise affine Cassels and Guy chart. Use a finite-field sumset
+  argument, prime-power lifting and CRT. Score this separately from automated refutation.
+uncertainty: medium
+evidence_ids:
+- E-d2a38227e4565cdd89a20093c11cfdf9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Benchmark validation
+    observed: {}
+  outcome:
+    name: Plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Independently prove simultaneous modular solubility for the seven weighted
+        inputs, including the precise affine Cassels and Guy chart. Use a finite-field
+        sumset argument, prime-power lifting and CRT. Score this separately from automated
+        refutation.
+  provenance:
+    evidence_ids:
+    - E-d2a38227e4565cdd89a20093c11cfdf9
+    source_ids:
+    - S-64f3bca351ea51628eea7fd81ec33620
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/known_cubics
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

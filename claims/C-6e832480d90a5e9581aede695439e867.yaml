@@ -1,0 +1,40 @@
+id: C-6e832480d90a5e9581aede695439e867
+class: observed_fact
+statement: PR 43 with the orbit and digit checks merged as 21056c69e4ba32e2c36216eb7bcbdf86d3076e5c,
+  approved explicitly as self-approval by bit-mis. All 23 source claims passed Lean,
+  Nanoda and independent replay with 15516 declarations. The previous 21 remain unchanged.
+  Direct arithmetic in F3[ω]/(1+ω+ω²) also gives omitted digits 0,0,1.
+uncertainty: medium
+evidence_ids:
+- E-9adee5d40e775c688e3e4a83308613d3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos on remote main, q=17,53,71 respectively
+    observed: {}
+  outcome:
+    name: Source correction and review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 43 with the orbit and digit checks merged as 21056c69e4ba32e2c36216eb7bcbdf86d3076e5c,
+        approved explicitly as self-approval by bit-mis. All 23 source claims passed
+        Lean, Nanoda and independent replay with 15516 declarations. The previous
+        21 remain unchanged. Direct arithmetic in F3[ω]/(1+ω+ω²) also gives omitted
+        digits 0,0,1.
+  provenance:
+    evidence_ids:
+    - E-9adee5d40e775c688e3e4a83308613d3
+    source_ids:
+    - S-9f68d1e27d2157c3874c6770708f7490
+    derivation:
+      kind: calculated
+      method: Lean, Nanoda, saved replay, direct evaluation and GitHub REST
+      inputs:
+      - global-cubics/source-audit/v43b, digits.log, ideals/pr43-confirmed.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

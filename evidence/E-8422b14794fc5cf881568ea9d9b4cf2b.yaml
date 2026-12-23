@@ -1,0 +1,19 @@
+id: E-8422b14794fc5cf881568ea9d9b4cf2b
+kind: statement
+summary: 'Source fidelity: Theorem 1.7 states precisely the even-degree, odd-m, parity
+  and class-number restrictions described. The claim describes imposed hypotheses
+  in the existence construction rather than asserting that these few conditions select
+  every curve. Standalone beta and field are defined. E11 and R_HIR_I/R_HIR_N preserve
+  the theorem and supporting ingredient separately; this is not a degree-3 surface
+  result. Freshness: historical policy, source as_of 2021-07-30, null review_after,
+  correction trigger and rationale are consistent with the inspected edition; no reassessment
+  date has passed.'
+source_ids:
+- S-6c79518d44d0566c8c25fa2b7618acf6
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-9cd1309055765bc092cb94608f272bef

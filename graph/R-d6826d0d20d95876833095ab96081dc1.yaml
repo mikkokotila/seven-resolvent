@@ -1,0 +1,11 @@
+id: R-d6826d0d20d95876833095ab96081dc1
+from: C-e7d14614bad45db9858c5a1701461d71
+to: C-445d86df02425419953496adb1782f3b
+type: dependency
+spec: structural:strong:outward
+reason: The sourced equation is the input to the explicitly derived two-quadrics recasting;
+  elimination on t=1 gives exactly that equation.
+uncertainty: medium
+evidence_ids:
+- E-915fdb41f9f8506e97a208e15d9b07e7
+state: active

@@ -1,0 +1,11 @@
+id: S-60676517a8f956a9b71dfc1dc924fd32
+kind: reasoning
+title: Cutoff and search tests
+uri: null
+date: null
+locator: cassels/SurfaceGrid.lean and test_local_filtration.py
+excerpt: Development Lean accepts fieldSize for every realized Surface.Tower by three
+  index-three enlargements using s, a*s and s². All signatures checked through bound
+  388. Separate scan tests cover the family T^9=p at 5,7 and 11 and precisions up
+  to p³; altered rows and missing precision rejected.
+access: inspected

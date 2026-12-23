@@ -1,0 +1,12 @@
+id: E-f9e0be16f5785409aabb93da5019bfd6
+kind: derivation
+summary: PR 41 by mikkokotila at 730124b is ready for review. The separate Nanoda
+  recheck passed for all 71904 declarations.
+source_ids:
+- S-231350d5faa2562f89ee0aca4c3218d7
+independent: false
+limitations:
+- Regression and depth six still running. No claim beyond certified roots.
+premise_claim_ids: []
+claim_ids:
+- C-ba070e542a1e586198e7d97be14db0f2

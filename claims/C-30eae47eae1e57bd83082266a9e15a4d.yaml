@@ -1,0 +1,35 @@
+id: C-30eae47eae1e57bd83082266a9e15a4d
+statement: 'Adynatos recorded PROVED for ∃ x y z d : ℤ, 0 < d ∧ 125*x^3+355*y^3+284*z^3=2*d^3'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ea347c476ea35a60a08b6bfc2a304b6e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeCRational
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∃ x y z d : ℤ, 0 < d ∧ 125*x^3+355*y^3+284*z^3=2*d^3'
+  provenance:
+    evidence_ids:
+    - E-ea347c476ea35a60a08b6bfc2a304b6e
+    source_ids:
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c86967066193c9c1b82414352efe849e2f63b348e50e3392a571531851eb0912
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

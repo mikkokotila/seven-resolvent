@@ -1,0 +1,36 @@
+id: C-b6f4e02455205264a71bc9d063c908d2
+statement: 'Adynatos 1020e8d · feat: bound signed quadratic roots for exhaustive proof
+  search (#12)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c7909a6f6e5e57a8be6482391773b095
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 1020e8d · feat: bound signed quadratic roots for exhaustive
+        proof search (#12)'
+  provenance:
+    evidence_ids:
+    - E-c7909a6f6e5e57a8be6482391773b095
+    source_ids:
+    - S-35a51de71d485a84902f4edf9137446b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 1020e8daf42e9c789dc9c9647a45ddad35fbcecf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

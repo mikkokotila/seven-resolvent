@@ -1,0 +1,37 @@
+id: C-d2480c376ac959fa8c6ce06c2a199af8
+class: decision
+statement: Check exact formula alignment with the frozen digest and separate routes
+  actually used in the proofs. Keep the validation script and imports isolated from
+  the unmodified detector.
+uncertainty: medium
+evidence_ids:
+- E-31ba51217380545b8b758f2771125876
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Test integrity
+    observed: {}
+  outcome:
+    name: Score audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Check exact formula alignment with the frozen digest and separate routes
+        actually used in the proofs. Keep the validation script and imports isolated
+        from the unmodified detector.
+  provenance:
+    evidence_ids:
+    - E-31ba51217380545b8b758f2771125876
+    source_ids:
+    - S-ed14675b06865287947d1300cdc5a478
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - known-cubics/audit.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

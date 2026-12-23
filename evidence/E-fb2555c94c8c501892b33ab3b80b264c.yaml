@@ -1,0 +1,15 @@
+id: E-fb2555c94c8c501892b33ab3b80b264c
+kind: derivation
+summary: The generated statements for (2,10), (2,6) and (-2,-14) compile. They give
+  a common degree-one prime in any linked tower for any prescribed pair of roots outside
+  3dm. Checked a product ambiguity at 2 and a simple root of a larger polynomial that
+  fails the original relation. Conditional reductions retain Linked, size, covered,
+  Single 2 and Single 10. The full independent checks are running.
+source_ids:
+- S-ae4d3cb0ec585d40950cd514d7faf940
+independent: false
+limitations:
+- No claim that all field data are constructed. No original equation counted.
+premise_claim_ids: []
+claim_ids:
+- C-0455758998f45ef09a084b7670e4f474

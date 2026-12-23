@@ -1,0 +1,13 @@
+id: E-be6f89759b7a5b1da781dce7d2a5e174
+kind: external
+summary: 'feat: discover integral descent beyond quadratics and certify cubic limits
+  (#6)'
+source_ids:
+- S-5b71d5d6298b54399894fe28e8135e7e
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-0846259e8c8e5e7ba14c58902064d953

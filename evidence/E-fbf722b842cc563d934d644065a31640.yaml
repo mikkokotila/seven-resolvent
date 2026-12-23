@@ -1,0 +1,12 @@
+id: E-fbf722b842cc563d934d644065a31640
+kind: statement
+summary: What check would prevent confusing a limitation of congruences with a limit
+  on exact square gaps?
+source_ids:
+- S-991397213c7d5051af0f182ff100ebdc
+independent: false
+limitations:
+- Historical response to move 88. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d05b24d6d9f657b091b915aa772572e8

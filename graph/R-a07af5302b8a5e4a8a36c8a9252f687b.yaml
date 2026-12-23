@@ -1,0 +1,12 @@
+id: R-a07af5302b8a5e4a8a36c8a9252f687b
+from: C-a9e9d25b9d505cfc87445fc2495c1797
+to: C-4e4a21278e8f5b15ac2afc11b3ed4344
+type: dependency
+spec: structural:strong:outward
+reason: The denominator in the source function fixes its cubic coefficient field;
+  evaluating its rational coordinates gives the separately stated denominator value-field
+  deduction.
+uncertainty: medium
+evidence_ids:
+- E-01b6094644ff570aa7b5ac9f10abcc70
+state: active

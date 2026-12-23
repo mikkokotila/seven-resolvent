@@ -1,0 +1,11 @@
+id: E-8c1114c45268555ea1fc544cff3d1b9e
+kind: derivation
+summary: 'Lean and Nanoda verified impossibility: (t²+2)y=t⁴+2t²+1'
+source_ids:
+- S-3ad17e6783a6506b8b19adef2d96159a
+independent: false
+limitations:
+- One control equation only.
+premise_claim_ids: []
+claim_ids:
+- C-c022c5d5d26754d5b7cd970a0a26e6c6

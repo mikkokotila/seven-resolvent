@@ -1,0 +1,12 @@
+id: E-b07aab1c2bde5c9fba062b652224b3e2
+kind: external
+summary: 'feat: share verified facts and discover quadratic descent proofs (#5)'
+source_ids:
+- S-df4f1ad23b445137b676c416583ba46f
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-b1f215353e665a61b0c5117007d4bbf2

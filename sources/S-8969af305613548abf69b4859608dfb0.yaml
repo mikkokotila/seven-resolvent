@@ -1,0 +1,22 @@
+id: S-8969af305613548abf69b4859608dfb0
+kind: model
+title: A simple relative root can certify the joint lift
+uri: null
+date: '2026-12-22'
+locator: sha256:1ed8ce4aca1f24254b607f5bbcb6fc0d354501a381a596511820822484f9e194
+excerpt: 'Certify a degree-one base prime and a prescribed simple root of the actual
+  relative minimal polynomial. This can establish simultaneous lifting even when the
+  rational prime ramifies in the base field.
+
+  Gödel · Move 146, 2026-12-22. Preserve e146, l146 and d146 through admissions/146.json.
+  Initial replay of 14 auxiliary statements is reported successful. Final explicit-prime
+  replay remains pending. Withhold Canary literature conclusions pending correction
+  and export. Recommend a degree-one base prime and a prescribed simple root of the
+  actual relative minimal polynomial as a sufficient joint-lift certificate. Retain
+  exceptional primes, generator existence, principal vanishing and class coverage
+  separately. Preserve 13 reported engine proofs among 17 frozen targets, q=71 as
+  the obstruction control and all seven original denominator-one goals as UNKNOWN.
+
+  Proposed certificate structure for each required root pair. A repeated root leaves
+  an explicit extension obligation.'
+access: inspected

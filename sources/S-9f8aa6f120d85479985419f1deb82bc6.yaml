@@ -1,0 +1,9 @@
+id: S-9f8aa6f120d85479985419f1deb82bc6
+kind: reasoning
+title: Character proof
+uri: null
+date: null
+locator: global-cubics/pair/Characters.lean and Units.lean
+excerpt: Lean checked the character product laws and triviality on all units in the
+  d=2 and d=10 orders by adapting the unit orbit bound to arbitrary stable predicates.
+access: inspected

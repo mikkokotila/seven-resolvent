@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-0a174771a56d5100ba8bff09b0a25f45
+id: C-14f97862b4f25d9b91c5d5f80b047a43
+statement: The frozen engine generates and uses checked reductions on unfamiliar families,
+  adapts to changed coefficients and preserves the soluble controls.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The frozen engine generates and uses checked reductions on unfamiliar
+        families, adapts to changed coefficients and preserves the soluble controls.
+  provenance:
+    evidence_ids:
+    - E-0a174771a56d5100ba8bff09b0a25f45
+    source_ids:
+    - S-6584d274ac79509ca1397e619f8a4b8a
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

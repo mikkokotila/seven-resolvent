@@ -1,0 +1,44 @@
+id: C-8121d09574815a3fb50f41209172c2a0
+statement: The first corrected audit marked C13 supported within its stated scope.
+  Combining the diagonal model of Lyczak, Mitankin and Uppal (2026) with the pure
+  cubic norm polynomial written by Hirakawa (2023), an integral solution of a x^3+b
+  y^3+c z^3=d satisfies N_K(ax+theta y)=a^2(d-c z^3), where a,b,c,d are nonzero integers,
+  theta^3=a^2 b is a noncube, and K=Q(theta).
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-aed1342f31115a1981adb04869d68ae6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C13 supported within its stated scope.
+        Combining the diagonal model of Lyczak, Mitankin and Uppal (2026) with the
+        pure cubic norm polynomial written by Hirakawa (2023), an integral solution
+        of a x^3+b y^3+c z^3=d satisfies N_K(ax+theta y)=a^2(d-c z^3), where a,b,c,d
+        are nonzero integers, theta^3=a^2 b is a noncube, and K=Q(theta).
+  provenance:
+    evidence_ids:
+    - E-aed1342f31115a1981adb04869d68ae6
+    source_ids:
+    - S-60a420db95c95476a6d5001914990a83
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C13 / W4388788894-p0008,
+        W4388788894-p0009, W4388788894-p0012, W3044071473-p0003, W3044071473-p0006,
+        W3044071473-p0028, W3044071473-p0040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

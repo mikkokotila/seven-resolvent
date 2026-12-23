@@ -1,0 +1,12 @@
+id: R-a049fc5ae05d5890b5e28871b811f7dc
+from: C-9b8ec9abd6ae54f0b8fcce0173bb5b81
+to: C-202e233142cc53dc8a29c9ddf15ff266
+reason: Proposed by the unfinished source review. The zero-sum definition of the pairing
+  is required to infer the consequence of a constant zero evaluation.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-91d5034d48a1582db6ad1eede0e06924
+- E-6221ef7378e75b249b2dce4644b8f084
+state: active

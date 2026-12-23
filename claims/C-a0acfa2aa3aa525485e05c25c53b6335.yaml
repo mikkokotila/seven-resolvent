@@ -1,0 +1,38 @@
+id: C-a0acfa2aa3aa525485e05c25c53b6335
+statement: Research report a14 · The additive filter excluded the previously identified
+  family for 390, 627, 633, 921 and 975, and nine totals passing moduli 2 through
+  256.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f39dfb8d7f2358e2bc3332de71f1281b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a14 · The additive filter excluded the previously identified
+        family for 390, 627, 633, 921 and 975, and nine totals passing moduli 2 through
+        256.
+  provenance:
+    evidence_ids:
+    - E-f39dfb8d7f2358e2bc3332de71f1281b
+    source_ids:
+    - S-2a9449e3142e546ab21c549a4a4f93cd
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T18:50:15.960Z / a14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

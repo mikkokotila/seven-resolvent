@@ -1,0 +1,66 @@
+id: S-e2dbb3fb1f67539e8998f507f78c1843
+kind: conversation
+title: Adynatos research history · a73
+uri: null
+date: '2026-12-23'
+locator: 2026-12-23T12:11:11.755Z / a73
+excerpt: 'Assistant report a73
+
+  **0/7 proved impossible.** The latest Adynatos returned UNKNOWN for 114, 390, 627,
+  633, 732, 921 and 975 at both search depths.
+
+
+  All 28 remaining mathematical branches also survived.
+
+
+  **We did establish a new limitation.** Lean and Nanoda verified that equal coefficients
+  prevent the current paired-norm transformation from working for *any* noncube radicand.
+  Adding more cubic fields alone cannot overcome this.
+
+
+  The next universal capability should be discovering transformations that escape
+  this coefficient restriction.
+
+
+  All results are recorded in the same Milfoil world model.
+
+
+  [Results] · [Verified evidence]
+
+  Earlier observations in this exchange
+
+  p627 · I’ll rerun the seven original unweighted sums of three cubes on the latest
+  Adynatos and compare the results with the previous run.
+
+  p628 · The rerun covers each original equation, its equivalent product form, and
+  four unbounded branches from the earlier reductions. I’m testing at the previous
+  depth of three and again at six, with five controls.
+
+  p629 · I found a specific limit in the new method. The equal coefficients in \(x^3+y^3+z^3\)
+  rule out the substitution required by both current field laws. Lean and Nanoda verified
+  that arithmetic step. I’m checking the full search separately to see whether another
+  method closes any case.
+
+  p630 · The limitation holds for **every noncube radicand** in this substitution
+  pattern. Adding more cubic fields alone won’t fix it. The diagnostic confirmed that
+  all 42 target statements reached the rule. A weighted control at 431 closed with
+  the rule enabled and stayed UNKNOWN with it disabled.
+
+  p631 · At depth three, all seven originals and all seven equivalent products returned
+  UNKNOWN. The controls behaved as expected. Adynatos proved 4 and 5 impossible and
+  left 3, 6 and 42 undecided. Nanoda replayed both proofs successfully. The deeper
+  run and branch checks are still running.
+
+  p632 · Depth six confirmed the same result for every original and product equation.
+  The engine also generated exactly the same seven reductions as before. I’m finishing
+  the separate checks of the unbounded branches to see whether it can now eliminate
+  any of them.
+
+  p633 · All 28 branch checks at depth three are complete. None closed, including
+  the branches that enforce exact division and squareness together. I’m finishing
+  the depth-six checks and collecting the replayable evidence.
+
+  p634 · All 56 individual branch checks finished. None produced an exclusion. The
+  [evidence archive] passed its integrity checks. I’m verifying that the final results
+  reached the same Milfoil world model.'
+access: inspected

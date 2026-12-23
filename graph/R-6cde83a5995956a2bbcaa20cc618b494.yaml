@@ -1,0 +1,11 @@
+id: R-6cde83a5995956a2bbcaa20cc618b494
+from: C-4c42cfd764a054e595a4ea94dcb1a0c7
+to: C-29333502832f5a209de13006f8aea777
+type: dependency
+spec: structural:strong:outward
+reason: The Cassels–Guy calculation occurs in the excluded residue characteristic,
+  establishing the mismatch with the supporting theorem.
+uncertainty: medium
+evidence_ids:
+- E-f33982ce5e1a5f52aa23a75a069c8619
+state: active

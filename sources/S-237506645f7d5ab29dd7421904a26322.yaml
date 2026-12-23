@@ -1,0 +1,10 @@
+id: S-237506645f7d5ab29dd7421904a26322
+kind: reasoning
+title: Shift verification
+uri: null
+date: null
+locator: cassels/ShiftNorm.lean
+excerpt: Development Lean accepts ShiftData.cancel, which recomputes both sequences
+  by shift and determinants from two supplied relations for the same integral generator.
+  No table of prior computations is trusted.
+access: inspected

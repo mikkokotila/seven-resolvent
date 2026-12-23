@@ -1,0 +1,13 @@
+id: E-b33419a9947e59189b77e3c0d13b003d
+kind: statement
+summary: Exhaustive alternatives closed six previously missed benchmark cases and
+  preserved six controls.
+source_ids:
+- S-bc56d938512051fa9cccc40018f69b8e
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-fdc8b24e5dbc5073a86a27a09e417177

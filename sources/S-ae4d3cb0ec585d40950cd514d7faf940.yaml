@@ -1,0 +1,12 @@
+id: S-ae4d3cb0ec585d40950cd514d7faf940
+kind: reasoning
+title: Root transfer pilot
+uri: null
+date: null
+locator: engine/prime_transfer.py, local-norm/Mock45.lean, test_prime_transfer.py
+excerpt: The generated statements for (2,10), (2,6) and (-2,-14) compile. They give
+  a common degree-one prime in any linked tower for any prescribed pair of roots outside
+  3dm. Checked a product ambiguity at 2 and a simple root of a larger polynomial that
+  fails the original relation. Conditional reductions retain Linked, size, covered,
+  Single 2 and Single 10. The full independent checks are running.
+access: inspected

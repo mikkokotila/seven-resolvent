@@ -1,0 +1,22 @@
+id: E-10fcefd378a1574d858b30e0dc91ef64
+kind: external
+summary: A finite variable set has only finitely many partial Boolean assignments;
+  a checker can verify nonemptiness, domain sizes, absence of falsified axioms, restriction
+  membership and a permitted extension for each variable below capacity. No small-certificate
+  or efficient-construction bound is inferred.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Finite checkability is a deduction
+  from the S-AD definition and soundness result, with C02 and C04 correctly recorded
+  as premises. No independent strategy enumeration or experiment is supplied.'
+premise_claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13
+- C-fb3e5acb4f0951e485a2fb2419c72a51
+claim_ids:
+- C-21fe33ab22e254ef96ffa4433d9bcf79

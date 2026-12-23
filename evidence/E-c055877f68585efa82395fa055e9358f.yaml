@@ -1,0 +1,12 @@
+id: E-c055877f68585efa82395fa055e9358f
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-1446ba75921c54309a968c07d046898f
+summary: The checker treats applicability of the field cancellation law as sufficient
+  for exclusion.
+claim_ids:
+- C-2d7c07f50135572696167d31358dffe1

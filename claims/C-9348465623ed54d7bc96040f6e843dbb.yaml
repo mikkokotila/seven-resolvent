@@ -1,0 +1,36 @@
+id: C-9348465623ed54d7bc96040f6e843dbb
+statement: 'Adynatos 481d2f0 · feat: certify integer exclusions beyond compatible
+  cube residues (#33)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f39f8f05cdd954878cd78bc4394baf6a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 481d2f0 · feat: certify integer exclusions beyond compatible
+        cube residues (#33)'
+  provenance:
+    evidence_ids:
+    - E-f39f8f05cdd954878cd78bc4394baf6a
+    source_ids:
+    - S-0172a4283e835a5fa74375c55c2d3710
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 481d2f0dd206dcdf917c1e137123c077cfe43410
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

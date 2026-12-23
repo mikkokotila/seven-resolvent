@@ -1,0 +1,39 @@
+id: C-5c11b21caa9a556b9ba5fa22eba4dff7
+class: derived_inference
+statement: Lean elaborated the general unbounded tower theorem with one compatible
+  family at all m and sum pinned modulo L^m, L=lcm(1,...,343) in the pending experiment.
+  Square lifting cancels a singular factor g and lifts i*(h+i) where h is a unit.
+  Export still running.
+uncertainty: medium
+evidence_ids:
+- E-dfe88e4cfa2d50ea8359ae23fcc400e9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Draft theorem and first concrete cases only
+    observed: {}
+  outcome:
+    name: Local Lean run
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean elaborated the general unbounded tower theorem with one compatible
+        family at all m and sum pinned modulo L^m, L=lcm(1,...,343) in the pending
+        experiment. Square lifting cancels a singular factor g and lifts i*(h+i) where
+        h is a unit. Export still running.
+  provenance:
+    evidence_ids:
+    - E-dfe88e4cfa2d50ea8359ae23fcc400e9
+    source_ids:
+    - S-456de8cfbcac5fe9ae4c49566abb915a
+    derivation:
+      kind: calculated
+      method: Hensel liftDigits and CRT, then coherent compactness.
+      inputs:
+      - research/offsets/Adaptive.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

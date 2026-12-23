@@ -1,0 +1,45 @@
+id: C-6730084856655c1ebf25fe47525ddc28
+class: derived_inference
+statement: Applying the congruence-preservation framework of Cégielski, Grigorieff
+  and Guessarian (2015) to fixed f₁,…,f_s ∈ Z[x₁,…,x_d], reduction modulo m sends
+  the simultaneous root set S_n ⊆ (Z/nZ)^d into S_m whenever m divides n.
+uncertainty: medium
+evidence_ids:
+- E-8421eb33c47359148f940ba550507e8d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C05 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Applying the congruence-preservation framework of Cégielski, Grigorieff
+        and Guessarian (2015) to fixed f₁,…,f_s ∈ Z[x₁,…,x_d], reduction modulo m
+        sends the simultaneous root set S_n ⊆ (Z/nZ)^d into S_m whenever m divides
+        n.
+  provenance:
+    evidence_ids:
+    - E-8421eb33c47359148f940ba550507e8d
+    source_ids:
+    - S-6c5b652d04915c3cb2db2b9747351dc5
+    - S-73e5bf809335564f952140e3c420c08b
+    - S-1ec9c355474e55b289fbb6fa1195f9ab
+    - S-000c3498b0805aa68714c2457bfc7e8c
+    - S-59c6e3d4df2350a2a05e50b81ac12733
+    - S-60c9f568c58752adafef384d18e2bdff
+    - S-84c299ff3fbe5fa49689a3e48430c70a
+    - S-6ee0ddf5a1b25df7a7e132e563751bad
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C05
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

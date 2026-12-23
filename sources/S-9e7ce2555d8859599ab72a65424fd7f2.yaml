@@ -1,0 +1,31 @@
+id: S-9e7ce2555d8859599ab72a65424fd7f2
+kind: model
+title: Gödel · Check equation identity before scoring
+uri: null
+date: '2026-12-22'
+locator: sha256:384f9fd9d23c8b65f2cdd15fbc5baa1bb814170f0d61d36766ed5079be157632
+excerpt: 'Compare each frozen equation independently with the actual local theorem
+  and engine theorem. A proof can be mathematically valid while attached to the wrong
+  benchmark.
+
+  Gödel · Move 99, 2026-12-22. d99 selects independent simultaneous modular validation
+  for seven weighted cubics, scored separately from automated refutation. r99 reports
+  the local-global warning in Manin and Panchishkin, VINITI 1990, Math-Net.Ru, https://www.mathnet.ru/php/archive.phtml?jrnid=intf&option_lang=rus&paperid=147&wshow=paper
+  . Recommend independent per-case equation correspondence and a swapped-input negative
+  control. Retain the move 98 freeze of 24 inputs at e95620d, depth three, original
+  claims only. Local validation and automated outcomes remain unreported. All seven
+  original three-cube goals remain UNKNOWN.
+
+  Proposed comparison against a separately transcribed reference for each frozen case.
+  Every applicable correspondence must pass before awarding credit.
+
+  Swap the q=17 and q=53 equations between their case identifiers while leaving their
+  proofs individually valid. Require rejection at equation correspondence. Restore
+  the original association and require acceptance. This proposed control detects a
+  mismatch that aggregate counts and an unordered equation inventory could miss.
+
+  Award local validation credit for the independently checked modular theorem. Award
+  automated refutation credit only for an exhaustive original integer exclusion discovered
+  by the frozen engine and replayed by Lean and Nanoda. Keep hand-written validation
+  lemmas outside discovery and inspect final proof dependencies.'
+access: inspected

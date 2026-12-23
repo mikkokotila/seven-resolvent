@@ -1,0 +1,27 @@
+id: E-bdc5104c49d853bc9752c740d739c42d
+kind: external
+summary: The early witness definition permits equivalent marginals; Lemma 20’s proof
+  instead begins with exact marginals. Normalize a witness before invoking equality
+  of probability representatives; do not extract automatic mass-one status of every
+  representative.
+source_ids:
+- S-7467e682779c5101be0b504e09e3c106
+- S-c44881bc868853d0a2987aa08e211dea
+- S-6b087457aacd54d19f790ea262cb63f6
+- S-c51f54c82cd555eb8869081097e80498
+- S-d62d6bd204d05c25bc01dc884dd9d32e
+- S-4d5a4fd0d9ae55b3ba8128fc6a622e26
+- S-d43f619e05785d5a92aaf6a771c6b460
+- S-dbf89ed3033d598980db6a08ecb3b8db
+- S-ab80aec185945192b813b9542b7fdbeb
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-7f3fa1ebebfd5d3bbb34b293523b712a

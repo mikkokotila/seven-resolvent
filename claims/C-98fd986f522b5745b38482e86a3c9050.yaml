@@ -1,0 +1,35 @@
+id: C-98fd986f522b5745b38482e86a3c9050
+class: derived_inference
+statement: 'Canary final audited reductions batch, original labels in attachment order:
+  C1, C2, C3, C4. Withheld labels excluded: .'
+uncertainty: medium
+evidence_ids:
+- E-09777201a0bf5a80ac0636d5d24a4e05
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Final audit on one source after correction.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary final audited reductions batch, original labels in attachment
+        order: C1, C2, C3, C4. Withheld labels excluded: .'
+  provenance:
+    evidence_ids:
+    - E-09777201a0bf5a80ac0636d5d24a4e05
+    source_ids:
+    - S-fcb70b74361e5b559852f3ca22ffc369
+    derivation:
+      kind: calculated
+      method: Validated the connector and original evidence links
+      inputs:
+      - canary/reductions.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

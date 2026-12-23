@@ -1,0 +1,15 @@
+id: E-425765c62fe05a498f0b48e6dad84afb
+kind: derivation
+summary: For q=71 test a stronger method limitation. Search for equal-norm primitive
+  pairs occupying every projected residue class at 5 on the first side and 9 on the
+  second. If successful, any test valid on all primitive norm pairs and reading just
+  those residues accepts the projected classes. Order-three characters at all higher
+  powers might then reduce to these precisions by the unit filtration.
+source_ids:
+- S-6387a4c3f8455554b8be93c98550e678
+independent: false
+limitations:
+- No solution search or inference of existence.
+premise_claim_ids: []
+claim_ids:
+- C-fcef6a1d30e154188003b289a9ad8ea6

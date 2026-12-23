@@ -1,0 +1,45 @@
+id: C-6b16354a7c4d5775bfdcbd5e95e68441
+statement: Canary export refutation carried 21 supported claims and withheld 9 candidates.
+  The source ledger retains 2 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-52600c27a9455294b1f423e6f06afd87
+- E-8eb0c03a858a5945a8d6c363076e79e5
+- E-9018fee1686c50d4a9409a647a71cefa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · refutation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export refutation carried 21 supported claims and withheld 9 candidates.
+        The source ledger retains 2 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-8eb0c03a858a5945a8d6c363076e79e5
+    source_ids:
+    - S-997a98ea836c543bb6ee189d453e771d
+    - S-189a6d17d885553887a8ddab070d94b7
+    - S-69d2dc1c11405d4fb68de806da7099d1
+    - S-23de644c16945a83a3a2efdb0600b593
+    - S-bd5164297ed85aa3af49d8bc5e1315b9
+    - S-775dfe795b6f54e5a399ea1c3016e8b3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-c4961e97ea064f498b655c2c8a10c1b5 / b90a8b06f75b0ea1afc13f1829cac4944435e00467ab260c24aa6c84c29aeca2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

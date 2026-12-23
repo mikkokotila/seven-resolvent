@@ -1,0 +1,12 @@
+id: R-acc8c0fe6ecd56be9bc1a0fe5c7e4980
+from: C-ce44324dcf9c52f1873aa94014f7f41f
+to: C-8121d09574815a3fb50f41209172c2a0
+reason: Proposed by the unfinished source review. The fixed diagonal equation supplies
+  the relation substituted into the first pure cubic norm identity.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3043669e9f04547bbdc402cec6e152ea
+- E-aed1342f31115a1981adb04869d68ae6
+state: active

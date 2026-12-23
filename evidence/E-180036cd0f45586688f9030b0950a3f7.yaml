@@ -1,0 +1,11 @@
+id: E-180036cd0f45586688f9030b0950a3f7
+kind: statement
+summary: Results by export, case, status and theorem · [["audit8","quadratic","IMPOSSIBLE","Certified.result0"]]
+source_ids:
+- S-cedf26c182c25ebca8850bfad204af1f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b31035696fdf5f27b1b0b8969c4d75f1

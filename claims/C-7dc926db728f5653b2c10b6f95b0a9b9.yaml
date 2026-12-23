@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-de101251ceed561ba73a7f9d1de04acb
+id: C-7dc926db728f5653b2c10b6f95b0a9b9
+statement: The enabled configuration closes an additional source or certifies a strictly
+  smaller residual through a checked dependency on the joint rule.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:548b722529c722356c15581bcbe5bed3db1a57ae360ee02fd4a763a68ba4d192#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The enabled configuration closes an additional source or certifies a strictly
+        smaller residual through a checked dependency on the joint rule.
+  provenance:
+    evidence_ids:
+    - E-de101251ceed561ba73a7f9d1de04acb
+    source_ids:
+    - S-04936442aed65aca9b0313a9deaadc9e
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:548b722529c722356c15581bcbe5bed3db1a57ae360ee02fd4a763a68ba4d192#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

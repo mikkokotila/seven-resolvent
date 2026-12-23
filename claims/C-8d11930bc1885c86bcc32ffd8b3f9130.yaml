@@ -1,0 +1,51 @@
+id: C-8d11930bc1885c86bcc32ffd8b3f9130
+class: derived_inference
+statement: 'For the Cassels–Guy surface 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0, Elsenhans–Jahnel
+  (2012; inspected 2011 preprint), Remark 1.10, and Kresch–Tschinkel (2008; inspected
+  2006 preprint), §§6–9, describe distinct proof mechanisms: non-principality of the
+  idèle obtained from f = (x + cuberoot(90^2)y/15)/(z + cuberoot(30)w/3) over Q(cuberoot(90),cuberoot(30)),
+  versus a nonzero adelic invariant sum of a cyclic Brauer class split by Q(zeta_3,cuberoot(2/3))/Q(zeta_3),
+  where zeta_3 = exp(2 pi i/3) and the latter source permutes the surface’s coordinates.'
+uncertainty: medium
+evidence_ids:
+- E-cf5a379f18b654b1b87d976cf2c7329b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22a of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22a
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For the Cassels–Guy surface 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0, Elsenhans–Jahnel
+        (2012; inspected 2011 preprint), Remark 1.10, and Kresch–Tschinkel (2008;
+        inspected 2006 preprint), §§6–9, describe distinct proof mechanisms: non-principality
+        of the idèle obtained from f = (x + cuberoot(90^2)y/15)/(z + cuberoot(30)w/3)
+        over Q(cuberoot(90),cuberoot(30)), versus a nonzero adelic invariant sum of
+        a cyclic Brauer class split by Q(zeta_3,cuberoot(2/3))/Q(zeta_3), where zeta_3
+        = exp(2 pi i/3) and the latter source permutes the surface’s coordinates.'
+  provenance:
+    evidence_ids:
+    - E-cf5a379f18b654b1b87d976cf2c7329b
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    - S-9bea736556f85c38a1830393383c6a25
+    - S-bf4b6c6c98345b64b925e3872fdf703f
+    - S-a878d5b2f967522f9262eed28a1b2995
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

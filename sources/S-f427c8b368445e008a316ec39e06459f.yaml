@@ -1,0 +1,131 @@
+id: S-f427c8b368445e008a316ec39e06459f
+kind: conversation
+title: Adynatos research history · a28
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T20:11:08.204Z / a28
+excerpt: 'Assistant report a28
+
+  **Adynatos proved 6 of 9 known impossibilities.** The previous version proved zero
+  from the same statements.
+
+
+  | Problem | Result |
+
+  |---|---|
+
+  | IMO 2007, Problem 5 | Proved |
+
+  | IMO 1988, Problem 6 | Proved |
+
+  | Product divisibility | Proved |
+
+  | Three Pell-type equations | All proved |
+
+  | Fermat’s cubic and fourth-power problems | Unresolved |
+
+  | [Selmer’s cubic](https://kconrad.math.uconn.edu/blurbs/gradnumthy/selmerexample.pdf)
+  | Unresolved |
+
+
+  All six proofs passed Lean and Nanoda. All nine false controls remained unproved.
+
+
+  **The seven original cube problems remain open.** However, we proved a new restriction
+  across all seven. Every integral tangent transformation with nonzero denominator
+  must change all three coordinates by the same nonzero residue modulo nine.
+
+
+  This eliminates 33 of 49 candidate directions. The remaining 16 still lack a guaranteed
+  integral descent.
+
+
+  The engine remains general-purpose, with no target-specific rules.
+
+
+  **Delivered:** 48 tests passed. [PR #7](https://github.com/Arithmology/Adynatos/pull/7)
+  was self-reviewed under bit-mis as authorized, approved and merged.
+
+
+  [Download the independently verified proof bundle]
+
+  Earlier observations in this exchange
+
+  p145 · I’ll read the project instructions, sync `main`, and check how Adynatos can
+  discover a nonlinear move and prove its denominator divides exactly. I’ll test the
+  same search on all seven targets and on examples with known outcomes.
+
+  p147 · I’ll add several known impossibilities, including problems from different
+  families, and run the previous engine on the same inputs. I’ll report which proofs
+  use the new method, which were already within reach, and which remain open.
+
+  p148 · I found a candidate move for the cubes that can reduce the largest base while
+  keeping the sum unchanged. Its denominator depends on the solution. I’ll check whether
+  the equation forces that division to be exact, and I’ll use the same test to reject
+  moves that only work over the rationals.
+
+  p149 · I’ve fixed the comparison set at nine known impossibilities and nine nearby
+  false claims. It includes two IMO problems, three Pell-type equations, two Fermat
+  problems and Selmer’s cubic. The earlier engine is running on that same set, so
+  we can measure the gain directly.
+
+  p150 · The previous engine proved none of the nine. Lean has now accepted six generated
+  intermediate proofs. For the 2007 IMO problem, Adynatos found that multiplying the
+  numerator by \(b^2\) exposes the exact divisibility \(4ab-1\mid(a-b)^2\). I’m checking
+  that the full pipeline closes the original statements.
+
+  p151 · Lean and Nanoda verified six of the nine known impossibilities. Both Fermat
+  problems and Selmer’s cubic were misses, and all nine false controls stayed open.
+  Both formulations of all seven cube targets also remain open. I’m now testing whether
+  a broader set of nonlinear moves can make the required divisions exact.
+
+  p152 · Lean checked a restriction on all seven targets. A nondegenerate tangent
+  move that lands on integers must change all three coordinates. That rules out every
+  tangent move that holds one base fixed, with no bound on the size of the solution
+  or direction. I’ll now test moves that change all three.
+
+  p153 · The restriction is stronger than the fixed-coordinate case. For any integral
+  tangent move, the coefficients of every linear relation it preserves must sum to
+  a multiple of three. That rules out 33 of the 49 directions in the bounded search.
+  Adynatos also found a genuine three-coordinate descent for target 27,480, from \((34,7,-23)\)
+  to \((28,19,-11)\).
+
+  p154 · All 41 existing tests passed. I’m adding independent checks that each of
+  the nine false claims has a counterexample, and that the nonlinear moves really
+  preserve the equation and reduce the largest coordinate.
+
+  p155 · Lean and Nanoda verified all nine counterexamples and all three successful
+  descents, including one on a weighted cubic. They also verified the restriction
+  on tangent moves for every target. The remaining gap is proving that every hypothetical
+  solution admits a smaller integral image.
+
+  p156 · The previous version proved none of the nine benchmark claims from the supplied
+  statements. One useful difference is that Adynatos now finds the quotient itself.
+  On the 2007 IMO problem, it discovered that multiplying by \(b^2\) exposes \(4ab-1\mid(a-b)^2\),
+  which unlocks descent.
+
+  p157 · All seven new tests passed, including rejection of a corrupted proof and
+  a wrong image. I’m checking a stronger prediction now. For any integral tangent
+  move on these targets, each coordinate should change by the target value modulo
+  nine.
+
+  p158 · Lean verified the stronger result for 114. It covers arbitrarily large solutions
+  and directions, including directions chosen from the solution itself. I’m running
+  the same proof through both checkers for all seven.
+
+  p159 · Both checkers verified the result for all seven. Every exact tangent move
+  must change all three coordinates by \(+3\) or all by \(-3\) modulo nine, with the
+  sign fixed by the target. That rules out every move holding a coordinate fixed.
+  It still leaves the original equations open.
+
+  p160 · [PR #7](https://github.com/Arithmology/Adynatos/pull/7) is open and conflict-free.
+  I’m rerunning the benchmark on the final code and packaging the proofs, counterexamples
+  and open cases for independent replay.
+
+  p161 · All 48 local tests passed. I also checked a variation with coefficients on
+  both squares, \(17v^2=2u^2+2\). Adynatos proved it impossible without a new rule.
+  I’ve kept that regression test separate from the nine-problem score.
+
+  p162 · The final run reproduced all 32 outcomes and generated identical Lean proofs.
+  I’m now replaying the proofs from the ZIP itself to verify the downloadable copy.'
+access: inspected

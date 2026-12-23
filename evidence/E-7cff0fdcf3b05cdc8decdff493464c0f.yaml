@@ -1,0 +1,25 @@
+id: E-7cff0fdcf3b05cdc8decdff493464c0f
+kind: external
+summary: The local parity encoding has input width at most d; the graph theorem excludes
+  width at most k when k<e(G), and the game characterization then supplies the family.
+  This is an existence deduction, not an enumerated strategy for a particular graph.
+source_ids:
+- S-f3fce47ff6bb54128ee7ced9c3a2a8e1
+- S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+- S-770c08068b3851fda405a214dcba2601
+- S-2958d374e3c251bba156d924e5d42e07
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row composes S-AD’s characterization
+  with S-BW’s graph bound, using C05, C06 and C16 as recorded premises. It reuses
+  two retained theoretical families; neither is an independent replication of the
+  combined conclusion.'
+- 'Original evidence premises excluded: C05. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-1ab52e8f77b957869d896d9c389376c1
+- C-c0a0ce3e4bb5520e8fa34bcde54596f9
+claim_ids:
+- C-3328aa52da8e5df9a1b8a21add3c0aa7

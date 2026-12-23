@@ -1,0 +1,13 @@
+id: E-6d5ac826968f5072999200d21fccc632
+kind: derivation
+summary: Expanding along a moving square scale H=q*u*n^2+t may recover a polynomial
+  approximation to the exact discriminant root. A strict square gap could exclude
+  intervals of unbounded width even when u, t and n can all grow.
+source_ids:
+- S-7b9a5133457e528584650fb67868ef02
+independent: false
+limitations:
+- A union of bands in an unbounded domain need not be exhaustive.
+premise_claim_ids: []
+claim_ids:
+- C-14d759cca4ef5cc58dabb53615e1d601

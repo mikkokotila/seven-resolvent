@@ -1,0 +1,41 @@
+id: C-a9e9d25b9d505cfc87445fc2495c1797
+class: derived_inference
+statement: 'For rational coordinates (x,y,z,w) on S: 5x^3 + 12y^3 + 9z^3 + 10w^3 =
+  0, evaluation of the denominator b = z + cuberoot(30)w/3 in the Cassels–Guy ratio
+  displayed by Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10,
+  lies in K_b = Q(cuberoot(30)).'
+uncertainty: medium
+evidence_ids:
+- E-5b43af1ff3fe5e97a6f2afea7566551a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02b of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02b
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For rational coordinates (x,y,z,w) on S: 5x^3 + 12y^3 + 9z^3 + 10w^3
+        = 0, evaluation of the denominator b = z + cuberoot(30)w/3 in the Cassels–Guy
+        ratio displayed by Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark
+        1.10, lies in K_b = Q(cuberoot(30)).'
+  provenance:
+    evidence_ids:
+    - E-5b43af1ff3fe5e97a6f2afea7566551a
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

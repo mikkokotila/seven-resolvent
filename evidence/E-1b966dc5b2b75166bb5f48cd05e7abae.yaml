@@ -1,0 +1,13 @@
+id: E-1b966dc5b2b75166bb5f48cd05e7abae
+kind: derivation
+summary: The old exhaustive engine already closed the original split control and a
+  variant. On the first seven inputs the new hook changes only the translated control.
+  Added two harder developmental controls with a quadratic divisor and a near neighbor.
+source_ids:
+- S-8c14cb71ef96599796893f66fb3cdea3
+independent: false
+limitations:
+- No claim that the first example measured a new ability.
+premise_claim_ids: []
+claim_ids:
+- C-bb1123a6a2875a8ca0cb7c40127067ae

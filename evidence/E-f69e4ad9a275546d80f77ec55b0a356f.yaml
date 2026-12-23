@@ -1,0 +1,15 @@
+id: E-f69e4ad9a275546d80f77ec55b0a356f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","power_mod","PROVED","AdynatosClaim_power_mod"],["audit185","power_mod","PROVED","AdynatosClaim_power_mod"],["audit51","power_mod","UNKNOWN",null],["audit65","power_mod","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-d15500a11d0958d1b8a390e349132f45
+- S-f058ae949df254bda628c06098b052ea
+- S-824363bec8e65683921b2038f1caf55e
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-ee1375fbdad051648ea1c994a14c4be3

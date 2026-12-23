@@ -1,0 +1,11 @@
+id: E-f4d9e5fbca0158d3942bd8d91b2eb746
+kind: statement
+summary: Results by export, case, status and theorem · [["audit117","offsetpos921","PROVED","Checked.offsetpos921"]]
+source_ids:
+- S-4c17d7f8a2cd52e4aa75c875f4bff1b5
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-5a79435a04d9571da35037ea4c741ee2

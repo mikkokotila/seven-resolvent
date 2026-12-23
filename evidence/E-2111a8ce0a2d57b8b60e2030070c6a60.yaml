@@ -1,0 +1,12 @@
+id: E-2111a8ce0a2d57b8b60e2030070c6a60
+kind: statement
+summary: Check for domain loss in moving from congruence-restricted points to integral
+  directions. Which negative control would best expose a hidden benchmark assumption?
+source_ids:
+- S-0a69848e76a253c3b2adba52df2b6d42
+independent: false
+limitations:
+- Historical response to move 202. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-5fcffacf834e5bffaaeda6e11d3aa0a6

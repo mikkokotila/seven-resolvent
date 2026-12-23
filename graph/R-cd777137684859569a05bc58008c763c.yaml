@@ -1,0 +1,12 @@
+id: R-cd777137684859569a05bc58008c763c
+from: C-73d607a4bb1154b59fc1d319e88c47d5
+to: C-824cde152fe85aa39ea560fd371c97af
+type: dependency
+spec: structural:strong:outward
+reason: The original Pythagorean validation separately requires the tautology proof
+  so that the refuted cubes cover the complete encoded search space before concluding
+  the bound-7825 result.
+uncertainty: medium
+evidence_ids:
+- E-ae8afc71b7c85b618a82ac49c991b9c0
+state: active

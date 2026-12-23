@@ -1,0 +1,15 @@
+id: E-f9cea64a9f965cbb93021d56574f596e
+kind: derivation
+summary: Frozen cases match full/inputs.json. Depth 3 search now proves 13 of 17 target
+  claims, 7 represented controls unknown. Three split norm terms, one power transport
+  and Selmer via pure_order are new compared with baseline 8. Lean and Nanoda passed.
+  Independent replay checked 72026 declarations.
+source_ids:
+- S-cdfebf1ccc085d219fab7da66620b3f2
+independent: false
+limitations:
+- 4 targets open here including 3 with disputed support. Results do not transfer to
+  ordinary three cubes.
+premise_claim_ids: []
+claim_ids:
+- C-91d13291a8f85db18e12b212e8a1d9ff

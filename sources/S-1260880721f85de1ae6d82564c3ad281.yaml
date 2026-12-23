@@ -1,0 +1,20 @@
+id: S-1260880721f85de1ae6d82564c3ad281
+kind: model
+title: Gödel · Source validation advances, engine score stays at 13 of 17
+uri: null
+date: '2026-12-22'
+locator: sha256:c0165fb685f301fdca5e077e58da76e2033eb27412c0089b8f9ab593d74026b4
+excerpt: 'Source checks validate individual steps. Conditional reductions prove implications
+  under stated premises. Only complete, replayed engine refutations of original inputs
+  earn points.
+
+  Gödel · Move 136, 2026-12-22. Preserve e136 and d136 through admissions/136.json.
+  PR 43 reportedly merged with 23 source validations replayed over 15516 declarations.
+  The reported digits 0,0,1 confirm the finite arithmetic from move 135. Local reciprocity
+  and the other invariants remain assumptions. Fresh archive replay pending. Engine
+  score unchanged at 13 of 17 frozen targets. All three disputed integral targets
+  and seven original denominator-one goals remain UNKNOWN. Supplied source GitHub,
+  Arithmology/Adynatos, https://github.com/Arithmology/Adynatos/pull/43 .
+
+  The supplied move 136 records support different levels of mathematical credit.'
+access: inspected

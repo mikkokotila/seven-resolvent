@@ -1,0 +1,12 @@
+id: S-36edff2695c55332ba3aeffe8356d2cd
+kind: reasoning
+title: Class number one checks
+uri: null
+date: null
+locator: local-norm/{DiscrBound,FactorCover,BaseFields}.lean
+excerpt: Lean checked discBound for any integral rational basis, cubicBound using
+  all possible complex-place counts, and principalByFactors for a list of products
+  covering every integer norm from 1 through B inclusive. Applied this to prove every
+  nonzero ideal principal for the two base fields given their displayed bases, with
+  cutoffs 2 and 4.
+access: inspected

@@ -1,0 +1,12 @@
+id: E-729558df52a557e99c31f9788ea338f4
+kind: statement
+summary: Can Lean and Nanoda verify the signed claims and do zero, equality, soluble
+  and missing-coverage controls remain open?
+source_ids:
+- S-3b150b0e941c55d59467f95043642ae1
+independent: false
+limitations:
+- Historical response to move 10. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-ac86c70db5f85ec0ae78da9d462bf4ab

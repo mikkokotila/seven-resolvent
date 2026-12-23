@@ -1,0 +1,21 @@
+id: S-1c03b65e5cdc54e7b6a7a6a5cbed5237
+kind: model
+title: Division remains unconfirmed across all four proofs
+uri: null
+date: '2026-12-21'
+locator: sha256:1a51e9b9124b3d018ddd5e0c2f49ecb77043671636999017c4440d3b747d36bc
+excerpt: 'At fbfd8c3, an earlier exhaustive split proved the power benchmark. The
+  replacement at d29a61d still lacks a reported result confirming division across
+  all four proofs.
+
+  Adynatos move 16, 2026-12-21. Three supplied records indexed separately in adynatos/evidence-16.md
+  with Resolvent 1.5 envelope references. Gödel is the selected upcoming research
+  heading. PR 28 at fbfd8c3 reportedly failed the power benchmark trace requirement
+  despite a valid proof. Revision d29a61d introduces a replacement benchmark whose
+  four-proof trace acceptance remains unconfirmed. Reported projection checks and
+  fresh replays passed. No universal limitation of earlier arguments or axiomatic
+  independence established. All seven denominator-one questions remain open.
+
+  The supplied regression distinguishes proof validity, actual rule selection and
+  universal limits on earlier arguments. Each requires different evidence.'
+access: inspected

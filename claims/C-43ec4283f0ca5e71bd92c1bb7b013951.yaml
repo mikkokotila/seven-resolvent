@@ -1,0 +1,45 @@
+id: C-43ec4283f0ca5e71bd92c1bb7b013951
+statement: The first corrected audit marked C26 supported within its stated scope.
+  Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, introduction)
+  identifies failure of naive transfer of the odd-prime construction to p=2 in Q(2^(1/3))
+  because its fundamental unit epsilon=1+2^(1/3)+2^(2/3) has order 2^(i+1) modulo
+  2^i for every integer i>=1, exceeding the required order at most 2.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d1cf580450ef509085bfbc76e4c5bbe5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C26 supported within its stated scope.
+        Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, introduction)
+        identifies failure of naive transfer of the odd-prime construction to p=2
+        in Q(2^(1/3)) because its fundamental unit epsilon=1+2^(1/3)+2^(2/3) has order
+        2^(i+1) modulo 2^i for every integer i>=1, exceeding the required order at
+        most 2.
+  provenance:
+    evidence_ids:
+    - E-d1cf580450ef509085bfbc76e4c5bbe5
+    source_ids:
+    - S-eb97d6d647145f79b9e1342e2cecdbcc
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C26 / W3044071473-p0003,
+        W3044071473-p0006, W3044071473-p0013, W3044071473-p0015, W3044071473-p0040,
+        W3044071473-p0045
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: E-6efb29a7db7f5104854a6cb63e2826e0
+kind: statement
+summary: Results by export, case, status and theorem · [["audit112","equal","PROVED","Check.equalCoefficients"]]
+source_ids:
+- S-1ee9d0f868e25ad597cc7d4368fd3e2a
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c7846d8dda8350c387c41214a0997cd9

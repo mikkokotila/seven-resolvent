@@ -1,0 +1,39 @@
+id: C-140a4d848b8b5ca5affd4c434a770a82
+class: derived_inference
+statement: All seven have a compatible family, a modular calculus limitation and the
+  matching nonlifting completion property. For each k, existence of a residue observer
+  recognizing exactly its liftable families is equivalent to the absence of an ordinary
+  triple. Original status UNKNOWN for each.
+uncertainty: medium
+evidence_ids:
+- E-6e7d69af49af543cb17ff045971dae65
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 114,390,627,633,732,921,975 in godel/universal at 15b7e09
+    observed: {}
+  outcome:
+    name: Checked.limit114 through Checked.limit975
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All seven have a compatible family, a modular calculus limitation and
+        the matching nonlifting completion property. For each k, existence of a residue
+        observer recognizing exactly its liftable families is equivalent to the absence
+        of an ordinary triple. Original status UNKNOWN for each.
+  provenance:
+    evidence_ids:
+    - E-6e7d69af49af543cb17ff045971dae65
+    source_ids:
+    - S-2e4793abf4e15d3698ba04b0018f79ef
+    derivation:
+      kind: calculated
+      method: 11 theorem roots and 7843 declarations checked twice
+      inputs:
+      - godel/universal/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

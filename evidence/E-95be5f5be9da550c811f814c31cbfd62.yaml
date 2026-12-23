@@ -1,0 +1,13 @@
+id: E-95be5f5be9da550c811f814c31cbfd62
+kind: derivation
+summary: Controls 3 and 6 have ordinary points and no such recognizer. The growth
+  control has a compatible family, no ordinary solution, and a constant rejecting
+  recognizer. The 4 control is refuted modulo 9.
+source_ids:
+- S-adf31e763f195369b3abfc6774ae939a
+independent: false
+limitations:
+- No control alone determines a target.
+premise_claim_ids: []
+claim_ids:
+- C-7713e6f6c9cd5c2aa3f0504b5a03918c

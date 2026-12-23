@@ -1,0 +1,9 @@
+id: S-23cd7fc280bc50c9a759c1726e689820
+kind: reasoning
+title: Positive inputs
+uri: null
+date: null
+locator: godel/observer/Case7.lean and Case8.lean
+excerpt: At 3 and 6 actual solutions and nonrecognition of liftability by any state
+  machine with this interface both hold unconditionally.
+access: inspected

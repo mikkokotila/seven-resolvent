@@ -1,0 +1,37 @@
+class: derived_inference
+evidence_ids:
+- E-84cf1d53b4df557f87fd926fe6b11ed7
+id: C-416c3fcb9d575d72b080ede5de7764b0
+statement: Report favors The two proposal hooks enable additional original goals to
+  close within the fixed budget through reductions that the checked proofs actually
+  use.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#assessment
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Report favors The two proposal hooks enable additional original goals
+        to close within the fixed budget through reductions that the checked proofs
+        actually use.
+  provenance:
+    evidence_ids:
+    - E-84cf1d53b4df557f87fd926fe6b11ed7
+    source_ids:
+    - S-11508619c87453be85a180ffad488cb7
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#assessment
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,17 @@
+id: E-179eea971bbe50abb09193b8bfe9b1c2
+kind: statement
+summary: Fixed a standalone replay regression by suppressing imports of unused intermediate
+  proof modules. All four standalone tests passed on rerun. The preliminary mod-13
+  chain spent over thirteen minutes in the elaborator. Stopped the exploratory execution
+  after a controlled trial showed the kernel could check the same reflected proof
+  quickly. Replaced these two internal checks with kernel checking and launched new
+  full replays.
+source_ids:
+- S-bdf0934d397a5f8181b4900d9e53015b
+independent: false
+limitations:
+- The isolated timing is not a benchmark. The branch-to-parent result awaits final
+  verification.
+premise_claim_ids: []
+claim_ids:
+- C-2e888d51ae32545ca8354125c123362b

@@ -1,0 +1,11 @@
+id: E-f6bbfec1b83557f19f6a83d4daf5b78c
+kind: statement
+summary: What single boundary regression is most important for the numeric rule?
+source_ids:
+- S-3b6c50a83bca5c7496720bcc58ccb65d
+independent: false
+limitations:
+- Historical response to move 130. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-98b60e312beb578bb4942eaf882a7526

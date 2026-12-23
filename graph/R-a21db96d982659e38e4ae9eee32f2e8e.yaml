@@ -1,0 +1,11 @@
+id: R-a21db96d982659e38e4ae9eee32f2e8e
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-7ca543f46b4656a3a6c17caabd12d5a2
+reason: The coordinate substitution underlies the proof qualification.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-70f71a90926a5b519361c32aa2c66c4c
+state: active

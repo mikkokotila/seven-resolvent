@@ -1,0 +1,14 @@
+id: E-7a381177022b5ee18776d0863c09a3d5
+kind: derivation
+summary: A common residue-map theorem might extend a root evaluation to the full ring
+  of integers by controlling the relative discriminant over one base field. This could
+  preserve degree one even at primes ramifying only in that base.
+source_ids:
+- S-05e70c817e4f56e8b497cbb26942df23
+independent: false
+limitations:
+- A base evaluation alone does not prove a joint lift. Need a compatibility proof
+  at every prime and explicit checking of all ramified cases.
+premise_claim_ids: []
+claim_ids:
+- C-981d45113dce536c94cfbad86804c4ed

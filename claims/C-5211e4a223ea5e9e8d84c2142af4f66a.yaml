@@ -1,0 +1,40 @@
+id: C-5211e4a223ea5e9e8d84c2142af4f66a
+class: decision
+statement: Verify a small concrete example found by a separate search. k=114 z=-937
+  N=822657067 s=1 T=1096876089. Candidate is pinned at primes through 19 and every
+  prime of N. Try 71 squared as an exterior obstruction and eliminate all other sums
+  by a size and divisor proof.
+uncertainty: medium
+evidence_ids:
+- E-0883901f95c0516bb31523ae32baee9d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - One fixed z with smaller prime cutoff 19. Smaller numeric examples found separately
+        for other targets are exploratory only.
+    observed: {}
+  outcome:
+    name: Local arithmetic search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Verify a small concrete example found by a separate search. k=114 z=-937
+        N=822657067 s=1 T=1096876089. Candidate is pinned at primes through 19 and
+        every prime of N. Try 71 squared as an exterior obstruction and eliminate
+        all other sums by a size and divisor proof.
+  provenance:
+    evidence_ids:
+    - E-0883901f95c0516bb31523ae32baee9d
+    source_ids:
+    - S-3a8e61a423f35502aaf94099d85d6475
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - offsets/small.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-edbb3f291e3f5467bef6e83ec00992f7
+kind: derivation
+summary: Python search finds index 3, depth 18 and 17 paired constraints from the
+  two input cubics. With no prime lifts this reduces the character kernel candidates
+  from 104 to 4, including the verified pair. The prior through-31 sample also had
+  four. Principal replay and old-certificate regression underway.
+source_ids:
+- S-0d16d198ff58574fa143f630c663b2b2
+independent: false
+limitations:
+- No uniqueness or global exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-3b0c7438b99053a48554bd9cb03bb5ed

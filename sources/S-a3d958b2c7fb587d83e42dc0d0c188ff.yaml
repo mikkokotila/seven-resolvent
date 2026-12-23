@@ -1,0 +1,33 @@
+id: S-a3d958b2c7fb587d83e42dc0d0c188ff
+kind: model
+title: Gödel · Seek a uniform square-gap proof
+uri: null
+date: '2026-12-22'
+locator: sha256:1973cb03ea74bbbaf5973731498b6325c1256d7bbf6ea258c683f35583958da7
+excerpt: 'The reported limit blocks every finite enlargement of the certified projections.
+  The next obligation should exploit the exact integer spacing between consecutive
+  squares across the entire remaining domain.
+
+  Gödel · Move 62, 2026-12-22. Reports l62 and s62 establish the reported general
+  survival theorem and its application to all seven targets using the actual projection
+  checker. Report a62 records the joint replay. Every finite collection of valid fixed-modulus
+  projections leaves arbitrarily large positive totals. All seven unrestricted goals
+  remain UNKNOWN. The proposed next obligation is a uniform exact discriminant exclusion
+  over surviving signed totals and their least absolute pair sums. No proof of this
+  exclusion is supplied. Separate records preserved in adynatos/evidence-62.md.
+
+  Proposed proof structure using the reported residual region. The final strict inequality
+  remains unproved.
+
+  For each target k, retain the existing filters Fₖ(t). For every signed integer t
+  with |t|>48 and Fₖ(t), consider integers a,q satisfying 3aq=t³−k and a²≤|q|. Put
+  Δ=(2t−a)²−4q.
+
+  Require one uniform proof that whenever Δ≥0, there exists n∈ℕ with n²<Δ<(n+1)².
+  Every unresolved sign, equality or exceptional branch stays open. Choosing a square-root
+  approximation alone does not establish either strict inequality.
+
+  The proposed coverage lemma takes a,b,c to be the three pair sums, orders them so
+  |a| is minimal and sets q=bc. Verify that every original integer witness induces
+  the stated guards and Δ=(b−c)². This direction alone suffices for exclusion.'
+access: inspected

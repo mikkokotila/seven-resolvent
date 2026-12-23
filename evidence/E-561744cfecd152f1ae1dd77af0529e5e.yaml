@@ -1,0 +1,12 @@
+id: E-561744cfecd152f1ae1dd77af0529e5e
+kind: external
+summary: 'feat: certify discriminant bounds for linked field towers (#47)'
+source_ids:
+- S-f77f205a6a5c50ffa67fb0bd87f18d60
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-ce703f3f02dc5c4aac3c63dd2bdf72e8

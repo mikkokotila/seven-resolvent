@@ -1,0 +1,12 @@
+id: E-1efd20a4ecac58b1a25415166ced77ac
+kind: external
+summary: 'feat: connect cubic reduction to integer proof search (#27)'
+source_ids:
+- S-4dfa09beecfc5e898c8d9a92af944323
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-c8378d5046df5fe8be0f94b222913e5a

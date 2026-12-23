@@ -1,0 +1,13 @@
+id: S-41e47ef85b1d58389adbe7a07e638de9
+kind: reasoning
+title: Selecting an inverse representative directly
+uri: null
+date: null
+locator: local-norm/check_exceptional.py and lean/Projected.lean
+excerpt: At 3, w=0 or 1 in the residue field and r,s vanish there. If w=0 then t also
+  vanishes by its monic equation. If w=1 use the second candidate. At 5, c=0 and the
+  factorization of a^3-2 gives the linear or quadratic candidate. A root of the quadratic
+  forces norm at least 25. Each candidate norm has exactly the required p-part, so
+  dividing its principal ideal by the selected prime produces an inverse representative
+  of norm 256,121,457 or 311, all covered by the prime-power theorem.
+access: inspected

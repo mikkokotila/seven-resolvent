@@ -1,0 +1,44 @@
+id: C-16781a59e0275dffb31d100860bea73a
+statement: The first corrected audit marked C05 supported within its stated scope.
+  For the original Lyczak-Mitankin-Uppal (2026, Proposition 8.3) model x^3+355 y^3+284
+  z^3=2, obtained from the chart x1=-1 at (ell,p,q)=(2,5,71), evaluation of the Brauer
+  generator on Z_5-points is surjective onto (1/3)Z/Z.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-459c3bab758a5ded8cfb9ff32aacac81
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C05 supported within its stated scope.
+        For the original Lyczak-Mitankin-Uppal (2026, Proposition 8.3) model x^3+355
+        y^3+284 z^3=2, obtained from the chart x1=-1 at (ell,p,q)=(2,5,71), evaluation
+        of the Brauer generator on Z_5-points is surjective onto (1/3)Z/Z.
+  provenance:
+    evidence_ids:
+    - E-459c3bab758a5ded8cfb9ff32aacac81
+    source_ids:
+    - S-68332620183050f785300aad52b8bd37
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C05 / W4388788894-p0009,
+        W4388788894-p0166, W4388788894-p0167, W4388788894-p0182, W4388788894-p0185,
+        W4388788894-p0187, W4388788894-p0309, W4388788894-p0310, W4388788894-p0311,
+        W4388788894-p0312, W4388788894-p0313, W4388788894-p0317, W4388788894-p0318,
+        W4388788894-p0319, W4388788894-p0327
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

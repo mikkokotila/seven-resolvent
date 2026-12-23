@@ -1,0 +1,37 @@
+id: C-dcec7671dba75b0eba08f535679f5c71
+statement: Milfoil guidance at move 164 — No additional residue branch is apparent.
+  The decisive obligations are proving that t vanishes when w vanishes above 3 and
+  establishing the quadratic residue-degree bound above 5.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a65321b23d245219a00df9320bb1b26a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 164. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The four exceptional cases appear exhaustive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 164 — No additional residue branch is apparent.
+        The decisive obligations are proving that t vanishes when w vanishes above
+        3 and establishing the quadratic residue-degree bound above 5.
+  provenance:
+    evidence_ids:
+    - E-a65321b23d245219a00df9320bb1b26a
+    source_ids:
+    - S-45cf3e753c2350479cd536ef2ea58939
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4c5e758d78e3a969391aeb7da9ce88835f5c053763d93c12ddd1a052a05097ec
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

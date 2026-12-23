@@ -1,0 +1,38 @@
+id: C-712aa07d875c5b0b91f891560db72835
+class: hypothesis
+statement: Use an arbitrary nonzero scale n and offset m, s=x+y, and any common divisor
+  g of n and s. The transformed residual R=(n*z-m*s)^3-k*n^3 should be nonzero and
+  divisible by s*g^2, so every integer solution satisfies |s*g^2|<=|R|.
+uncertainty: medium
+evidence_ids:
+- E-16e52902139253c9ace7a90def02b9d3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Noncube target, g nonzero. Generalize to homogeneous binary forms of degree
+        p and factor g^(p-1).
+    observed: {}
+  outcome:
+    name: Global projection plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use an arbitrary nonzero scale n and offset m, s=x+y, and any common divisor
+        g of n and s. The transformed residual R=(n*z-m*s)^3-k*n^3 should be nonzero
+        and divisible by s*g^2, so every integer solution satisfies |s*g^2|<=|R|.
+  provenance:
+    evidence_ids:
+    - E-16e52902139253c9ace7a90def02b9d3
+    source_ids:
+    - S-a208f19a19ee5d88890b022e6006f4ef
+    derivation:
+      kind: calculated
+      method: Scale and shift a polynomial modulo the divisor; test zero via dilation
+      inputs:
+      - Adynatos general integrality rule
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

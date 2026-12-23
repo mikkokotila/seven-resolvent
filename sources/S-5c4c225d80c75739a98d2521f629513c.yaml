@@ -1,0 +1,10 @@
+id: S-5c4c225d80c75739a98d2521f629513c
+kind: reasoning
+title: Remote and regression
+uri: null
+date: null
+locator: global-cubics/ideals/pr44-confirmed.json and research/known_cubics/local_norm.py
+excerpt: Merge 44 reconfirmed at ten minutes. PR 45, d113e94, is open with the common
+  prime lift. The prior 14 local norm inputs and generated proofs are exactly unchanged
+  across the driver refactor.
+access: inspected

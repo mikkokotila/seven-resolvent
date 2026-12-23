@@ -1,0 +1,13 @@
+id: R-078e57adf3165ac6b6746264316b38cc
+from: C-43ec4283f0ca5e71bd92c1bb7b013951
+to: C-d958c70559d75ccda76712f656ef29c1
+reason: Proposed by the unfinished source review. The explicit failed p=2 unit-order
+  condition is why the proposed proof must check exceptional-prime unit behaviour
+  instead of transferring an odd-prime argument unchanged.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d1cf580450ef509085bfbc76e4c5bbe5
+- E-d4aa1220363c525491a6bdac57ab521c
+state: active

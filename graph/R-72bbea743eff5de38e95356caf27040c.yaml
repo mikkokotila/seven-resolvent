@@ -1,0 +1,11 @@
+id: R-72bbea743eff5de38e95356caf27040c
+from: C-21fe33ab22e254ef96ffa4433d9bcf79
+to: C-4ff64eecdd735b6a9641358e942c2a13
+type: dependency
+spec: structural:strong:outward
+reason: The explicit family conditions are the finite checks comprising the proposed
+  certificate; no probabilistic or search-failure criterion replaces them.
+uncertainty: medium
+evidence_ids:
+- E-a5379df88a945038b13e073d8d243ee4
+state: active

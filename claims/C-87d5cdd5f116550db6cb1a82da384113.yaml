@@ -1,0 +1,34 @@
+id: C-87d5cdd5f116550db6cb1a82da384113
+statement: 'Adynatos recorded PROVED for ∀ l : ℤ, l ≡ 5 [ZMOD 9] → ∀ x y z : ℤ, x^3+y^3+z^3≠l'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b83afef7a9f75315b5f24f99c3e45828
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for class5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ l : ℤ, l ≡ 5 [ZMOD 9] → ∀ x y z : ℤ, x^3+y^3+z^3≠l'
+  provenance:
+    evidence_ids:
+    - E-b83afef7a9f75315b5f24f99c3e45828
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    - S-da3eb71dd142584ab696a92d3c2e1b49
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a10b75a7bd10c9045cc3da4a8e0a3cd8e46f227f34a5986ba686d9862c0c7a47
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

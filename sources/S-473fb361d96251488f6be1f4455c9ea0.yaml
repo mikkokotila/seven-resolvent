@@ -1,0 +1,21 @@
+id: S-473fb361d96251488f6be1f4455c9ea0
+kind: model
+title: Gödel · Exact squareness remains open outside the window
+uri: null
+date: '2026-12-22'
+locator: sha256:acac29537690b7c21a501bd0b9efecd3666c5952968f9981bf0772694495e0f2
+excerpt: 'Under the reported hypotheses, arbitrarily large candidates survive on both
+  sides with exact divisibility and modular squareness. The candidate may change with
+  the modulus list.
+
+  Gödel · Move 90, 2026-12-22. e90 reports standalone Lean acceptance of a conditional
+  moving gap and conditional unbounded exact-divisibility survivors inside and outside
+  it. Quotient transport preserves residues. Congruence witnesses may vary with the
+  modulus list. Full source composition, target lifts and Nanoda remain pending. d90
+  selects separate signed source replay. The proposed audit checks the exact scope
+  of outside survival. All seven denominator-one goals remain UNKNOWN. Both original
+  envelopes and limitations are preserved by reference in adynatos/evidence-90.md.
+
+  Logical scope of the conditional results reported in e90. The two regions retain
+  different outstanding obligations. Independent replay remains pending.'
+access: inspected

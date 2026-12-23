@@ -1,0 +1,36 @@
+id: C-c47937bae51d5d83a007991a8cd0adff
+statement: Research report a59 · The general refutation comparison covered geometry,
+  additive combinatorics, graph coloring, parity, tiling and factorization.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d2d3616335db57d18c577a07b835373b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a59
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a59 · The general refutation comparison covered geometry,
+        additive combinatorics, graph coloring, parity, tiling and factorization.
+  provenance:
+    evidence_ids:
+    - E-d2d3616335db57d18c577a07b835373b
+    source_ids:
+    - S-3991dd509ab7570491c7c191876e6c43
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T09:20:30.296Z / a59
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

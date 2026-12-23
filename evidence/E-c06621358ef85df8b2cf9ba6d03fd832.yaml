@@ -1,0 +1,12 @@
+id: E-c06621358ef85df8b2cf9ba6d03fd832
+kind: statement
+summary: Results by export, case, status and theorem · [["audit116","gapneg633","PROVED","Checked.gapneg633"],["audit119","gapneg633","PROVED","Checked.gapneg633"]]
+source_ids:
+- S-024cfe167bf753c59ff311f72b81c6d3
+- S-b62f9d710615578eb246a7ddf5434b36
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-cd1100adcb8258b6bb560c27070cc2cf

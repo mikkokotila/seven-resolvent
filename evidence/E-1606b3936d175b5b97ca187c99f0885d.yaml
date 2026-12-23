@@ -1,0 +1,11 @@
+id: E-1606b3936d175b5b97ca187c99f0885d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit122","growth","PROVED","Checked.growth"]]
+source_ids:
+- S-898eaba13fb756efb7caa14545951d98
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-66b70a5583b355678a7308830c3e3462

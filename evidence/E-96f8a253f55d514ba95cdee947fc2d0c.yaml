@@ -1,0 +1,13 @@
+id: E-96f8a253f55d514ba95cdee947fc2d0c
+kind: statement
+summary: Results by export, case, status and theorem · [["audit130","moved","PROVED","AdynatosClaim_moved"],["audit131","moved","PROVED","AdynatosClaim_moved"],["audit138","moved","PROVED","AdynatosClaim_moved"]]
+source_ids:
+- S-63cc7cd0f5cc552f829170885d6a0852
+- S-edfe4bda05b85b4eb24a51fdbf592156
+- S-9faf23fdb536552992b0e6eafc237dd8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-9aa24d89b65d549b9038378a4a7d8c9f

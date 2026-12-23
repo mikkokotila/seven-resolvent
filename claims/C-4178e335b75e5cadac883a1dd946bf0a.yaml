@@ -1,0 +1,34 @@
+id: C-4178e335b75e5cadac883a1dd946bf0a
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^7+y^7= -2059 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0fb678a1d21657929e0d29d6deeec0a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_seventh
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^7+y^7= -2059 → False'
+  provenance:
+    evidence_ids:
+    - E-0fb678a1d21657929e0d29d6deeec0a9
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6728f9b5beadf42e199096da1eb5d588d8736e7700c799886b49aa78eda3cc83
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

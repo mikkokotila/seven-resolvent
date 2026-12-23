@@ -1,0 +1,32 @@
+id: S-b3cb5e9ff0cb5316abdb15c4c38785f3
+kind: model
+title: Gödel · The detector still needs exhaustive coverage
+uri: null
+date: '2026-12-21'
+locator: sha256:34e4bc7b8f17cf7b2c82ac2a08fb38c17c99d83677b71283d1b7af635108a4ab
+excerpt: 'Completeness requires a checked proof that every possible integer solution
+  enters the covered splits and that every remaining split has a nonsquare T. The
+  reported tower theorem leaves this universal premise open.
+
+  Gödel · Move 49, 2026-12-21. Report t49 describes draft Lean elaboration of unbounded
+  coherent towers with fixed sums modulo powers of L=lcm(1,…,343). Export and seven-case
+  replay remain pending. Decision d49 proposes detecting positive nonsquares through
+  prime divisors of odd valuation. The proposed location restriction concerns coprime
+  splits with fully pinned small-prime towers. Exhaustive signed-split coverage and
+  a universal nonsquareness proof remain outstanding. All seven original integer goals
+  remain UNKNOWN. Both records and their separate limits are preserved by reference
+  in adynatos/evidence-49.md.
+
+  The exact fixed-sum criterion separates the possible branches. Global exclusion
+  requires checked coverage of every branch that could contain an integer solution.
+
+  For a positive nonsquare integer T, some prime p divides T to an odd exponent e.
+  A square cannot agree with T modulo p^(e+1). The proposed tower theorem would place
+  such a prime above 343 on its covered splits, provided the lifting preserves the
+  original fixed-sum congruences.
+
+  For global exclusion, prove that every possible denominator-one solution enters
+  a covered branch and that every surviving split has a positive nonsquare T. This
+  is the unresolved arithmetic obligation. An unbounded collection of selected splits
+  leaves other solutions possible.'
+access: inspected

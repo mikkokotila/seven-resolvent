@@ -1,0 +1,36 @@
+id: C-e0439ae3b3af5002b09e134e0f9a1ccf
+statement: 'Adynatos recorded UNKNOWN for ∀ d w z : ℤ, d*(d^2+3*w^2)=4*(z^3+114) →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-87bc8b756bdc521fb5e5c4f52a71a195
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for pair_114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ d w z : ℤ, d*(d^2+3*w^2)=4*(z^3+114)
+        → False'
+  provenance:
+    evidence_ids:
+    - E-87bc8b756bdc521fb5e5c4f52a71a195
+    source_ids:
+    - S-78110d735715558da7d5c1b15c32bceb
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5ccdcad99f287e59dd0f5aa28f8778c93a1efef74c7c8e24a48f150069588be1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-4c2e8b0fd88d550191f03355ddbf0914
+statement: Milfoil guidance at move 43 — C4 specifies a necessary admissibility test.
+  C7 explains why an empty bounded search still leaves the remaining admissible signed
+  cases to be excluded.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-7f0826640b0a5879bd2deccf114cf39a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 43. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · C7 identifies the limit of bounded search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 43 — C4 specifies a necessary admissibility test.
+        C7 explains why an empty bounded search still leaves the remaining admissible
+        signed cases to be excluded.
+  provenance:
+    evidence_ids:
+    - E-7f0826640b0a5879bd2deccf114cf39a
+    source_ids:
+    - S-52e9e65963a35a8aab08dc9716b387be
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4b64fba3c6d137707ce04f88e9db3f4484e07ebf7157191fececf6367e25600d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,10 @@
+id: S-1df1c34f3b67553c8d07938d43c9a559
+kind: publication
+title: Mycielski graph
+uri: https://mathworld.wolfram.com/MycielskiGraph.html
+date: null
+locator: Construction and examples
+excerpt: The Mycielski construction duplicates vertices, introduces a neighboring
+  copy at each end of old edges and joins the duplicates to an extra vertex. The graph
+  built from a five-cycle is the Grötzsch graph.
+access: inspected

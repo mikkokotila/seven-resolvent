@@ -1,0 +1,12 @@
+id: E-d15d06ca34b05b4a8ebd44297c8ab391
+kind: derivation
+summary: The current depth six benchmark also yields 13 of 17 proved, 7 controls unknown,
+  identical to depth three on the frozen inputs. Lean and Nanoda passed.
+source_ids:
+- S-0957a5524e28509dae7bc34d10f3aa61
+independent: false
+limitations:
+- Separate saved-export recheck still running
+premise_claim_ids: []
+claim_ids:
+- C-c5d8a2b47ea450d5b32c0617486e8514

@@ -1,0 +1,9 @@
+id: Q-5bdcfc493687528f823e01e1eaf96980
+question: Propose a minimal integrity check for these recurrence witnesses before
+  verification.
+claim_ids:
+- C-05a2be489a0e53b7ab46550d128ef418
+- C-b39b522405665344bc707629a712095b
+- C-8db63322d1df5d9caafa19a99c4aef8d
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

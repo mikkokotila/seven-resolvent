@@ -1,0 +1,35 @@
+id: C-c20ed1dd16045d6a9d816fa342141c79
+class: observed_fact
+statement: PR 46 merged as 42b9fb2 with explicit bit-mis self-approval. All 15 affected
+  tests passed. The two independent generator assumptions were removed.
+uncertainty: medium
+evidence_ids:
+- E-3146f95220115c7781cebbf9c5bea516
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current benchmark score unchanged.
+    observed: {}
+  outcome:
+    name: Generator release
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 46 merged as 42b9fb2 with explicit bit-mis self-approval. All 15 affected
+        tests passed. The two independent generator assumptions were removed.
+  provenance:
+    evidence_ids:
+    - E-3146f95220115c7781cebbf9c5bea516
+    source_ids:
+    - S-2f3435c12714597685b2074ecacc827b
+    derivation:
+      kind: calculated
+      method: Check git tree, reviews and tests
+      inputs:
+      - local-norm/t46.log, orders.log and PR 46
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

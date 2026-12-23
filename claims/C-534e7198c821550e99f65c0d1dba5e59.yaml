@@ -1,0 +1,38 @@
+id: C-534e7198c821550e99f65c0d1dba5e59
+class: observed_fact
+statement: Scratch Lean checked a generic residue map extension using a common denominator
+  and its application to a relative power basis with discriminant nonzero in the residue
+  field.
+uncertainty: medium
+evidence_ids:
+- E-b293bd8277c85450973909bd00514ef1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - A ring map on the simple order is still assumed. This assumes a discriminant
+        unit, stronger than a single simple root.
+    observed: {}
+  outcome:
+    name: Denominator extension
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Scratch Lean checked a generic residue map extension using a common denominator
+        and its application to a relative power basis with discriminant nonzero in
+        the residue field.
+  provenance:
+    evidence_ids:
+    - E-b293bd8277c85450973909bd00514ef1
+    source_ids:
+    - S-37d084dbf049539f81d8908e7766c4e9
+    derivation:
+      kind: calculated
+      method: Lean compilation using discr_mul_isIntegral_mem_adjoin
+      inputs:
+      - local-norm/ResidueMap.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

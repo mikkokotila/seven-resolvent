@@ -1,0 +1,11 @@
+id: R-3215b76cfbd15f7ca6dd3bdde073aaca
+from: C-a9edf2881b2d538598902d81da0a94f2
+to: C-d44a161cafcf532391f608351b9591c6
+type: dependency
+spec: structural:strong:outward
+reason: The chart derivation divides by t and therefore discards t = 0; rational coordinate
+  quotients need not be integers.
+uncertainty: medium
+evidence_ids:
+- E-2b0744c5aace58d4bc6ebf7eca2c9c49
+state: active

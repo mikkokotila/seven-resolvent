@@ -1,0 +1,13 @@
+id: E-380770bb680e5e0dbb700ba3b67db145
+kind: derivation
+summary: The corrupted 114 leaf failed at the intended Lean boolean check. All control
+  permutations preserved the guarded rule, though these small controls can fall outside
+  the height guard. All 143 local tests in 23 modules passed with no skips.
+source_ids:
+- S-79f8bd8e93905103a839e69f75d1a86f
+independent: false
+limitations:
+- Regression is distinct from mathematical verification.
+premise_claim_ids: []
+claim_ids:
+- C-b5d79bb4fb7c5d54865126c174842676

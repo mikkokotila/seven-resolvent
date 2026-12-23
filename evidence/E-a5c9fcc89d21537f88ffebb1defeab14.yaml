@@ -1,0 +1,12 @@
+id: E-a5c9fcc89d21537f88ffebb1defeab14
+kind: statement
+summary: Prioritize a sound trigger for a stronger rule. Distinguish partial extension
+  failure, exact infeasibility and unknown. Keep all seven open.
+source_ids:
+- S-71f6adf95ec55a989cce6bc11a70c2e6
+independent: false
+limitations:
+- Historical response to move 2. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d8af5755e87051ee8d3e35de22f319c5

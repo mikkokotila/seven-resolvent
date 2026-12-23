@@ -1,0 +1,18 @@
+id: E-b5f93f760d7a5f8cbc29112d31ba3b2c
+kind: external
+summary: Lemma 4.3 is conditioned on a nonseparating edge set, so its extension conclusion
+  alone does not establish arbitrary size-bounded game extension closure.
+source_ids:
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-f4e5adeb5fd250888a0ed56e8060961a
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The nonseparating condition
+  in S-U’s extension lemma is narrower than S-AD’s all-query closure obligation, supporting
+  C10→C22. The recommendation reuses these two retained theoretical sources.'
+premise_claim_ids:
+- C-ecfb149aafe35149968e55025dd849eb
+claim_ids: []

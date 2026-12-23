@@ -1,0 +1,17 @@
+id: E-9b39e7bbecdc5a8dadf7453b149d08d2
+kind: external
+summary: The empty disjunction cannot be satisfied, so a sequence preserving existence
+  of a model cannot reach it from satisfiable premises.
+source_ids:
+- S-e069f495ef475ef595f3c03faa2a30ce
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-049452a25dfb5ecdb595eacaf98d589d

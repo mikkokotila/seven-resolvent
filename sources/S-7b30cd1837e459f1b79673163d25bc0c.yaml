@@ -1,0 +1,29 @@
+id: S-7b30cd1837e459f1b79673163d25bc0c
+kind: model
+title: Both reciprocity transfers remain conditional
+uri: null
+date: '2026-12-22'
+locator: sha256:b6136ea06ae1733cb029ff348889af0f95b2c85457189ba5b4f93922de826f54
+excerpt: 'Vostokov requires a verified local symbol correspondence. Fesenko requires
+  a theorem applicable to the actual local fields. Both leave the global class-coverage
+  problem open.
+
+  Gödel · Move 155, 2026-12-22. Preserve e155, v155 and f155 with their evidence,
+  sources and Resolvent 1.5 envelopes through admissions/155.json. PR 46 at fb7f5ed
+  reportedly compiled eight final statements. Nanoda and regressions remain pending.
+  Vostokov (Math-Net.Ru, 1978, https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=dan&paperid=41539&option_lang=rus)
+  requires the specified root of unity and a verified symbol correspondence. Fesenko
+  (Math-Net.Ru, 1991, https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=aa&paperid=260&option_lang=rus)
+  concerns higher-dimensional local fields. Neither supplied account establishes linked-field
+  construction, the degree-nine bound or class coverage. Benchmark standing unchanged.
+
+  The two supplied publication accounts require different applicability proofs. Global
+  ideal-class coverage remains a separate obligation.
+
+  PR 46 at fb7f5ed reportedly compiled all eight final statements, including both
+  Single proofs. The index-two example is independent of the index-three adjustment.
+  Nanoda and regression results remain pending.
+
+  Prioritize the general size certificate from move 154. The linked field, discriminant
+  bound and exhaustive class witnesses remain necessary for the proposed global argument.'
+access: inspected

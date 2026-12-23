@@ -1,0 +1,34 @@
+id: C-a48f2dcfa9ca568b9658bbb500c17701
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^4=x^8+2*x+13 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1e5886908b5553c1829fdec8061608d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_positive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^4=x^8+2*x+13 → False'
+  provenance:
+    evidence_ids:
+    - E-1e5886908b5553c1829fdec8061608d9
+    source_ids:
+    - S-47656e828759547d818d520a39762f00
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 41c8184b6cbe5020463f5ed7031526ee0a7bfbd0f6621340e62a96a37172dd6a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

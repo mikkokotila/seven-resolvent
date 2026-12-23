@@ -1,0 +1,13 @@
+id: E-f356c82fdfb95239823f1bdd88480e56
+kind: statement
+summary: The initial cubic comparison closed eight of seventeen targets and missed
+  all seven closely weighted cubics, Selmer and Fermat.
+source_ids:
+- S-f36945b20cd85c898add1426621702e9
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-f84cce2345cc5e94a38227df0e5e489c

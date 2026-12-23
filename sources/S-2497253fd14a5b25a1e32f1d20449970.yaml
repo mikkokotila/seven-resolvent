@@ -1,0 +1,10 @@
+id: S-2497253fd14a5b25a1e32f1d20449970
+kind: publication
+title: Local norm Canary audit
+uri: null
+date: null
+locator: canary/local-norm.index.json and canary/local-norm.original.json.gz
+excerpt: Canary exported 26 supported local norm claims. This part contains 4 complete
+  scoped envelopes. Partial coverage. The non-totally-ramified and Russian source
+  coverage gaps remain in Canary. No claim exceeds the source hypotheses.
+access: inspected

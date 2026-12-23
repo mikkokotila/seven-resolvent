@@ -1,0 +1,35 @@
+id: C-7776f81bec5a5e088e747143299c21a9
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b k : ℤ, 0<a → 0<b → 0<k → a^2+b^2=(a*b+1)*k
+  → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9b7329c74de85e378769206e9bf1919f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_quotient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b k : ℤ, 0<a → 0<b → 0<k → a^2+b^2=(a*b+1)*k
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-9b7329c74de85e378769206e9bf1919f
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a61245a2f55594859c2650d3f9b4042e3418df136dd525e5fdada7bd972de841
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

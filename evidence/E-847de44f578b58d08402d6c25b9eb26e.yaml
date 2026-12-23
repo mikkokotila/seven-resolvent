@@ -1,0 +1,14 @@
+id: E-847de44f578b58d08402d6c25b9eb26e
+kind: derivation
+summary: PR 41 head ac7ef18 publishes general character discovery, stable predicate
+  bounds, equal norm transfer, two written class group arguments, scope controls and
+  replay drivers. The current regression ledger has 200 passing tests in 32 modules
+  including the unrestricted equal norm counterexample.
+source_ids:
+- S-f84acef8f6fc500b961e6d1a229de798
+independent: false
+limitations:
+- Review and merge pending, no claim of general decidability
+premise_claim_ids: []
+claim_ids:
+- C-b8c5d6b099bd57b2b825401314f4d24c

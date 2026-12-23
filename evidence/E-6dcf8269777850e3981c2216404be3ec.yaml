@@ -1,0 +1,13 @@
+id: E-6dcf8269777850e3981c2216404be3ec
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","norm_221","PROVED","AdynatosClaim_norm_221"],["audit156","norm_221","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-b9cc62da00905ec48db2d0b285fe5bea

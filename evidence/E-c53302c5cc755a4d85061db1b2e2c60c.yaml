@@ -1,0 +1,14 @@
+id: E-c53302c5cc755a4d85061db1b2e2c60c
+kind: derivation
+summary: Test pullback of a checked nonzero power obstruction using signed integral
+  monomials, with exact content cancellation, uneven exponents, permutations and dropped
+  nonzero premises.
+source_ids:
+- S-0e44879ea0dd519d8578bd862db9f5ae
+independent: false
+limitations:
+- The first quartic failed Lean polynomial normalization from wrong orientation. Need
+  both kernels and false controls.
+premise_claim_ids: []
+claim_ids:
+- C-ccd1e4188d3358d7b5a31430fd4be6d7

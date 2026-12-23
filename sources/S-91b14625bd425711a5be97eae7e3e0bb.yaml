@@ -1,0 +1,95 @@
+id: S-91b14625bd425711a5be97eae7e3e0bb
+kind: conversation
+title: Adynatos research history · a6
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T15:34:37.461Z / a6
+excerpt: 'Assistant report a6
+
+  I applied our framework to the problem.
+
+
+  | Result | Count |
+
+  |---|---:|
+
+  | Verified possible | 77 |
+
+  | Proven impossible | 22 |
+
+  | Unresolved below 100 | 0 |
+
+
+  **The interesting result concerns 114.**
+
+
+  We can establish that any solution to
+
+
+  \[
+
+  x^3+y^3+z^3=114
+
+  \]
+
+
+  must satisfy, after reordering,
+
+
+  \[
+
+  z\equiv14\pmod{21}
+
+  \]
+
+  \[
+
+  x,y\pmod{21}\in\{2,8,11\}.
+
+  \]
+
+
+  This leaves six unordered residue patterns.
+
+
+  I then established something more useful for our research. **Every one of those
+  six patterns survives every finite collection of direct modular tests.**
+
+
+  That is a proof of a limitation of the mathematical method itself.
+
+
+  The next investigation should therefore combine three independent requirements.
+
+
+  - Divisibility constraints.
+
+  - Exact perfect-square conditions.
+
+  - Global bounds or structural restrictions on the unknowns.
+
+
+  We would search for an incompatibility that holds regardless of how large the integers
+  become.
+
+
+  114 remains open, but we have already identified an entire category of approaches
+  that cannot establish its impossibility alone.
+
+
+  [Mathematical proof and research direction] · [Reproducible offline experiment]
+
+  Earlier observations in this exchange
+
+  p21 · I’ll check which targets below 100 are still open and what the existing proof
+  methods can establish for them.
+
+  p23 · I found 68 small representations and verified nine published ones by exact
+  arithmetic. For 114, combining the restrictions modulo 7 and 9 leaves just six patterns
+  up to reordering. I’m checking whether any further modulus can rule out one of those
+  six.
+
+  p24 · All six patterns survive every modulus. I have a general proof of that limit,
+  so we can rule out an entire approach to disproving 114. I’ll include the proof
+  and the exact offline checks for 1 through 99.'
+access: inspected

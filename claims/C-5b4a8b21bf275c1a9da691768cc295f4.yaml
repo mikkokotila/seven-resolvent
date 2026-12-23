@@ -1,0 +1,35 @@
+id: C-5b4a8b21bf275c1a9da691768cc295f4
+class: derived_inference
+statement: Heule separates re-encoding, contradiction per cube, and coverage of all
+  cubes in the Schur number five proof.
+uncertainty: medium
+evidence_ids:
+- E-8b3f4afe767e50e4898f72486858a22c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Schur Number Five, proof section
+    observed: {}
+  outcome:
+    name: Heule, Schur Number Five
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Heule separates re-encoding, contradiction per cube, and coverage of all
+        cubes in the Schur number five proof.
+  provenance:
+    evidence_ids:
+    - E-8b3f4afe767e50e4898f72486858a22c
+    source_ids:
+    - S-1d4e16795af058d3be9eb0cd44d6e826
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - proof section, pp. 6–7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

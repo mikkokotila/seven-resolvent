@@ -1,0 +1,12 @@
+id: R-f75302c3c1c95dcfb61b9a9d1cd8d7dc
+from: C-add2746717885d708bd9ee228d1d46d7
+to: C-54289c9fe41653f681afabafac048643
+reason: The stored small-case classification supplies the expected result for this
+  signed-cube control.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e8c1f7d1fb5d597e8a92e89195c7c20d
+- E-39812067ee895d7c90887a3a459a93e8
+state: active

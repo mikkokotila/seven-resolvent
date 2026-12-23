@@ -1,0 +1,26 @@
+id: E-31694fa3d7615ed58d357a199d1e808f
+kind: external
+summary: The comparison uses the one-way solution-to-admissibility theorem (C4) and
+  the explicitly bounded null endpoint (C8). Booker–Sutherland footnote 2 states that
+  the global residue-class restriction does not forbid existence outright; Algorithm
+  3.5 retains a final exact square test and explicit bounds. Passing the necessary
+  sieve is not an existence theorem; exhausting a bounded region is not a global exclusion
+  without an additional argument covering the unsearched region.
+source_ids:
+- S-21a8250ddd8553998a166e4c93e41a0d
+- S-3f55813b34d45f2ea33e20873679fef2
+- S-538b21eb0fd6524cb1814761a405e086
+- S-b371b2a162795792ab6d7f4e93a958da
+- S-50e6796a2c305a24a63941e4f4feb67e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This comparison recombines
+  the same admissibility theorem as E4, the same source limitation as E13 and the
+  same earlier computation as E8. It adds no independent study-family evidence.'
+- 'Original evidence premises excluded: C8. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-e91920e1c3d75c37a10104cbc1aaf75d
+claim_ids:
+- C-768df8bc467c50de84ba1f7a0b25e702

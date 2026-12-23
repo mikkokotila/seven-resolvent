@@ -1,0 +1,13 @@
+id: E-2b32ff7389ac5663905dc85ceec8ecbd
+kind: derivation
+summary: Remaining case 71 is not a reliable known-impossible label. Audit whether
+  the same character search can cover it without losing integrality and separate verification,
+  missing conditions, and input discovery.
+source_ids:
+- S-4c5d4614a2d75fe380e6e82ac15be6dd
+independent: false
+limitations:
+- Do not mistake silence of one test for existence or impossibility.
+premise_claim_ids: []
+claim_ids:
+- C-3fc0797a398c5ce6b20d7949b1c1498b

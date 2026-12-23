@@ -1,0 +1,43 @@
+id: C-34d6ca536ff057f09bcd42d9d0f97ce6
+class: derived_inference
+statement: 'For S: 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0, the non-principal-idèle lemma
+  attributed to Cassels and Guy by Elsenhans and Jahnel (2012; inspected 2011 preprint),
+  Remark 1.10, excludes a Q-rational point because f = (x + cuberoot(90^2)y/15)/(z
+  + cuberoot(30)w/3) would have a nonzero global value in E = Q(cuberoot(90), cuberoot(30)),
+  whose diagonal idèle is principal.'
+uncertainty: medium
+evidence_ids:
+- E-0f0845519165517bb67326419aa9cf54
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For S: 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0, the non-principal-idèle lemma
+        attributed to Cassels and Guy by Elsenhans and Jahnel (2012; inspected 2011
+        preprint), Remark 1.10, excludes a Q-rational point because f = (x + cuberoot(90^2)y/15)/(z
+        + cuberoot(30)w/3) would have a nonzero global value in E = Q(cuberoot(90),
+        cuberoot(30)), whose diagonal idèle is principal.'
+  provenance:
+    evidence_ids:
+    - E-0f0845519165517bb67326419aa9cf54
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

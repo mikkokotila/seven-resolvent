@@ -1,0 +1,10 @@
+id: S-dee59304cf635dea892226883cbef9e6
+kind: reasoning
+title: Projection merge
+uri: https://github.com/Arithmology/Adynatos/pull/50
+date: null
+locator: GitHub PR 50
+excerpt: PR 50 merged as 0be4cf4d776801f6dd8e4c27f1508a2273946bce on top of 2af9aef
+  after bit-mis disclosed self-approval. Local main matches the reviewed tree. No
+  remote CI or unresolved threads.
+access: inspected

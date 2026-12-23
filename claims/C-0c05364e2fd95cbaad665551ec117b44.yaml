@@ -1,0 +1,41 @@
+id: C-0c05364e2fd95cbaad665551ec117b44
+class: derived_inference
+statement: Lean accepted Joint.liftBlock, joint and forceSum. Holding x fixed and
+  y fixed modulo V=27k, lift from 3V to arbitrary powers using an inverse of y². CRT
+  gives a compatible family. If the forced divisor r satisfies r³≤4|N|<8r³, size and
+  sign force the exact pair sum s=±r. The published admissibility test only fixes
+  it modulo 27k.
+uncertainty: medium
+evidence_ids:
+- E-d7722a29b2745312b8430e91f38f5a45
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Prior to new instance replay at 8798f95 with working research files.
+    observed: {}
+  outcome:
+    name: Joint method
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted Joint.liftBlock, joint and forceSum. Holding x fixed and
+        y fixed modulo V=27k, lift from 3V to arbitrary powers using an inverse of
+        y². CRT gives a compatible family. If the forced divisor r satisfies r³≤4|N|<8r³,
+        size and sign force the exact pair sum s=±r. The published admissibility test
+        only fixes it modulo 27k.
+  provenance:
+    evidence_ids:
+    - E-d7722a29b2745312b8430e91f38f5a45
+    source_ids:
+    - S-c1388a41238154e1a02eaa837a41257d
+    derivation:
+      kind: calculated
+      method: Lean 4.37 checked the generic implications
+      inputs:
+      - research/offsets/Joint.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

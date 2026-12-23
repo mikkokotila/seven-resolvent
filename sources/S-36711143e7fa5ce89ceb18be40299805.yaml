@@ -1,0 +1,10 @@
+id: S-36711143e7fa5ce89ceb18be40299805
+kind: reasoning
+title: Paired root census
+uri: null
+date: null
+locator: Enumerate t in range(p) with t**3%p == d%p for d in (2,10)
+excerpt: For p prime to 15 and p squared at most 599, the roots for 2,10 at 2,11,17,23
+  are respectively (0,0),(7,10),(8,3),(16,5) and each is unique. At 7,13,19 both lists
+  are empty.
+access: inspected

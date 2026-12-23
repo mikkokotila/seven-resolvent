@@ -1,0 +1,36 @@
+id: C-1c874a8a145154ed9dba8ca8527ca586
+statement: 'Adynatos 711ccf3 · feat: discover integral norm descents and transport
+  power obstructions (#41)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9076f0df3bd251999204ea99adaacd54
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 711ccf3 · feat: discover integral norm descents and transport
+        power obstructions (#41)'
+  provenance:
+    evidence_ids:
+    - E-9076f0df3bd251999204ea99adaacd54
+    source_ids:
+    - S-f6d141cf4e7b5c4fad690324b99666fb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 711ccf3652752c1493e5805cdb0fbcc671a47764
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

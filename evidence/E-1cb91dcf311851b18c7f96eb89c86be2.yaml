@@ -1,0 +1,18 @@
+id: E-1cb91dcf311851b18c7f96eb89c86be2
+kind: external
+summary: Bergelson–Leibman–Lesigne’s exact all-moduli quadratic-product example supplies
+  the local-solvability premise of the counterexample.
+source_ids:
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-9ddd9d40f3b956beb5328a568f6642ec
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L12 correctly uses C11''s particular
+  all-moduli quadratic-product example as C13''s local premise. The row reuses the
+  named source construction/example rather than adding an independent investigation.
+  Its source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-59d8893c5d0c58558255ac9b5a35a211
+claim_ids: []

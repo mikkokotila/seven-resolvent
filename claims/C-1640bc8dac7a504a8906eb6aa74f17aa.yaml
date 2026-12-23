@@ -1,0 +1,35 @@
+id: C-1640bc8dac7a504a8906eb6aa74f17aa
+statement: Adynatos recorded PROVED for OrbitNorm.row 17 3 (-1) 0 0 2 = true ∧ OrbitNorm.row
+  53 (-3) 2 0 0 2 = true ∧ OrbitNorm.row 71 (-9) 0 2 1 0 = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c0985c26394a5ad1b80ae71ca8937848
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for digits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for OrbitNorm.row 17 3 (-1) 0 0 2 = true ∧ OrbitNorm.row
+        53 (-3) 2 0 0 2 = true ∧ OrbitNorm.row 71 (-9) 0 2 1 0 = true
+  provenance:
+    evidence_ids:
+    - E-c0985c26394a5ad1b80ae71ca8937848
+    source_ids:
+    - S-519694f671575f798376d343325c0bee
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ee8092ab97651a952931bcba57b806a624b28ad073a248e6b010c152f7ca5882
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

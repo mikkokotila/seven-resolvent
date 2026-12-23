@@ -1,0 +1,23 @@
+id: E-2e7e9322a675541f8f2c21b34c96d636
+kind: external
+summary: The scope is every actual normalised value on the specified local surface,
+  rather than an unresolved reference to listed values. The source proves sqrt(-3)
+  is a norm, that units congruent to 1 modulo 9 are cubes, and that the six residues
+  represent zeta times a norm. Equation (6.10) fixes the representative. This is one
+  cyclic local norm coset; no joint arithmetic two-character image is inferred.
+source_ids:
+- S-63c4ad09228157be85280ccf83c33c81
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-84cd60b46877525ab7f01cc27592d493
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C12; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-4849406de0115be48d42a5f0509ec3b4

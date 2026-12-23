@@ -1,0 +1,45 @@
+id: C-b30eaba682e4541f8d67777d498c82fe
+class: derived_inference
+statement: The Eisenstein condition alone does not imply the modulo-9 norm restriction
+  {0,1,3,6,8} for the normal cubics T^3+6T^2+3+9k over Q_3 with k in {0,1,2}, because
+  the Eisenstein cubic T^3-3 has an integral unit of norm 4.
+uncertainty: medium
+evidence_ids:
+- E-2b3e108656785618b751cf0879cd0b63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C18 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Eisenstein condition alone does not imply the modulo-9 norm restriction
+        {0,1,3,6,8} for the normal cubics T^3+6T^2+3+9k over Q_3 with k in {0,1,2},
+        because the Eisenstein cubic T^3-3 has an integral unit of norm 4.
+  provenance:
+    evidence_ids:
+    - E-2b3e108656785618b751cf0879cd0b63
+    source_ids:
+    - S-8843aaf71e3850328978b521f8a9531a
+    - S-ac2c466708265b74be9045704656308f
+    - S-49435e20225f5553b017f31936beba66
+    - S-0f44e1bc2ad45ff2b0596f600387ce8b
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

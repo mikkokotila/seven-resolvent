@@ -1,0 +1,36 @@
+id: C-6715d1684f8e5969b8522db40218f09f
+statement: Research report a8 · The pilot excluded 546 of 588 tested pair sums. Every
+  selected fixed-pair case closed without a bound on the third base.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-473cbb151cf9505fadc19b0827670b91
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a8
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a8 · The pilot excluded 546 of 588 tested pair sums. Every
+        selected fixed-pair case closed without a bound on the third base.
+  provenance:
+    evidence_ids:
+    - E-473cbb151cf9505fadc19b0827670b91
+    source_ids:
+    - S-7a08b71d70ba50d7a33123e559937b41
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T16:07:45.713Z / a8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

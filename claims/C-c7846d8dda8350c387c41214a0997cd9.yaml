@@ -1,0 +1,35 @@
+id: C-c7846d8dda8350c387c41214a0997cd9
+statement: 'Adynatos recorded PROVED for ∀ p q e j : ℕ, q ≠ 0 → (e = 10 ∨ e = 2) →
+  (j = 1 ∨ j = 2) → q^3 = p^3 * e^j → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6efb29a7db7f5104854a6cb63e2826e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for equal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ p q e j : ℕ, q ≠ 0 → (e = 10 ∨ e = 2)
+        → (j = 1 ∨ j = 2) → q^3 = p^3 * e^j → False'
+  provenance:
+    evidence_ids:
+    - E-6efb29a7db7f5104854a6cb63e2826e0
+    source_ids:
+    - S-1ee9d0f868e25ad597cc7d4368fd3e2a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - bff46646e12704fcdae456d1cc121bca1a7285e1f6c984c5bdb0b0516b72a5a5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

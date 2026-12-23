@@ -1,0 +1,37 @@
+id: C-9d9da92f8eeb59fd99ff7436a62ea0d2
+statement: Milfoil guidance at move 150 — Require the same generator α=A+Bθ+Cθ² to
+  satisfy N(α)=p and A+Br+Cr²≡0 modulo p at the prescribed root r. Together these
+  identify the exact prime ideal.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-63f3b99eb2165727870e332067a671db
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 150. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Vanishing at the prescribed root identifies the prime
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 150 — Require the same generator α=A+Bθ+Cθ² to
+        satisfy N(α)=p and A+Br+Cr²≡0 modulo p at the prescribed root r. Together
+        these identify the exact prime ideal.
+  provenance:
+    evidence_ids:
+    - E-63f3b99eb2165727870e332067a671db
+    source_ids:
+    - S-7846b029f9685073b65b1eaf42de9dec
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2f596c9e39a25848eca555e880097d9ab174c2ca2967161689c56105d68d5315
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

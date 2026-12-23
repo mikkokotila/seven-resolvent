@@ -1,0 +1,13 @@
+id: E-c2d1f9ea002a5df49be3c4effef87c74
+kind: derivation
+summary: For (t²+2)y=t⁴+2t²+1 a compatible model blocks all refutations in the stated
+  calculus. The same checked theorem proves impossibility over ordinary integers by
+  applying the merged benchmark's AdynatosStep0.
+source_ids:
+- S-ea1489c59b145c5dac7269869bfcadee
+independent: false
+limitations:
+- This local impossibility test for a proof method cannot decide general integer truth.
+premise_claim_ids: []
+claim_ids:
+- C-f11a48170b06527fae645115ab689fe2

@@ -1,0 +1,83 @@
+id: S-4353fb09249b507bae886eaff3d5fbf3
+kind: conversation
+title: Adynatos research history · a7
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T15:52:02.312Z / a7
+excerpt: 'Assistant report a7
+
+  **Adynatos completed its first pilot. None of the seven genuinely open cases was
+  proved impossible.**
+
+
+  The targets were 114, 390, 627, 633, 732, 921 and 975. [Current status](https://isitsolved.com/ladders/three-cubes)
+
+
+  | Result | Count |
+
+  |---|---:|
+
+  | Locally viable residue classes | 2,916,972 |
+
+  | Mathematically eliminated | 1,944,648 |
+
+  | Remaining | 972,324 |
+
+  | Targets proved impossible | 0 |
+
+
+  **The most valuable finding is a limitation of the machinery itself.** We established
+  that the combined arithmetic rules tested, even with arbitrarily many fixed modular
+  checks, cannot settle any of these seven cases.
+
+
+  Adynatos also excluded infinitely many candidate families. The next research priority
+  is finding a global obstruction to exact squareness.
+
+
+  All finite results were independently verified and reproduced offline.
+
+
+  [Results] · [Mathematical proofs] · [Complete executable pilot]
+
+  Earlier observations in this exchange
+
+  p26 · I confirmed seven open targets below 1,000: 114, 390, 627, 633, 732, 921 and
+  975. I’ll test all seven using the original finite solver and a stronger condition
+  from Booker and Sutherland’s work on cubic reciprocity.
+
+  p27 · The first pass leaves six possible residue patterns each for 114, 390 and
+  975, and ten each for the other four. I’m now testing whether cubic reciprocity
+  can eliminate whole families of candidates that pass every direct congruence check.
+
+  p28 · Cubic reciprocity excluded exactly two-thirds of the locally viable residue
+  triples for each of the seven targets. All seven still have survivors. I’ll cross-check
+  that count independently and test whether divisibility, square and size conditions
+  can close the gap.
+
+  p29 · A second implementation confirmed the counts for all seven targets. I also
+  found an inequality that rules out infinitely many candidates. I’ll check which
+  cases it covers and whether any target is left with no way through.
+
+  p30 · I found a way to rule out some values of the smallest base in one step. Certain
+  primes dividing \(k-z^3\) must also divide \(x+y\). If their product is too large,
+  no choice of the other two bases can work. I’ll test this on all seven targets.
+
+  p31 · The checker verified 58 exclusions, one example in each residue pattern. Each
+  rules out a particular smallest base for every choice of the other two. It also
+  verified 116 false positives that pass every square test modulo 2 through 1,000.
+  None of the seven targets is settled.
+
+  p32 · I’m checking a stronger question now. Can the prime-divisor rule settle a
+  target if we apply it to every relevant prime? I’ve found a candidate construction
+  for each of the seven that could show exactly where this approach stops.
+
+  p33 · All seven constructions passed the independent checks. They show that even
+  the full prime-divisor rule, combined with cubic reciprocity and any fixed finite
+  list of square tests, leaves false positives. I’ll include the proof and the offline
+  checks separately so the scope of each claim is clear.
+
+  p34 · The proof and results are written. I’ll rerun the pilot from a clean copy,
+  compare the regenerated evidence with the original files, and check that the verifier
+  rejects altered evidence.'
+access: inspected

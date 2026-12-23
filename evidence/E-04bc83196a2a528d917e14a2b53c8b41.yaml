@@ -1,0 +1,14 @@
+id: E-04bc83196a2a528d917e14a2b53c8b41
+kind: derivation
+summary: A single Adynatos replay from the research worktree at base 9c29f8c generated
+  the exact division proof and passed Lean, Nanoda and recheck.py for 11 roots and
+  7836 declarations. Seven Boundary, DenseFailure and ObserverResult conjunctions.
+  Four controls for 3, 6, 4 and growth.
+source_ids:
+- S-55c538b6c7c95da8813aed9b4d5fac9e
+independent: false
+limitations:
+- Seven open equation goals unchanged. Overlap with earlier roots.
+premise_claim_ids: []
+claim_ids:
+- C-485a13fc40d454a397893fe027321b50

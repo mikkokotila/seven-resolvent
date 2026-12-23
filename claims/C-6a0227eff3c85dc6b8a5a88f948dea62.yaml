@@ -1,0 +1,38 @@
+id: C-6a0227eff3c85dc6b8a5a88f948dea62
+statement: Research report a29 · The tangent restrictions eliminated 86 of 112 remaining
+  target-direction pairs. The tested family had zero directions left at 114, 390 and
+  732.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8eeb502fbb275835ac4980d48fd6946e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a29
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a29 · The tangent restrictions eliminated 86 of 112 remaining
+        target-direction pairs. The tested family had zero directions left at 114,
+        390 and 732.
+  provenance:
+    evidence_ids:
+    - E-8eeb502fbb275835ac4980d48fd6946e
+    source_ids:
+    - S-a2deb8c30e9d5a7ca735a82ecf752b61
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T20:53:15.574Z / a29
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

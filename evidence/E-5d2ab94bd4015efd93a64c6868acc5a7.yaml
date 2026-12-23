@@ -1,0 +1,11 @@
+id: E-5d2ab94bd4015efd93a64c6868acc5a7
+kind: statement
+summary: Results by export, case, status and theorem · [["audit146","digitGuard","PROVED","Check.digitGuard"]]
+source_ids:
+- S-597a2d77fc4a5efb8c58c65955ae76b6
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-9eb395f1202054b98c0ccffdd543102c

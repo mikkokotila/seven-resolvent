@@ -1,0 +1,37 @@
+id: C-f217a23ce1db55ee93ca5fd73d2a462a
+statement: Milfoil guidance at move 55 — Use the recorded soluble equation Q(u)=u(6u−1)=0
+  and place its known root immediately outside the observed range. Any unrestricted
+  refutation obtained from that truncation would expose an unsound transfer.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0a6e78a090ca5caabab6f509e77b0ecf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 55. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Put a known root just beyond the cutoff
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 55 — Use the recorded soluble equation Q(u)=u(6u−1)=0
+        and place its known root immediately outside the observed range. Any unrestricted
+        refutation obtained from that truncation would expose an unsound transfer.
+  provenance:
+    evidence_ids:
+    - E-0a6e78a090ca5caabab6f509e77b0ecf
+    source_ids:
+    - S-ba9f039f8d1a5291ad2a838f7165a0cb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:765e111b2e855f7a52fc34011b317e4ffc9c45ea8049e757c7696f7be2b4ec1e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

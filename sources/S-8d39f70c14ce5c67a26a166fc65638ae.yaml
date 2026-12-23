@@ -1,0 +1,12 @@
+id: S-8d39f70c14ce5c67a26a166fc65638ae
+kind: reasoning
+title: Direct finite determinant calculation
+uri: null
+date: null
+locator: local-norm/Cassels-precision.md and cassels-experiment/*.py
+excerpt: Enumerated all 19683 triples of three reduced cubic coefficients using two
+  distinct relative multiplication determinants. The second determinant first clears
+  b² and divides exactly by b^6=36. Absolute norms agree in all cases. 6561 were divisible
+  by 3. Of the rest, 4374 each had character pair (0,0), (1,2), (2,1). The six unit
+  generators have pairs (0,0), (1,2), (2,1), (2,1), (0,0), (0,0).
+access: inspected

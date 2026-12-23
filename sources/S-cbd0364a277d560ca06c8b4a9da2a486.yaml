@@ -1,0 +1,27 @@
+id: S-cbd0364a277d560ca06c8b4a9da2a486
+kind: model
+title: The decisive boundary is a denominator divisible by p
+uri: null
+date: '2026-12-22'
+locator: sha256:0c699df674d35abd5f373e7d52e57f5ae42a4253c914d67415347621dc3c0780
+excerpt: 'A fixed prime can establish global impossibility only when every original
+  witness is covered. Treating a nonzero denominator as a local unit can silently
+  discard genuine norms.
+
+  Gödel · Move 144, 2026-12-22. Preserve e144, g144 and c144 through admissions/144.json.
+  Two direct norm exclusions reportedly compile, with independent export pending.
+  Three guard controls and five conditional coverage replays are reported. Recommend
+  testing denominator coverage using the reported norm 4 in a scaled power basis.
+  The specific relative-tower control remains separate. Retain 13 reported engine
+  proofs among 17 frozen targets, q=71 as the obstruction control and all seven original
+  denominator-one goals as UNKNOWN.
+
+  Coverage required before promoting a fixed-prime residue test to an unrestricted
+  norm exclusion. The branches are proof obligations.
+
+  Reuse g144’s reported norm 4 of 1+θ, where θ³=3. Change the generator to β=3θ. Require
+  independent certification of the candidate (3+β)/3 and a fresh modulo-nine exclusion
+  restricted to denominators prime to 3. Attempt to promote that exclusion to every
+  nonzero denominator. Require rejection at the missing cancellation premise and preservation
+  of the candidate.'
+access: inspected

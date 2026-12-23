@@ -1,0 +1,13 @@
+id: E-7bc271a31540574eba486bb8c9dbdc5c
+kind: derivation
+summary: The composed statement should be tested alongside a false lifted digit without
+  the ramification guard, a nonmaximal order, and failure of cancellation of doubling
+  at order two.
+source_ids:
+- S-8b8ff1af36005ef2ace38ceb0f091d72
+independent: false
+limitations:
+- A negative control checks the guard, not completeness.
+premise_claim_ids: []
+claim_ids:
+- C-061c1284503050bf96c52df2f8fc05af

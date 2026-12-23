@@ -1,0 +1,12 @@
+id: R-8b6186dac4a2541699f7a308d9b5c1d4
+from: C-635f7c3d36505ba9949d63d246e3039f
+to: C-95a8d04d7b91593bb30a35102afd82f4
+reason: The benchmark depends on the paired norm implementation available at the audited
+  revision.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e69316274ac45bf9ac2d2362ed8e27cf
+- E-6ff453af3886580e9bf976908fb61fd3
+state: active

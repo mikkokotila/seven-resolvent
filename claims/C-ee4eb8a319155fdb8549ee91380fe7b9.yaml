@@ -1,0 +1,33 @@
+id: C-ee4eb8a319155fdb8549ee91380fe7b9
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(31)^3=921 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-51c8d63860255c788f460d9a07385dcc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level_921_pos
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(31)^3=921 → False'
+  provenance:
+    evidence_ids:
+    - E-51c8d63860255c788f460d9a07385dcc
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fb4ca6115dd7a48060b9d93c317737db3498381001ec8a78d0871d6a75b6033e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

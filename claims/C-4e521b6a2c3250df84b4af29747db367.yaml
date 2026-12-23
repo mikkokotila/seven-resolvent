@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-c32db6480e335956a3e80dc5ea9d42d5
+id: C-4e521b6a2c3250df84b4af29747db367
+statement: A remaining bound on another affine constant or a failure to reconcile
+  the sections still prevents recovery after the plane offsets are generated.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A remaining bound on another affine constant or a failure to reconcile
+        the sections still prevents recovery after the plane offsets are generated.
+  provenance:
+    evidence_ids:
+    - E-c32db6480e335956a3e80dc5ea9d42d5
+    source_ids:
+    - S-7e9ac3252e325062868a8a03a6f5d8d8
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

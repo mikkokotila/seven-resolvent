@@ -1,0 +1,11 @@
+id: R-feef4bc3fe615eabb7336813b5e60e9c
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-8394edd05acc5a03979b1452debcae6e
+type: dependency
+spec: structural:strong:outward
+reason: The attributed non-principal-idèle lemma supplies the original obstruction
+  compared with the cyclic invariant method.
+uncertainty: medium
+evidence_ids:
+- E-cebbe80a41e25ddb9a00c159a9b354ae
+state: active

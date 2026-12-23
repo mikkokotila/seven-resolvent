@@ -1,0 +1,36 @@
+id: C-fb7e7d09f25c5a80a00ee7cf16d317c4
+statement: 'Adynatos 98f6ce3 · feat: certify limits of adaptive modular reasoning
+  (#31)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ad2ec31706275a3ea491363bcd63fefb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 98f6ce3 · feat: certify limits of adaptive modular reasoning
+        (#31)'
+  provenance:
+    evidence_ids:
+    - E-ad2ec31706275a3ea491363bcd63fefb
+    source_ids:
+    - S-d0ae685dc7f2595c80d5e4745e9811fa
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 98f6ce3c9686ed28698f3db50738d752b69c27e9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,17 @@
+id: Q-ad492791ae7855fe9e62b2119d37ac9d
+question: Which exact inputs, check results and undecided cases occur in work/Exhaustiveness/baseline/audit.json?
+claim_ids:
+- C-241b909123ec5f66812ffe0f0b7ad68c
+- C-be86c0a9e19c5451bba1cf282ede9a59
+- C-c13029ab9eb85acd9afa6e8cb4bf64b5
+- C-09441b52efcf545f9331c572562ae6ee
+- C-6a4cc5fd75215ee7987650a7af55c653
+- C-6b37f4fdd1ae5ddeb47912948c2330a5
+- C-9aa221bbea335062aa45832171d3981e
+- C-675373eac542554e9d46e67baa3ff27e
+- C-b343d24a589d5c3b8df7635a4168b517
+- C-9f5c4daf988b5b4a91ad4cffb039a086
+- C-4708370164aa5811b56eaa067e37080f
+- C-393b3bec1a2056378a1a004c3c781c96
+- C-fdc8b24e5dbc5073a86a27a09e417177
+state: open

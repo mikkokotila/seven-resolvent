@@ -1,0 +1,12 @@
+id: E-0f0b9402dfbe551ebdc1c0f7c6f19c05
+kind: statement
+summary: Check whether both new controls survive every fixed modulus. For the cubic
+  branches combine an exact quotient preserving shift and an exact moving square interval.
+source_ids:
+- S-52fc209d2ed85ede8e4992efcb79fc10
+independent: false
+limitations:
+- No claim of a complete obstruction
+premise_claim_ids: []
+claim_ids:
+- C-8eb0e342c2cf500593094d06bee1c314

@@ -1,0 +1,14 @@
+id: E-0883901f95c0516bb31523ae32baee9d
+kind: statement
+summary: Verify a small concrete example found by a separate search. k=114 z=-937
+  N=822657067 s=1 T=1096876089. Candidate is pinned at primes through 19 and every
+  prime of N. Try 71 squared as an exterior obstruction and eliminate all other sums
+  by a size and divisor proof.
+source_ids:
+- S-3a8e61a423f35502aaf94099d85d6475
+independent: false
+limitations:
+- Not representative of the unbounded 343 theorem, no global impossibility follows.
+premise_claim_ids: []
+claim_ids:
+- C-5211e4a223ea5e9e8d84c2142af4f66a

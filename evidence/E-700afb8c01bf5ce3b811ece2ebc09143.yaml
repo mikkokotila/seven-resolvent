@@ -1,0 +1,28 @@
+id: E-700afb8c01bf5ce3b811ece2ebc09143
+kind: external
+summary: 'C04 supplies a prerequisite used in the deduction of C06: Use the integral
+  power basis to give multiplication matrices with O_K entries. If x-y lies in p_K^m
+  O_L, their matrices agree modulo p_K^m and so do their determinants. The n coordinate
+  residues each have q^m possibilities. This is a polynomial and multiplicative set
+  map, not an additive ring homomorphism; the precision is sufficient, not asserted
+  minimal.'
+source_ids:
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+- S-48230045b41e5aceacff18b41ec0e3db
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C06. It documents
+  a logical prerequisite, not a second study or independent corroboration of C06.
+  Multiple reports here supply complementary algebraic prerequisites or context. Their
+  explicit shared classical ancestry precludes treating the source count alone as
+  independent support.'
+premise_claim_ids:
+- C-e149a929bc4b56fb8441d4156ba58fac
+- C-5902482d08065ad7b36acd13a26cd280
+claim_ids: []

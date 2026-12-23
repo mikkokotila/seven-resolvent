@@ -1,0 +1,15 @@
+id: E-004e1215af7c590ca6f51bfe51f5bfc2
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","control_markov","UNKNOWN",null],["audit167","control_markov","UNKNOWN",null],["audit169","control_markov","UNKNOWN",null],["audit170","control_markov","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-1e6acd8996ca5e648f0ed7704c55135f
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-d26074cd3055561494ce941b0de84970
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-bf24f78dc0495ea59327a2b015441ea8

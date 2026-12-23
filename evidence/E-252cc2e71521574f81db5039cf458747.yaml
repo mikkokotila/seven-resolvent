@@ -1,0 +1,17 @@
+id: E-252cc2e71521574f81db5039cf458747
+kind: external
+summary: Every integer triple is a rational triple. Apply this inclusion to the empty
+  rational-point set in C8; this is a logical corollary, not a separate integral-point
+  theorem quoted from Sato.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The integer-triple consequence
+  reuses C8 and the same underlying projective nonexistence report; set inclusion
+  is not independent confirmation of the original theorem.'
+premise_claim_ids:
+- C-e9c6a7f79c3d5527bbfba35dcc2a21b3
+claim_ids:
+- C-f8a1ee2ea5045b4781e9a6591abe7afe

@@ -1,0 +1,35 @@
+id: C-61801460257c597b8f56c8b535f652fe
+statement: 'Adynatos recorded PROVED for ∀ (e r s : ℚ) (j : ℕ), s ≠ 0 → (∀ t : ℚ,
+  e ≠ t^3) → (j = 1 ∨ j = 2) → r^3*e^j = s^3 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4aef8215ec665aa583724d734723ce19
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for rational
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ (e r s : ℚ) (j : ℕ), s ≠ 0 → (∀ t : ℚ,
+        e ≠ t^3) → (j = 1 ∨ j = 2) → r^3*e^j = s^3 → False'
+  provenance:
+    evidence_ids:
+    - E-4aef8215ec665aa583724d734723ce19
+    source_ids:
+    - S-05c91dce982a5abab025496d8c37d7af
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b098c968a426c09ce10f14bac9dc69da97ca57f3dad9919ebca8af84e29f51fe
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

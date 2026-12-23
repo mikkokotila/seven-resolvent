@@ -1,0 +1,27 @@
+id: E-8421eb33c47359148f940ba550507e8d
+kind: external
+summary: 'Polynomial evaluation with integer coefficients commutes with reduction:
+  reducing each equality f_i(a)=0 modulo n gives f_i(a mod m)=0 modulo m. This derives
+  the root-set inverse system from the source’s ring projections and polynomial congruence
+  preservation; it does not assert surjectivity of root-set maps.'
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-000c3498b0805aa68714c2457bfc7e8c
+- S-59c6e3d4df2350a2a05e50b81ac12733
+- S-60c9f568c58752adafef384d18e2bdff
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-6ee0ddf5a1b25df7a7e132e563751bad
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Ring projections and polynomial
+  congruence preservation support restriction to root sets. The additional lattice-coset
+  material comes from the same Bergelson-Leibman-Lesigne report used elsewhere. This
+  is a deduction from reused premises, not two independent demonstrations of the derived
+  theorem.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+claim_ids:
+- C-6730084856655c1ebf25fe47525ddc28

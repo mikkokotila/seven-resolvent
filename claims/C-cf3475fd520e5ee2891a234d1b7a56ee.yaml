@@ -1,0 +1,43 @@
+id: C-cf3475fd520e5ee2891a234d1b7a56ee
+class: observed_fact
+statement: For q=71 Lean refuted the nonzero character premise itself with u=(-9,0,2).
+  Applying the assisted rule to seven additional primes between 72 and 299 congruent
+  to 8 mod 9 exposed a typing issue when all generator entries are nonnegative, and
+  an insufficient lift search box for 251. Explicit integer typing and a larger general
+  search box give six proposed exclusions and a zero sum for 179.
+uncertainty: medium
+evidence_ids:
+- E-d901ea6736d1554b92f4ccecacf2fac8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Test set outside the fixed benchmark. For 251 the new generator is (11,6,3).
+    observed: {}
+  outcome:
+    name: Guard and transfer tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For q=71 Lean refuted the nonzero character premise itself with u=(-9,0,2).
+        Applying the assisted rule to seven additional primes between 72 and 299 congruent
+        to 8 mod 9 exposed a typing issue when all generator entries are nonnegative,
+        and an insufficient lift search box for 251. Explicit integer typing and a
+        larger general search box give six proposed exclusions and a zero sum for
+        179.
+  provenance:
+    evidence_ids:
+    - E-d901ea6736d1554b92f4ccecacf2fac8
+    source_ids:
+    - S-0c5acb7be11a5e87b0a45be3f6256be5
+    derivation:
+      kind: calculated
+      method: Check a false mutation in Lean, rerun extra cases with all norm forms
+        explicitly typed over integers and a uniform radius 20.
+      inputs:
+      - local-norm/Invalid71.log, Expanded.log and extended.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

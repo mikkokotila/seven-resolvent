@@ -1,0 +1,12 @@
+id: E-1be641d9d6d9597fba887965d67964e5
+kind: statement
+summary: Can the scopes distinguish provable length costs, no derivation under restricted
+  rules, and independence?
+source_ids:
+- S-738904affdd95c64a5ab79cb37d0ff7a
+independent: false
+limitations:
+- Historical response to move 20. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-26256b4f88315d7b86790838c77b1918

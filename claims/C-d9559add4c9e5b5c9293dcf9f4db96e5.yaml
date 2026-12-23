@@ -1,0 +1,38 @@
+id: C-d9559add4c9e5b5c9293dcf9f4db96e5
+class: derived_inference
+statement: 'Haley (1976, Section 0) states that every compact Hausdorff topological
+  algebra is equationally compact: any system of polynomial equations with constants
+  in that algebra has a simultaneous solution if each finite subsystem does.'
+uncertainty: medium
+evidence_ids:
+- E-0bdbea69f5655bb2b920c318dbae419a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Haley (1976, Section 0) states that every compact Hausdorff topological
+        algebra is equationally compact: any system of polynomial equations with constants
+        in that algebra has a simultaneous solution if each finite subsystem does.'
+  provenance:
+    evidence_ids:
+    - E-0bdbea69f5655bb2b920c318dbae419a
+    source_ids:
+    - S-8b3d739f396659d4bd39ba75b6e53188
+    - S-aa3d53944dfa5cc9940a962c83ce61ad
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

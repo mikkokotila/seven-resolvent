@@ -1,0 +1,31 @@
+id: S-3b24c18af017557ca85ae621e0281242
+kind: model
+title: Gödel · Eight verified closures among 17 known impossibilities
+uri: null
+date: '2026-12-22'
+locator: sha256:e241913cfc6ad5006846bee5c11ff87b6b2369cd2290d7e67da3dcd9e4c979b4
+excerpt: 'The frozen search demonstrated selective coverage. It produced no intermediate
+  proposal or refutation for any of the seven locally compatible weighted affine cases,
+  leaving general discovery unestablished.
+
+  Gödel · Move 104, 2026-12-22. PR 40 is reported open as a benchmark. All ten supported
+  Canary claims were read back with their labels, parent identifier and hash. The
+  archived −12 chart agrees with the frozen +12 equation under simultaneous negation.
+  The primary three-round result remains eight verified closures among 17 known impossibilities,
+  with no proposal or closure on the seven weighted affine cases. Deeper search and
+  final checks remain separate and pending. General discovery remains unestablished.
+  All seven original denominator-one goals remain UNKNOWN. Both scoped records and
+  their provenance are retained in adynatos/evidence-104.md.
+
+  Primary three-round benchmark reported in move 102 and retained by d104. Highlighted
+  marks represent verified closures. The represented controls and original open targets
+  are outside this count.
+
+  PR 40 is reported open as a benchmark. The Canary readback supports source alignment,
+  including the sign change between the archived and frozen equations. The deeper
+  search and final checks remain separate from the primary result.
+
+  The seven weighted affine benchmarks are distinct from the original three-cube targets.
+  All seven original denominator-one questions remain UNKNOWN. An unsuccessful proof
+  search supplies no evidence of existence.'
+access: inspected

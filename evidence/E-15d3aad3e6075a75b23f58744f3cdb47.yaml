@@ -1,0 +1,14 @@
+id: E-15d3aad3e6075a75b23f58744f3cdb47
+kind: derivation
+summary: 'For each of 114,390,627,633,732,921,975 Lean and Nanoda verified Trial:
+  the generated X,Y,Z,D satisfy the cubic identity for every integer t, D never divides
+  X, and reduced denominators avoid every fixed finite set of primes at arbitrarily
+  large heights.'
+source_ids:
+- S-10ee48ddb933531088715a9419a3d42d
+independent: false
+limitations:
+- No assertion on all rational parameters or all points.
+premise_claim_ids: []
+claim_ids:
+- C-c19ac094a0e45fd893bf2fc01c3aae58

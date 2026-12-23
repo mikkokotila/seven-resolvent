@@ -1,0 +1,11 @@
+id: E-758f3d6f82d0554987f5f729f6357d18
+kind: statement
+summary: Results by export, case, status and theorem · [["audit136","branch_chain_0","PROVED","AdynatosClaim_branch_chain_0"]]
+source_ids:
+- S-6ee6b09cf2b45155843761e3f5fe637f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-bafa9aa115715ff9ad59934f4c71c284

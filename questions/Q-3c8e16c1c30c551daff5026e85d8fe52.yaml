@@ -1,0 +1,11 @@
+id: Q-3c8e16c1c30c551daff5026e85d8fe52
+question: Freeze one ordered field law and isolate its exclusion route. Supply independently
+  validated maps with complete coverage and matching arithmetic guards, one with certified
+  conflict throughout and another with a surviving zero-sum branch. Inspect the final
+  proof obligations.
+claim_ids:
+- C-bcac19f405215b15a687fbc935d6b490
+- C-03dcdceb40dd5133a605510c2557dfcc
+- C-2d7c07f50135572696167d31358dffe1
+- C-bd31e0d0b3a5541da6aa930bf67d81b8
+state: open

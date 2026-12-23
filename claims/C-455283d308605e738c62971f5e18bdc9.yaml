@@ -1,0 +1,35 @@
+id: C-455283d308605e738c62971f5e18bdc9
+statement: 'Adynatos recorded PROVED for ∀ u v w : ℤ, 41*v^4=u^4+2*w^2 → v≠0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b24e16b364a556e49a6b0e9dc61eaf0d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for reversed
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ u v w : ℤ, 41*v^4=u^4+2*w^2 → v≠0 → False'
+  provenance:
+    evidence_ids:
+    - E-b24e16b364a556e49a6b0e9dc61eaf0d
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-815e0cba4f8753398951af31c115606f
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6e4b5a250548e150eb4d043fa6074c7e46f26f3d2842a4fbcf0779284609977d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

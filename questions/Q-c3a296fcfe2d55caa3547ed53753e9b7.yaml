@@ -1,0 +1,14 @@
+id: Q-c3a296fcfe2d55caa3547ed53753e9b7
+question: Which coefficient changes produce informative holdouts on this field law
+  while testing that one proven cancellation is not mistaken for universal exclusion?
+claim_ids:
+- C-0ca3b7fb181e57e485d3b264bcb14102
+- C-9f55ca1ec39553d4975a010f7303ba08
+- C-74e65bac874550dfb7d5e11de8228b97
+- C-bcac19f405215b15a687fbc935d6b490
+- C-03dcdceb40dd5133a605510c2557dfcc
+- C-2d7c07f50135572696167d31358dffe1
+- C-bd31e0d0b3a5541da6aa930bf67d81b8
+- C-b8582b0a5b96534cb162f8a3aad5a179
+- C-6646ce7de09259b581ab7a02609fbb57
+state: open

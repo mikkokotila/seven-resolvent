@@ -1,0 +1,11 @@
+id: R-22802974b8515fcb8b1ee9210bae0111
+from: C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+to: C-65d05fb2a8bc5c5ba452413329f54e5d
+type: dependency
+spec: structural:strong:outward
+reason: The edge-incidence parity encoding is what makes every edge occur twice when
+  the vertex equations are added.
+uncertainty: medium
+evidence_ids:
+- E-d9246104715a5854a15d6bcb2f312bd6
+state: active

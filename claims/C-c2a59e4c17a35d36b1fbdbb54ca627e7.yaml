@@ -1,0 +1,43 @@
+id: C-c2a59e4c17a35d36b1fbdbb54ca627e7
+class: derived_inference
+statement: Beeri, Fagin, Maier and Yannakakis’s 1983 theorem, as restated in Atserias
+  and Kolaitis (2020, Theorem 2), characterizes finite schemas on which pairwise consistency
+  of finite ordinary relations always guarantees exact global projection extension
+  by hypergraph acyclicity.
+uncertainty: medium
+evidence_ids:
+- E-d5da0a6fa7ae5aafa94925e4171a73af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Beeri, Fagin, Maier and Yannakakis’s 1983 theorem, as restated in Atserias
+        and Kolaitis (2020, Theorem 2), characterizes finite schemas on which pairwise
+        consistency of finite ordinary relations always guarantees exact global projection
+        extension by hypergraph acyclicity.
+  provenance:
+    evidence_ids:
+    - E-d5da0a6fa7ae5aafa94925e4171a73af
+    source_ids:
+    - S-1fdfbb710ad354c78049d6ddb4e5c7cc
+    - S-f36ab3e0a4bd592fb1fda20981bbe6c3
+    - S-b4f4f0ed26b85c5884272251dd63957d
+    - S-1d7d66ea6c5857b6ae05586fad9aaeb9
+    - S-ba7db2c26bc85651956436b7db378ab1
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

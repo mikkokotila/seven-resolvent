@@ -1,0 +1,10 @@
+id: S-ef4fc132d09154c7abbd9aa65afa7a40
+kind: reasoning
+title: Universal precision bounds
+uri: null
+date: null
+locator: cassels/CharacterPrecision.lean
+excerpt: Development Lean accepts the universal character collapse. On a pure cubic
+  order, any ZMod 3 character additive on all p-units with finite p-power precision
+  reads at most two digits at 3 and one at all other primes.
+access: inspected

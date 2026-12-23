@@ -1,0 +1,36 @@
+id: C-7fa6dc89d33258db8692911b3e35c607
+class: hypothesis
+statement: Use CRT on the parameter to avoid any finite prime list, and a Bezout identity
+  for D,X to ensure a reduced denominator.
+uncertainty: medium
+evidence_ids:
+- E-554f4a64943051d5abaa2613f71507b4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Require polynomial identity X³+Y³+Z³=kD³, unbounded D, and nonzero constant
+        in the identity.
+    observed: {}
+  outcome:
+    name: Planned proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use CRT on the parameter to avoid any finite prime list, and a Bezout
+        identity for D,X to ensure a reduced denominator.
+  provenance:
+    evidence_ids:
+    - E-554f4a64943051d5abaa2613f71507b4
+    source_ids:
+    - S-10d567357d29575787196d32e990a221
+    derivation:
+      kind: calculated
+      method: Proposed argument
+      inputs:
+      - Current research move 03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

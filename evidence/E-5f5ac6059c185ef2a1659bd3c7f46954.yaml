@@ -1,0 +1,12 @@
+id: E-5f5ac6059c185ef2a1659bd3c7f46954
+kind: statement
+summary: Results by export, case, status and theorem · [["audit53","627","PROVED","SignedCubes.ExactTrial.partition_627"],["audit184","627","PROVED","SignedCubes.ExactTrial.partition_627"]]
+source_ids:
+- S-ea675ae5f1fa533da274491b3bd8d127
+- S-e518f0202cf8584f8ca14f36250e4c4f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-31eb1783531a5fdd8d994d839b519f23

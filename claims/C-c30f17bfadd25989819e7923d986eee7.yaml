@@ -1,0 +1,41 @@
+id: C-c30f17bfadd25989819e7923d986eee7
+class: derived_inference
+statement: For N=x²−xy+y² modulo two, (0,0) is the sole even-norm class among all
+  four coordinate pairs. Both opposite-parity classes give odd norm.
+uncertainty: medium
+evidence_ids:
+- E-082c568e4f155c4db14331f9fcaae5ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":2,"symbols":2,"width":1}
+      - controls={"x":[0,1],"y":[0,1]}
+      - projections={"initial":{"offset":0,"terms":{"x":1}},"multiplier":{"offset":1,"terms":{"y":-1}},"word":{"offset":0,"terms":{"y":1}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For N=x²−xy+y² modulo two, (0,0) is the sole even-norm class among all
+        four coordinate pairs. Both opposite-parity classes give odd norm.
+  provenance:
+    evidence_ids:
+    - E-082c568e4f155c4db14331f9fcaae5ec
+    source_ids:
+    - S-7b207a7cc2db5dc88b03fea538ee1459
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":2,"symbols":2,"width":1}
+      - controls = {"x":[0,1],"y":[0,1]}
+      - projections = {"initial":{"offset":0,"terms":{"x":1}},"multiplier":{"offset":1,"terms":{"y":-1}},"word":{"offset":0,"terms":{"y":1}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

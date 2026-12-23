@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-e43c2e52b68851e5b40bb78989fc4c84
+id: C-98a1cde5222955748652dff4231dc2c2
+statement: At least one baseline remainder produces a replayable exhaustive refutation
+  using only the frozen rules.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least one baseline remainder produces a replayable exhaustive refutation
+        using only the frozen rules.
+  provenance:
+    evidence_ids:
+    - E-e43c2e52b68851e5b40bb78989fc4c84
+    source_ids:
+    - S-d6df3d0638d85a99b77702eebc399f1d
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

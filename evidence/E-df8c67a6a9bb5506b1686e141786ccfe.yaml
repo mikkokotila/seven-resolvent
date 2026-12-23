@@ -1,0 +1,13 @@
+id: E-df8c67a6a9bb5506b1686e141786ccfe
+kind: statement
+summary: The pilot identified 114 as the smallest then-unresolved positive target
+  for three signed cubes.
+source_ids:
+- S-91b14625bd425711a5be97eae7e3e0bb
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-5a76c80fe61d51ea807490c8191acc83

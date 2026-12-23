@@ -1,0 +1,13 @@
+id: E-a6e3b22999005cad9f06c6c65b4edbd6
+kind: derivation
+summary: If every prime divisor p congruent to 1 modulo 3 of x²-xy+y² admits 2 as
+  a cube and x=y nonzero modulo 3, then x and y have the same parity. This could contradict
+  a forced parity obtained independently.
+source_ids:
+- S-b793fda8945a5852a99cb709831fccfb
+independent: false
+limitations:
+- Need to prove norm descent including inert primes and the split-prime certificate.
+premise_claim_ids: []
+claim_ids:
+- C-9d64f38dfaec5f90822c9ade6b0fcb4c

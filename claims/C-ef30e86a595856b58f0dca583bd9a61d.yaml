@@ -1,0 +1,35 @@
+id: C-ef30e86a595856b58f0dca583bd9a61d
+statement: 'Adynatos recorded UNKNOWN for ∀ u v : ℤ, 146*v^2-u^2=2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d395e78537cd5d22a2f17e37a27dcf10
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_norm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ u v : ℤ, 146*v^2-u^2=2 → False'
+  provenance:
+    evidence_ids:
+    - E-d395e78537cd5d22a2f17e37a27dcf10
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8a5604e52bd0d01b7d3a91c0072b31166f01a7e833b45134047a42cf3fcb5092
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

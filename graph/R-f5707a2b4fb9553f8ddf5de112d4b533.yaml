@@ -1,0 +1,12 @@
+id: R-f5707a2b4fb9553f8ddf5de112d4b533
+from: C-cf7b6fa4a69c5e3f8528b663501e4900
+to: C-3a2258641bc35501a022ef6b75e385e3
+type: dependency
+spec: structural:strong:outward
+reason: The printed auxiliary equation ξ(P)/t(ξ(P))=g(P)/ε uses the chosen global
+  norm datum ε; Table 2 separately places η in the final local-evaluation symbol entry.
+  The source does not establish that constructing ξ uses η.
+uncertainty: medium
+evidence_ids:
+- E-daf0a5297dd354e897d1071d13a76351
+state: active

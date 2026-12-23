@@ -1,0 +1,15 @@
+id: E-20f63fa5f80a5ef0beea02f2e5735b0a
+kind: derivation
+summary: Standalone conditional 114 passed. After fixing generated proof indentation,
+  the first batch passed Lean and Nanoda with 16 roots and 4330 declarations. For
+  all seven the rational cuts 11/32 and 12/32 are certified on surviving branches.
+  The 25-claim follow-up is pending.
+source_ids:
+- S-722849be1d955b88980c1e4d8b3ff79a
+independent: false
+limitations:
+- No proof of unrestricted nonexistence for any of the seven. The two cuts bound different
+  factors.
+premise_claim_ids: []
+claim_ids:
+- C-cc3800cb9620516bb4be62d573e7eb25

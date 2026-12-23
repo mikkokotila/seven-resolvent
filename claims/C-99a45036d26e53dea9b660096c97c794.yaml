@@ -1,0 +1,37 @@
+id: C-99a45036d26e53dea9b660096c97c794
+class: derived_inference
+statement: The transferable lesson is to certify which prime-power stages permit uniform
+  lift values and fall back to residue-size exclusions for an ideal if unrestricted
+  element transfer fails.
+uncertainty: medium
+evidence_ids:
+- E-fd81480f2b835fc0b1d3122253250086
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Global class coverage in two tested pairs of cubic fields.
+    observed: {}
+  outcome:
+    name: Method boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The transferable lesson is to certify which prime-power stages permit
+        uniform lift values and fall back to residue-size exclusions for an ideal
+        if unrestricted element transfer fails.
+  provenance:
+    evidence_ids:
+    - E-fd81480f2b835fc0b1d3122253250086
+    source_ids:
+    - S-a33d5a1e19425ff9941d9ba73114eb55
+    derivation:
+      kind: calculated
+      method: Compare verified successful transfer with the equal-norm counterexample.
+      inputs:
+      - research/known_cubics/cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

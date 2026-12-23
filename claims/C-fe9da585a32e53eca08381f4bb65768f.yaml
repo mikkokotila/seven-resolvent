@@ -1,0 +1,39 @@
+id: C-fe9da585a32e53eca08381f4bb65768f
+statement: Milfoil guidance at move 182 — The reported principality theorem makes
+  every prime ideal above 7 trivial in the class group once its tower hypotheses are
+  discharged. Above 3, the norm-two inverse witness remains necessary for the proposed
+  argument.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-b60ea5da81925863920e4aa25de24fe4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 182. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Principality conditionally removes the class contribution above 7
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 182 — The reported principality theorem makes
+        every prime ideal above 7 trivial in the class group once its tower hypotheses
+        are discharged. Above 3, the norm-two inverse witness remains necessary for
+        the proposed argument.
+  provenance:
+    evidence_ids:
+    - E-b60ea5da81925863920e4aa25de24fe4
+    source_ids:
+    - S-e03b781ca30556599c93da850f9adde7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:93240c3f6f9cc28a62e8cc57646cf8e20239f07f417e339f5798e6689f8350f4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

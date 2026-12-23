@@ -1,0 +1,35 @@
+id: C-30c1223974395892b2f8fd00c554c93c
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+1345*y^3+1076*z^3=2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ed4cad9e67bc5c2a9f62d852dfca1a41
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for parameter269
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+1345*y^3+1076*z^3=2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-ed4cad9e67bc5c2a9f62d852dfca1a41
+    source_ids:
+    - S-490baea0a7985e98b9af5aceade8ed28
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 870657646a14a4a3c56c2bf37e9565cef0e7c60b734cd87532aac9dcea0dd4de
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

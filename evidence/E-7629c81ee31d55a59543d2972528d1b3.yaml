@@ -1,0 +1,13 @@
+id: E-7629c81ee31d55a59543d2972528d1b3
+kind: statement
+summary: Coupled division and square tests used the same divisor to eliminate 202
+  cases in the development experiment.
+source_ids:
+- S-713e724d5a4157538995e83a647b57f4
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-e57de0ed729355868f077e6eb8ca48f4

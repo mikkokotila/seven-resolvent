@@ -1,0 +1,13 @@
+id: E-73602a95198c59babbcb2ac68eeacca9
+kind: external
+summary: Incompleteness concerns formal theories under specified expressivity, effectiveness
+  and consistency assumptions. It does not identify a particular open equation as
+  independent.
+source_ids:
+- S-6fc5e8b08497560c9fb362bd47356316
+independent: false
+limitations:
+- No evidence for independence of any of the seven.
+premise_claim_ids: []
+claim_ids:
+- C-9cff4e3e468450b7af8be863d42f5b4d

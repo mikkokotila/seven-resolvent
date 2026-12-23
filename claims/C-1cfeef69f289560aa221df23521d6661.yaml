@@ -1,0 +1,41 @@
+id: C-1cfeef69f289560aa221df23521d6661
+class: derived_inference
+statement: Lean elaborated the source bridges for coloring, Schur triples, four-dimensional
+  orthogonal frames, parity and domino incidence, plus unbounded signed sum/product
+  triples and the signed cube identity. Python generated closed subtrees for all seven
+  at |x+y+z|≤48. The k=3 cutoff 2 has a candidate but k=6 cutoff 2 stays unresolved.
+  The original goals remain UNKNOWN.
+uncertainty: medium
+evidence_ids:
+- E-2bec1e26bba85159b4df85ff55e996c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scratch elaboration, Python proposals pending full replay
+    observed: {}
+  outcome:
+    name: New source bridges and draft trees
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean elaborated the source bridges for coloring, Schur triples, four-dimensional
+        orthogonal frames, parity and domino incidence, plus unbounded signed sum/product
+        triples and the signed cube identity. Python generated closed subtrees for
+        all seven at |x+y+z|≤48. The k=3 cutoff 2 has a candidate but k=6 cutoff 2
+        stays unresolved. The original goals remain UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-2bec1e26bba85159b4df85ff55e996c5
+    source_ids:
+    - S-d440b896140a5a9d82b1f53ecdfdc64a
+    derivation:
+      kind: calculated
+      method: Observed preliminary generation. No formal instance claim yet.
+      inputs:
+      - research/refutation/Bridges.lean and engine/product_rules.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

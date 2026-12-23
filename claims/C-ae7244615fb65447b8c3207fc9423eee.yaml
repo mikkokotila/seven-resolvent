@@ -1,0 +1,47 @@
+id: C-ae7244615fb65447b8c3207fc9423eee
+statement: Adynatos recorded PROVED for SignedCubes.ScaleTrial.Trial 114 (Adynatos.ScaleWitness.cubic
+  (-124219499978951054017541109) (180010380907087910647641400) (-87317631116554021552960560)
+  (14188470339037496974762760)) (fun t => ((72489611222185381916420554)*t^0 + (-446110185328870363871556924)*t^1
+  + (916896661413944160061647528)*t^2 + (-630023535930834768233200179)*t^3)) (fun
+  t => ((-41295721826789370979236554)*t^0 + (245535529722410922676577724)*t^1 + (-486036429034145398996432248)*t^2
+  + (320638870040066533749626785)*t^3)) (fun t => ((24732703738249129481033680)*t^0
+  + (-128222936501763996072798762)*t^1 + (213830645720136961666970088)*t^2 + (-111897358998499414132513048)*t^3))
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-40623eb032525ca391398c4858cbbc4a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.ScaleTrial.Trial 114 (Adynatos.ScaleWitness.cubic
+        (-124219499978951054017541109) (180010380907087910647641400) (-87317631116554021552960560)
+        (14188470339037496974762760)) (fun t => ((72489611222185381916420554)*t^0
+        + (-446110185328870363871556924)*t^1 + (916896661413944160061647528)*t^2 +
+        (-630023535930834768233200179)*t^3)) (fun t => ((-41295721826789370979236554)*t^0
+        + (245535529722410922676577724)*t^1 + (-486036429034145398996432248)*t^2 +
+        (320638870040066533749626785)*t^3)) (fun t => ((24732703738249129481033680)*t^0
+        + (-128222936501763996072798762)*t^1 + (213830645720136961666970088)*t^2 +
+        (-111897358998499414132513048)*t^3))
+  provenance:
+    evidence_ids:
+    - E-40623eb032525ca391398c4858cbbc4a
+    source_ids:
+    - S-ef2738ce3411561ea96096a2dbe9648e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d11138b8b12e017ff3dd22dc784b3ee55f15566d7cd86335b84a2d017f925027
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

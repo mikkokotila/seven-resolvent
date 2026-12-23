@@ -1,0 +1,37 @@
+id: C-95dafdc84db05455a7674b4f4bc8fb7a
+class: derived_inference
+statement: For q=17 and 53 the two projected characters on any proposed solution would
+  both equal 1, hence there must be a prime divisor violating compatibility. At 71
+  the character sum is zero, so this route should abstain.
+uncertainty: medium
+evidence_ids:
+- E-3302f8ba3ff75754a993b7beabfd5a7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fixed domain N=X^3-2 prime to 15
+    observed: {}
+  outcome:
+    name: Residue test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For q=17 and 53 the two projected characters on any proposed solution
+        would both equal 1, hence there must be a prime divisor violating compatibility.
+        At 71 the character sum is zero, so this route should abstain.
+  provenance:
+    evidence_ids:
+    - E-3302f8ba3ff75754a993b7beabfd5a7d
+    source_ids:
+    - S-179eb1b21e3b5f58ab1af7f255691838
+    derivation:
+      kind: calculated
+      method: projection formulas and congruences
+      inputs:
+      - global-cubics/pair, evalpair.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

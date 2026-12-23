@@ -1,0 +1,39 @@
+id: C-bf47e6405ad05560b81ea917b0124115
+statement: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField K]\
+  \ [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F] [Algebra\
+  \ L F] (E : Check.Principal.Tower K L F), Check.Principal.exceptionalClasses E →\
+  \ Check.Principal.covered E 599"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a3361d4214125bd8b7f2e0257ea100ab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField\
+        \ K] [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F]\
+        \ [Algebra L F] (E : Check.Principal.Tower K L F), Check.Principal.exceptionalClasses\
+        \ E → Check.Principal.covered E 599"
+  provenance:
+    evidence_ids:
+    - E-a3361d4214125bd8b7f2e0257ea100ab
+    source_ids:
+    - S-ed5248640b95597bbdd21d84e299754e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ff5a42f55067504bd39f64f8de98d156399689e0fedff396554aeaefc7a1a19e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

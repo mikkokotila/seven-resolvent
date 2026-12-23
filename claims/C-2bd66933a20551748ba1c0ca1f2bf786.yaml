@@ -1,0 +1,38 @@
+id: C-2bd66933a20551748ba1c0ca1f2bf786
+class: derived_inference
+statement: Choose b=ac, W=(1+b+b²)/3 in F. Map L into F via the chosen image W. With
+  rank three over L, the irreducibility test at 37 certifies powers of t=(1+a)^2/W
+  form the second relative basis.
+uncertainty: medium
+evidence_ids:
+- E-f508959844da5087afa08b29cdda5e9e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate construction in local-norm/Link.lean and Realize.lean.
+    observed: {}
+  outcome:
+    name: Tower construction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Choose b=ac, W=(1+b+b²)/3 in F. Map L into F via the chosen image W. With
+        rank three over L, the irreducibility test at 37 certifies powers of t=(1+a)^2/W
+        form the second relative basis.
+  provenance:
+    evidence_ids:
+    - E-f508959844da5087afa08b29cdda5e9e
+    source_ids:
+    - S-d20fa0fb1f8857428f4aaa36c175af1b
+    derivation:
+      kind: calculated
+      method: Adjoin the first two cubics, embed the third and use degree multiplication
+        at the fourth.
+      inputs:
+      - local-norm/Realize.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

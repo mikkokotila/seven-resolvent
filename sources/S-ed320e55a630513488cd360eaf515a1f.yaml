@@ -1,0 +1,9 @@
+id: S-ed320e55a630513488cd360eaf515a1f
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Avoid.lean, Points.lean, Points.nanoda.log
+excerpt: For every target from the seven, any list of up to 31 fixed primes is simultaneously
+  avoided by the denominator d>1 of an exact scaled integer solution.
+access: inspected

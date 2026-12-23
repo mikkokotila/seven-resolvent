@@ -1,0 +1,16 @@
+id: E-955a1683fa9a5d3fa11e40fd713955af
+kind: external
+summary: The affine surface acquires no extra Brauer classes beyond its smooth cubic
+  compactification in this equal-coefficient family. The proof examines possible residues
+  at the smooth boundary curve and rules them out using Lemma 3.2.
+source_ids:
+- S-5c1e5a392bae5357addcaa2c3d425de0
+- S-c83dc265c05f5794b520622ff51437ba
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The affine/proper isomorphism
+  belongs to the same Brauer-group calculation used by E13,E14,E17 and E_RES1.'
+premise_claim_ids: []
+claim_ids:
+- C-089fc9d16ca956aa9945e4969dd59b8b

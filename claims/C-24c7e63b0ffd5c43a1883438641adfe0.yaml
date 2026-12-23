@@ -1,0 +1,37 @@
+id: C-24c7e63b0ffd5c43a1883438641adfe0
+statement: Milfoil guidance at move 58 — The reported draft excludes every solution
+  with |x+y+z|≤48 for all seven targets. The highest-priority falsification is a learned
+  exclusion that crosses its guard and eliminates a known solution.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-216360d8e8155e22b8d70f9cfc7363d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 58. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Seven bounded exclusions, seven open goals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 58 — The reported draft excludes every solution
+        with |x+y+z|≤48 for all seven targets. The highest-priority falsification
+        is a learned exclusion that crosses its guard and eliminates a known solution.
+  provenance:
+    evidence_ids:
+    - E-216360d8e8155e22b8d70f9cfc7363d1
+    source_ids:
+    - S-da43b8cb1ac85bd69e483a453c9d0a6a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b9534d067c7042699cee567ea87f8e227f6b46123395db4cecd02dbdc705a76f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

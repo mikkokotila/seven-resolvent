@@ -1,0 +1,121 @@
+id: S-e94cc724f467535eafbb05a2951ee4e8
+kind: conversation
+title: Adynatos research history · a15
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T18:52:46.302Z / a15
+excerpt: 'Assistant report a15
+
+  I think this could be one of the most consequential architectural changes to Adynatos.
+
+
+  I just measured what''s already available in our local Lean environment.
+
+
+  | Category | Theorems |
+
+  |---|---:|
+
+  | Mathlib theorems already imported | 29,446 |
+
+  | With explicit logical hypotheses | 11,109 |
+
+  | Establishing equivalences | 5,865 |
+
+  | Unique theorems in either category | **15,627** |
+
+
+  The wider Mathlib source contains approximately 194,000 theorem and lemma declarations.
+
+
+  ### Your insight
+
+
+  Every theorem of the form
+
+
+  \[
+
+  A\implies B
+
+  \]
+
+
+  automatically establishes the impossibility of
+
+
+  \[
+
+  A\land\neg B.
+
+  \]
+
+
+  For example:
+
+
+  | Established theorem | Impossibility it establishes |
+
+  |---|---|
+
+  | Even + even is even | Two even integers cannot sum to an odd integer |
+
+  | A positive divisor cannot exceed its positive multiple | A larger positive integer
+  cannot divide a smaller one |
+
+  | Squares are nonnegative | A real square cannot be negative |
+
+  | A strictly decreasing natural-number sequence terminates | Infinite descent is
+  impossible |
+
+  | A prime dividing a product divides a factor | Neither factor can escape divisibility
+  simultaneously |
+
+
+  ### Where this becomes particularly powerful
+
+
+  Adynatos could automatically combine existing theorems.
+
+
+  Given a hypothetical solution, it could derive necessary consequences, propagate
+  those consequences through thousands of applicable theorems, and search for contradictions.
+
+
+  Every successful derivation would already have the ingredients for a Lean proof.
+
+
+  ### What I would change
+
+
+  Introduce a universal capability that:
+
+
+  1. Ingests existing formalized theorems.
+
+  2. Extracts their implied impossibility conditions.
+
+  3. Identifies which conditions apply to a hypothetical solution.
+
+  4. Chains them together to discover contradictions.
+
+  5. Generates proofs for Lean and Nanoda.
+
+
+  The **15,627** figure is an initial candidate pool. We haven''t measured how many
+  provide distinct, useful reasoning capabilities.
+
+
+  The particularly interesting question is whether Adynatos can discover impossibility
+  proofs through combinations of existing mathematics that nobody has previously thought
+  to combine.
+
+
+  That is where I would concentrate our next effort.
+
+  Earlier observations in this exchange
+
+  p79 · I’ll check the workspace instructions and what Adynatos already uses, then
+  we can separate the proofs it can reuse immediately from the ones that would open
+  up new kinds of problems.'
+access: inspected

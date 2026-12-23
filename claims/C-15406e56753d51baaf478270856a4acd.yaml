@@ -1,0 +1,41 @@
+id: C-15406e56753d51baaf478270856a4acd
+class: derived_inference
+statement: Default theorem search checked the new signed product rule on three transformed
+  true claims and left a represented control open. The finite proof API passed Nanoda.
+  Lean rejected both a missing child and the x=0 leaf reused to exclude the valid
+  x=1 branch. 128 independent three-bit truth tables agreed and 343 represented signed
+  factor triples stayed open.
+uncertainty: medium
+evidence_ids:
+- E-800589eae0b758da957fb69c1cfab68b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local tests including mutation tests
+    observed: {}
+  outcome:
+    name: Adynatos worktree and saved logs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Default theorem search checked the new signed product rule on three transformed
+        true claims and left a represented control open. The finite proof API passed
+        Nanoda. Lean rejected both a missing child and the x=0 leaf reused to exclude
+        the valid x=1 branch. 128 independent three-bit truth tables agreed and 343
+        represented signed factor triples stayed open.
+  provenance:
+    evidence_ids:
+    - E-800589eae0b758da957fb69c1cfab68b
+    source_ids:
+    - S-71a1d794a02855ac8801ca7bb3cd33f3
+    derivation:
+      kind: calculated
+      method: Observed search, tests, native and Nanoda checks.
+      inputs:
+      - refutation/integrated/audit.json and test_refutation.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

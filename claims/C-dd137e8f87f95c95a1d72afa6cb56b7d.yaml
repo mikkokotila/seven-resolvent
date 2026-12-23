@@ -1,0 +1,36 @@
+id: C-dd137e8f87f95c95a1d72afa6cb56b7d
+statement: 'Adynatos 2ff9ba3 · feat: exclude coprime factorizations with forced divisors
+  and square gaps (#11)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b161b095f91a5e1fada114cf103ea432
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 2ff9ba3 · feat: exclude coprime factorizations with forced divisors
+        and square gaps (#11)'
+  provenance:
+    evidence_ids:
+    - E-b161b095f91a5e1fada114cf103ea432
+    source_ids:
+    - S-4926a5d5c1a75c3ba4577f10ec8476b9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2ff9ba3f4289db055649021f6cc9dd6b4ddadb69
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

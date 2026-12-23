@@ -1,0 +1,51 @@
+id: C-17323b9d78275207918ea530b0691fe9
+class: derived_inference
+statement: For positive cubefree k≡3ε (mod 9), ε∈{−1,1}, Booker–Sutherland (2021 publication;
+  acquired arXiv v4, 2026), Section 3 and Lemma 3.2 proof, proves χ_k(x,y), χ_k(x,z),
+  χ_k(y,z)∈{0,1} for every signed solution of x³+y³+z³=k, where ζ=(−1+√−3)/2 and χ_k(u,v)=ζ^{ε(v−u)/3}
+  ((ζu+ζ⁻¹v)/(k/3))₃ for u≡v≡ε (mod 3), with (·/·)₃ the cubic residue symbol in Z[ζ].
+  Zero is permitted; requiring every symbol to equal 1 would strengthen the sourced
+  condition. Negative targets are first reduced by simultaneous negation of the equation.
+uncertainty: medium
+evidence_ids:
+- E-3e4523402e56531cada12de2c4d32dc0
+- E-77c887771a7e521894b0a28640f0f5a4
+- E-e5a4bf04a9625f5992ed2d25451ed5e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C3 of RUN-37b7c5a452ac4e11a1d9674fc53685ba
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For positive cubefree k≡3ε (mod 9), ε∈{−1,1}, Booker–Sutherland (2021
+        publication; acquired arXiv v4, 2026), Section 3 and Lemma 3.2 proof, proves
+        χ_k(x,y), χ_k(x,z), χ_k(y,z)∈{0,1} for every signed solution of x³+y³+z³=k,
+        where ζ=(−1+√−3)/2 and χ_k(u,v)=ζ^{ε(v−u)/3} ((ζu+ζ⁻¹v)/(k/3))₃ for u≡v≡ε
+        (mod 3), with (·/·)₃ the cubic residue symbol in Z[ζ]. Zero is permitted;
+        requiring every symbol to equal 1 would strengthen the sourced condition.
+        Negative targets are first reduced by simultaneous negation of the equation.
+  provenance:
+    evidence_ids:
+    - E-3e4523402e56531cada12de2c4d32dc0
+    - E-e5a4bf04a9625f5992ed2d25451ed5e6
+    - E-77c887771a7e521894b0a28640f0f5a4
+    source_ids:
+    - S-40cb3d18c4415840ba55fb8f7c1236c0
+    - S-21a8250ddd8553998a166e4c93e41a0d
+    - S-a5220bfea2ce5fcd88b93f62689ab5ed
+    - S-25ea5d82dffa5c9ca7fd89c9da971cbd
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

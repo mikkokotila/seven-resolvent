@@ -1,0 +1,39 @@
+id: C-48520b646bef565fba2925a3480993ba
+class: derived_inference
+statement: The existing Forced.size already combines a squarefree divisor with injective
+  powering and |x+y|^n ≤ c |N|. FactorWindow gives unbounded excluded z, but the prior
+  proof does not require compatible residues at every modulus on those same fixed
+  slices.
+uncertainty: medium
+evidence_ids:
+- E-055112c8d6475db99c4810b2a9ddfc63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 8798f95 lean/Forced.lean and FactorWindow.lean
+    observed: {}
+  outcome:
+    name: Repository baseline
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The existing Forced.size already combines a squarefree divisor with injective
+        powering and |x+y|^n ≤ c |N|. FactorWindow gives unbounded excluded z, but
+        the prior proof does not require compatible residues at every modulus on those
+        same fixed slices.
+  provenance:
+    evidence_ids:
+    - E-055112c8d6475db99c4810b2a9ddfc63
+    source_ids:
+    - S-284019cc97b1522fbb68c94c40008381
+    derivation:
+      kind: calculated
+      method: Read actual proof statements
+      inputs:
+      - lean/Forced.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

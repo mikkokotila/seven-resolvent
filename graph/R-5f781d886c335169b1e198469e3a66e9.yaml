@@ -1,0 +1,11 @@
+id: R-5f781d886c335169b1e198469e3a66e9
+from: C-d52007e221075eb79ea692706b7c86c0
+to: C-cf00fdf129a559f0960b05f4d1da3f3d
+type: dependency
+spec: structural:strong:outward
+reason: Lemma 4.5 supplies the initial family of local integral points which the theorem’s
+  proof modifies.
+uncertainty: medium
+evidence_ids:
+- E-f6d8a4f51dc9581696f9c7e48851395f
+state: active

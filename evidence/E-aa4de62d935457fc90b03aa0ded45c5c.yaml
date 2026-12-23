@@ -1,0 +1,13 @@
+id: E-aa4de62d935457fc90b03aa0ded45c5c
+kind: derivation
+summary: The second power benchmark at fbfd8c3 was solved by an earlier exhaustive
+  split. This failed the trace requirement. The degree two and four projection checks
+  passed; the seven family and projection proofs passed fresh replay.
+source_ids:
+- S-1854f29ecc38529bba0960acb2dc0a63
+independent: false
+limitations:
+- The proof is valid, but the power benchmark did not isolate the new rule.
+premise_claim_ids: []
+claim_ids:
+- C-11408ae7feba556c99d71c9ca9cdcee4

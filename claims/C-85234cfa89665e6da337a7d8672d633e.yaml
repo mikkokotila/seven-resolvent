@@ -1,0 +1,37 @@
+id: C-85234cfa89665e6da337a7d8672d633e
+class: observed_fact
+statement: PR 48 merged at 8769588 and later verified on origin/main. The two individual
+  prime family certificates remain separate from the Cassels–Guy target. Canary study
+  how-can-principal-ideal-norm-characters--202612221853 started.
+uncertainty: medium
+evidence_ids:
+- E-41a4c1b54d3a56ba953c1b65caf66f84
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos current snapshot and same-thread continuation
+    observed: {}
+  outcome:
+    name: Merged baseline
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 48 merged at 8769588 and later verified on origin/main. The two individual
+        prime family certificates remain separate from the Cassels–Guy target. Canary
+        study how-can-principal-ideal-norm-characters--202612221853 started.
+  provenance:
+    evidence_ids:
+    - E-41a4c1b54d3a56ba953c1b65caf66f84
+    source_ids:
+    - S-ad5212ac91ee5460977c1966d980018e
+    derivation:
+      kind: calculated
+      method: Repository and run inspection
+      inputs:
+      - global-cubics/ideals/pr48-confirmed.json and canary/cassels.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

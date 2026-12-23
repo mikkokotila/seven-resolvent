@@ -1,0 +1,35 @@
+id: C-088b51cf612e58058f166c66d3c310c2
+statement: 'Adynatos recorded PROVED for ∀ A B : ℤ → Prop, Adynatos.Periodic.Collide
+  A B ↔ ¬Adynatos.Periodic.Separated A B'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e49e447f786154338412cd0cb34eefa0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ A B : ℤ → Prop, Adynatos.Periodic.Collide
+        A B ↔ ¬Adynatos.Periodic.Separated A B'
+  provenance:
+    evidence_ids:
+    - E-e49e447f786154338412cd0cb34eefa0
+    source_ids:
+    - S-b001b96480595ed19fd0c17c37a8a238
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4e930cdc4531f1de10eb7c2503af436bd95d38e9030cfd5a2207fd6fa9b259a2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

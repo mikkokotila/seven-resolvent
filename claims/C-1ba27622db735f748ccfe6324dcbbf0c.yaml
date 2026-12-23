@@ -1,0 +1,37 @@
+id: C-1ba27622db735f748ccfe6324dcbbf0c
+statement: Milfoil guidance at move 145 — Require a certified common residue map for
+  every required root pair. Separate root evaluations alone leave the existence of
+  a matching degree-one prime unproved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-160ee67b75835f34a38c41f319aef5c8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 145. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Certify simultaneous prime lifts first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 145 — Require a certified common residue map
+        for every required root pair. Separate root evaluations alone leave the existence
+        of a matching degree-one prime unproved.
+  provenance:
+    evidence_ids:
+    - E-160ee67b75835f34a38c41f319aef5c8
+    source_ids:
+    - S-e71a93bb69975781966ceff0c4115cfd
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:397126d311f03a2176c81fd0e9bbcf6a9d9f0543bb17ee82933997d6fb732745
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-fd073ef5b06a57e2a50194bc179cfb66
+class: derived_inference
+statement: With guarded reuse of conditional contradictions, the four-vector test
+  used 10113 probes versus 16901 previously, with 76 reuses and 56 pruned decisions.
+  Schur and graph coloring used fewer probes but larger emitted trees.
+uncertainty: medium
+evidence_ids:
+- E-019214267ed751988dd8e013ff264eb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Same six cases before and after bounded reuse
+    observed: {}
+  outcome:
+    name: Pilot measurements
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: With guarded reuse of conditional contradictions, the four-vector test
+        used 10113 probes versus 16901 previously, with 76 reuses and 56 pruned decisions.
+        Schur and graph coloring used fewer probes but larger emitted trees.
+  provenance:
+    evidence_ids:
+    - E-019214267ed751988dd8e013ff264eb1
+    source_ids:
+    - S-b20151efce5052619e24af7bacf011aa
+    derivation:
+      kind: calculated
+      method: Compared proposals and verified both exports
+      inputs:
+      - refutation/draft/inputs.json and refutation/full/inputs.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

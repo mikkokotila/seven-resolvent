@@ -1,0 +1,12 @@
+id: Q-3821eb2628135c3fafa986cdb7c474d8
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/transfer/repair/audit.json?
+claim_ids:
+- C-5b9aaa9d14755a4cae945272637c06ed
+- C-0c4baae7d9f85de2b2d907c4e542c497
+- C-28986834801a53a1b06d3778955cd511
+- C-91a8a3ec5a29594d80f66d218d4fa0be
+- C-2aecdcdfc22f55ca8c1ce061c3529ac7
+- C-b3f2c08b87df5c2688b88c140030fb32
+- C-3d5ac19640d55b3ea57c1879f1ad038f
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

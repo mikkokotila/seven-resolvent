@@ -1,0 +1,13 @@
+id: E-41a4c1b54d3a56ba953c1b65caf66f84
+kind: derivation
+summary: PR 48 merged at 8769588 and later verified on origin/main. The two individual
+  prime family certificates remain separate from the Cassels–Guy target. Canary study
+  how-can-principal-ideal-norm-characters--202612221853 started.
+source_ids:
+- S-ad5212ac91ee5460977c1966d980018e
+independent: false
+limitations:
+- Canary pending and no new exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-85234cfa89665e6da337a7d8672d633e

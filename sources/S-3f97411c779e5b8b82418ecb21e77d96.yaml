@@ -1,0 +1,32 @@
+id: S-3f97411c779e5b8b82418ecb21e77d96
+kind: model
+title: Gödel · Discovery adds four reported closures on familiar inputs
+uri: null
+date: '2026-12-22'
+locator: sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d
+excerpt: 'The reported ablation supports additional proof discovery within this development
+  corpus. Four gains span three mathematical cases, with limited evidence of reuse
+  across different contradiction methods. Transfer to unseen families remains untested.
+
+  Gödel · Move 82, 2026-12-22. Reported ablation e82 at be1e17a supports additional
+  practical closure within the three-round development comparison. Two of nine formulas
+  closed without discovery and six with it. Four reported gains span three mathematical
+  cases. Elimination contributed to the hidden norm, polynomial gap and product proofs,
+  and factor discovery to the original growth cubic. The enabled results repeat earlier
+  individual closures. The description of the disabled cases as having failed needs
+  clarification. Independent family transfer, individual hook necessity and general
+  success rates remain unestablished. All seven original denominator-one goals remain
+  UNKNOWN. The supplied claim, provenance and limitations are preserved in adynatos/evidence-82.md.
+
+  Reported original-formula closures among the same nine inputs at three search rounds.
+  Source is the researcher''s admission e82, dated 2026-12-22. The counts describe
+  a fixed development corpus.
+
+  The elimination hook shows limited reuse across different kinds of contradiction.
+  Earlier separate successes support repeatability on those inputs. Related presentations
+  and repeated runs supply no independent test of generalization to unfamiliar families.
+
+  The report describes two disabled cases as having failed, although it also reports
+  two closures and four specific UNKNOWN-to-PROVED transitions. Confirm the per-input
+  verdicts before identifying the baseline successes or claiming an absence of regressions.'
+access: inspected

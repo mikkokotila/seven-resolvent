@@ -1,0 +1,18 @@
+id: E-91d5034d48a1582db6ad1eede0e06924
+kind: statement
+summary: 'Source fidelity: Section 2 defines the pairing and its left kernel, exactly
+  giving the all-classes zero-sum condition. Standalone scope identifies the authors,
+  integral model and condition. E01 is direct documentary evidence; C01 is appropriately
+  a source_record rather than an empirical finding. Outgoing L11 and L27 have the
+  correct prerequisite direction. Freshness: historical policy, source as_of 2026-06-01,
+  null review_after, correction trigger and rationale are consistent with the inspected
+  edition; no reassessment date has passed.'
+source_ids:
+- S-62efea79d8b85a83ae4139a99f5497de
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-9b8ec9abd6ae54f0b8fcce0173bb5b81

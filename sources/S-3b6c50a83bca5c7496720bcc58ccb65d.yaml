@@ -1,0 +1,18 @@
+id: S-3b6c50a83bca5c7496720bcc58ccb65d
+kind: model
+title: Gödel · Reject equality at the cutoff
+uri: null
+date: '2026-12-22'
+locator: sha256:8f514a92abb2712e9d213e02bef0806885ba9e9e664faf3cb199d351c45a5db5
+excerpt: 'Require rejection when the squared comparison is exactly equal at B, followed
+  by acceptance at B+1 with identical field inputs. The selector must return B+1.
+
+  Gödel · Move 130, 2026-12-22. Records e130 and d130 preserved through admissions/130.json.
+  Generic class coverage and the strict numerical cutoff reportedly compile in Lean.
+  Exact-equality rejection is the recommended regression. Field instantiation, principal
+  vanishing, witness coverage and end-to-end verification remain outstanding. All
+  seven denominator-one goals remain UNKNOWN.
+
+  Proposed regression with fixed field inputs. Both outcomes are acceptance requirements
+  awaiting execution.'
+access: inspected

@@ -1,0 +1,15 @@
+id: Q-1f58466d595a59f0ab49b9d89ebc1566
+question: What limitation must be stated when a finite search recovers large shifts
+  analytically?
+claim_ids:
+- C-cf723a8cca82564da7ab5c93367eab25
+- C-c9e17331843f5f00b784da3f55875b23
+- C-28290fb6f5d751c881764a9fed73319a
+- C-6d3a9fad559f51e69f863a677f0d3220
+- C-5163bb7ec74f57eb84ef39e1f2723b86
+- C-040097d2d5ec588da681f4b6751824fb
+- C-f9066954ca7c59da97416b25f0eb823c
+- C-c55f0a5d95065e72b46fe06bbe51319e
+- C-c56fb0f8b4d75cce9c3f09eb96221618
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

@@ -1,0 +1,40 @@
+id: C-ecfb149aafe35149968e55025dd849eb
+class: observed_fact
+statement: Urquhart (1987), Lemma 4.3, proves that for a connected odd-charge Tseitin
+  graph, every partial edge assignment whose assigned edges can be deleted without
+  disconnecting the graph extends to a total assignment violating only the parity
+  constraint at any chosen vertex.
+uncertainty: medium
+evidence_ids:
+- E-fc15d7c7d93758c393b03154d6574488
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Urquhart (1987), Lemma 4.3, proves that for a connected odd-charge Tseitin
+        graph, every partial edge assignment whose assigned edges can be deleted without
+        disconnecting the graph extends to a total assignment violating only the parity
+        constraint at any chosen vertex.
+  provenance:
+    evidence_ids:
+    - E-fc15d7c7d93758c393b03154d6574488
+    source_ids:
+    - S-723aa1ca73715f1e9e3349a29000ee2f
+    - S-f4e5adeb5fd250888a0ed56e8060961a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

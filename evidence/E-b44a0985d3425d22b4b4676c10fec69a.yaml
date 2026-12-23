@@ -1,0 +1,18 @@
+id: E-b44a0985d3425d22b4b4676c10fec69a
+kind: external
+summary: 'C19 supplies a prerequisite used in the deduction of C26: The source identifies
+  Q_p(zeta_p)/Q_p as tamely ramified of degree p-1. At p=3 that degree is 2, which
+  cannot divide 3 in a field tower, so a cubic extension of Q_3 cannot contain zeta_3.'
+source_ids:
+- S-3cc8bb89603d5f5a858e4031deb0fb39
+- S-bb339871beb35837bf40de9684579e08
+- S-5271aeb2a79b529a8ce38bec4b79baa7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C26. It documents
+  a logical prerequisite, not a second study or independent corroboration of C26.'
+premise_claim_ids:
+- C-6ebcf33447d75333b333d90a927f18e9
+claim_ids: []

@@ -1,0 +1,40 @@
+id: C-b2b12669a2d05da0aabf6f3f977d8d9e
+class: hypothesis
+statement: A generic ordered product reduction with a positive growing lower slope
+  and modular witnesses may admit arbitrarily large common modular survivors on both
+  signs even after enforcing every exact inequality of its two generated branches.
+uncertainty: medium
+evidence_ids:
+- E-17709f31105d54eaa371b90d470cb495
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Replace the product and square equalities only by congruences. Keep all other
+        comparisons exact.
+    observed: {}
+  outcome:
+    name: Residual limitation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A generic ordered product reduction with a positive growing lower slope
+        and modular witnesses may admit arbitrarily large common modular survivors
+        on both signs even after enforcing every exact inequality of its two generated
+        branches.
+  provenance:
+    evidence_ids:
+    - E-17709f31105d54eaa371b90d470cb495
+    source_ids:
+    - S-a2194ab35e1d5c5ea298778bbd85f5ba
+    derivation:
+      kind: calculated
+      method: Choose u positive first in its residue class, then H large enough, then
+        v even larger. The lower slope certifies the exact product inequality.
+      inputs:
+      - lean/FactorBand.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

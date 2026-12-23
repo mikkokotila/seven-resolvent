@@ -1,0 +1,35 @@
+id: C-89fc7b0705a356e8a676551d403bf709
+class: derived_inference
+statement: At 3 and 6 actual solutions and nonrecognition of liftability by any state
+  machine with this interface both hold unconditionally.
+uncertainty: medium
+evidence_ids:
+- E-d1b58499895f5819b4218a19ee24181f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.observer3 and Checked.observer6.
+    observed: {}
+  outcome:
+    name: Positive inputs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At 3 and 6 actual solutions and nonrecognition of liftability by any state
+        machine with this interface both hold unconditionally.
+  provenance:
+    evidence_ids:
+    - E-d1b58499895f5819b4218a19ee24181f
+    source_ids:
+    - S-23cd7fc280bc50c9a759c1726e689820
+    derivation:
+      kind: calculated
+      method: Supply explicit solutions to discharge the conditional premise
+      inputs:
+      - godel/observer/Case7.lean and Case8.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

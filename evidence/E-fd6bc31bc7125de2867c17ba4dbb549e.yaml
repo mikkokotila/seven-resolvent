@@ -1,0 +1,14 @@
+id: E-fd6bc31bc7125de2867c17ba4dbb549e
+kind: derivation
+summary: 'Canary first audited refutation batch, original labels in attachment order:
+  C16, C17, C18, C19, C20, C22, C23, C24, C25, C30. Withheld labels excluded: C06,
+  C13, C14, C15, C21, C26, C27, C28, C29.'
+source_ids:
+- S-41778ba12b7759e1a6569603ed1b8137
+independent: false
+limitations:
+- Supported claims only. No claims of historical priority, novelty or independent
+  reproduction.
+premise_claim_ids: []
+claim_ids:
+- C-8cb009ab7fa558abb57d1109e1499c58

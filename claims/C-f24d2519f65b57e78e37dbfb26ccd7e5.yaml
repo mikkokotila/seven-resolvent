@@ -1,0 +1,35 @@
+id: C-f24d2519f65b57e78e37dbfb26ccd7e5
+statement: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Adynatos.Coupled.Joint (3*u)
+  (2*h+u) (h^3-(975)) → ∀ n : ℤ, 6≤|h-3*u*n^2|'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1f05214bcd685970bd4c82cf42d48bfe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for offsetpos975
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Adynatos.Coupled.Joint
+        (3*u) (2*h+u) (h^3-(975)) → ∀ n : ℤ, 6≤|h-3*u*n^2|'
+  provenance:
+    evidence_ids:
+    - E-1f05214bcd685970bd4c82cf42d48bfe
+    source_ids:
+    - S-4c17d7f8a2cd52e4aa75c875f4bff1b5
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9d5f51ec52620d76bcd8b185041d057c904777b1330ecf35ed018927ccec9456
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

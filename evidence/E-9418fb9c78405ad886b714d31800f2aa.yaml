@@ -1,0 +1,13 @@
+id: E-9418fb9c78405ad886b714d31800f2aa
+kind: statement
+summary: Stopped the superseded preliminary regression after 56 completed tests. Restarted
+  all 142 tests in 23 modules on the synchronized revision. Also rerun the original
+  signed targets after incorporating the cubic rule.
+source_ids:
+- S-95c0494533a254c9927435baa5accde6
+independent: false
+limitations:
+- The partial old run cannot substantiate the synchronized test result.
+premise_claim_ids: []
+claim_ids:
+- C-3e38a32d5b7858be90908a7a87a3b796

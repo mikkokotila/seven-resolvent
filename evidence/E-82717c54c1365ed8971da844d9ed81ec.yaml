@@ -1,0 +1,21 @@
+id: E-82717c54c1365ed8971da844d9ed81ec
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","casselsGuy","UNKNOWN",null],["audit69","casselsGuy","UNKNOWN",null],["audit71","casselsGuy","UNKNOWN",null],["audit72","casselsGuy","UNKNOWN",null],["audit76","casselsGuy","UNKNOWN",null],["audit78","casselsGuy","UNKNOWN",null],["audit82","casselsGuy","UNKNOWN",null],["audit83","casselsGuy","UNKNOWN",null],["audit91","casselsGuy","PROVED","AdynatosClaim_casselsGuy"],["audit101","casselsGuy","PROVED","Check.casselsGuy"]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+- S-adad3220140a5417adf25d9ea3413dc4
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-b05db62ed970500ab2d5f7db680dd61a

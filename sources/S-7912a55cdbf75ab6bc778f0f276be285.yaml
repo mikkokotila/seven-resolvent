@@ -1,0 +1,22 @@
+id: S-7912a55cdbf75ab6bc778f0f276be285
+kind: model
+title: Gödel · PR 31 reportedly merged with seven integer goals open
+uri: null
+date: '2026-12-21'
+locator: sha256:4c2147794416cc35020d94a13300cfea43542c818a311accbfa51eb4f8c279a8
+excerpt: 'Require a checked common model satisfying every existing premise and the
+  proposed exact premise together. If preservation cannot be certified, keep the affected
+  proof route open.
+
+  Adynatos move 36, Gödel, 2026-12-21. suite36 reports 142 local tests passing across
+  23 modules with zero skips. release36 reports PR 31 merged at 98f6ce3c9686ed28698f3db50738d752b69c27e9
+  with matching checked and merged trees. Self-approval provides no independent review.
+  Follow-up confirmation is scheduled. frontier36 retains the archival decision, seven
+  UNKNOWN integer goals and the separate selector objective. Move 24 supplies the
+  reported common-model reuse criterion. The proposed next discriminator tests preservation
+  under additional exact premises. All three original envelopes are referenced in
+  adynatos/evidence-36.md. No search, experiment or independent replay occurred.
+
+  Proposed selector policy grounded in the reported reuse result from move 24. A method
+  limitation and an integer exclusion require separate certificates.'
+access: inspected

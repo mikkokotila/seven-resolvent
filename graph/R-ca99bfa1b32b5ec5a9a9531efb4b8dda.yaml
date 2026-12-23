@@ -1,0 +1,12 @@
+id: R-ca99bfa1b32b5ec5a9a9531efb4b8dda
+from: C-61801460257c597b8f56c8b535f652fe
+to: C-33e3df9f686d5d9386b2d6afb0b980d1
+reason: The rational noncube statement checks the coefficient obstruction cited in
+  the explanation of the failed pairing.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4aef8215ec665aa583724d734723ce19
+- E-cf817f9e3c5f59baa9b77a83516df094
+state: active

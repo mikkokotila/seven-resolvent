@@ -1,0 +1,35 @@
+id: C-58c0842bef1859f5bf46aff8fd2f12b1
+statement: 'Adynatos recorded PROVED for ∀ s b a : ℤ, 1≤s → 0<a → a≤b → (-1)*b*s*s*s*s
+  + (-2)*a*b*s*s + (6)*a*a*b + (35)=0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-df13ca7b4e8c58d19f1e72107fc369cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quartic_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ s b a : ℤ, 1≤s → 0<a → a≤b → (-1)*b*s*s*s*s
+        + (-2)*a*b*s*s + (6)*a*a*b + (35)=0 → False'
+  provenance:
+    evidence_ids:
+    - E-df13ca7b4e8c58d19f1e72107fc369cb
+    source_ids:
+    - S-485e13c3429c5fa7a0bc8da2791de49b
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 97101974594ddc7c810a9bccc24eaac5e0bc4ef03a39df4e670fb9ea01451114
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

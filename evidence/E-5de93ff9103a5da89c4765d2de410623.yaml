@@ -1,0 +1,13 @@
+id: E-5de93ff9103a5da89c4765d2de410623
+kind: statement
+summary: The quotient descent comparison established six of nine exclusions, including
+  two olympiad cases, a product and three Pell-type equations.
+source_ids:
+- S-f427c8b368445e008a316ec39e06459f
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-b7e15d0f05c15377800372962edd7265

@@ -1,0 +1,13 @@
+id: E-4b4a9ea2c3b353f7ae2b468976c46eef
+kind: derivation
+summary: All three revised pure order tests including an eight-claim transfer batch
+  passed with Lean and Nanoda. Added affine RHS 1715, changed order, degree six, two
+  earlier proof routes and two represented controls. Pushed a3f0fd0 on PR 41.
+source_ids:
+- S-ac3f5d9de7ed547d8bdd15b18fda01ae
+independent: false
+limitations:
+- Full suite pending
+premise_claim_ids: []
+claim_ids:
+- C-02f4136bc7ac56d68edfe86969ef1055

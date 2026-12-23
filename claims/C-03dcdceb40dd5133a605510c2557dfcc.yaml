@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-e94391a749445736974c3c3ffa502a55
+id: C-03dcdceb40dd5133a605510c2557dfcc
+statement: The checker accepts the complete conflicting certificate and rejects the
+  silent case specifically at the conflict obligation.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker accepts the complete conflicting certificate and rejects the
+        silent case specifically at the conflict obligation.
+  provenance:
+    evidence_ids:
+    - E-e94391a749445736974c3c3ffa502a55
+    source_ids:
+    - S-d11a4f5064da53199cb41df81eea04b9
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

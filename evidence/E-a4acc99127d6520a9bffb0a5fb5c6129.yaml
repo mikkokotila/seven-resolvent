@@ -1,0 +1,13 @@
+id: E-a4acc99127d6520a9bffb0a5fb5c6129
+kind: external
+summary: 'feat: certify proportional quadratic root exclusions and spacing bounds
+  (#21)'
+source_ids:
+- S-4b30ea467b84537d8e9f3430fa3f2922
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-3a741b9ec3f65fa7afe5c6fa905a07e1

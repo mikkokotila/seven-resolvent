@@ -1,0 +1,38 @@
+id: C-da4a968b95b15127a38f208adc04a86d
+statement: Milfoil guidance at move 61 — Yes, provided every projection preserves
+  local solutions and depends on a finite modulus. One common local triple then supplies
+  a progression of passing totals extending beyond any chosen finite window.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-bb9dd8098343582eba6a73e7daeaa6b0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 61. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Finite projections leave arbitrarily large totals
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 61 — Yes, provided every projection preserves
+        local solutions and depends on a finite modulus. One common local triple then
+        supplies a progression of passing totals extending beyond any chosen finite
+        window.
+  provenance:
+    evidence_ids:
+    - E-bb9dd8098343582eba6a73e7daeaa6b0
+    source_ids:
+    - S-5dbe35cfb6a656c2b5d6905f444e5731
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:628fd81860b79837a33be6c9e959e4684ae08d16e753cab3ec299753d474ee59
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

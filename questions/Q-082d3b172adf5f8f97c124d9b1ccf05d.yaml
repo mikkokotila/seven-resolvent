@@ -1,0 +1,10 @@
+id: Q-082d3b172adf5f8f97c124d9b1ccf05d
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/global-cubics/Adynatos-cubic-certificates.zip!class_coverage/audit.json?
+claim_ids:
+- C-25d7a48da3185dd3b8dcb82e3ab62ff2
+- C-f5129fef750f5abe98bf6c2abccfe909
+- C-034ebf3cae045bb9aff58bb651fc07f5
+- C-953dbb91e0a85d7eb4291ec7b97e6181
+- C-2675ce50ce635de9a8d8933e06d83c1e
+- C-74310e51215056609312c0ea2817e73e
+state: open

@@ -1,0 +1,14 @@
+id: E-095725c5718b5a6aac21703500bebc83
+kind: external
+summary: Cambridge confirms the original article by Cassels and Guy, Mathematika 13
+  (1966), 111–120. The publisher preview does not supply the complete proof here.
+  A fresh depth-three run on all 24 cases started at ffc6bae to check the original
+  automatic score.
+source_ids:
+- S-c25532caae105a0285ba90ea8d3fefda
+independent: false
+limitations:
+- No use of the inaccessible full text.
+premise_claim_ids: []
+claim_ids:
+- C-123f4e54225f581c81e306552037f9d0

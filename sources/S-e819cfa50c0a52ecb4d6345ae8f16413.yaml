@@ -1,0 +1,11 @@
+id: S-e819cfa50c0a52ecb4d6345ae8f16413
+kind: reasoning
+title: Initial replay
+uri: null
+date: null
+locator: local-norm/bundle/audit.json, bundle.rechecked
+excerpt: PR 44 (3526c02, mikkokotila) proposes the local norm and ideal projection
+  certificates. The initial 14-statement export and clean replay succeeded in Lean
+  and Nanoda (66874 declarations). A fresh run using the final explicit prime proof
+  is pending.
+access: inspected

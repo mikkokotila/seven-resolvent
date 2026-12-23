@@ -1,0 +1,41 @@
+id: C-bf72132aec0756e3b92380281ab58f67
+class: derived_inference
+statement: Five of nine previous misses now have original engine proofs. Six cases
+  have established impossibility arguments, two have proposed corrections and an independent
+  written argument, and for q=71 this particular global invariant cancels. No ordinary
+  target is solved by these findings. The next shared obligation is certifying the
+  local-to-principal passage and all field-specific hypotheses.
+uncertainty: medium
+evidence_ids:
+- E-f8f5327ba9ff55258666d4a1206c299f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nine prior misses; corrected total conditional on other local formulas
+    observed: {}
+  outcome:
+    name: Current case report
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Five of nine previous misses now have original engine proofs. Six cases
+        have established impossibility arguments, two have proposed corrections and
+        an independent written argument, and for q=71 this particular global invariant
+        cancels. No ordinary target is solved by these findings. The next shared obligation
+        is certifying the local-to-principal passage and all field-specific hypotheses.
+  provenance:
+    evidence_ids:
+    - E-f8f5327ba9ff55258666d4a1206c299f
+    source_ids:
+    - S-3f4954f99a5152d8bce77e97610ce711
+    derivation:
+      kind: calculated
+      method: Compare separate proof and literature evidence
+      inputs:
+      - Global-cubics.md and research/known_cubics/arguments.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-9c07d84308d95536a6b0403dddf3fc96
+id: C-66a0f154b8075c8bbdf4662153dc534f
+statement: The engine derives useful reductions from algebraic relationships in the
+  original input using general inference rules.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The engine derives useful reductions from algebraic relationships in the
+        original input using general inference rules.
+  provenance:
+    evidence_ids:
+    - E-9c07d84308d95536a6b0403dddf3fc96
+    source_ids:
+    - S-6d4262aa75cd542ebf436b8aca733f54
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

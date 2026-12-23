@@ -1,0 +1,36 @@
+id: C-17c4b418f1e15be79f794d0bbe6c0a8e
+class: observed_fact
+statement: Cassels credits Mike Guy with computational screening for potential counterexamples
+  up to 50 and John Conway with carrying one candidate to Cassels, who proved it globally.
+uncertainty: medium
+evidence_ids:
+- E-3db035476fc1533e8b81fee25eca2619
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cassels personal account, page 9 of PDF
+    observed: {}
+  outcome:
+    name: Computer-aided serendipity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cassels credits Mike Guy with computational screening for potential counterexamples
+        up to 50 and John Conway with carrying one candidate to Cassels, who proved
+        it globally.
+  provenance:
+    evidence_ids:
+    - E-3db035476fc1533e8b81fee25eca2619
+    source_ids:
+    - S-d10a5fa8254d592e9264721175476a86
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.195
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

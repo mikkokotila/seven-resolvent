@@ -1,0 +1,10 @@
+id: S-2ed1a3a510c155b69031c8e21d6b2f19
+kind: reasoning
+title: New control results
+uri: null
+date: null
+locator: godel/scope/Case7.lean through Case9.lean
+excerpt: No compatible family for the growing benchmark can have an ordinary lift,
+  although its pure modular refutation is blocked. The control at target 3 admits
+  such a lift. Target 4 has a modular refutation and no integer solution.
+access: inspected

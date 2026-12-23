@@ -1,0 +1,8 @@
+id: Q-9513f6f828de519a9924a397224585ec
+question: Which small example detects misuse of the root map?
+claim_ids:
+- C-1cfb1a9fb21755e8a3a293aedc9d5c62
+- C-7fb89bd530b35472a6e76aa31ff0918e
+- C-1ffc002ec2a552829fba1d57e555f83a
+- C-de690d76614956df8d78c75087638646
+state: open

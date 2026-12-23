@@ -1,0 +1,12 @@
+id: E-2c01bf05d66955549b5dd7b910378ae2
+kind: statement
+summary: The separate checker accepted the boxes invariant for Exchange-050-1 over
+  30 transition obligations and rejected all three altered controls.
+source_ids:
+- S-59bd791ee76c55c49405cdabbf94d76a
+independent: false
+limitations:
+- Checker transcript for the selected benchmark instance at cap 256.
+premise_claim_ids: []
+claim_ids:
+- C-08acc102300751c5a82a2e211197bc79

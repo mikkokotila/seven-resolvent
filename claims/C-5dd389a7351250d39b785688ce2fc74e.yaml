@@ -1,0 +1,35 @@
+id: C-5dd389a7351250d39b785688ce2fc74e
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, |z|≤1000 → x^3+y^3+z^3=921 →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b7ea186a90e15ea59d96dd69b9a7a5e4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, |z|≤1000 → x^3+y^3+z^3=921
+        → False'
+  provenance:
+    evidence_ids:
+    - E-b7ea186a90e15ea59d96dd69b9a7a5e4
+    source_ids:
+    - S-6d8c4aa15d9657a7b9a38307b6ee899e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b67c17a2e10295044170f35f913eb93834c2036ef012e0a33c0c2cf90e59e05c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-04e60b42c2bd54bdacd120dcc4b5100b
+kind: external
+summary: 'feat: characterize eventual periodic separation of integer images (#52)'
+source_ids:
+- S-ee2ef5bfa38c5626a258f930d38a3541
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-5905e127575152e4afa9a00780682275

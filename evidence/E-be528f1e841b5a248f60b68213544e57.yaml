@@ -1,0 +1,32 @@
+id: E-be528f1e841b5a248f60b68213544e57
+kind: external
+summary: Each C_m is the preimage of a finite root set under continuous reduction
+  and is clopen. For finitely many moduli m₁,…,m_t, set L=lcm(m₁,…,m_t). The hypothesis
+  gives one simultaneous root modulo L. Choose integer representatives of its coordinates
+  and embed that integer tuple in Ẑ^d; its image lies in C_L, which is contained
+  in every C_m_j. Therefore every finite intersection is nonempty. The finite-system
+  application and lcm proof are deductions here, not a quoted theorem in the source.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+- S-000c3498b0805aa68714c2457bfc7e8c
+- S-59c6e3d4df2350a2a05e50b81ac12733
+- S-60c9f568c58752adafef384d18e2bdff
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-6ee0ddf5a1b25df7a7e132e563751bad
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The least-common-multiple cylinder
+  argument reuses the Cegielski-Grigorieff-Guessarian construction and the already
+  cited simultaneous-divisibility context. It creates no additional source study or
+  independent observation.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+- C-6730084856655c1ebf25fe47525ddc28
+claim_ids:
+- C-8c668e5529f35c97b873977e5d9f03a4

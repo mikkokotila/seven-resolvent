@@ -1,0 +1,16 @@
+id: E-4a7f2007cc745667837a05a48ae3005b
+kind: derivation
+summary: Current paired search made no map for any original input. For both field
+  pairs all six orderings per input fail the requisite coefficient ratios. On three
+  weighted positive controls the regenerated maps equal the prior certified maps.
+  Lean and Nanoda checked Check.equalCoefficients and repeated replay passed 6395
+  declarations.
+source_ids:
+- S-6ea8af9100d95071b8671887c5fbdb40
+independent: false
+limitations:
+- External reasoning links the arithmetic lemma to source-code direction. It does
+  not exclude other laws or methods.
+premise_claim_ids: []
+claim_ids:
+- C-2a281aec77d1502fb92cc8ad66b1f7f9

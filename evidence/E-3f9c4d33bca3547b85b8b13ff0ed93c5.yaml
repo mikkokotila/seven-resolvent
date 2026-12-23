@@ -1,0 +1,11 @@
+id: E-3f9c4d33bca3547b85b8b13ff0ed93c5
+kind: statement
+summary: Results by export, case, status and theorem · [["audit152","aboveSeven","PROVED","Check.aboveSeven"]]
+source_ids:
+- S-ea03b6a04b0151419f026e577a88b863
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3fd52ae5d4eb548fac6f38e26f129b73

@@ -1,0 +1,23 @@
+id: E-90d854f318cb581f874854dc8c250607
+kind: external
+summary: Induced-hypergraph and covered-edge reductions reduce necessity to the two
+  explicit obstruction families.
+source_ids:
+- S-ffe9fce6a77f55a893d09a010ce67c4b
+- S-27642aaeaad05487aabad0cf0a3c59eb
+- S-a285df028ee2597b9cb5b0478ae0c32c
+- S-36e616f68add5338953949d5c604bcb4
+- S-cd3e0891a7cb5e0095420600d0127b19
+- S-d8165eed1f6453bd9897462f2840e402
+- S-9e6697b711865ee08edbef7dc9b02f49
+- S-45343cbf333a50c4a47efde93b7c828e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-cb30024a989f5868b4994f06f2162b5a

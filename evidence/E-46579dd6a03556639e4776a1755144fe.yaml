@@ -1,0 +1,16 @@
+id: E-46579dd6a03556639e4776a1755144fe
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-416c3fcb9d575d72b080ede5de7764b0
+- C-279c769dac0b5416879509a4ab4bf172
+- C-002b0b9e59695e61ad339871a704a1fc
+- C-c62e89bddb82560c972cbefeeccb89a7
+source_ids:
+- S-e533043b3b6a5655a4eb56f0ba8388c0
+summary: The engine derives useful reductions from algebraic relationships in the
+  original input using general inference rules.
+claim_ids:
+- C-c4019e5e275853548815c51ecd18f4b9

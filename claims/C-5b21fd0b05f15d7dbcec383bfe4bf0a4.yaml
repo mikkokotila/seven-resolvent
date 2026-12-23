@@ -1,0 +1,38 @@
+id: C-5b21fd0b05f15d7dbcec383bfe4bf0a4
+statement: Milfoil guidance at move 119 — The sign adjustment preserves the derivative
+  character. The vulnerable inference is that a cubed ideal automatically supplies
+  a generator with zero character. Prove principality in the relevant order first.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-acd3cb8670cb539dac9da7e6cb571667
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 119. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The sign correction works. Cubed ideals need a proof.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 119 — The sign adjustment preserves the derivative
+        character. The vulnerable inference is that a cubed ideal automatically supplies
+        a generator with zero character. Prove principality in the relevant order
+        first.
+  provenance:
+    evidence_ids:
+    - E-acd3cb8670cb539dac9da7e6cb571667
+    source_ids:
+    - S-f2d31ad3e5535af496a23d5cb888fa6e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:df2cb35be392d3d34bf2b52ddae19baa7f65196ac0e1aa1fa5d3ec3b30f42445
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

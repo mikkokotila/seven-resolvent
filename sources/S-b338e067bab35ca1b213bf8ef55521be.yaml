@@ -1,0 +1,10 @@
+id: S-b338e067bab35ca1b213bf8ef55521be
+kind: reasoning
+title: Finite to infinite test design
+uri: null
+date: null
+locator: global-cubics/ideals/ClassCoverage.lean
+excerpt: Choose B by integer square root and floor division and certify with the strict
+  Lean check. Require witnesses for every bounded prime including exceptional primes,
+  testing that loss of a sole representative blocks this proof.
+access: inspected

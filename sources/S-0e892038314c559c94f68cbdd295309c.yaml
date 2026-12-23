@@ -1,0 +1,10 @@
+id: S-0e892038314c559c94f68cbdd295309c
+kind: reasoning
+title: Reopening criterion
+uri: null
+date: null
+locator: Proposed godel/Scope.lean
+excerpt: The exact gap on the growing equation rules out an ordinary lift for every
+  compatible family of that equation. A compatible model alone must not prune a branch
+  that adds liftability.
+access: inspected

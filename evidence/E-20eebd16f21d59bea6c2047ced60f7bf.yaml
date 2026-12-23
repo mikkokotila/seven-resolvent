@@ -1,0 +1,22 @@
+id: E-20eebd16f21d59bea6c2047ced60f7bf
+kind: external
+summary: The source’s compatible ring-reduction maps are prerequisites for restricting
+  reduction to polynomial root sets.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-000c3498b0805aa68714c2457bfc7e8c
+- S-59c6e3d4df2350a2a05e50b81ac12733
+- S-60c9f568c58752adafef384d18e2bdff
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L01 correctly uses C01 as the
+  structural prerequisite for C05''s restriction of ring reduction to polynomial-root
+  sets. The row reuses the named source construction/example rather than adding an
+  independent investigation. Its source-bound reason, prerequisite direction, structural:strong:outward
+  specification and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+claim_ids: []

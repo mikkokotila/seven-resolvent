@@ -1,0 +1,11 @@
+id: E-0d6ecbbf3e0f543eb1bb0dcd9a145ab1
+kind: statement
+summary: Results by export, case, status and theorem · [["audit87","blind3","PROVED","Check.blind3"]]
+source_ids:
+- S-cde8ea8edbd55342968ac5a87eed5695
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b0eb056da4d756b096162c593a09f0ff

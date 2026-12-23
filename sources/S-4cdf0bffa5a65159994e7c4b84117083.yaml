@@ -1,0 +1,19 @@
+id: S-4cdf0bffa5a65159994e7c4b84117083
+kind: model
+title: All four proofs reportedly use integrality. Necessity remains open.
+uri: null
+date: '2026-12-21'
+locator: sha256:4647d63a83313004785ffa010b68d8892a48f7c3f2f3f60724bdadfecd619c53
+excerpt: 'The reported traces identify which generated lemmas the four proofs used.
+  Establishing necessity requires ruling out every alternative derivation within a
+  precisely specified inference system.
+
+  Adynatos move 17, 2026-12-21. Two supplied records indexed separately in adynatos/evidence-17.md.
+  Revision d29a61d reportedly passes all four proof provenance requirements, resolving
+  the pending tracecase16 result. Six targeted tests passed. Full regression remains
+  pending. Rule necessity and axiomatic independence remain unestablished. All seven
+  denominator-one goals remain open. Gödel remains the selected research heading.
+
+  The supplied audit supports the provenance branch. The necessity branch requires
+  a separate universal argument.'
+access: inspected

@@ -1,0 +1,34 @@
+id: C-dc054353941c5dc8a06390214846db4a
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=10 → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2efee19713fb5cecbdcda525b2c5bb51
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_cubic_with_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=10 → False)'
+  provenance:
+    evidence_ids:
+    - E-2efee19713fb5cecbdcda525b2c5bb51
+    source_ids:
+    - S-8afc84785b7d57d2b8c2f6bb36fddd69
+    - S-3b9cdbd3799b5550bf3eb2c40aefab7d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 605315a2f6809dbb4bf44f3136b75bdc22228ef37302f6e4f12a75f1b5418460
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

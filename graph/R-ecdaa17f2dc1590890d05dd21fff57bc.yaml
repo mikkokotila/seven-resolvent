@@ -1,0 +1,12 @@
+id: R-ecdaa17f2dc1590890d05dd21fff57bc
+from: C-082f4b19adaf5a76b46176ceaa48327b
+to: C-4cf785b1732c56818cea5d843c7f26a4
+reason: The later full-input run still leaves the equation unresolved after the early
+  residue screening.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-c037b9fb3d5556d796477d1f2454bad6
+- E-312edbf4a29556ac95baa15d7cf1996a
+state: active

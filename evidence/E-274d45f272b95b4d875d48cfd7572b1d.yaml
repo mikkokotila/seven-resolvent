@@ -1,0 +1,11 @@
+id: E-274d45f272b95b4d875d48cfd7572b1d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit107","soluble","PROVED","Checked.canLift"]]
+source_ids:
+- S-52a58336735851f4a8dc0ee1b3d65a37
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a1f45cd6dd0a5c6a86919dc95283aa07

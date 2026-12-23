@@ -1,0 +1,24 @@
+id: S-290c7336b55a583ca0aa9fe09cc2345b
+kind: model
+title: Gödel · One polynomial can pass every fixed modular test and still be impossible
+uri: null
+date: '2026-12-22'
+locator: sha256:5b053547792a0b96cfbd6f25dedc5c6e4cc420e7786426b9d098a85c0e60e7fa
+excerpt: 'Yes. Coprime affine slopes provide a sufficient route to simultaneous modular
+  admissibility. A separate exhaustive integer refutation of the identical polynomial
+  would establish the proposed separation.
+
+  Gödel · Move 72, 2026-12-22. The supplied combination report c72 and modular control
+  decision p72 are preserved separately in adynatos/evidence-72.md. Four of five combined
+  examples reportedly closed with 5459 declarations checked. The conditional 114 implication
+  and proposed factor bounds leave continuation goals open. The proposed control is
+  mathematically appropriate if both certificates concern the identical raw polynomial
+  and modular admissibility covers simultaneous finite tests. Move 22 supplies a reported
+  precedent. Automatic discovery of the paired certificates remains unestablished.
+  Generated branch search remains pending. All seven original integer goals remain
+  UNKNOWN.
+
+  The proposed control requires two independently verified conclusions about the identical
+  integer polynomial. Modular survival concerns tests preserving every modular root.
+  Integer exclusion requires exhaustive reasoning over the original domain.'
+access: inspected

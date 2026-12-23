@@ -1,0 +1,14 @@
+id: E-80fc75a0e7a85462bc547947a80e6687
+kind: derivation
+summary: The first full linked export at local-norm/closed passed Lean and Nanoda
+  with 72121 declarations. primeA and primeB match the exact unrestricted integer
+  inputs, and primeCSilent states only the vanishing character.
+source_ids:
+- S-278325f44a5f5b0abbe89fc8613540e8
+independent: false
+limitations:
+- This first export precedes explicit integer type annotation in the silent guard.
+  Replays of the exact latest sources are running.
+premise_claim_ids: []
+claim_ids:
+- C-e71015714b195810be9a53a74fed3b9e

@@ -1,0 +1,35 @@
+id: C-37b0b8efb32b5270bb83ba99e7ccdf31
+statement: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+  : ℤ, ∀ m ∈ ms, 9*x^3+226*y^3+113*z^3 ≡ 12 [ZMOD m]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d2e672d87ec656ad854c2452cacfdb6d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for blind8
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+        : ℤ, ∀ m ∈ ms, 9*x^3+226*y^3+113*z^3 ≡ 12 [ZMOD m]'
+  provenance:
+    evidence_ids:
+    - E-d2e672d87ec656ad854c2452cacfdb6d
+    source_ids:
+    - S-cde8ea8edbd55342968ac5a87eed5695
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c9b33d385e16bb46112b6a4ae6b77eda128ce2c2c209a9da65eb2f36011eee85
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

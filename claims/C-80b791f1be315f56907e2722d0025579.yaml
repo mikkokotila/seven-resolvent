@@ -1,0 +1,36 @@
+id: C-80b791f1be315f56907e2722d0025579
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, -(x^2) = 2 + 3*y → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c27672c8eacb54d7a5bc46feaeb5d8d0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for neg
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, -(x^2) = 2 + 3*y → False'
+  provenance:
+    evidence_ids:
+    - E-c27672c8eacb54d7a5bc46feaeb5d8d0
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 088157deda162a348e12d7f85cabf99d4094026b25f5bf35128d27d4b322ed23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

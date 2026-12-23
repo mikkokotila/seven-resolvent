@@ -1,0 +1,12 @@
+id: R-f0b14361867a56308554d3ec323b4701
+from: C-02612043e7c25e57b69d095d3e5d85d8
+to: C-b1748a669f0055b1a2e4875b82bc7d36
+reason: Proposed by the unfinished source review. Proposition 8.11 supplies the universal
+  prime-q theorem that is specialised at q=71.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-45606542bb385d67a25414bd006068cb
+- E-6552a43a79705658b9ceb23a492ea26f
+state: active

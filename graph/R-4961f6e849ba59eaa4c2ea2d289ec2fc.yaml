@@ -1,0 +1,11 @@
+id: R-4961f6e849ba59eaa4c2ea2d289ec2fc
+from: C-369d6d003a1057cca2e8853562048d32
+to: C-a60edda92bab5cbbb76849bd5c2178bf
+type: dependency
+spec: structural:strong:outward
+reason: The supporting cone analysis excludes characteristic 3, so its hypothesis
+  boundary does not supply the requested joint local image at 3.
+uncertainty: medium
+evidence_ids:
+- E-9d17757073005d21994460bfc76d73ba
+state: active

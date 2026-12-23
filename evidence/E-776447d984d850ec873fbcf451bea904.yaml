@@ -1,0 +1,14 @@
+id: E-776447d984d850ec873fbcf451bea904
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","linear","PROVED","AdynatosClaim_linear"],["audit185","linear","PROVED","AdynatosClaim_linear"],["audit51","linear","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-d15500a11d0958d1b8a390e349132f45
+- S-f058ae949df254bda628c06098b052ea
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-5e055dd5a38f569ab3b912ae78a23b6e

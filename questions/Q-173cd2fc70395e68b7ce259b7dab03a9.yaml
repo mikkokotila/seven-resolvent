@@ -1,0 +1,7 @@
+id: Q-173cd2fc70395e68b7ce259b7dab03a9
+question: What minimal adjustment argument covers both nonzero residues mod 3?
+claim_ids:
+- C-de897152a620522883223a88839c0ad6
+- C-f61a6c71171553e7adc76f86daa9b474
+- C-de690d76614956df8d78c75087638646
+state: open

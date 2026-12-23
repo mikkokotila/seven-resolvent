@@ -1,0 +1,14 @@
+id: R-e689958f96b053fd91bfcd4b12f4c66c
+from: C-a81ac8aad241561287fe01a2f3f75161
+to: C-bc4c8286b93c5379b03009659974a32b
+type: dependency
+spec: structural:strong:outward
+reason: C02 is needed for the explicit mathematical inference in C08. Each element
+  is a+b pi+c pi^2 with a,b,c in Z_3 once its norm is integral. Its norm is det([[a,-C*c,-C*b+A*C*c],[b,a-B*c,-B*b+(A*B-C)*c],[c,b-A*c,a-A*b+(A*A-B)*c]]).
+  Every entry has integral polynomial coefficients, so reducing the three coordinates
+  modulo 3^m is sufficient. The count 3^(3m) is the size of the full coordinate quotient,
+  not an optimal algorithmic lower bound.
+uncertainty: medium
+evidence_ids:
+- E-569a74afe76a5d8cb5262d7eb4aeb992
+state: active

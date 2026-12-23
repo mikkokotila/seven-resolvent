@@ -1,0 +1,39 @@
+id: C-e53da9f58fd357dcacfe33b96fca89bc
+class: observed_fact
+statement: The orbit proof and twenty one unchanged earlier validations passed Lean,
+  Nanoda and replay with 15512 declarations. Equation (4.6) of the audited paper gives
+  for the local unit u=1+cλ+... the symbol (u,2)=-c in thirds, since −2≡1+λ² modulo
+  λ³ for λ=1−ω and −1 is a cube.
+uncertainty: medium
+evidence_ids:
+- E-7fe7e832df0f5854b2b8af6ba8ce165e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Lyczak, Mitankin and Uppal v4 p.17 and PR43 first revision
+    observed: {}
+  outcome:
+    name: First digit at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The orbit proof and twenty one unchanged earlier validations passed Lean,
+        Nanoda and replay with 15512 declarations. Equation (4.6) of the audited paper
+        gives for the local unit u=1+cλ+... the symbol (u,2)=-c in thirds, since −2≡1+λ²
+        modulo λ³ for λ=1−ω and −1 is a cube.
+  provenance:
+    evidence_ids:
+    - E-7fe7e832df0f5854b2b8af6ba8ce165e
+    source_ids:
+    - S-e2972b8b979458dfa148dcb8d8377a06
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.17 equations (4.5) and (4.6), source-audit/v43
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

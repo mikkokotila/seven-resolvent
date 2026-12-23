@@ -1,0 +1,44 @@
+id: C-00ebabad22b35597b725777c248b0e23
+class: derived_inference
+statement: For a separable Eisenstein local extension and a multiplicative character
+  chi on O_K^* that is trivial on 1+p_K^m for m>=1, the pullback chi composed with
+  N_L/K on O_L^* factors through the finite unit quotient of O_L/p_K^m O_L.
+uncertainty: medium
+evidence_ids:
+- E-bc2fe059a6be58929f1e6d461e8346f1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C24 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C24
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a separable Eisenstein local extension and a multiplicative character
+        chi on O_K^* that is trivial on 1+p_K^m for m>=1, the pullback chi composed
+        with N_L/K on O_L^* factors through the finite unit quotient of O_L/p_K^m
+        O_L.
+  provenance:
+    evidence_ids:
+    - E-bc2fe059a6be58929f1e6d461e8346f1
+    source_ids:
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    - S-66c0d2740b0559a5ad72bca84227ef9f
+    - S-8e6d0a9b64c0500ebd3194f90a52e40c
+    - S-d783c46509835497a314b7f13efef0c8
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

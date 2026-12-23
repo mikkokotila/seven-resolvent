@@ -1,0 +1,14 @@
+id: E-a2c8daccedfe5951b0b40f2269a09bbf
+kind: derivation
+summary: PR 41 by mikkokotila at dd5eb94 was explicitly self-approved by bit-mis after
+  200 passing current tests, completed earlier 190-test run, replay and remote checks.
+  No outstanding threads or conflicts. Merged by mikkokotila to main as 711ccf3652752c1493e5805cdb0fbcc671a47764.
+  Local main fast-forwarded and tree equals the reviewed head.
+source_ids:
+- S-fef2d603e8f057abaf10af9eea51a2e3
+independent: false
+limitations:
+- Merge is a software event, not mathematical corroboration. Ten-minute recheck scheduled.
+premise_claim_ids: []
+claim_ids:
+- C-ce600ea6dd0c58f082fb541253879cfa

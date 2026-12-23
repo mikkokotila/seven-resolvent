@@ -1,0 +1,10 @@
+id: S-37d084dbf049539f81d8908e7766c4e9
+kind: reasoning
+title: Denominator extension
+uri: null
+date: null
+locator: local-norm/ResidueMap.lean
+excerpt: Scratch Lean checked a generic residue map extension using a common denominator
+  and its application to a relative power basis with discriminant nonzero in the residue
+  field.
+access: inspected

@@ -1,0 +1,33 @@
+id: C-acea012eab065812877bbf192c051192
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(-362)^3=975 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-903dc2e794a95257bc8e565d1b1870af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level_975_neg
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(-362)^3=975 → False'
+  provenance:
+    evidence_ids:
+    - E-903dc2e794a95257bc8e565d1b1870af
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 53948558711235963e9cc4b4652fe8524ba863d567580c508e1f0f1df226123b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

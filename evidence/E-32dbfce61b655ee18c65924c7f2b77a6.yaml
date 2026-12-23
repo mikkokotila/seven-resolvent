@@ -1,0 +1,18 @@
+id: E-32dbfce61b655ee18c65924c7f2b77a6
+kind: external
+summary: The local-solubility proof uses the chart isomorphism over Z[1/5]; the compatible
+  coordinate substitution supplies that isomorphism for the printed equations.
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-89c60d91bb84586594a475685052c103
+- S-fc47046b812552d39d3b72ba47f04e94
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L22, C16 -> C10L. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-0af45f196138561ea73cdf4e1ad80443
+claim_ids: []

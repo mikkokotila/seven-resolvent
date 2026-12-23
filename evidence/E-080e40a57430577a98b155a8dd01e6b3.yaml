@@ -1,0 +1,15 @@
+id: E-080e40a57430577a98b155a8dd01e6b3
+kind: derivation
+summary: If independent recheck succeeds the proper accounting is seven of nine previously
+  missed targets with assisted work, five of nine by automatic search. Weighted alone
+  becomes five of seven assisted, three of seven by automatic search. The status of
+  the original unweighted seven and of Cassels–Guy is unchanged.
+source_ids:
+- S-7f08a2fa13dd5f6789eae0299033a7af
+independent: false
+limitations:
+- Two new targets remain pending independent replay and original-statement equality
+  verification.
+premise_claim_ids: []
+claim_ids:
+- C-6a7489f01fd95b9f82080cf48ea41454

@@ -1,0 +1,11 @@
+id: E-f7455387d26f54498e0427accd9a94b2
+kind: statement
+summary: What single additional check would best distinguish real transfer from circularity?
+source_ids:
+- S-d825624c6aa55c269fd0d9e397bec694
+independent: false
+limitations:
+- Historical response to move 205. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-fc073dfbcc87578c97f9d50b006b318e

@@ -1,0 +1,85 @@
+id: S-8f021aa5f4f75cdbbfa97fdacd64e12e
+kind: conversation
+title: Adynatos research history · a13
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T17:18:28.019Z / a13
+excerpt: 'Assistant report a13
+
+  **None of the seven has been proved impossible.** We did establish a new obstruction
+  that applies to all three pair sums simultaneously, without any upper bound.
+
+
+  For every hypothetical solution, let
+
+
+  \[
+
+  N=|(x+y)(y+z)(z+x)|.
+
+  \]
+
+
+  We proved that:
+
+
+  - \(N\) cannot be a prime power or twice a prime power.
+
+  - Removing any prime power from \(N\) must leave a cofactor greater than \(\sqrt{|x+y+z|/51}\).
+
+  - \(|x+y+z|>204\).
+
+
+  We also proved why the previous reduction stalls and identified an infinite family
+  that survives the new numerical test.
+
+
+  **Adynatos remains general.** The new rule independently proved three unrelated
+  families impossible. Lean and Nanoda verified all the proofs.
+
+
+  The remaining gap is now an exact factorization problem with an additive constraint.
+
+
+  [Mathematical results] · [Updated Adynatos]
+
+  Earlier observations in this exchange
+
+  p64 · I’ll read the workspace instructions, then check exactly what the surviving
+  candidates must satisfy. I’ll test any new rule on all seven targets and on unrelated
+  problems.
+
+  p65 · I found a limit in the previous reduction. One allowed choice of the auxiliary
+  variables simply reproduces the original equation. I’ll test whether choosing a
+  smallest possible solution lets us rule out every candidate that would produce a
+  smaller one.
+
+  p66 · The height argument gave a sharper result. For a sufficiently large pair sum,
+  the reduction can force every allowed direction to return the same candidate. I’m
+  checking whether every hypothetical solution must have such a pair, which would
+  explain why repeating the reduction can’t finish the proof.
+
+  p67 · I’ve reduced the original equation to an exact factorization involving all
+  three pair sums at once. I’m testing a new restriction on how much of that product
+  can come from a single prime. It would exclude a family with no upper bound on the
+  bases.
+
+  p68 · Lean has verified the general factor bound. I’m now connecting it to the seven
+  equations and checking the small cases separately. Together those checks should
+  tell us whether the product of the three pair sums can ever be a prime power.
+
+  p69 · The proof for 114 passed Lean, including the converse that reconstructs a
+  triple from any surviving factorization. The seven-target run is underway. I’ve
+  also extended the finite check to cover total sums through 204, which lets us test
+  twice a prime power as well.
+
+  p70 · Lean and Nanoda verified the joint restriction for all seven targets. The
+  absolute product of the three pair sums can be neither a prime power nor twice one.
+  I also found a family of arbitrarily large numbers that passes this test. I’m verifying
+  that limitation so we can state precisely what remains open.
+
+  p71 · The final proofs passed both checkers. They establish the exclusion and show
+  why it stops short of a full proof. The same engine rule also closed three unrelated
+  families and left 1,000 constructed solutions untouched. I’m checking the packaged
+  evidence now.'
+access: inspected

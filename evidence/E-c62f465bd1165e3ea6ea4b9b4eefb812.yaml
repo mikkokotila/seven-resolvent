@@ -1,0 +1,14 @@
+id: E-c62f465bd1165e3ea6ea4b9b4eefb812
+kind: derivation
+summary: Lean accepted standalone certificates for targets -2, -2, 2 in (0,0,-13),
+  (-3,0,3), (0,0,7) respectively. Lean independently rejected the depth-two transfer
+  at norm 4 for (0,0,3), omission of index prime 3 for (0,0,2), and attempted exclusion
+  of norm 1 for (0,0,7).
+source_ids:
+- S-961d84d4a4005b08b1e94cdf4d211a31
+independent: false
+limitations:
+- Not a proof that all bad certificates are rejected.
+premise_claim_ids: []
+claim_ids:
+- C-9758758daa895d378c6b24c21a4edd20

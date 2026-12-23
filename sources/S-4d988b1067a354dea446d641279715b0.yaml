@@ -1,0 +1,12 @@
+id: S-4d988b1067a354dea446d641279715b0
+kind: reasoning
+title: Proposed local denominator elimination
+uri: null
+date: null
+locator: research/known_cubics/compatibility.md, section Principal ideals give zero
+excerpt: Target a general local norm argument. For a monic Eisenstein cubic t³=c₂t²+c₁t+c₀
+  over a domain and any element (a+bt+ct²)/d of integral relative norm N, π dividing
+  d forces π³ dividing the numerator norm and then π dividing a,b,c. Cancel repeatedly.
+  When d is a unit locally, prove a character obstruction by reduction modulo π or
+  π².
+access: inspected

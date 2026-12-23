@@ -1,0 +1,11 @@
+id: R-31c355e2a5ea5ba6ada9349a99b05eb3
+from: C-34d6ca536ff057f09bcd42d9d0f97ce6
+to: C-9aa6047f8bda559881176856754c6cd8
+type: dependency
+spec: structural:strong:outward
+reason: The original account applies only where f is defined; the nonvanishing check
+  supplies this condition for every hypothetical rational point.
+uncertainty: medium
+evidence_ids:
+- E-be4bd76343fc50d9bb4577705f071eab
+state: active

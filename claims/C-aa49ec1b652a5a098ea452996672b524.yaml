@@ -1,0 +1,36 @@
+id: C-aa49ec1b652a5a098ea452996672b524
+statement: Research report a18 · The initial Adynatos repository collected the engine,
+  proof catalogue and pilot.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b4fb78021805597bb1f815cd2bf17aae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a18 · The initial Adynatos repository collected the engine,
+        proof catalogue and pilot.
+  provenance:
+    evidence_ids:
+    - E-b4fb78021805597bb1f815cd2bf17aae
+    source_ids:
+    - S-64f0aec162dc55b8b4524828cf6bb84a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T19:29:31.904Z / a18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

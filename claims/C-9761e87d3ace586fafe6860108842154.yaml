@@ -1,0 +1,41 @@
+id: C-9761e87d3ace586fafe6860108842154
+class: observed_fact
+statement: Python discovery recovers both character pairs up to overall sign from
+  primes through 31. First field pair has 1 candidate, second pair 4. In the complete
+  checks through 599 and 388 respectively, all 75 and 48 required root pairs have
+  cancelling characters. Exhaustive finite ring multiplication, 17 local unit generators
+  and the Cassels–Guy residue projection passed.
+uncertainty: medium
+evidence_ids:
+- E-e4a1464dc17e5cbdae3b4deac5e171cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - engine/norm_characters.py, research/known_cubics/characters.py
+    observed: {}
+  outcome:
+    name: Character transfer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Python discovery recovers both character pairs up to overall sign from
+        primes through 31. First field pair has 1 candidate, second pair 4. In the
+        complete checks through 599 and 388 respectively, all 75 and 48 required root
+        pairs have cancelling characters. Exhaustive finite ring multiplication, 17
+        local unit generators and the Cassels–Guy residue projection passed.
+  provenance:
+    evidence_ids:
+    - E-e4a1464dc17e5cbdae3b4deac5e171cc
+    source_ids:
+    - S-75854f7d641b54bbb7b130e86b52eded
+    derivation:
+      kind: calculated
+      method: run discovery and independent checks
+      inputs:
+      - Arithmology/Adynatos scratch PR41
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

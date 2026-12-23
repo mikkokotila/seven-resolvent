@@ -1,0 +1,40 @@
+id: C-f5f79719168853398190fc3cdfe4e028
+class: observed_fact
+statement: Atserias and Dalmau’s manuscript dated 2005-09-02 proves that no assignment
+  in a Duplicator family with k+1 pebbles can falsify any clause in a width-at-most-k
+  resolution derivation, by restricting to the resolvent’s variables and using one
+  extra assignment for the pivot.
+uncertainty: medium
+evidence_ids:
+- E-201b346caa30579780ab01a76f5dc9da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Dalmau’s manuscript dated 2005-09-02 proves that no assignment
+        in a Duplicator family with k+1 pebbles can falsify any clause in a width-at-most-k
+        resolution derivation, by restricting to the resolvent’s variables and using
+        one extra assignment for the pivot.
+  provenance:
+    evidence_ids:
+    - E-201b346caa30579780ab01a76f5dc9da
+    source_ids:
+    - S-49e88a8e976357dca9875c1004048f2d
+    - S-fedcecfc15be5ec088ad4d82cabb5f46
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

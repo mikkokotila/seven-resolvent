@@ -1,0 +1,19 @@
+id: E-3c45ad57e20f5c3985b7aa05995fbcf7
+kind: derivation
+summary: Every nonempty exact second-parameter branch y=r,z=s mod 3^h with r=-1,s=1
+  mod 3 permits arbitrarily large positive exact norms on each side agreeing modulo
+  any positive M. Write A=125x³-2, B=-355y³-284z³. Fix y=r,z=s at 3. Then A(-1)=B(r,s)
+  mod 9. Divide A(-1+3u)-B(r,s) by 9. Its linear coefficient is 125, quadratic -375
+  and cubic 375, so it has a simple root mod 3 lifting to all powers. Away from 3
+  use (3x,3y,3z)=(1,-1,1) modulo the remaining coprime part via 125-355+284=54. CRT
+  combines, and independent shifts of x upwards and y downwards preserve residues
+  and raise both norms without bound. Include 5 and 71 in M.
+source_ids:
+- S-e2d93a1dc11957d8804e30b629b2f94a
+independent: false
+limitations:
+- Mathematical argument so far, no exact equality conclusion. Only the two exact image
+  conditions are being imposed, not the existence of further ideal lifts.
+premise_claim_ids: []
+claim_ids:
+- C-e6ab0abf7b0b5f66b19e6989f960601f

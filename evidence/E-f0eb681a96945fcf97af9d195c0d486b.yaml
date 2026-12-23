@@ -1,0 +1,12 @@
+id: E-f0eb681a96945fcf97af9d195c0d486b
+kind: statement
+summary: Inspect whether the higher degree guard and root-table method suffice at
+  six.
+source_ids:
+- S-591afcf7dacd50fd97fa0adc4e8fa173
+independent: false
+limitations:
+- Historical response to move 183. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-4979a5b1ea8f5205bf8a3af6e7c35424

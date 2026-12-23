@@ -1,0 +1,37 @@
+id: C-061c1284503050bf96c52df2f8fc05af
+class: derived_inference
+statement: The composed statement should be tested alongside a false lifted digit
+  without the ramification guard, a nonmaximal order, and failure of cancellation
+  of doubling at order two.
+uncertainty: medium
+evidence_ids:
+- E-7bc271a31540574eba486bb8c9dbdc5c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Regression controls for exact statements
+    observed: {}
+  outcome:
+    name: Adversarial controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The composed statement should be tested alongside a false lifted digit
+        without the ramification guard, a nonmaximal order, and failure of cancellation
+        of doubling at order two.
+  provenance:
+    evidence_ids:
+    - E-7bc271a31540574eba486bb8c9dbdc5c
+    source_ids:
+    - S-8b8ff1af36005ef2ace38ceb0f091d72
+    derivation:
+      kind: calculated
+      method: Inspect hypotheses
+      inputs:
+      - NormResidue and CubicIndex
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

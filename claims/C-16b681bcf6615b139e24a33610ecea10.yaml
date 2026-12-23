@@ -1,0 +1,35 @@
+id: C-16b681bcf6615b139e24a33610ecea10
+statement: Adynatos recorded PROVED for Godel.Actual 3 ∧ Godel.DenseFailure 3 ∧ ¬
+  Godel.Recognizes (Godel.cubicTest 3) Godel.coords
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-011265c387f05e3bbe77fea522130056
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Actual 3 ∧ Godel.DenseFailure 3 ∧ ¬
+        Godel.Recognizes (Godel.cubicTest 3) Godel.coords
+  provenance:
+    evidence_ids:
+    - E-011265c387f05e3bbe77fea522130056
+    source_ids:
+    - S-52012761a29d53cea6225c8d09967100
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 2420876a8119b8c78dc9ff65bd09a5fa0c3d5809e3ed552b3afe6c8517e2403a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

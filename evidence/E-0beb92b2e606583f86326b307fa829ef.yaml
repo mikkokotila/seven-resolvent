@@ -1,0 +1,11 @@
+id: E-0beb92b2e606583f86326b307fa829ef
+kind: derivation
+summary: 'Lean and Nanoda verified impossibility: 2t³+6t+1=(4t²+12)y'
+source_ids:
+- S-04c99be759515bc4b16ece7d75c71dc8
+independent: false
+limitations:
+- One control equation only.
+premise_claim_ids: []
+claim_ids:
+- C-1e8af9567de555e29348775a84dba901

@@ -1,0 +1,33 @@
+id: C-dc39c1da40605560a39ec9bb6bb70f8a
+class: derived_inference
+statement: The same family exclusion coexists with (-5)^3+4^3+4^3=3
+uncertainty: medium
+evidence_ids:
+- E-f607baac44dd54d29595ee5f13c97c79
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Target 3
+    observed: {}
+  outcome:
+    name: SignedCubes.ScaleTrial.family_3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The same family exclusion coexists with (-5)^3+4^3+4^3=3
+  provenance:
+    evidence_ids:
+    - E-f607baac44dd54d29595ee5f13c97c79
+    source_ids:
+    - S-bb94f8e64bd057a582524c48c1d79b92
+    derivation:
+      kind: calculated
+      method: Lean and Nanoda replay
+      inputs:
+      - work/ScaleSearch/trial2/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

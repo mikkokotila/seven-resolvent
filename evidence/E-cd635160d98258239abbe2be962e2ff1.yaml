@@ -1,0 +1,11 @@
+id: E-cd635160d98258239abbe2be962e2ff1
+kind: statement
+summary: Does prime-class compatibility transfer to the second field pair?
+source_ids:
+- S-6e5cdde8db215b0a9db1d5eb7a3146b9
+independent: false
+limitations:
+- Historical response to move 123. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d32927004c1553f89c8f2d4c9f5af38e

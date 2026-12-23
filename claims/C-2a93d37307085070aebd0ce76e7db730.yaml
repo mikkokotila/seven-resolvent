@@ -1,0 +1,38 @@
+id: C-2a93d37307085070aebd0ce76e7db730
+statement: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+  : ℤ, ∀ m ∈ ms, 5*x^3+9*y^3+10*z^3 ≡ 12 [ZMOD m]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-01e24c7a0efe5fc5beb95c09ebfa2ba8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for casselsGuy
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+        : ℤ, ∀ m ∈ ms, 5*x^3+9*y^3+10*z^3 ≡ 12 [ZMOD m]'
+  provenance:
+    evidence_ids:
+    - E-01e24c7a0efe5fc5beb95c09ebfa2ba8
+    source_ids:
+    - S-6390e4ea409c56eca67df4c8a6717326
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 34547c5a0946526c91645b3801b5dd0fcfcce0c6f3ea2c95547729c86e5aab85
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

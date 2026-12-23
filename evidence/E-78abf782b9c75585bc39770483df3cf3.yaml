@@ -1,0 +1,12 @@
+id: E-78abf782b9c75585bc39770483df3cf3
+kind: external
+summary: Rational points of a variety over a global field lie in its Brauer–Manin
+  set by reciprocity.
+source_ids:
+- S-92f8d61e8353519ea68a66b934f1af4b
+independent: false
+limitations:
+- Does not give integral points by itself.
+premise_claim_ids: []
+claim_ids:
+- C-beb26424b61b52d0a459df700da6dafb

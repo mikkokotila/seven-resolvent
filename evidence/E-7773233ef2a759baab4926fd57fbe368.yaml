@@ -1,0 +1,13 @@
+id: E-7773233ef2a759baab4926fd57fbe368
+kind: derivation
+summary: PR 44 merged as fc4d00e after explicit bit-mis self-approval. Two final exports
+  and replays checked 14 roots including 66874 declarations with no errors, six new
+  tests and three affected tests passed and 200 unchanged prior test logs are green.
+source_ids:
+- S-59eb46a44beb55dcb3effdb7d1af20fd
+independent: false
+limitations:
+- No original benchmark score change. No configured CI.
+premise_claim_ids: []
+claim_ids:
+- C-7841e00626335026b7e97bcacc6b5308

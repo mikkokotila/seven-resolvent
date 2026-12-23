@@ -1,0 +1,12 @@
+id: E-e19d6ef34df7540a947921d78c72fc0f
+kind: external
+summary: 'feat: prove impossibility by repeated Vieta descent (#17)'
+source_ids:
+- S-f2f9d49feca0571ab02e095042a977b5
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-9b3fba791786535fbca884ce86226e7d

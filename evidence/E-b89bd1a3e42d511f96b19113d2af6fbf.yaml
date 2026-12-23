@@ -1,0 +1,13 @@
+id: E-b89bd1a3e42d511f96b19113d2af6fbf
+kind: derivation
+summary: Lean accepted the generated three new substitutions in scratch after changing
+  the cast lemma and variable rendering. A full automatic run is in progress. Existing
+  Nietslov records inspected contained no matching instance.
+source_ids:
+- S-5d8435e2570f57189dc8f71bab8eda76
+independent: false
+limitations:
+- No independent replay of new automatic roots yet.
+premise_claim_ids: []
+claim_ids:
+- C-083882591a69532b97480a44b89dc5d5

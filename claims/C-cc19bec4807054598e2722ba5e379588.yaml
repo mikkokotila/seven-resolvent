@@ -1,0 +1,33 @@
+id: C-cc19bec4807054598e2722ba5e379588
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, y^2=x^4+2*x+45 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-09ed42377eca52a6897b10dd9f6a8eeb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quartic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, y^2=x^4+2*x+45 → False'
+  provenance:
+    evidence_ids:
+    - E-09ed42377eca52a6897b10dd9f6a8eeb
+    source_ids:
+    - S-47656e828759547d818d520a39762f00
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 362ac11514bafaca578a4a274a8b71f52a0f780d86ebd4d1565b8da6ca6cd200
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

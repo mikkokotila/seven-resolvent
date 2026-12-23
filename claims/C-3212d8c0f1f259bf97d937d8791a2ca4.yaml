@@ -1,0 +1,36 @@
+id: C-3212d8c0f1f259bf97d937d8791a2ca4
+statement: Research report a15 · Theorem reuse could turn established implications
+  into chains of necessary conditions.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e2ac5dbb2b5b59febfe0c111b68e31bc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a15 · Theorem reuse could turn established implications
+        into chains of necessary conditions.
+  provenance:
+    evidence_ids:
+    - E-e2ac5dbb2b5b59febfe0c111b68e31bc
+    source_ids:
+    - S-e94cc724f467535eafbb05a2951ee4e8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T18:52:46.302Z / a15
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

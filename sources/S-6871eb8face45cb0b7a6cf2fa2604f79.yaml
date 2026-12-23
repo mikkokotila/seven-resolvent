@@ -1,0 +1,18 @@
+id: S-6871eb8face45cb0b7a6cf2fa2604f79
+kind: model
+title: Gödel · Progressions of targets leave coordinate coverage open
+uri: null
+date: '2026-12-21'
+locator: sha256:6a5fe606a8d37c5cae0ea38cedec0c84cd5e5bcca963c5b3361f8e4f6ffefb64
+excerpt: 'Even a verified infinite progression of targets could leave integer solutions
+  at other coordinates for every target. All seven original questions remain UNKNOWN.
+
+  Gödel · Adynatos move 40, 2026-12-21. step40 reports conditional Lean acceptance
+  of Offset.unbounded and sample plan checks at 114 and 921. uniform40 proposes extension
+  to arithmetic progressions of targets. Universal signed-coordinate coverage remains
+  unresolved. All seven targets remain UNKNOWN. Separate original envelopes linked
+  in adynatos/evidence-40.md. No independent replay or search.
+
+  The proposed extension broadens the range of k. The unresolved obligation concerns
+  every signed coordinate within each fixed target.'
+access: inspected

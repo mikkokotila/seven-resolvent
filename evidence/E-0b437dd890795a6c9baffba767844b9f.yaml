@@ -1,0 +1,12 @@
+id: E-0b437dd890795a6c9baffba767844b9f
+kind: statement
+summary: What is the shortest accurate distinction between source, conditional reduction
+  and engine score?
+source_ids:
+- S-1260880721f85de1ae6d82564c3ad281
+independent: false
+limitations:
+- Historical response to move 136. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1b393dd2c0c9562aa0aeee2e4d3a0928

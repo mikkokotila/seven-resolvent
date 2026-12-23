@@ -1,0 +1,115 @@
+id: S-71f704db4b33567d8137521641e0f7cf
+kind: conversation
+title: Adynatos research history · a41
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T10:08:13.492Z / a41
+excerpt: 'Assistant report a41
+
+  **All seven remain open.** But we learned something important about Adynatos.
+
+
+  | Target | Infinite families tested | Fully excluded |
+
+  |---:|---:|---:|
+
+  | 114 | 166 | 166 |
+
+  | 390 | 104 | 104 |
+
+  | 627 | 255 | 255 |
+
+  | 633 | 267 | 267 |
+
+  | 732 | 181 | 181 |
+
+  | 921 | 264 | 264 |
+
+  | 975 | 139 | 139 |
+
+  | **Total** | **1,376** | **1,376** |
+
+
+  Each family contained a candidate passing every modular test through 256 simultaneously.
+  Lean and Nanoda verified the exclusions.
+
+
+  **The most important discovery came from the controls.** Across 81 solvable problems,
+  the machinery excluded 66,792 of 66,923 sampled families while correctly retaining
+  all 131 genuine solutions.
+
+
+  We also formally proved why these families eventually become impossible even for
+  solvable problems.
+
+
+  An experimental improvement reduced the required preliminary numerical checks by
+  **61.5%**. It remains separate from the production engine.
+
+
+  **My recommendation for Adynatos** is to prioritize discovering and proving exhaustive
+  coverage. We have demonstrated considerable power in eliminating infinite families.
+  We now need machinery that establishes whether those families collectively cover
+  every possible solution.
+
+
+  [Full report] · [Verified proofs and reproducible experiments]
+
+  Earlier observations in this exchange
+
+  p241 · I’ll check the latest Adynatos code, then run it against all seven and a
+  known solution to see which conclusions hold beyond the families we constructed.
+
+  p242 · I’m testing three equivalent ways to state each problem. I’ll also check
+  what happens on ordinary candidate factorizations, where the engine doesn’t get
+  a specially chosen polynomial family.
+
+  p243 · I’ve identified a useful test. The square root has to be a multiple of a
+  known integer. I’ll compare the existing power-gap search with a version that keeps
+  that spacing, using the same candidates for both.
+
+  p244 · The independent scan found 131 genuine triples across 81 other targets. I’m
+  using all of them as controls. For the seven, 2,010 candidate pairs passed the initial
+  filters. I’m checking how many the new test rules out and whether any genuine triple
+  gets rejected.
+
+  p245 · A stronger modular check rejected every one of the 2,010 starting points.
+  That makes them a weak test on their own. I’ll now look along each progression for
+  a single triple that passes all moduli through 256, then check whether the power
+  gap still excludes the entire progression.
+
+  p246 · I found 1,376 distinct progressions with a simultaneous modular witness after
+  removing overlaps. The existing search excluded 98 from their first index. Keeping
+  the root spacing excluded 750. I’ll test whether the same argument works farther
+  along the remaining progressions, then check any earlier indices separately.
+
+  p247 · Both approaches cleared all 1,376 progressions in the arithmetic run once
+  I allowed a finite check at the start. The spacing-aware version reduced those checks
+  from 711,898 to 274,240 under the same search settings. I’m verifying the full exclusions
+  in Lean and Nanoda now.
+
+  p248 · The control run recovered all 131 genuine triples. One showed up three steps
+  into a progression for 825. Checking only its first point would have missed it.
+  The unrestricted search returned `UNKNOWN` for all seven targets in all three formulations.
+
+  p249 · The first proof run spent most of its time recomputing square roots. I’ve
+  switched to giving Lean the two neighboring squares and having it verify the strict
+  inequalities. That keeps the proof check exact and avoids repeating the search.
+
+  p250 · Lean checked a broader result that explains the control run. For every target
+  congruent to 3 or 6 modulo 9, each fixed progression eventually stops producing
+  solutions. That includes solvable targets. The cutoff depends on the progression,
+  so it gives no single bound for the full problem.
+
+  p251 · A quadratic-divisor method landed on main during the run. I’ll check whether
+  it adds a proof for any of the same inputs. I’m also rerunning the pair equation
+  with parity explicit, since recovering two integer bases requires their sum and
+  difference to have the same parity.
+
+  p252 · The parity-constrained rerun also returned `UNKNOWN` for all seven. The new
+  quadratic-divisor method found no usable step across the 40 distinct queries. Lean
+  has checked all 1,875 progression exclusions, and Nanoda is checking the export.
+
+  p253 · Nanoda passed the full exclusion proof. I’m checking the archive against
+  the proof manifests and the per-target counts before handing it over.'
+access: inspected

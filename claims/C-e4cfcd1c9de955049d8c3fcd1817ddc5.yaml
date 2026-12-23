@@ -1,0 +1,35 @@
+id: C-e4cfcd1c9de955049d8c3fcd1817ddc5
+class: derived_inference
+statement: A tangent-plane search produced four integer polynomials D,X,Y,Z per target
+  with gcd(D(0),D(1))=1. Each cubic identity passed ten sample evaluations.
+uncertainty: medium
+evidence_ids:
+- E-a28eb075011c55c7bc803ae384815767
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Degree at most three each and nonzero cubic term of D.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A tangent-plane search produced four integer polynomials D,X,Y,Z per target
+        with gcd(D(0),D(1))=1. Each cubic identity passed ten sample evaluations.
+  provenance:
+    evidence_ids:
+    - E-a28eb075011c55c7bc803ae384815767
+    source_ids:
+    - S-3616ca5f92fe51ccb5b7320750ccf703
+    derivation:
+      kind: calculated
+      method: Exact arithmetic and gcd tests
+      inputs:
+      - checks/pencil.py and pencil.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

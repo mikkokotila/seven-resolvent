@@ -1,0 +1,8 @@
+id: Q-91c9162b07a8527da816de08a973f5d1
+question: What exact condition must be preserved in the residual statement?
+claim_ids:
+- C-4d6f8b2896565c63bd1cf2da53a653c2
+- C-8adbf978ae7e5632abea903a0ed7b19d
+- C-14f3dbe85d855d63a771e49031d00ac2
+- C-e57de0ed729355868f077e6eb8ca48f4
+state: open

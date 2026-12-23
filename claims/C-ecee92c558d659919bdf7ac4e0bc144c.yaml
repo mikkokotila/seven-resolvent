@@ -1,0 +1,31 @@
+id: C-ecee92c558d659919bdf7ac4e0bc144c
+class: observed_fact
+statement: Western notes discuss the family with positive coefficient 3 modulo 4.
+uncertainty: medium
+evidence_ids:
+- E-6ade7c4550e753379ce39acfc39f4c11
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Iskovskikh example.
+    observed: {}
+  outcome:
+    name: Colliot-Thélène AWS
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Western notes discuss the family with positive coefficient 3 modulo 4.
+  provenance:
+    evidence_ids:
+    - E-6ade7c4550e753379ce39acfc39f4c11
+    source_ids:
+    - S-ea79b55de87a5594b16fbad27867bd7e
+    derivation:
+      kind: reported
+      method: Read source
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

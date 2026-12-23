@@ -1,0 +1,12 @@
+id: E-e0890b8007725a46bfa35afe37884df5
+kind: statement
+summary: Canary ask literature review admitted C01,C02,C03,C04,C05,C06,C07,C09,C10.
+source_ids:
+- S-1145157c1fa1588db257edac679aa539
+independent: false
+limitations:
+- 'Withheld from the entire review: C08,C11,C13,C14,C16,C18,C19,C25. Original schema
+  1.0 retained. Local 1.5 envelopes added and validated. No claim of independent replication.'
+premise_claim_ids: []
+claim_ids:
+- C-8f96e2b219125222942c36d517698dfa

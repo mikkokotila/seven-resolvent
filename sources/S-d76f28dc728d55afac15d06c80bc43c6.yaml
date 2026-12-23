@@ -1,0 +1,12 @@
+access: inspected
+date: null
+excerpt: Symbolic offset recovery and translating the hidden parameter to center its
+  sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic remainder for
+  mixed translations with last shifts 1, 2, −27, and 10000. The former failure at
+  2 is corrected. The affine search recovered offsets as large as 10001 without enumerating
+  them.
+id: S-d76f28dc728d55afac15d06c80bc43c6
+kind: conversation
+locator: sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#report
+title: Milfoil inquiry
+uri: null

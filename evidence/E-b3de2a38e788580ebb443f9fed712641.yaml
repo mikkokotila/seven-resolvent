@@ -1,0 +1,12 @@
+id: E-b3de2a38e788580ebb443f9fed712641
+kind: derivation
+summary: The scheduled GitHub follow-up confirmed PR31 merged at 98f6ce3. Latest main
+  8798f95 includes PR30 budget changes. The same Milfoil thread is current.
+source_ids:
+- S-84d83910cf0b5722a4dc8b634f1b37f6
+independent: false
+limitations:
+- No new equation result.
+premise_claim_ids: []
+claim_ids:
+- C-e076061d08bf5f32bf4bd5ba93009a7e

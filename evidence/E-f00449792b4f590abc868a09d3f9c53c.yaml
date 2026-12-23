@@ -1,0 +1,15 @@
+id: E-f00449792b4f590abc868a09d3f9c53c
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","list_member","PROVED","AdynatosClaim_list_member"],["audit166","list_member","PROVED","AdynatosClaim_list_member"],["audit168","list_member","PROVED","AdynatosClaim_list_member"],["audit186","list_member","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-b3e70fd404c45392ac90b9f9a8708057
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-4a3ed6bc60bd5d1abb89429f071f4ac2
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-a8e7abd3c6335e0e8346d0924345851f

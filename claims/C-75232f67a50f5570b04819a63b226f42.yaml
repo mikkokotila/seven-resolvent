@@ -1,0 +1,51 @@
+id: C-75232f67a50f5570b04819a63b226f42
+class: derived_inference
+statement: Across the three inspected Atserias–Kolaitis publications—the 2020 semiring
+  preprint, the 2021 bag paper and the 2025 witness author version—the acyclicity
+  guarantee depends on the specified consistency semantics and algebraic hypotheses.
+uncertainty: medium
+evidence_ids:
+- E-99eb51a746925ed886f38eedb2e4b445
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C24 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C24
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Across the three inspected Atserias–Kolaitis publications—the 2020 semiring
+        preprint, the 2021 bag paper and the 2025 witness author version—the acyclicity
+        guarantee depends on the specified consistency semantics and algebraic hypotheses.
+  provenance:
+    evidence_ids:
+    - E-99eb51a746925ed886f38eedb2e4b445
+    source_ids:
+    - S-7467e682779c5101be0b504e09e3c106
+    - S-6b087457aacd54d19f790ea262cb63f6
+    - S-38ed04953af05d16a9ae12db3fa5528a
+    - S-64c957e98d2f5cc29a0d9b9551f9848a
+    - S-37e7fd68613b58b396ccdafe564b3f41
+    - S-ab1e024c299e545699cafe4e1a0f7910
+    - S-65cf4659243650cf84557927f59fca5e
+    - S-1dfa314bd763545fa4fc6fab6b372e52
+    - S-c4a3da8af37d5ed391cd783469fac88d
+    - S-aa0c4c87bf75510aaeb15864acbf2ce0
+    - S-b0390b8c6de15fd4b79d7f200ccd6dff
+    - S-6c0b3133d1a95946aa9f8aa0929c82b9
+    - S-caa35b15efdb5863883ed0e37935cd87
+    - S-df2bc9d7b9ec57f8b80d11e6608c61c6
+    - S-35d7a48db13e50e296d5e6ffb6659069
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

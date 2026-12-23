@@ -1,0 +1,11 @@
+id: E-bff6229b872658e4a7f32ca251d4a16d
+kind: statement
+summary: Which checked limitation on inference matters most in these claims?
+source_ids:
+- S-9bb48debf4225509837bcd4948cf3bdd
+independent: false
+limitations:
+- Historical response to move 64. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-92a228ae63fd57d59399c5afed0d48c9

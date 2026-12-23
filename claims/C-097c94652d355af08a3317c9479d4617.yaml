@@ -1,0 +1,45 @@
+id: C-097c94652d355af08a3317c9479d4617
+class: derived_inference
+statement: For a requested congruence on every element with integral norm in a specified
+  separable Eisenstein local extension, use the integral power basis and determinant
+  reduction at the target base-field modulus as a sufficient finite certification
+  procedure.
+uncertainty: medium
+evidence_ids:
+- E-339901036237567eba10030a036e053f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C25 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C25
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a requested congruence on every element with integral norm in a specified
+        separable Eisenstein local extension, use the integral power basis and determinant
+        reduction at the target base-field modulus as a sufficient finite certification
+        procedure.
+  provenance:
+    evidence_ids:
+    - E-339901036237567eba10030a036e053f
+    source_ids:
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

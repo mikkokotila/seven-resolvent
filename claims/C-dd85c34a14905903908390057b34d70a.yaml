@@ -1,0 +1,36 @@
+id: C-dd85c34a14905903908390057b34d70a
+statement: Adynatos recorded UNKNOWN for Adynatos.Assigned 2 3 10 ∨ Adynatos.Assigned
+  2 7 6 → False
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fcd032983e4e5d448f63f33effb6cc85
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_assignment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded UNKNOWN for Adynatos.Assigned 2 3 10 ∨ Adynatos.Assigned
+        2 7 6 → False
+  provenance:
+    evidence_ids:
+    - E-fcd032983e4e5d448f63f33effb6cc85
+    source_ids:
+    - S-6d7d5d3bcd9159cf86c71f9915177512
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 2941dbef0513b57a9a65395cd89d57032326b5f235dd7876b8bffc4ba716530d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

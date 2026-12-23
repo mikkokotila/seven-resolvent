@@ -1,0 +1,12 @@
+id: S-8209ac3aa90a52e6802ae091a24759de
+kind: reasoning
+title: Protocol closeout
+uri: null
+date: null
+locator: World.json, canary/refutation.index.json and godel/sources/refutation-dependency-audit.json
+excerpt: The partial Canary connector edition retained 21 supported statements and
+  withheld nine after a complete initial audit and two dependency rechecks. The two
+  Milfoil admissions 64 and 65 included all supported statements exactly once and
+  none of the withheld ones. Original labels, edition ID and full digest verified
+  against the ledger.
+access: inspected

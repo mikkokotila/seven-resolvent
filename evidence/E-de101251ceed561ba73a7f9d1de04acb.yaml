@@ -1,0 +1,13 @@
+id: E-de101251ceed561ba73a7f9d1de04acb
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-742e7c4c37a25224b19fd49238c5f880
+source_ids:
+- S-04936442aed65aca9b0313a9deaadc9e
+summary: The enabled configuration closes an additional source or certifies a strictly
+  smaller residual through a checked dependency on the joint rule.
+claim_ids:
+- C-7dc926db728f5653b2c10b6f95b0a9b9

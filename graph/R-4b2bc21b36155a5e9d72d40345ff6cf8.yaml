@@ -1,0 +1,13 @@
+id: R-4b2bc21b36155a5e9d72d40345ff6cf8
+from: C-b30eaba682e4541f8d67777d498c82fe
+to: C-970362fac10154998f023a5477735ccc
+type: dependency
+spec: structural:strong:outward
+reason: 'C16 is needed for the explicit mathematical inference in C18. Compare the
+  explicitly identified families only: 4 is outside the stated residue set. The determinant
+  method still applies to both settings; the stronger subgroup restriction needs additional
+  hypotheses.'
+uncertainty: medium
+evidence_ids:
+- E-4fc6daa757af51c894f4315b874240e2
+state: active

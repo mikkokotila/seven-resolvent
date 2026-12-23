@@ -1,0 +1,13 @@
+id: E-6bf476bbc87c5b089875b1f156e1b786
+kind: derivation
+summary: Deeper saved export passed 72026 declarations. Generic prime transfer with
+  cubic pilot at cutoff 97, 17/53 prime obligations, 71 cancellation and exact lost-coordinate
+  witness passed Lean and Nanoda and replay with 18704 declarations.
+source_ids:
+- S-35b4c9dd39315e1eae9e947e719e5a0b
+independent: false
+limitations:
+- No unbounded proof checked in Lean
+premise_claim_ids: []
+claim_ids:
+- C-b2541655936f589f89a7b7b75d0e207e

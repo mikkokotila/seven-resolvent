@@ -1,0 +1,16 @@
+id: E-5500958d01c35751ad88c6fdc56a7c68
+kind: statement
+summary: Strengthen the reusable partial refutation with a second view. For an arbitrary
+  product-sum form preserving congruences, attempt every residue class of its parameter,
+  retain all open classes and certify the entire elimination on the others. Combine
+  that unbounded necessary condition with exact short-interval refutation by a checked
+  equivalence. Small initial probes found at least one blocked class modulo 5 or 7
+  per target.
+source_ids:
+- S-b43f19affb8e5daab4085957e299bbe4
+independent: false
+limitations:
+- A residue branch surviving is not evidence for an integer solution.
+premise_claim_ids: []
+claim_ids:
+- C-c9ebbf73393d5d30a0817309e23f53f0

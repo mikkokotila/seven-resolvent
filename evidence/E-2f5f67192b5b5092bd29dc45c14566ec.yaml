@@ -1,0 +1,12 @@
+id: E-2f5f67192b5b5092bd29dc45c14566ec
+kind: external
+summary: 'feat: certify local cubic norms and principal ideal projections (#44)'
+source_ids:
+- S-6e7c4975344a583f85d2100674d781ca
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-c15ed690e59d51e0ac9c3bd5b143993b

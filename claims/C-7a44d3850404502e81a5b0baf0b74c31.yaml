@@ -1,0 +1,37 @@
+id: C-7a44d3850404502e81a5b0baf0b74c31
+class: decision
+statement: Freeze the engine at e95620d. Compare original integer cubic equations
+  with modular obstructions, harder locally soluble ones and represented controls.
+  Score full double checked proofs separately from partial reductions.
+uncertainty: medium
+evidence_ids:
+- E-d4c17955880b56ca874c81285a9fb92a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Evaluation plan
+    observed: {}
+  outcome:
+    name: Benchmark
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Freeze the engine at e95620d. Compare original integer cubic equations
+        with modular obstructions, harder locally soluble ones and represented controls.
+        Score full double checked proofs separately from partial reductions.
+  provenance:
+    evidence_ids:
+    - E-d4c17955880b56ca874c81285a9fb92a
+    source_ids:
+    - S-f5f65e02618e5de2a2c2f25c7ab6e55f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Arithmology/Adynatos PR39
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

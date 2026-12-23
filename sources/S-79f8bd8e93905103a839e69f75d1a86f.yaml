@@ -1,0 +1,10 @@
+id: S-79f8bd8e93905103a839e69f75d1a86f
+kind: reasoning
+title: Release tests
+uri: null
+date: null
+locator: offsets/negative.txt and offsets/regression.txt
+excerpt: The corrupted 114 leaf failed at the intended Lean boolean check. All control
+  permutations preserved the guarded rule, though these small controls can fall outside
+  the height guard. All 143 local tests in 23 modules passed with no skips.
+access: inspected

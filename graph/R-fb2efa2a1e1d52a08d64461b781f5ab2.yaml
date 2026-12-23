@@ -1,0 +1,12 @@
+id: R-fb2efa2a1e1d52a08d64461b781f5ab2
+from: C-1bf1a612c2e65eb299b474b2fc0a5e24
+to: C-738810cf756b5287be4cc231be965817
+type: dependency
+spec: structural:strong:outward
+reason: The explicitly scoped local divisor-norm criterion is geometric, so importing
+  it as an arithmetic principal-ideal theorem would leave the requested hypotheses
+  unverified.
+uncertainty: medium
+evidence_ids:
+- E-98cb9417f0555cbb8b9ea3959cfb3c86
+state: active

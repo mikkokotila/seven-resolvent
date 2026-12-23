@@ -1,0 +1,20 @@
+id: Q-619fff38f13757b295084cd21934236a
+question: Require an actual satisfiable control with the same local behaviour and
+  a certificate that names the exact restricted inference rule. No conclusion of independence
+  from failure.
+claim_ids:
+- C-c53569f586245df4bad809cf40c22aeb
+- C-d49f43bb6be95240b538e0f01cdfd4c3
+- C-c8c343f73cf356a7907cb34ff7044b25
+- C-6e0d8e2271ec5192bd51c4f118851aab
+- C-0abe4ec1d2c45f199ad89f4f57b442ad
+- C-efb8733d85ae554d9b6fec74658744f8
+- C-81a8cd3962e25a5d9a0936df632716b4
+- C-c48e0ef197eb55f1a9b6f0448972897c
+- C-0c3f876e9891530da1b342d1f775ac45
+- C-5b19c426a11b5f34b56ac4e36f21f811
+- C-1a61e2a42e0c5b49bb8a317cf24358e5
+- C-8cf5acfb4e7c58b1b7287e29f1f74870
+- C-477d04e9ee4a5a768bd2b5e6b53bcca5
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

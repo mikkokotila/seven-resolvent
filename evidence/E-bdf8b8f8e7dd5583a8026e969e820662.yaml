@@ -1,0 +1,15 @@
+id: E-bdf8b8f8e7dd5583a8026e969e820662
+kind: derivation
+summary: Lean compiled commonRoot and compatibleOfGenerators for all primes outside
+  3dm. A single prime kernel has both projected ideals. In the 17 and 53 applications
+  joint uses this for p>5. Sufficient uses a finite check through 5 including p=2,
+  with 3 and 5 removed by the coprimality theorem.
+source_ids:
+- S-19be46cf63c053169ec65dbf29c34fb8
+independent: false
+limitations:
+- No proof yet of tower, size, class witnesses or the two independent generator existences.
+  Nanoda and generator integration pending.
+premise_claim_ids: []
+claim_ids:
+- C-027fb48ea10d5ebab8227707571e0df5

@@ -1,0 +1,47 @@
+id: C-4fbecebc9d8958cf8ef209977f3922fe
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, 125*x^3+265*y^3+212*z^3=2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-544369e6d5d15f7f8629900c3c611a1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeB
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, 125*x^3+265*y^3+212*z^3=2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-544369e6d5d15f7f8629900c3c611a1a
+    source_ids:
+    - S-c9842357e31150b995393e4a5dc26ff6
+    - S-24136422e0405e8b8f475ece12a11238
+    - S-51a35ebbf6aa551db9037560684d8393
+    - S-755c865908bc5051a8021509200c1d81
+    - S-905abd517fd65e1789c31f62a34f7fbe
+    - S-2bc74c67afee574eb309ed0a200b00c2
+    - S-851c4b87efb2525daad1f458d58f8cd3
+    - S-df27d7aa40445d25b2c93f35d399568d
+    - S-466b83b894d85fb99029931dcd00bdba
+    - S-ddcf5722dd2b5c818e59bffbe5796f24
+    - S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+    - S-7f9727f4af385bc89267fc3af0cc4d55
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 351e9df1bc2c394928e7f7ad7230f5502a50923c846247b8234c35dbe1e7ad4c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

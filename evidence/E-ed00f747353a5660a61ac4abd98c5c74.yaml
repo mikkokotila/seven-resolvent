@@ -1,0 +1,14 @@
+id: E-ed00f747353a5660a61ac4abd98c5c74
+kind: statement
+summary: Results by export, case, status and theorem · [["audit70","representedProduct","PROVED","Check.representedProduct"],["audit73","representedProduct","PROVED","Check.representedProduct"],["audit81","representedProduct","PROVED","Check.representedProduct"],["audit84","representedProduct","PROVED","Check.representedProduct"]]
+source_ids:
+- S-6390e4ea409c56eca67df4c8a6717326
+- S-519694f671575f798376d343325c0bee
+- S-bab28af45d6f5b76875949f271f75633
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c3945d6b18445723a6681367d2df4b64

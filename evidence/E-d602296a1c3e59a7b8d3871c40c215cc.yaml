@@ -1,0 +1,19 @@
+id: E-d602296a1c3e59a7b8d3871c40c215cc
+kind: statement
+summary: Results by export, case, status and theorem · [["audit74","primeCCancellation","PROVED","Check.primeCCancellation"],["audit80","primeC","PROVED","Check.cancellationprimeC"],["audit146","primeCSilent","PROVED","Check.primeCSilent"],["audit147","primeCSilent","PROVED","Check.primeCSilent"],["audit148","primeCSilent","PROVED","Check.primeCSilent"],["audit149","primeCSilent","PROVED","Check.primeCSilent"],["audit153","primeCSilent","PROVED","Check.primeCSilent"],["audit154","primeCSilent","PROVED","Check.primeCSilent"],["audit155","primeCSilent","PROVED","Check.primeCSilent"]]
+source_ids:
+- S-f8abc34db64057cf846de8b52e7d7da3
+- S-2e0590107b0253c5b637030d0d5f286e
+- S-597a2d77fc4a5efb8c58c65955ae76b6
+- S-27b0ebf92ecc5c3f99b3baca313098ed
+- S-90af6c7929fc5a548c2334ec897fe65c
+- S-8019d2b8eba15da8a84eb25ce59d8211
+- S-ed5248640b95597bbdd21d84e299754e
+- S-c8f67fab1efc5d159d7a2d1a1deab47a
+- S-7f9727f4af385bc89267fc3af0cc4d55
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-059ea0deba735543ace8d0c8a06ef06c

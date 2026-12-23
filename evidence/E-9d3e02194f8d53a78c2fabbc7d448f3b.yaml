@@ -1,0 +1,12 @@
+id: E-9d3e02194f8d53a78c2fabbc7d448f3b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit158","921","PROVED","SignedCubes.height_921"],["audit188","921","PROVED","SignedCubes.height_921"]]
+source_ids:
+- S-e1db3474ccdc52bb90719f74a0714c68
+- S-0bb90782f5a75c9685fc6d41750f0a1b
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-1c1e15d4594e5d11a26162696fe7036b

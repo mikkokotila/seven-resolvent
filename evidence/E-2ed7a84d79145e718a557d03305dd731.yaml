@@ -1,0 +1,17 @@
+id: E-2ed7a84d79145e718a557d03305dd731
+kind: external
+summary: The source norm identities and cube neighbourhood put each of the six computed
+  residues into the same local norm coset.
+source_ids:
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L10 supplies the source-bound
+  C11 -> C12 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids: []

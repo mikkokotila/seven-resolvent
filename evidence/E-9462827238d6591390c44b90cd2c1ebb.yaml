@@ -1,0 +1,13 @@
+id: E-9462827238d6591390c44b90cd2c1ebb
+kind: external
+summary: 'feat: certify prime-power coverage and two weighted cubic impossibilities
+  (#48)'
+source_ids:
+- S-0a23b83a3396516dbfb831a1c56b0594
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-32fd1706e90158f692df37e27e6712a7

@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-5740fe3c5654539ea2e40a54ec03ed16
+id: C-9e5a9cfd82d25daa8a7db4055da49547
+statement: The frozen search discovers and uses checked frames on structurally unfamiliar
+  inputs and preserves their matched soluble controls.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:6c1603fb107ff37ec3d03b6a109516913997e1af0b43a56e5d0fcaad3616fa24#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The frozen search discovers and uses checked frames on structurally unfamiliar
+        inputs and preserves their matched soluble controls.
+  provenance:
+    evidence_ids:
+    - E-5740fe3c5654539ea2e40a54ec03ed16
+    source_ids:
+    - S-d1ba586f9ecd501cbd9f3ab405c37036
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:6c1603fb107ff37ec3d03b6a109516913997e1af0b43a56e5d0fcaad3616fa24#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

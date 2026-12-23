@@ -1,0 +1,40 @@
+id: C-ce600ea6dd0c58f082fb541253879cfa
+class: observed_fact
+statement: PR 41 by mikkokotila at dd5eb94 was explicitly self-approved by bit-mis
+  after 200 passing current tests, completed earlier 190-test run, replay and remote
+  checks. No outstanding threads or conflicts. Merged by mikkokotila to main as 711ccf3652752c1493e5805cdb0fbcc671a47764.
+  Local main fast-forwarded and tree equals the reviewed head.
+uncertainty: medium
+evidence_ids:
+- E-a2c8daccedfe5951b0b40f2269a09bbf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Remote GitHub, no configured CI status checks
+    observed: {}
+  outcome:
+    name: Merged paired and integral research
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 41 by mikkokotila at dd5eb94 was explicitly self-approved by bit-mis
+        after 200 passing current tests, completed earlier 190-test run, replay and
+        remote checks. No outstanding threads or conflicts. Merged by mikkokotila
+        to main as 711ccf3652752c1493e5805cdb0fbcc671a47764. Local main fast-forwarded
+        and tree equals the reviewed head.
+  provenance:
+    evidence_ids:
+    - E-a2c8daccedfe5951b0b40f2269a09bbf
+    source_ids:
+    - S-fef2d603e8f057abaf10af9eea51a2e3
+    derivation:
+      kind: calculated
+      method: GitHub API and local diff
+      inputs:
+      - Arithmology/Adynatos PR 41
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

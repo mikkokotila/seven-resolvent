@@ -1,0 +1,13 @@
+id: E-0aae591f45b15ebba47a4ae3bac732d8
+kind: external
+summary: Mathlib has a theorem for exponent three of Fermat. This is a separate transfer
+  control after moving negative cubes across an equality.
+source_ids:
+- S-e3520c0d383454c890112020fe6a24ce
+independent: false
+limitations:
+- The presence of the result in mathlib does not imply its inclusion or use by the
+  engine.
+premise_claim_ids: []
+claim_ids:
+- C-46eda204aa78565787bda99576a546e0

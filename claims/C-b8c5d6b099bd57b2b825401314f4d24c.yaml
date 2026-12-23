@@ -1,0 +1,39 @@
+id: C-b8c5d6b099bd57b2b825401314f4d24c
+class: observed_fact
+statement: PR 41 head ac7ef18 publishes general character discovery, stable predicate
+  bounds, equal norm transfer, two written class group arguments, scope controls and
+  replay drivers. The current regression ledger has 200 passing tests in 32 modules
+  including the unrestricted equal norm counterexample.
+uncertainty: medium
+evidence_ids:
+- E-847de44f578b58d08402d6c25b9eb26e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Remote branch head ac7ef18
+    observed: {}
+  outcome:
+    name: Publication and tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 41 head ac7ef18 publishes general character discovery, stable predicate
+        bounds, equal norm transfer, two written class group arguments, scope controls
+        and replay drivers. The current regression ledger has 200 passing tests in
+        32 modules including the unrestricted equal norm counterexample.
+  provenance:
+    evidence_ids:
+    - E-847de44f578b58d08402d6c25b9eb26e
+    source_ids:
+    - S-f84acef8f6fc500b961e6d1a229de798
+    derivation:
+      kind: calculated
+      method: git push and inspect logs
+      inputs:
+      - Arithmology/Adynatos pull 41, global-cubics/audit_tests.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

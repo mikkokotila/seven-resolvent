@@ -1,0 +1,13 @@
+id: E-3788e28cb7815d228e9de5ad75603660
+kind: statement
+summary: A uniform branch exclusion left a square test that can still pass on an unbounded
+  family.
+source_ids:
+- S-13be389d142253a88c5f52460f3c0ca2
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-e808464d494a54b588086bb0ef89397e

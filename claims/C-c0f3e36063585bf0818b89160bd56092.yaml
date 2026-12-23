@@ -1,0 +1,38 @@
+id: C-c0f3e36063585bf0818b89160bd56092
+class: derived_inference
+statement: Bergelson, Leibman and Lesigne (2008, Introduction and Section 6.1) give
+  F(x) = (x² − 5)(x² − 41)(x² − 205) as an intersective polynomial without a rational
+  root.
+uncertainty: medium
+evidence_ids:
+- E-06024ba178f15cfdbb5073cc126ee969
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Bergelson, Leibman and Lesigne (2008, Introduction and Section 6.1) give
+        F(x) = (x² − 5)(x² − 41)(x² − 205) as an intersective polynomial without a
+        rational root.
+  provenance:
+    evidence_ids:
+    - E-06024ba178f15cfdbb5073cc126ee969
+    source_ids:
+    - S-84c299ff3fbe5fa49689a3e48430c70a
+    - S-9ddd9d40f3b956beb5328a568f6642ec
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

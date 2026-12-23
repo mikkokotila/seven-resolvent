@@ -1,0 +1,15 @@
+id: E-267896af93a6500b8b4d4fd343299811
+kind: derivation
+summary: All seven have compatible answers at every positive modulus simultaneously.
+  At m the chosen signed representative satisfies m<y<x<-z. Reduction from any positive
+  multiple preserves the residues of all three coordinates. No refutation of Godel.ordered
+  k is derivable in the specified calculus.
+source_ids:
+- S-f43d2a2bc94654f4a67a7e7324664ea8
+independent: false
+limitations:
+- Godel.ordered tests are not exact equations. All seven original problems remain
+  UNKNOWN.
+premise_claim_ids: []
+claim_ids:
+- C-97619bd7b279577aa7e86887f83a63fa

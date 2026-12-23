@@ -1,0 +1,41 @@
+id: C-cf723a8cca82564da7ab5c93367eab25
+class: derived_inference
+statement: Symbolic offset recovery and translating the hidden parameter to center
+  its sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic remainder
+  for mixed translations with last shifts 1, 2, −27, and 10000. The former failure
+  at 2 is corrected. The affine search recovered offsets as large as 10001 without
+  enumerating them.
+uncertainty: medium
+evidence_ids:
+- E-b50f743adfe95f6ab75036d35ce6a1df
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Test over four equivalences of the 114 source
+    observed: {}
+  outcome:
+    name: Translation regressions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Symbolic offset recovery and translating the hidden parameter to center
+        its sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic remainder
+        for mixed translations with last shifts 1, 2, −27, and 10000. The former failure
+        at 2 is corrected. The affine search recovered offsets as large as 10001 without
+        enumerating them.
+  provenance:
+    evidence_ids:
+    - E-b50f743adfe95f6ab75036d35ce6a1df
+    source_ids:
+    - S-10ea25d48a3c5b23a718b92c9bf66b74
+    derivation:
+      kind: calculated
+      method: Compared expanded coefficients and proposed frames
+      inputs:
+      - test_reductions.py and engine/frames.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

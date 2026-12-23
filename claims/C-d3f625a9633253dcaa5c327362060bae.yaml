@@ -1,0 +1,39 @@
+id: C-d3f625a9633253dcaa5c327362060bae
+class: decision
+statement: Run the same pipeline on the seven and all generated ordered remainders
+  without the source formula or labels as hints. Prove a reusable rational separation
+  around the balancing point of the two ordered factors using polynomial inequalities
+  over both full rays. Compare controls, equation deletions, and changed coefficients.
+uncertainty: medium
+evidence_ids:
+- E-63ca5fe3ba7e5402a3714ea8f99d3afc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Refinement of the unbounded branch analysis
+    observed: {}
+  outcome:
+    name: Next tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Run the same pipeline on the seven and all generated ordered remainders
+        without the source formula or labels as hints. Prove a reusable rational separation
+        around the balancing point of the two ordered factors using polynomial inequalities
+        over both full rays. Compare controls, equation deletions, and changed coefficients.
+  provenance:
+    evidence_ids:
+    - E-63ca5fe3ba7e5402a3714ea8f99d3afc
+    source_ids:
+    - S-756a5af731a1575597b5d0f106b545e3
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Planned proof and replay
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

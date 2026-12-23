@@ -1,0 +1,15 @@
+id: Q-2cd950ac2c3c58abbc719b17fe6c49bd
+question: Which conditions on a candidate make discovery genuinely reusable and prevent
+  a false exclusion at q=71? Test fresh scaled or permuted equations, controls, and
+  new parameter instances. Suggest one way to retain prime dependence when characters
+  vanish.
+claim_ids:
+- C-296f5ff815015d37aa9176978f2311f9
+- C-e2eddd7372c158a09000d4ff647ffed0
+- C-1192fdc1e358573fbe4d6fb848d497f2
+- C-8fb9d10fb5cb5d1aab846c1f68b57fcb
+- C-1a0b041af41f580eb1a6d6b8b12914ac
+- C-463473a2a7925b5899c9b49edf46489b
+- C-b48ff519875951318bead22fdc38ed7b
+- C-6646ce7de09259b581ab7a02609fbb57
+state: open

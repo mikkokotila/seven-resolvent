@@ -1,0 +1,37 @@
+id: C-6da5bcd5df5551f98d889ff69dc44af4
+statement: Milfoil guidance at move 158 — C07 carries over to another local field
+  satisfying its Eisenstein hypotheses. C11 also survives under its stated cubic ramification
+  conditions, using the new extension’s own inseparability index.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-df5f4b93876d5900961c7b2bdd3cee95
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 158. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: C07 survives the change of field conditionally
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 158 — C07 carries over to another local field
+        satisfying its Eisenstein hypotheses. C11 also survives under its stated cubic
+        ramification conditions, using the new extension’s own inseparability index.
+  provenance:
+    evidence_ids:
+    - E-df5f4b93876d5900961c7b2bdd3cee95
+    source_ids:
+    - S-bbe6d031275754a7a4df10fcaa456a60
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:ebfce480491a0a518c6daed603dc21275ab069dfff71cc463d6cdcc1d9f29d8a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-2ce31c7842f5598fa27adf39ba9bb56c
+statement: 'Adynatos recorded UNKNOWN for ∀ x y u v : ℤ, x^3+y^3=3*u+1 → x+y=3*v+1
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4b1cba885eae50d993361332af86f2a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_joint
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y u v : ℤ, x^3+y^3=3*u+1 → x+y=3*v+1
+        → False'
+  provenance:
+    evidence_ids:
+    - E-4b1cba885eae50d993361332af86f2a2
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 41f3e9342715275540eafa275760f654a0e8ce2b778b0c912eea30bc2897cf53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+class: observed_fact
+evidence_ids:
+- E-f25cfd7799305dbda09541b807306cd5
+id: C-28290fb6f5d751c881764a9fed73319a
+statement: User reported “Symbolic offset recovery and translating the hidden parameter
+  to center its sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic
+  remainder for mixed translations with last shifts 1, 2, −27, and 10000. The former
+  failure at 2 is corrected. The affine search recovered offsets as large as 10001
+  without enumerating them.”
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#report
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: User reported “Symbolic offset recovery and translating the hidden parameter
+        to center its sum recovered the same cutoff 13, slopes 11/32 and 12/32, and
+        cubic remainder for mixed translations with last shifts 1, 2, −27, and 10000.
+        The former failure at 2 is corrected. The affine search recovered offsets
+        as large as 10001 without enumerating them.”
+  provenance:
+    evidence_ids:
+    - E-f25cfd7799305dbda09541b807306cd5
+    source_ids:
+    - S-d76f28dc728d55afac15d06c80bc43c6
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#report
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

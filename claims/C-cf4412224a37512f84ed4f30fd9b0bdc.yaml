@@ -1,0 +1,44 @@
+id: C-cf4412224a37512f84ed4f30fd9b0bdc
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, 17*x^3+17*y^3-58*z^3=29
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d5cf6fd47fda5f298da8b6b96530a13b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for equalB
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, 17*x^3+17*y^3-58*z^3=29
+        → False'
+  provenance:
+    evidence_ids:
+    - E-d5cf6fd47fda5f298da8b6b96530a13b
+    source_ids:
+    - S-c9842357e31150b995393e4a5dc26ff6
+    - S-24136422e0405e8b8f475ece12a11238
+    - S-51a35ebbf6aa551db9037560684d8393
+    - S-755c865908bc5051a8021509200c1d81
+    - S-905abd517fd65e1789c31f62a34f7fbe
+    - S-2bc74c67afee574eb309ed0a200b00c2
+    - S-851c4b87efb2525daad1f458d58f8cd3
+    - S-df27d7aa40445d25b2c93f35d399568d
+    - S-ddcf5722dd2b5c818e59bffbe5796f24
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 46a78e7b7017071fe837e879800599793b34ad325b6c7136a260a4528854719d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

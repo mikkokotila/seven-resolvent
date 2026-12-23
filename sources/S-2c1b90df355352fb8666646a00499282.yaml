@@ -1,0 +1,10 @@
+id: S-2c1b90df355352fb8666646a00499282
+kind: reasoning
+title: Alternative filtration
+uri: null
+date: null
+locator: cassels/all.py and research/known_cubics/cassels.md
+excerpt: 'Shortcut: in the full integer ring the ideal (T,9) has index dividing gcd(6,9^9)=3.
+  Every element has a signed digit at this ideal. Iterate multiplication by 1+T^k
+  through k=17 to reduce to 1 mod 9 since 9 divides T^18. This bypasses suborder descent.'
+access: inspected

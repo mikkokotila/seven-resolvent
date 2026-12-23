@@ -1,0 +1,39 @@
+id: C-c6d3ba28b089528bb98b61a8e72c6d02
+class: derived_inference
+statement: 'Shortcut: in the full integer ring the ideal (T,9) has index dividing
+  gcd(6,9^9)=3. Every element has a signed digit at this ideal. Iterate multiplication
+  by 1+T^k through k=17 to reduce to 1 mod 9 since 9 divides T^18. This bypasses suborder
+  descent.'
+uncertainty: medium
+evidence_ids:
+- E-692d990500065a15b2009e6cd3ca5e28
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - T of norm 6 with T^9 divisible by 3.
+    observed: {}
+  outcome:
+    name: Alternative filtration
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Shortcut: in the full integer ring the ideal (T,9) has index dividing
+        gcd(6,9^9)=3. Every element has a signed digit at this ideal. Iterate multiplication
+        by 1+T^k through k=17 to reduce to 1 mod 9 since 9 divides T^18. This bypasses
+        suborder descent.'
+  provenance:
+    evidence_ids:
+    - E-692d990500065a15b2009e6cd3ca5e28
+    source_ids:
+    - S-2c1b90df355352fb8666646a00499282
+    derivation:
+      kind: calculated
+      method: Integer ideal norms, direct determinant checks of 17 generators
+      inputs:
+      - cassels/all.py and research/known_cubics/cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

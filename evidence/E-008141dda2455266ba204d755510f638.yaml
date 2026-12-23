@@ -1,0 +1,14 @@
+id: E-008141dda2455266ba204d755510f638
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","quadratic","PROVED","AdynatosClaim_quadratic"],["audit166","quadratic","PROVED","AdynatosClaim_quadratic"],["audit168","quadratic","PROVED","AdynatosClaim_quadratic"],["audit186","quadratic","PROVED","AdynatosClaim_quadratic"]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-b3e70fd404c45392ac90b9f9a8708057
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-4a3ed6bc60bd5d1abb89429f071f4ac2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-7c859572025e5357ac18329c066a0706

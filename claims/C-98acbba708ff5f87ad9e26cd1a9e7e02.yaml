@@ -1,0 +1,36 @@
+id: C-98acbba708ff5f87ad9e26cd1a9e7e02
+statement: 'Adynatos a30b1a8 · test: benchmark local and global obstructions for cubic
+  equations (#40)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4eef7ab1a6d854dcb5f78b7dc5ffcfa6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos a30b1a8 · test: benchmark local and global obstructions for
+        cubic equations (#40)'
+  provenance:
+    evidence_ids:
+    - E-4eef7ab1a6d854dcb5f78b7dc5ffcfa6
+    source_ids:
+    - S-abcdab31bf795abcb018cd0b3847ba49
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - a30b1a81d0255bdb998e85cd316e49f75a136469
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

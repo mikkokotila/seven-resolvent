@@ -1,0 +1,35 @@
+id: C-8abb14f3512a5747bd6ae61e47e66657
+statement: 'Adynatos recorded IMPOSSIBLE for ∀ x y z : ℤ, x + y = (-73) → x^3+y^3+z^3
+  ≠ 633'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c84473fe94285e1f8be8932862606ac2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded IMPOSSIBLE for ∀ x y z : ℤ, x + y = (-73) → x^3+y^3+z^3
+        ≠ 633'
+  provenance:
+    evidence_ids:
+    - E-c84473fe94285e1f8be8932862606ac2
+    source_ids:
+    - S-3ad0b9bcfc0957c7947bf6a491c5cf29
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0e89f58e6878b815fe60645cdd014171e1dbf0ca69919f6463a06d353f0d47e4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

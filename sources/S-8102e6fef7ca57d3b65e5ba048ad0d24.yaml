@@ -1,0 +1,11 @@
+id: S-8102e6fef7ca57d3b65e5ba048ad0d24
+kind: reasoning
+title: Local validation
+uri: null
+date: null
+locator: research/known_cubics/LocalCubes.lean and validate.py
+excerpt: Standalone Lean accepted a validation rule for all finite lists of moduli.
+  The checker generates the propositions directly from the seven exact frozen statements.
+  Each of seven controls has a witness supplied to a separate verification export
+  only.
+access: inspected

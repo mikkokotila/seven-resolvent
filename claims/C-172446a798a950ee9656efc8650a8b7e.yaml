@@ -1,0 +1,37 @@
+id: C-172446a798a950ee9656efc8650a8b7e
+class: derived_inference
+statement: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q, identified
+  by Sato (2014), the real projective point [(-12/5)^(1/3):0:0:1], with the real cube
+  root, establishes X(R) ≠ ∅.
+uncertainty: medium
+evidence_ids:
+- E-202b40c8195d5d8b9406b208bfead723
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C3 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q,
+        identified by Sato (2014), the real projective point [(-12/5)^(1/3):0:0:1],
+        with the real cube root, establishes X(R) ≠ ∅.
+  provenance:
+    evidence_ids:
+    - E-202b40c8195d5d8b9406b208bfead723
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

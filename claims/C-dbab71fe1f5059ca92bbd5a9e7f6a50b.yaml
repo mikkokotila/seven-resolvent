@@ -1,0 +1,36 @@
+id: C-dbab71fe1f5059ca92bbd5a9e7f6a50b
+statement: 'Adynatos b065d94 · feat: certify fixed-sum obstructions outside residual
+  prime factors (#34)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0e32bae7e1515fd58521e50e029fa641
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos b065d94 · feat: certify fixed-sum obstructions outside residual
+        prime factors (#34)'
+  provenance:
+    evidence_ids:
+    - E-0e32bae7e1515fd58521e50e029fa641
+    source_ids:
+    - S-8c5be404433b5792a07ac38fc70fdb19
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - b065d945c64a262005564cb57f63afaf75e96091
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

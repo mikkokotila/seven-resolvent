@@ -1,0 +1,11 @@
+id: E-0baf180f8d8f52b381f23e31ec2ef02d
+kind: statement
+summary: Results by export, case, status and theorem · [["audit39","control_quartic","PROVED","Witness_control_quartic"]]
+source_ids:
+- S-59e1450a2cc95d0bad6b8ac0603e94e8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6d8141e340fe5372976363ac1061fba1

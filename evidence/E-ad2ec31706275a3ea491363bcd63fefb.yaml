@@ -1,0 +1,12 @@
+id: E-ad2ec31706275a3ea491363bcd63fefb
+kind: external
+summary: 'feat: certify limits of adaptive modular reasoning (#31)'
+source_ids:
+- S-d0ae685dc7f2595c80d5e4745e9811fa
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-fb7e7d09f25c5a80a00ee7cf16d317c4

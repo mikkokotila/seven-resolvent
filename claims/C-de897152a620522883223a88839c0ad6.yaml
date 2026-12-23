@@ -1,0 +1,42 @@
+id: C-de897152a620522883223a88839c0ad6
+class: observed_fact
+statement: Lean checked discBound for any integral rational basis, cubicBound using
+  all possible complex-place counts, and principalByFactors for a list of products
+  covering every integer norm from 1 through B inclusive. Applied this to prove every
+  nonzero ideal principal for the two base fields given their displayed bases, with
+  cutoffs 2 and 4.
+uncertainty: medium
+evidence_ids:
+- E-9f37b6d92dfa51bf8d9131a0564978d4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scratch DiscrBound, FactorCover and BaseFields. The second field uses w, not
+        cube root 10, for the integral basis.
+    observed: {}
+  outcome:
+    name: Class number one checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean checked discBound for any integral rational basis, cubicBound using
+        all possible complex-place counts, and principalByFactors for a list of products
+        covering every integer norm from 1 through B inclusive. Applied this to prove
+        every nonzero ideal principal for the two base fields given their displayed
+        bases, with cutoffs 2 and 4.
+  provenance:
+    evidence_ids:
+    - E-9f37b6d92dfa51bf8d9131a0564978d4
+    source_ids:
+    - S-36edff2695c55332ba3aeffe8356d2cd
+    derivation:
+      kind: calculated
+      method: Lean compilation after explicit bound and norm arithmetic
+      inputs:
+      - local-norm/{DiscrBound,FactorCover,BaseFields}.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

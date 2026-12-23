@@ -1,0 +1,9 @@
+id: Q-bce429dfce1f5710a3229ff89f45afd3
+question: Can this close an infinite tail, or give a certified unbounded positive
+  factor restriction in lieu of a proof?
+claim_ids:
+- C-0a955a9c37255ab28eb0ad0fa44744d9
+- C-aadadb113ba754b6abb144867e317927
+- C-955cae264cce56b980c340bcf4e27082
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

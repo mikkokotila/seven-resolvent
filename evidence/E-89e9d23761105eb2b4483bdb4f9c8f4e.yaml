@@ -1,0 +1,13 @@
+id: E-89e9d23761105eb2b4483bdb4f9c8f4e
+kind: statement
+summary: The variable square test seeks a prime power divisor of T² witnessing nonsquareness
+  for T ≥ 0. The bounded-prime tests still have survivors.
+source_ids:
+- S-31b70638bebb55b488ab835800301bde
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-f647131e4a4b55ce91c083b65e700561

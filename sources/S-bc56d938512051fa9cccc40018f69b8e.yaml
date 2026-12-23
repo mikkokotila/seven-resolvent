@@ -1,0 +1,118 @@
+id: S-bc56d938512051fa9cccc40018f69b8e
+kind: conversation
+title: Adynatos research history · a32
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T21:27:57.994Z / a32
+excerpt: 'Assistant report a32
+
+  **Adynatos now discovers and proves exhaustive alternatives.** [PR #10](https://github.com/Arithmology/Adynatos/pull/10)
+  is merged, following self-approval as `bit-mis`.
+
+
+  | Result | Status |
+
+  |---|---:|
+
+  | Previously missed benchmark impossibilities | 6/6 proved |
+
+  | False positives | 0/6 |
+
+  | Lean and Nanoda verified proofs | 31 |
+
+  | Regression tests | 61/61 passed |
+
+  | Seven open cube problems solved | 0/7 |
+
+
+  For all seven, we proved a new necessary restriction. Every solution must contain
+  a pair whose sum of cubes has at least two distinct prime factors in absolute value.
+
+
+  We also proved why eliminating all 49 tangent directions is insufficient. The solvable
+  target 282 has zero surviving directions too.
+
+
+  **The remaining gap is eliminating the admissible coprime factorizations.**
+
+
+  [Download the verified proof archive]
+
+  Earlier observations in this exchange
+
+  p181 · I’ll implement exhaustiveness as a separate proof obligation, then test it
+  on known impossibilities, the seven cube targets and 282 as a control.
+
+  p183 · I’ve fixed six benchmark claims and six nearby solvable controls. The six
+  claims all admit solutions modulo every integer from 2 through 74. That makes them
+  useful tests of whether the engine can combine exact alternatives with branch-specific
+  contradictions.
+
+  p184 · The baseline left all 12 cases open. I’ll use that result to measure what
+  the new search adds, with the six solvable cases checking for false impossibility
+  claims.
+
+  p185 · I found a useful counterexample. The triple \((-5,4,7)\) gives 282, and none
+  of the 49 tested tangent maps gives an exact move there. I’ll have Lean check that
+  directly. It shows why ruling out every tested move can still leave a real solution.
+
+  p186 · The stronger test on 282 also came back with zero surviving directions. I’m
+  checking that result alongside the actual solution. For 114, I’ll also formalize
+  exactly what a proof that every solution has a tested move would have to establish.
+
+  p187 · Lean checked all nine cases for 114. Every solution would have exactly one
+  even coordinate and exactly one coordinate divisible by seven. All nine positions
+  admit modular witnesses that defeat the 49 maps. Those witnesses satisfy congruences
+  only, so the exact equation remains open.
+
+  p188 · The first tampering tests passed. Lean rejected a missing negative divisor,
+  an omitted case and a substituted witness. I’m now testing a stronger restriction
+  on exact solutions that uses coprimality to determine where whole prime powers must
+  go.
+
+  p189 · I found a candidate restriction that applies to all seven. After dividing
+  a suitable pair of bases by their gcd, their sum of cubes should split into two
+  coprime factors, each larger than one in absolute value. The proof needs to handle
+  equal bases and factors of \(1\) or \(-1\). I’m checking those exceptions explicitly.
+
+  p190 · Lean and Nanoda verified the 75 cases across the seven targets and the stronger
+  counterexample for 282. For 114, 390 and 732, they also verified that proving coverage
+  by the excluded planes is logically equivalent to proving impossibility itself.
+  That makes the independent factorization argument the more useful route.
+
+  p191 · The new search proved all six benchmark impossibilities. Lean and Nanoda
+  also verified solutions for all six controls. A separate test closed a product equation
+  by applying two previously available descent arguments, one to each possible zero
+  factor.
+
+  p192 · Lean and Nanoda verified the coprime factorization for all seven. It rules
+  out any candidate where every pair’s normalized cube sum is a unit or a prime power
+  in absolute value. The remaining cases can have several distinct prime factors.
+  None of the seven has been proved impossible.
+
+  p193 · [PR #10](https://github.com/Arithmology/Adynatos/pull/10) is open. The proof
+  now checks the restriction on the original pair sums as well as the normalized ones.
+  I’m finishing the regression tests and replaying the exported proofs before approval.
+
+  p194 · The comparison run is complete. Adynatos proved six of six selected claims.
+  Standalone Grind, Grind with suggestions and Aesop each proved zero. These were
+  development examples, so the result measures the improvement on this set only.
+
+  p195 · I extracted the proof archive and replayed all 31 named proofs with Nanoda.
+  All four exports passed. The remaining regression tests are still running, and the
+  PR has no review comments or conflicts.
+
+  p196 · **All seven remain open, including 114.** We proved that every solution must
+  have at least one pair whose sum of cubes has two or more distinct prime factors
+  in absolute value. That rules out a whole family of candidates.
+
+
+  Adynatos solved **6 of 6** benchmark problems the previous version missed. All 31
+  exported proofs passed Lean and Nanoda. **49 of 61 tests have passed** so far, with
+  no failures. [PR #10](https://github.com/Arithmology/Adynatos/pull/10) is awaiting
+  the remaining tests before I approve and merge it.
+
+  p197 · All 61 tests passed with no skips. GitHub shows the branch is current and
+  conflict-free, with no outstanding review threads. I’ll record the authorized self-approval
+  as `bit-mis` and merge.'
+access: inspected

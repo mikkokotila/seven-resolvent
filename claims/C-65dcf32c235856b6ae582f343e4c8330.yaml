@@ -1,0 +1,45 @@
+id: C-65dcf32c235856b6ae582f343e4c8330
+class: derived_inference
+statement: Using small residue searches I found possible covers on all seven. An arbitrarily
+  large squarefree modulus r that acts as 1 modulo small tests and has bijective cubing
+  exists by Lean theorem Offset.freshOne. Write t in [0,r) as the cube root of k mod
+  r. Try z=t+jr for signed shifts j. Then s=x+y must be a nonzero signed multiple
+  mr with |m|³≤4 max(−j,j+1)³ for sufficiently large r. Finite tests on t+j and m
+  remove m in the search through moduli 9,7,5,13, with 27 used to test cubes at 9.
+uncertainty: medium
+evidence_ids:
+- E-12f861b633dc56cfafedf00ebf1f64cf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Exploratory code dfs42.py, coarser 9 and 7 failed for four targets. No need
+        yet for higher inert exponents.
+    observed: {}
+  outcome:
+    name: Discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Using small residue searches I found possible covers on all seven. An
+        arbitrarily large squarefree modulus r that acts as 1 modulo small tests and
+        has bijective cubing exists by Lean theorem Offset.freshOne. Write t in [0,r)
+        as the cube root of k mod r. Try z=t+jr for signed shifts j. Then s=x+y must
+        be a nonzero signed multiple mr with |m|³≤4 max(−j,j+1)³ for sufficiently
+        large r. Finite tests on t+j and m remove m in the search through moduli 9,7,5,13,
+        with 27 used to test cubes at 9.
+  provenance:
+    evidence_ids:
+    - E-12f861b633dc56cfafedf00ebf1f64cf
+    source_ids:
+    - S-136697f722d0587aa6ae1cfe85e922bc
+    derivation:
+      kind: calculated
+      method: Enumerate local profiles on the same coordinate slice
+      inputs:
+      - work/ScaleSearch/dfs42.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-f71557b7ba375ae88f9e6816daf5e7a2
+class: derived_inference
+statement: For the Iskovskikh equation y²+z²=(x²−2)(3−x²) identified by de la Bretèche
+  and Browning (2013), a coprime-factor and sum-of-two-squares argument excludes every
+  rational solution.
+uncertainty: medium
+evidence_ids:
+- E-2e86d5b75da95ceaa97bda9b9c98222d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C05 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Iskovskikh equation y²+z²=(x²−2)(3−x²) identified by de la Bretèche
+        and Browning (2013), a coprime-factor and sum-of-two-squares argument excludes
+        every rational solution.
+  provenance:
+    evidence_ids:
+    - E-2e86d5b75da95ceaa97bda9b9c98222d
+    source_ids:
+    - S-a093ce117d945798b052fa5c520bcab5
+    - S-b9f4933ebbb157dfa5da1fb89929d5e7
+    - S-603beeed1cc45bfcb62a1df98dd5ef8f
+    - S-8fe91c0907d453db89378e034026ffb5
+    - S-3f477b331a9859a3802fe9fd1203da10
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C05
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

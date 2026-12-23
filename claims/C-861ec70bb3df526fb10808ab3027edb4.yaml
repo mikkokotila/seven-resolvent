@@ -1,0 +1,39 @@
+id: C-861ec70bb3df526fb10808ab3027edb4
+class: decision
+statement: Eliminate the imposed plane-offset bound whenever possible by differentiating
+  a symbolic section in the direction transverse to its proposed parameter. Solve
+  the resulting univariate constraints exactly over the integers and recheck the full
+  polynomial identity.
+uncertainty: medium
+evidence_ids:
+- E-12ecdb58bb6e5b1fb82ac0619ab5e1d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Ternary cubic planes with a unit pivot
+    observed: {}
+  outcome:
+    name: Refinement
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Eliminate the imposed plane-offset bound whenever possible by differentiating
+        a symbolic section in the direction transverse to its proposed parameter.
+        Solve the resulting univariate constraints exactly over the integers and recheck
+        the full polynomial identity.
+  provenance:
+    evidence_ids:
+    - E-12ecdb58bb6e5b1fb82ac0619ab5e1d9
+    source_ids:
+    - S-1de8c0031d7c51a1a4d906e9b23c649d
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - engine/frames.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,10 @@
+id: Q-a9e5acec577b5af0b793d5cee4b1bb36
+question: Can an arbitrarily large positive total always pass every certified projection
+  simultaneously, independent of which finitely many moduli and exact interval were
+  chosen?
+claim_ids:
+- C-82787a5727b6521095a05b07f4663ed5
+- C-6258e1eedc2e50c9bad671c6b91d7204
+- C-da4a968b95b15127a38f208adc04a86d
+- C-c47937bae51d5d83a007991a8cd0adff
+state: open

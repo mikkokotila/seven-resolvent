@@ -1,0 +1,37 @@
+class: forecast
+evidence_ids:
+- E-c6783ebed188546986bf359597a66766
+id: C-163d502dd8ed5875be52c1513d6b3cbe
+statement: At least one original goal changes from UNKNOWN to PROVED, its checked
+  proof uses a newly discovered reduction, and the normal release repeat reproduces
+  that closure.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least one original goal changes from UNKNOWN to PROVED, its checked
+        proof uses a newly discovered reduction, and the normal release repeat reproduces
+        that closure.
+  provenance:
+    evidence_ids:
+    - E-c6783ebed188546986bf359597a66766
+    source_ids:
+    - S-58b178b9424b54b995f61ad183af6540
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

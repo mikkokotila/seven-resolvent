@@ -1,0 +1,15 @@
+id: E-584d770de61252cf98d879d22053494d
+kind: statement
+summary: Use the prior simultaneous local theorem for each k to test whether arbitrarily
+  enlarged finite windows and arbitrary finite lists of these checked projection trees
+  can ever exhaust the total parameter. Prove a reusable barrier in the same refutation
+  framework.
+source_ids:
+- S-f810c8ee64175e818b8cc7a317507488
+independent: false
+limitations:
+- The goal is to rule out one proof strategy, never to assert existence or impossibility
+  of exact solutions.
+premise_claim_ids: []
+claim_ids:
+- C-6258e1eedc2e50c9bad671c6b91d7204

@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-7666d38ec0f059318b8c370ac5922dd9
+id: C-5c0d6a57f1255da385ce8da716192c20
+statement: The trace exhausts familiar substitutions without generating an applicable
+  new map, despite independent confirmation that an eligible reduction exists.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The trace exhausts familiar substitutions without generating an applicable
+        new map, despite independent confirmation that an eligible reduction exists.
+  provenance:
+    evidence_ids:
+    - E-7666d38ec0f059318b8c370ac5922dd9
+    source_ids:
+    - S-d71343a83e405b8687d6e068fa4a742a
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

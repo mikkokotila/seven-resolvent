@@ -1,0 +1,30 @@
+id: S-e4f2fa2afafc5af4b4770ae7ce152af4
+kind: model
+title: Gödel · The Cassels–Guy case needs a separate label
+uri: null
+date: '2026-12-22'
+locator: sha256:84327399ceca3df6281b8bce8c31a7ed2a59db3293b49776b3c6d5d0649d537d
+excerpt: 'Report six cases as supplied integral Hasse failures and the seventh as
+  an affine consequence of rational nonexistence. The seventh still lacks evidence
+  of local integral solubility in its chosen chart.
+
+  Gödel · Move 98, 2026-12-22. The supplied literature reports two families of integral
+  Hasse failures, with three selected instances each, and a Cassels–Guy affine chart
+  inheriting rational nonexistence. Local integral solubility of that chart remains
+  unestablished. Sources dated unspecified, admitted 2026-12-22: Lyczak, Mitankin
+  and Uppal, arXiv, https://arxiv.org/pdf/2311.10008#page=22 and https://arxiv.org/pdf/2311.10008#page=34
+  . American Institute of Mathematics, https://www.aimath.org/WWN/qptsurface2/articles/html/9a/
+  . Decision d98 specifies 24 frozen inputs, depth three and original claims only.
+  Retain the e95620d freeze and prohibition on proof hints from move 97. No benchmark
+  outcome is supplied. General discovery remains unresolved. The seven original three-cube
+  goals remain UNKNOWN. No experiment or independent inspection occurred.
+
+  The supplied admission groups the principal cases by their reference evidence. The
+  two integral Hasse families and the affine rational obstruction support different
+  comparisons.
+
+  The two published families directly address integer impossibility despite local
+  solubility. The Cassels–Guy chart supplies a stronger global exclusion through rational
+  nonexistence, while leaving its local integral classification open. Keep these categories
+  separate in the benchmark report.'
+access: inspected

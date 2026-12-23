@@ -1,0 +1,13 @@
+id: E-e87a96ad44bc5bf8b60292092bc320ce
+kind: external
+summary: The Stanford Encyclopedia reports Mal'tsev's extension of compactness to
+  arbitrary signatures and its application to groups, followed by independent rediscovery
+  by Henkin and Robinson.
+source_ids:
+- S-c57c141838a1558b83cd185e1d203c8f
+independent: false
+limitations:
+- Evidence of independent rediscovery, not of present-day neglect.
+premise_claim_ids: []
+claim_ids:
+- C-ade8b92ccc735c6699ce0f1d419cf3ad

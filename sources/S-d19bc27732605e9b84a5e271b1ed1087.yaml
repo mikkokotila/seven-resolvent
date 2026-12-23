@@ -1,0 +1,12 @@
+id: S-d19bc27732605e9b84a5e271b1ed1087
+kind: conversation
+title: User direction
+uri: null
+date: null
+locator: lean/Refutation.lean
+excerpt: Verify source statements in Lean. Cover a signed bounded total t and all
+  integer factors without bounding their magnitude in advance by choosing the smallest
+  absolute factor, deriving its bound and rejecting impossible discriminants. Test
+  an adjacent soluble control k=3 at total 3 with window ending at 2. Require an explicit
+  unbounded tail. Use an extra unrestricted signed sum and product benchmark.
+access: inspected

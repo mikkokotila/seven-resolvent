@@ -1,0 +1,37 @@
+id: C-8b2f8c4bebb25d44bb68b4d79a2fa785
+statement: Milfoil guidance at move 184 — The reported global cancellation advances
+  the proof substantially. The remaining risk is silently narrowing the original signed-integer
+  domain when establishing admissibility.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-91da63e5556c5bc382ea21a74ae17d0b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 184. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Global cancellation reportedly compiles. The signed projection remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 184 — The reported global cancellation advances
+        the proof substantially. The remaining risk is silently narrowing the original
+        signed-integer domain when establishing admissibility.
+  provenance:
+    evidence_ids:
+    - E-91da63e5556c5bc382ea21a74ae17d0b
+    source_ids:
+    - S-f236d313a2485f289e027efb7a311ed5
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:daf459277d1d3aa72cb394575fea9d5d1a2705f2748659a06b183faf2412aae2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

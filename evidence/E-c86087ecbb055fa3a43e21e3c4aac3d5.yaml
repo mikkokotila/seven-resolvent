@@ -1,0 +1,14 @@
+id: E-c86087ecbb055fa3a43e21e3c4aac3d5
+kind: derivation
+summary: Remote and local main match ef8cfa8. The earlier merged progress left three
+  assisted exclusions with supplied norm maps and a disputed unproved comparison at
+  71. Milfoil turn 200 completed, all 12 previous Canary reviews are accounted for.
+  A scoped review of paired norm forms began under how-can-paired-norm-forms-in-distinct-pu-202612222009.
+source_ids:
+- S-cdb851d987f450b78117bda6dcc73e64
+independent: false
+limitations:
+- No claim about solvability from a review launch.
+premise_claim_ids: []
+claim_ids:
+- C-296f5ff815015d37aa9176978f2311f9

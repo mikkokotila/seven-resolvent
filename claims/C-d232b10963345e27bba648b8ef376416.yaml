@@ -1,0 +1,37 @@
+id: C-d232b10963345e27bba648b8ef376416
+class: derived_inference
+statement: 'Sato (2014), Introduction, identifies Cassels and Guy’s (1966) diagonal
+  cubic surface as X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in projective 3-space over Q.'
+uncertainty: medium
+evidence_ids:
+- E-8e923feffb1354afad0f793ca4ee5bf2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C1 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Sato (2014), Introduction, identifies Cassels and Guy’s (1966) diagonal
+        cubic surface as X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in projective 3-space
+        over Q.'
+  provenance:
+    evidence_ids:
+    - E-8e923feffb1354afad0f793ca4ee5bf2
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    - S-ffb8374e31675b8fb568908720fc6cf7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,8 @@
+id: Q-07d89b2962bc5cd389222c570bd6d9d9
+question: What minimal proof boundary should we check first for this step?
+claim_ids:
+- C-85234cfa89665e6da337a7d8672d633e
+- C-2ab08dfd471e5fff9cde5ca26731648e
+- C-04c8f85fa36a5251a21ff78d7a97e2f4
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

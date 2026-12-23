@@ -1,0 +1,16 @@
+id: E-6a509e1c88185e7384dc9d6d66e2b013
+kind: derivation
+summary: For each of the nine residue pairs, separate searches retaining exactly one
+  side at a time found equal norm candidates with the other side explicitly off its
+  image. This suggests even intersecting both one-sided tests fails at these residues.
+  A targeted search for a correction or counterexample turned up no new source resolving
+  the affine integer case.
+source_ids:
+- S-5a053f581401515d9a65b2d205da1b31
+independent: false
+limitations:
+- Preliminary. Independent witness pairs may have different norms. No joint point
+  sought. Search results are not exhaustive literature evidence.
+premise_claim_ids: []
+claim_ids:
+- C-6d028f1069d95d2eb75064fd079a4a60

@@ -1,0 +1,11 @@
+id: R-4215440c086d57e894a6da46cf643a41
+from: C-1bf1a612c2e65eb299b474b2fc0a5e24
+to: C-8394edd05acc5a03979b1452debcae6e
+type: dependency
+spec: structural:strong:outward
+reason: The final non-principal-idèle lemma is secondary evidence and does not by
+  itself verify the original local-generator-to-global-ideal hypotheses in this run.
+uncertainty: medium
+evidence_ids:
+- E-d7e8e502d19a545cb1e208f2a290a7fb
+state: active

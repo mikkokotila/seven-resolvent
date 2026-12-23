@@ -1,0 +1,35 @@
+id: C-5c23861d9e3f5ad8b3557e8005e025a2
+class: decision
+statement: Strengthen the outside survivor to have distance exceeding u from every
+  quadratic translate. This would survive any fixed finite width.
+uncertainty: medium
+evidence_ids:
+- E-1a673e004e3158eda01bd5637bbd24e7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Replay in progress
+    observed: {}
+  outcome:
+    name: Far
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Strengthen the outside survivor to have distance exceeding u from every
+        quadratic translate. This would survive any fixed finite width.
+  provenance:
+    evidence_ids:
+    - E-1a673e004e3158eda01bd5637bbd24e7
+    source_ids:
+    - S-d9d1882733ae527981fc7bc422ad6060
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/coupled/Survivors.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

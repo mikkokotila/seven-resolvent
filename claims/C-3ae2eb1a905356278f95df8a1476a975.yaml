@@ -1,0 +1,34 @@
+id: C-3ae2eb1a905356278f95df8a1476a975
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=732 → (48:ℤ) < |x+y+z|'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-013bc75f6f53533db318d49c43b6dde1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for window732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=732 → (48:ℤ) <
+        |x+y+z|'
+  provenance:
+    evidence_ids:
+    - E-013bc75f6f53533db318d49c43b6dde1
+    source_ids:
+    - S-f1cf6c026a2b5be0b03ef49f0c4d0cb6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a5cba6dea95a444d1e743a949335d464cc91443ed372a6d251b3cc4323da0e24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

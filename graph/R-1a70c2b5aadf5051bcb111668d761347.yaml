@@ -1,0 +1,11 @@
+id: R-1a70c2b5aadf5051bcb111668d761347
+from: C-eb63f946302f5ea9a7190b15469a2492
+to: C-c47937bae51d5d83a007991a8cd0adff
+reason: The cross-domain benchmark tests the reusable refutation layer.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6b3c82047613523c8d2c8ac605dc849d
+- E-d2d3616335db57d18c577a07b835373b
+state: active

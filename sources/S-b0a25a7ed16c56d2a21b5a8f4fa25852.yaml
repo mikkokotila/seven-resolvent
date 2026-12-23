@@ -1,0 +1,12 @@
+id: S-b0a25a7ed16c56d2a21b5a8f4fa25852
+kind: reasoning
+title: Multiply an existing witness
+uri: null
+date: null
+locator: local-norm/OrderProjection.lean
+excerpt: We can avoid dividing generators in a smaller order entirely. If an ideal
+  has given projections, multiply its relation by an inverse-class zero witness and
+  check the product on principal ideals using a squared unit. The missing global hypothesis
+  becomes coverage by zero-valued bounded class representatives, together with a lift
+  for any tested pair.
+access: inspected

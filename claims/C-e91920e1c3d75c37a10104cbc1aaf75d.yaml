@@ -1,0 +1,56 @@
+id: C-e91920e1c3d75c37a10104cbc1aaf75d
+class: derived_inference
+statement: 'For positive cubefree k≡3ε (mod 9), ε∈{−1,1}, Booker–Sutherland (2021
+  publication; acquired arXiv v4, 2026), Definition 3.1 and Lemma 3.2, proves that
+  every signed solution of x³+y³+z³=k yields an admissible pair (d,z), d=|x+y|: there
+  exist integers u,v with u+v≡−ε(d/3)d (mod 27k), u³+v³+z³≡k (mod 81k), and χ_k(u,v),χ_k(u,z),χ_k(v,z)∈{0,1}.
+  Here (d/3) is the Legendre symbol modulo 3 and χ_k(a,b)=ζ^{ε(b−a)/3}((ζa+ζ⁻¹b)/(k/3))₃
+  in Z[ζ], ζ=(−1+√−3)/2, on a≡b≡ε (mod 3). The first two tests are direct congruences;
+  the three character tests are the reciprocity contribution. Negative targets are
+  first reduced by simultaneous negation.'
+uncertainty: medium
+evidence_ids:
+- E-a9271e600c02599da180d18c997f4763
+- E-dba0687e69fe5505b37b12a7674ce8bd
+- E-e5a4bf04a9625f5992ed2d25451ed5e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C4 of RUN-37b7c5a452ac4e11a1d9674fc53685ba
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C4
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For positive cubefree k≡3ε (mod 9), ε∈{−1,1}, Booker–Sutherland (2021
+        publication; acquired arXiv v4, 2026), Definition 3.1 and Lemma 3.2, proves
+        that every signed solution of x³+y³+z³=k yields an admissible pair (d,z),
+        d=|x+y|: there exist integers u,v with u+v≡−ε(d/3)d (mod 27k), u³+v³+z³≡k
+        (mod 81k), and χ_k(u,v),χ_k(u,z),χ_k(v,z)∈{0,1}. Here (d/3) is the Legendre
+        symbol modulo 3 and χ_k(a,b)=ζ^{ε(b−a)/3}((ζa+ζ⁻¹b)/(k/3))₃ in Z[ζ], ζ=(−1+√−3)/2,
+        on a≡b≡ε (mod 3). The first two tests are direct congruences; the three character
+        tests are the reciprocity contribution. Negative targets are first reduced
+        by simultaneous negation.'
+  provenance:
+    evidence_ids:
+    - E-dba0687e69fe5505b37b12a7674ce8bd
+    - E-e5a4bf04a9625f5992ed2d25451ed5e6
+    - E-a9271e600c02599da180d18c997f4763
+    source_ids:
+    - S-40cb3d18c4415840ba55fb8f7c1236c0
+    - S-9a047dcf69d5533098fe8d9756211bed
+    - S-21a8250ddd8553998a166e4c93e41a0d
+    - S-a5220bfea2ce5fcd88b93f62689ab5ed
+    - S-25ea5d82dffa5c9ca7fd89c9da971cbd
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

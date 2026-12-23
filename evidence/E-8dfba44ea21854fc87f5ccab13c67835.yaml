@@ -1,0 +1,15 @@
+id: E-8dfba44ea21854fc87f5ccab13c67835
+kind: derivation
+summary: The three-round native run at the initial revision over exactly the 14 new
+  obligations, seven original claims and four original controls proved only totals
+  4 and 5. All 14 branches, seven sources and totals 3 and 6 remain UNKNOWN. The two
+  closed roots passed Lean and Nanoda, with 2808 declarations checked.
+source_ids:
+- S-01359bc44e2853e59cd25c5d44dc974d
+independent: false
+limitations:
+- Unknown is limited by the search. No claim of impossibility or undecidability for
+  any of the seven.
+premise_claim_ids: []
+claim_ids:
+- C-0eb31ba464b558bb9a73deaa70dd05d9

@@ -1,0 +1,24 @@
+id: E-0f86c00fc58157109674d618d6bcdba2
+kind: external
+summary: 'Under Ẑ ≅ ∏_p Z_p, polynomial evaluation is coordinatewise. A root tuple
+  in every Z_p gives a root in the product, and a product root projects to every Z_p.
+  C07 then gives the all-moduli equivalence. The rings Z_p are essential: this claim
+  makes no arbitrary-polynomial replacement by Q_p.'
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+- S-dd5a345810fd5b55ac5239f080a5bb74
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The coordinatewise product
+  argument reuses the product description and C07''s compactness theorem, explicitly
+  recorded as C03 and C07. It is not independent local-solubility evidence.'
+premise_claim_ids:
+- C-84607ea6fdbd57b989c363cf369c7886
+- C-840f0547cc77519180b30face36cc43b
+claim_ids:
+- C-2890d14aa4615852b26369560788466b

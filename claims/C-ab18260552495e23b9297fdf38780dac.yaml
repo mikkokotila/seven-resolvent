@@ -1,0 +1,40 @@
+id: C-ab18260552495e23b9297fdf38780dac
+class: observed_fact
+statement: 'Development Lean accepts NormShadow.check and ProjectionLimit.reached:
+  for every x and every y,z in the necessary classes modulo 3, some primitive equal-norm
+  pair prime to 15 shares both residue projections. This implies allPredicates and
+  allPowers for any relation on local additive characters on the full p-unit domains.'
+uncertainty: medium
+evidence_ids:
+- E-c3bf412449ba5e76b5d3c6953d37ba6d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the specified relaxation, using fixed multiplier (-9,0,2).
+    observed: {}
+  outcome:
+    name: Method barrier
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Development Lean accepts NormShadow.check and ProjectionLimit.reached:
+        for every x and every y,z in the necessary classes modulo 3, some primitive
+        equal-norm pair prime to 15 shares both residue projections. This implies
+        allPredicates and allPowers for any relation on local additive characters
+        on the full p-unit domains.'
+  provenance:
+    evidence_ids:
+    - E-c3bf412449ba5e76b5d3c6953d37ba6d
+    source_ids:
+    - S-f98c35ddf99e5b61868dfacbf0ed983a
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and kernel checks of nine rows
+      inputs:
+      - lean/NormShadow.lean and research/known_cubics/ProjectionLimit.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

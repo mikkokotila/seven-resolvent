@@ -1,0 +1,35 @@
+id: C-30ee84f8feab5aecbf267ecc714cca9c
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y u v : ℤ, x^3+y^3=3*u+1 → x+y=3*v+1
+  → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ac1461670f23557d9563820689bf23f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_joint
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y u v : ℤ, x^3+y^3=3*u+1 → x+y=3*v+1
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-ac1461670f23557d9563820689bf23f6
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - eaef74dafa75570ce1bb7faf319199947a6a0faf8ab63752e263485a807dd3df
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

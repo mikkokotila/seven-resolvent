@@ -1,0 +1,36 @@
+id: C-9e52e580d4f95e26895ad4b93a61049c
+statement: Adynatos recorded PROVED for (Adynatos.Tangent.axes 2).length=49 ∧ ((Adynatos.Tangent.axes
+  2).filter (fun h => decide (3 ∣ Adynatos.Tangent.sum h))).length=16
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-53abb422945f5d9fafe41cfb789000e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for count
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (Adynatos.Tangent.axes 2).length=49 ∧ ((Adynatos.Tangent.axes
+        2).filter (fun h => decide (3 ∣ Adynatos.Tangent.sum h))).length=16
+  provenance:
+    evidence_ids:
+    - E-53abb422945f5d9fafe41cfb789000e6
+    source_ids:
+    - S-f9397e981a82500a9e60a343e51e5aaf
+    - S-7cd12ccd3faa5f14846b1b39157242bb
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3363a50ce37ad25aeccddecf5f2cbf1b8420ab45979c526a8b65b55ab6508768
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-d48e681c1cd157088922798ba3ed9d8c
+class: observed_fact
+statement: PR 50 confirmed remote merged again at ten minutes. PR 51 self-approved
+  as disclosed by bit-mis and merged to ffc6bae104b4e050211bc1b3792719ef48d91fcd.
+  The local main tree matches the reviewed tree. No remote CI. Twelve tests passed
+  with no skips including four unrelated maps and 300 matrix checks.
+uncertainty: medium
+evidence_ids:
+- E-4af192b4ad075c88b792c024e8a30366
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos
+    observed: {}
+  outcome:
+    name: Affine image merge
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 50 confirmed remote merged again at ten minutes. PR 51 self-approved
+        as disclosed by bit-mis and merged to ffc6bae104b4e050211bc1b3792719ef48d91fcd.
+        The local main tree matches the reviewed tree. No remote CI. Twelve tests
+        passed with no skips including four unrelated maps and 300 matrix checks.
+  provenance:
+    evidence_ids:
+    - E-4af192b4ad075c88b792c024e8a30366
+    source_ids:
+    - S-18fac44032f75a398a0afb0806fff031
+    derivation:
+      kind: calculated
+      method: Inspect checks, git and logs
+      inputs:
+      - cassels/test51.log and cassels/normreg51.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

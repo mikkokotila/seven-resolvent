@@ -1,0 +1,12 @@
+id: E-3526733eee745a00ae76c2c5bd4b8d4b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit56","parity_114","UNKNOWN",null]]
+source_ids:
+- S-23d678566121594894be1c06f7ac0868
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-18c6f794c46857f99207301bcc4af7af

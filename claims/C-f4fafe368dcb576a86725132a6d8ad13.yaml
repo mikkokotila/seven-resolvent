@@ -1,0 +1,38 @@
+id: C-f4fafe368dcb576a86725132a6d8ad13
+statement: Milfoil guidance at move 115 — The reported 31³ counterexample defeats
+  unrestricted agreement. The first-side adjugate guard survived 36,030 sampled common
+  norms, but every admissible second-side factorization still needs a proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-d7a61a85a0655d61ac2f418f7d6cbf34
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 115. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: One-sided primitivity may suffice, but remains unproved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 115 — The reported 31³ counterexample defeats
+        unrestricted agreement. The first-side adjugate guard survived 36,030 sampled
+        common norms, but every admissible second-side factorization still needs a
+        proof.
+  provenance:
+    evidence_ids:
+    - E-d7a61a85a0655d61ac2f418f7d6cbf34
+    source_ids:
+    - S-f01cc54dc063560e909787bc53347a78
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:3c9d711812367a5b48d3234935bee48a01266b95ff596ec9e01ff5d59b00e75d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

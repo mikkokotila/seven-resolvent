@@ -1,0 +1,18 @@
+id: E-bd6a6533b3555ddd98cc8d4bfad4663c
+kind: external
+summary: The original Pythagorean finite nonexistence result uses validated refutations
+  of every top-level cube; a failed selected case alone cannot establish the bound-7825
+  upper result.
+source_ids:
+- S-9cf784a7d5c156eca01291272cabd059
+- S-fbcdb5aae91150dd8176b7880b6e602a
+- S-e2673297ba7a52c49cad2e42b497f1e2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This relationship evidence
+  reuses the source’s own proof-composition account for the identified mathematical
+  instance. It is not a new independent validation; the prerequisite direction and
+  source conditions were checked separately from family membership.'
+premise_claim_ids: []
+claim_ids: []

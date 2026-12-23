@@ -1,0 +1,11 @@
+id: R-6f543a2cb4f0534f9ac2c8f1cbb477a9
+from: C-baad2a568a915a41be0100b1c3347710
+to: C-a06615cfc08f5294ba399c13430e96fb
+type: dependency
+spec: structural:strong:outward
+reason: Remark 1.10 explains the failure of the original ratio to represent a nonconstant
+  Brauer class by the vanishing Brauer quotient over the enlarged field E.
+uncertainty: medium
+evidence_ids:
+- E-2a2652db48e65352920135a1c07451c3
+state: active

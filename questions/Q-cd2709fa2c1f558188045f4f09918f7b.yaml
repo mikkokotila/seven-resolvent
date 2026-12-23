@@ -1,0 +1,12 @@
+id: Q-cd2709fa2c1f558188045f4f09918f7b
+question: Which exact inputs, check results and undecided cases occur in work/ScaleSearch/controls01/audit.json?
+claim_ids:
+- C-c6714b0683db5a71ba198741f85fde21
+- C-969422590709547aaa56a4dc85cf5983
+- C-2f23f0c097435561a69c786cf82e0a43
+- C-fa60a51de29857e7b85e9f16832b2228
+- C-bc186cddb3e25fdaa44f0cbfa8dfba34
+- C-4b36a450cb215928b5cf9b42b847d8f2
+- C-a57195bee409536283c0804043dbc9b4
+- C-7fd240a23fbf5845b199304e94cb2331
+state: open

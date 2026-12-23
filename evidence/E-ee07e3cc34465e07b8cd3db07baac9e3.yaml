@@ -1,0 +1,15 @@
+id: E-ee07e3cc34465e07b8cd3db07baac9e3
+kind: derivation
+summary: For a primitive A=X+Yα in a cubic order α³=d with N(A)=m Z³ and Y coprime
+  to Z, seek B of least positive norm subject to AB=ZD. Pigeonhole bounds this norm
+  by 6d Z². If Z² divides N(B) and every root at primes up to 6d has a norm-p lift,
+  try to prove N(B)=Z² by simultaneous common factor removal. Then C=A B³/Z³ should
+  be integral with norm m.
+source_ids:
+- S-ef366e17b36250b18b6fbfd40ceb4181
+independent: false
+limitations:
+- Every implication needs proof. No result for the full input yet.
+premise_claim_ids: []
+claim_ids:
+- C-40941c24b91b55caa56724b890a7388f

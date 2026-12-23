@@ -1,0 +1,42 @@
+id: C-21fe33ab22e254ef96ffa4433d9bcf79
+class: derived_inference
+statement: For a fixed finite Boolean conjunctive normal form formula F and integer
+  k, the Duplicator-family definition and soundness proof in Atserias and Dalmau’s
+  manuscript dated 2005-09-02 make an explicitly listed k+1-pebble family a finite
+  checkable certificate against every width-at-most-k resolution refutation.
+uncertainty: medium
+evidence_ids:
+- E-10fcefd378a1574d858b30e0dc91ef64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed finite Boolean conjunctive normal form formula F and integer
+        k, the Duplicator-family definition and soundness proof in Atserias and Dalmau’s
+        manuscript dated 2005-09-02 make an explicitly listed k+1-pebble family a
+        finite checkable certificate against every width-at-most-k resolution refutation.
+  provenance:
+    evidence_ids:
+    - E-10fcefd378a1574d858b30e0dc91ef64
+    source_ids:
+    - S-d6fdad9c779c5f2790351bad0656b1f0
+    - S-2aaed135642158de9b990dfd7c7fcccb
+    - S-49e88a8e976357dca9875c1004048f2d
+    - S-fedcecfc15be5ec088ad4d82cabb5f46
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

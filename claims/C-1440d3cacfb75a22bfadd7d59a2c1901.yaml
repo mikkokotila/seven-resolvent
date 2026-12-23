@@ -1,0 +1,39 @@
+id: C-1440d3cacfb75a22bfadd7d59a2c1901
+class: derived_inference
+statement: The witness search operates exclusively on the relaxed norm data, while
+  the independent proof checks both algebraic validity and image coverage. A useful
+  negative control is the same view at the other multiplier q=17, which has a valid
+  contradiction.
+uncertainty: medium
+evidence_ids:
+- E-1859f00a93895a9abd9625085775827c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Inputs to a universal proof-method guard
+    observed: {}
+  outcome:
+    name: Control plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The witness search operates exclusively on the relaxed norm data, while
+        the independent proof checks both algebraic validity and image coverage. A
+        useful negative control is the same view at the other multiplier q=17, which
+        has a valid contradiction.
+  provenance:
+    evidence_ids:
+    - E-1859f00a93895a9abd9625085775827c
+    source_ids:
+    - S-be4a5d9be7b85c43a9891bbaad0187a8
+    derivation:
+      kind: calculated
+      method: Differentiate no certificate from verified obstruction
+      inputs:
+      - engine/norm_shadow.py and research/known_cubics/shadows.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

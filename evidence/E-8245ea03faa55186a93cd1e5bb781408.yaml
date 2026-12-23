@@ -1,0 +1,11 @@
+id: E-8245ea03faa55186a93cd1e5bb781408
+kind: statement
+summary: Results by export, case, status and theorem · [["audit147","primeAReduction","PROVED","Check.primeAReduction"]]
+source_ids:
+- S-27b0ebf92ecc5c3f99b3baca313098ed
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-607cbd86f61f59c4913f9bb6175efcff

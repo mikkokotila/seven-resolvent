@@ -1,0 +1,14 @@
+id: E-f7d58679d2a45178b9c4fe2656acaa01
+kind: derivation
+summary: Every norm u²-uv+v² prime to 3 with v divisible by 3 has even v whenever
+  all of its prime factors congruent to 1 modulo 3 admit 2 as a cube. The certificate
+  uses Jacobi sums and descent removing split and common factors.
+source_ids:
+- S-9d2ccd70bab95a18a4e9dd41af410a07
+independent: false
+limitations:
+- Requires a separate proof for the complete prime support and local constraints for
+  each equation.
+premise_claim_ids: []
+claim_ids:
+- C-fe9c7a03bdee5527893a5b7e8e4d4cc7

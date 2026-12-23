@@ -1,0 +1,12 @@
+id: E-23c04736d11d5980afac892fe230e60a
+kind: statement
+summary: Can a checked witness invalidate an entire class of arguments and guide the
+  next proof step without implying axiomatic independence?
+source_ids:
+- S-6004970df0bd502b99d33f0459773c2e
+independent: false
+limitations:
+- Historical response to move 19. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-eb14486cfe6f50aa93f07a2cfeb75390

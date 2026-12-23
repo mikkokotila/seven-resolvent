@@ -1,0 +1,11 @@
+id: R-7a47664a7e1852bd9eecd406657bfc21
+from: C-abdd862ffd095a7db70f0826ae4543e3
+to: C-7fd240a23fbf5845b199304e94cb2331
+reason: The square exclusions test the remaining factorization requirement.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-0665bc3721f35f2887fe75fb94f8c2ae
+- E-49942ab3de0256a38a411d9d14c66ab5
+state: active

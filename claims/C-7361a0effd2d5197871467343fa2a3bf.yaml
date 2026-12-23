@@ -1,0 +1,43 @@
+id: C-7361a0effd2d5197871467343fa2a3bf
+statement: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(14+w)
+  → 11*(14+w)<32*v → 3*u*v*(((2)*(1*(14+w)))+u+v)=((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w)))
+  → 3*u^2*(((2)*(1*(14+w)))+2*u)≤((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w))) →
+  (3*u*(((2)*(1*(14+w)))+u))^2+4*3*u*((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w)))=(3*u*(((2)*(1*(14+w)))+u+2*v))^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-df47f91cd38552249484c29f3c9eff94
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_k114_0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(14+w)
+        → 11*(14+w)<32*v → 3*u*v*(((2)*(1*(14+w)))+u+v)=((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w)))
+        → 3*u^2*(((2)*(1*(14+w)))+2*u)≤((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w)))
+        → (3*u*(((2)*(1*(14+w)))+u))^2+4*3*u*((-114) + (1)*(1*(14+w))*(1*(14+w))*(1*(14+w)))=(3*u*(((2)*(1*(14+w)))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-df47f91cd38552249484c29f3c9eff94
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-5913397b5c535f41ac74549b6aa9d0f9
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4affeecd534dc79517faa8cb36c7991300ffc0a60f2af2b1995a8708e4580028
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

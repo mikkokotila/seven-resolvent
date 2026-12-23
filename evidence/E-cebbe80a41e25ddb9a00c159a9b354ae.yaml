@@ -1,0 +1,18 @@
+id: E-cebbe80a41e25ddb9a00c159a9b354ae
+kind: external
+summary: The attributed non-principal-idèle lemma supplies the original obstruction
+  compared with the cyclic invariant method.
+source_ids:
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L30 supplies the source-bound
+  C05 -> C22a relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-8394edd05acc5a03979b1452debcae6e
+claim_ids: []

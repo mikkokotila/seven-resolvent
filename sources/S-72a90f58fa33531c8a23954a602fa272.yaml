@@ -1,0 +1,113 @@
+id: S-72a90f58fa33531c8a23954a602fa272
+kind: conversation
+title: Adynatos research history · a24
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T23:03:54.524Z / a24
+excerpt: 'Assistant report a24
+
+  **Implemented and merged in [PR #6](https://github.com/Arithmology/Adynatos/pull/6).**
+
+
+  Adynatos now discovers integer descent arguments beyond quadratic equations.
+
+
+  | Benchmark | Previous | Now |
+
+  |---|---:|---:|
+
+  | Mixed cubic | Unknown | Proved |
+
+  | Combined cubic and sixth powers | Unknown | Proved |
+
+  | Translated cubic | Unknown | Proved |
+
+  | Quartic | Unknown | Proved |
+
+  | Seven three-cubes problems | 0/7 | 0/7 |
+
+
+  ### What we established for the seven
+
+
+  Two significant mathematical results emerged.
+
+
+  - **Affine descent:** We proved that every rational affine transformation preserving
+  the defining polynomial up to a nonzero factor can only permute coordinates. This
+  holds in every finite dimension.
+
+  - **Rational descent:** Adynatos discovered transformations that shrink hypothetical
+  solutions for all seven. We also proved that every transformation satisfying our
+  contraction criterion necessarily produces a nonintegral point.
+
+
+  Both results eliminate entire families of potential descent arguments.
+
+
+  All 41 tests passed. Lean and Nanoda verified the proofs. The authorized self-review
+  is recorded.
+
+
+  [Download the verified proof bundle]
+
+
+  **My recommendation for the next step** is universal discovery of nonlinear transformations
+  that preserve integrality through solution-dependent divisibility. That is the remaining
+  capability gap exposed by this experiment.
+
+  Earlier observations in this exchange
+
+  p131 · I’ll read the project instructions, sync with `main`, and check which descent
+  arguments the seven cases can support. I’ll keep the search rules independent of
+  the cube targets and require Lean and Nanoda to verify any result.
+
+  p133 · I found a positive rational point for each target. The algebra suggests these
+  points can shrink any hypothetical solution enough to land inside a region already
+  checked for integer solutions. I’ll formalize that bound and test a second method
+  that can prove an integer descent directly.
+
+  p134 · Lean checked the general cubic formula and the size bound. It also checked
+  the integrality test. If the smaller point lands in an excluded box, at least one
+  coordinate must be fractional. I’ll now verify that conclusion for each of the seven
+  targets.
+
+  p135 · Lean checked all seven cases. The result covers every rational point that
+  passes the contraction test, beyond the seven examples found by search. Nanoda is
+  replaying those proofs. I’m now testing whether forced divisibility can produce
+  smaller integer solutions directly.
+
+  p136 · Nanoda confirmed the seven secant results. The integer descent search also
+  found complete proofs on a cubic with a mixed term and an equation combining third
+  and sixth powers. The editor’s Lean server failed to start, so I’m using the working
+  Lean compiler directly for integration and verification.
+
+  p137 · The integer search found a forced substitution modulo 3 for all seven targets.
+  It found a second step in the product formulation, then stopped without returning
+  to the original equation. I’ll check whether a broader class of affine substitutions
+  can ever decrease height here.
+
+  p138 · Lean checked a result in every finite dimension. For a nonzero sum of cubes,
+  any full-rank affine substitution that returns the defining polynomial up to a nonzero
+  factor preserves the sum of squares. I’m checking whether these substitutions can
+  do anything beyond permuting coordinates.
+
+  p139 · Lean checked the stronger result. For any nonzero target, a rational affine
+  map that reproduces the defining polynomial up to a nonzero factor can only permute
+  coordinates. The proof no longer needs a rank assumption. It leaves open nonlinear
+  moves and maps that work only on solutions.
+
+  p140 · The previous engine and each standalone tactic proved none of the four new
+  examples. Adynatos proved all four, including a quartic, and left all four false
+  controls open. The earlier 34 tests also passed. I’m finishing the new regression
+  tests and independent proof replay.
+
+  p141 · All 41 tests passed. Nanoda verified the permutation theorem and all seven
+  secant results. I also checked explicit counterexamples to the four false controls
+  in Lean and Nanoda. I’ll package the proofs and open the PR.
+
+  p142 · [PR #6](https://github.com/Arithmology/Adynatos/pull/6) is open and conflict-free.
+  The extracted archive passed replay for the four generated proofs and their counterexamples.
+  The larger export contains the seven secant results and the general permutation
+  theorem. I’m checking that one now.'
+access: inspected

@@ -1,0 +1,10 @@
+id: Q-1a5a6b021056567188072571ff797ec2
+question: Which exact inputs, check results and undecided cases occur in work/QuadraticFamilies/examples/audit.json?
+claim_ids:
+- C-4ef6a223d21353a39df4d3177e1b97a1
+- C-46f0c0dc7401502b9a9ff9dc964f32a9
+- C-289dff4ba483592fb3f00e682acc0c97
+- C-620e3c643d70511eaeb3e8541278b06f
+- C-b155e88c1d1c5e2e9980c95dde06411a
+- C-730a435e31125fdab25707024fbb0086
+state: open

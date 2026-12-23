@@ -1,0 +1,11 @@
+id: R-172284722bf15db285fc778e032508ed
+from: C-34d6ca536ff057f09bcd42d9d0f97ce6
+to: C-8394edd05acc5a03979b1452debcae6e
+type: dependency
+spec: structural:strong:outward
+reason: The attributed non-principality of the evaluated idèle supplies the contradiction
+  with evaluation of one global nonzero element.
+uncertainty: medium
+evidence_ids:
+- E-32503ea8d37c599cb96989257ed47913
+state: active

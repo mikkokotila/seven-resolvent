@@ -1,0 +1,36 @@
+id: C-bfc729facf015b0bbf504afade88a29c
+statement: 'Adynatos 21056c6 · test: check the cubic norm assumption in the source
+  proof (#43)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0afb8bbe63615ed8ac71db53da04ba22
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 21056c6 · test: check the cubic norm assumption in the source
+        proof (#43)'
+  provenance:
+    evidence_ids:
+    - E-0afb8bbe63615ed8ac71db53da04ba22
+    source_ids:
+    - S-be39235bfb9e56a1808aca405c0e70f7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 21056c69e4ba32e2c36216eb7bcbdf86d3076e5c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

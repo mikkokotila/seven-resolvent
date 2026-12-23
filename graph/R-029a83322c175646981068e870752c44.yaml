@@ -1,0 +1,11 @@
+id: R-029a83322c175646981068e870752c44
+from: C-29ea8c17d9635fa0bfd760c3220bd404
+to: C-8fe316d9b03f5f648f2acff5294f1cdc
+type: dependency
+spec: structural:strong:outward
+reason: Theorem 1 identifies the transportation property as equivalent to the exact
+  guarantee for every acyclic schema.
+uncertainty: medium
+evidence_ids:
+- E-8d4b18aebdca5e5cb1c2d3ddd5ee4f9c
+state: active

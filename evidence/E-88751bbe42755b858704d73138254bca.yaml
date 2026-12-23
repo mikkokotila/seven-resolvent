@@ -1,0 +1,20 @@
+id: E-88751bbe42755b858704d73138254bca
+kind: external
+summary: The original and simplified formulas are matched by the reduction interface,
+  and the generated coverage and cubed formulas are connected to previously checked
+  inputs.
+source_ids:
+- S-332d4236dcfc5dd1ab1e5a1d18419262
+- S-0f020185d4075bb79ce2f882ea34c843
+- S-b671b86743d25900bdc5de94e5b67a8a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-07a0016bf0165206acf1f728613580f2

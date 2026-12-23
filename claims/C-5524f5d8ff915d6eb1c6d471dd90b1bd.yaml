@@ -1,0 +1,37 @@
+id: C-5524f5d8ff915d6eb1c6d471dd90b1bd
+class: derived_inference
+statement: The next discriminating test should ask what the exact simultaneous coordinate
+  restrictions preserve before projection. Extra digits of the certified character
+  pair cannot alone make the separation.
+uncertainty: medium
+evidence_ids:
+- E-beb19a72fa3d529b93eae139dff2cb0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - primeC only for the two specified maps
+    observed: {}
+  outcome:
+    name: Transfer boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The next discriminating test should ask what the exact simultaneous coordinate
+        restrictions preserve before projection. Extra digits of the certified character
+        pair cannot alone make the separation.
+  provenance:
+    evidence_ids:
+    - E-beb19a72fa3d529b93eae139dff2cb0c
+    source_ids:
+    - S-5c7aa888754b5f628a2ba48ef495d09e
+    derivation:
+      kind: calculated
+      method: Combine coverage and character lowering
+      inputs:
+      - research/known_cubics/precision.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

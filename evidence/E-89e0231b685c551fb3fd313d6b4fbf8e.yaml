@@ -1,0 +1,13 @@
+id: E-89e0231b685c551fb3fd313d6b4fbf8e
+kind: external
+summary: The 1969 Russian work of Manin discusses Brauer equivalence on cubic hypersurfaces.
+  The modern three-cubes paper explicitly discusses the reciprocity link to Brauer–Manin.
+  There is no evidence of an overlooked universal integer impossibility theorem here.
+source_ids:
+- S-6ab6a6884f0255ec802175c3e5b49256
+independent: false
+limitations:
+- Russian searches also returned modern rather than Soviet work. No priority claim.
+premise_claim_ids: []
+claim_ids:
+- C-59b73caf62595c1cbe33b7d1d0d571ef

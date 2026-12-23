@@ -1,0 +1,10 @@
+id: Q-796c02b19e74539388b0c4b8cfec2404
+question: If the last field proof passes, what claim distinctions must be preserved
+  for assisted proof versus discovery and for the q=71 branch?
+claim_ids:
+- C-3ae51e0b01dc54c1a9abf2f777cf4198
+- C-9e4e776379565b2e94c9a2099dd5b67c
+- C-2bd66933a20551748ba1c0ca1f2bf786
+- C-625e1b138d655d0a88b26808760eb51c
+- C-de690d76614956df8d78c75087638646
+state: open

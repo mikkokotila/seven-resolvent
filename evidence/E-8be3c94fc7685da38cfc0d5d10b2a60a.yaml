@@ -1,0 +1,14 @@
+id: E-8be3c94fc7685da38cfc0d5d10b2a60a
+kind: derivation
+summary: For full pure cubic orders it suffices to check norm-p lifts at all roots
+  up to the field bound whenever every possible small higher degree prime divides
+  the radicand. The reduction of the generator is then zero at that prime. This avoids
+  separately handling the norm 25 ideal when the cutoff is 8.
+source_ids:
+- S-40a5cd0caeb15de69d8d4d68e3757321
+independent: false
+limitations:
+- Verification in progress.
+premise_claim_ids: []
+claim_ids:
+- C-10c212fea6c158f29b2c3a074a90c2d6

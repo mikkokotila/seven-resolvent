@@ -1,0 +1,37 @@
+id: C-beea869bff585eb08993aa28cbdcaf75
+statement: Adynatos recorded PROVED for (((-6935):ℤ)^3+(6841)^3+(2374)^3=570 ∧ Adynatos.ExactPartition.Eqn
+  (⟨[-570,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact, SHA-256
+  797bdd121073a1514a37415fe6ec870a3ce3beefd25ed07503dd2b88413670d1]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bec3f00393c954d295d8b70e728023b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 80
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-6935):ℤ)^3+(6841)^3+(2374)^3=570 ∧ Adynatos.ExactPartition.Eqn
+        (⟨[-570,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact,
+        SHA-256 797bdd121073a1514a37415fe6ec870a3ce3beefd25ed07503dd2b88413670d1]
+  provenance:
+    evidence_ids:
+    - E-bec3f00393c954d295d8b70e728023b5
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 797bdd121073a1514a37415fe6ec870a3ce3beefd25ed07503dd2b88413670d1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

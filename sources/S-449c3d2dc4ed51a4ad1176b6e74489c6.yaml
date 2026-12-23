@@ -1,0 +1,21 @@
+id: S-449c3d2dc4ed51a4ad1176b6e74489c6
+kind: model
+title: One power lemma could replace the higher-degree split
+uri: null
+date: '2026-12-22'
+locator: sha256:23f08f5435127c480c98d8113f71277b32c6ce3650cd214eb34001063138eddb
+excerpt: 'Yes, conditionally. Prime-power induction can replace the separate higher-degree
+  character arguments. Empty root lists still require scalar vanishing and terminal
+  unit vanishing.
+
+  Gödel · Move 162, 2026-12-22. Preserved e162, e162b and d162 with their Resolvent
+  1.5 envelopes. GitHub https://github.com/Arithmology/Adynatos/pull/47 reportedly
+  merged at 797bd53a099cdcaa6916c0c48042ea394ea1ef1d. The supplied census gives unique
+  paired roots at 2,11,17,23 and empty lists at 7,13,19. A conditional prime-power
+  induction could replace the higher-degree split. Scalar and unit vanishing, admissible
+  projected generators, linked tower and exceptional class coverage remain necessary.
+  Benchmark standing unchanged.
+
+  Proof obligations for the proposed reduction, conditional on admissible generators
+  of both projected ideals having the same norm.'
+access: inspected

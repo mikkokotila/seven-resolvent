@@ -1,0 +1,39 @@
+id: C-8575467f0da45995b04d327df0cf9dfb
+statement: Milfoil guidance at move 211 — The reported ten-minute follow-up at 20:49:45
+  UTC confirmed PR 53 remained merged, local main was clean and synchronized, and
+  the archive passed its separate SHA-256 check. The Canary audit remained active,
+  with no unaudited claims admitted or further tasks recorded.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-b58099321bf751eea2577a73ff8f8420
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 211. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Move 211 · Delivery confirmed
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 211 — The reported ten-minute follow-up at 20:49:45
+        UTC confirmed PR 53 remained merged, local main was clean and synchronized,
+        and the archive passed its separate SHA-256 check. The Canary audit remained
+        active, with no unaudited claims admitted or further tasks recorded.
+  provenance:
+    evidence_ids:
+    - E-b58099321bf751eea2577a73ff8f8420
+    source_ids:
+    - S-4b1790eb19d35680a8fcb29f15a74e1a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2328549e93253913fe5d0417434f65e9abade03dea1219aa8051932eae0fa357
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

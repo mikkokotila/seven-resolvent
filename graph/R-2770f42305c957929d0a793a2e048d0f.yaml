@@ -1,0 +1,11 @@
+id: R-2770f42305c957929d0a793a2e048d0f
+from: C-de690d76614956df8d78c75087638646
+to: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+reason: The paired norm rule adds one more exclusion on the same panel.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-dadf53ac0a175b73942b9a9c2a0b2570
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+state: active

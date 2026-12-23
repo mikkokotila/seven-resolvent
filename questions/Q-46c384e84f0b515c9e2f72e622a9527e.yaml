@@ -1,0 +1,13 @@
+id: Q-46c384e84f0b515c9e2f72e622a9527e
+question: What should be tested for universal transfer and where can false closures
+  occur?
+claim_ids:
+- C-1b19e79c4fda5eb7ac81744c11a419ac
+- C-65350184690c5d71be84a74d2ebb2aa3
+- C-cd3b4a0653415564af6d75feccae8109
+- C-c59390849bbc5bc09a4270fe484df25a
+- C-b44265d457d0540e82ae29008bb8ae72
+- C-04b943cd027a5b05a606d6424c7f695d
+- C-e0a1a084a3f9573797c22f368a664e0c
+- C-74310e51215056609312c0ea2817e73e
+state: open

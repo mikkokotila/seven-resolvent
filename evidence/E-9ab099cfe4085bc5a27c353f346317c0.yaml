@@ -1,0 +1,19 @@
+id: E-9ab099cfe4085bc5a27c353f346317c0
+kind: external
+summary: The main theorem assumes the paper’s fixed positive semiring and finite-support
+  convention.
+source_ids:
+- S-6b4056329d465dfc8a9c279168e09ead
+- S-b6e0ed65a4c5533ea259f11798eb132f
+- S-b7623973ea62552b9183a584c2c4643f
+- S-64c957e98d2f5cc29a0d9b9551f9848a
+- S-37e7fd68613b58b396ccdafe564b3f41
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

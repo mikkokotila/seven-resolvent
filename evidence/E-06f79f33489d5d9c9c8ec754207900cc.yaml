@@ -1,0 +1,16 @@
+id: E-06f79f33489d5d9c9c8ec754207900cc
+kind: statement
+summary: Certify whether the selected impossible example survives every fixed modulus.
+  Extend discovery to polynomial combinations of several equations, searching over
+  multipliers and carrying the full identity. Try existing proof rules on discovered
+  consequences, including binary norms and integrality. Test obscured inputs, ablations
+  and known-soluble controls.
+source_ids:
+- S-87a9761204c55dedb010f1a0ed9d589e
+independent: false
+limitations:
+- Only forward consequences justified by an exact identity. Variable multipliers are
+  never divided out.
+premise_claim_ids: []
+claim_ids:
+- C-f291eccd349659488f5d279c80d60e76

@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-c055877f68585efa82395fa055e9358f
+id: C-2d7c07f50135572696167d31358dffe1
+statement: The checker treats applicability of the field cancellation law as sufficient
+  for exclusion.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker treats applicability of the field cancellation law as sufficient
+        for exclusion.
+  provenance:
+    evidence_ids:
+    - E-c055877f68585efa82395fa055e9358f
+    source_ids:
+    - S-1446ba75921c54309a968c07d046898f
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

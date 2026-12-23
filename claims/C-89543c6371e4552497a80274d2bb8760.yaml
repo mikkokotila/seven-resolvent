@@ -1,0 +1,38 @@
+id: C-89543c6371e4552497a80274d2bb8760
+statement: Research report a74 · The final coverage review before import identified
+  one inquiry with 218 submissions, 552 reported claims, 114 native entries and an
+  interrupted literature review.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5f987b362b1a5a8bb7787033359862f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a74
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a74 · The final coverage review before import identified
+        one inquiry with 218 submissions, 552 reported claims, 114 native entries
+        and an interrupted literature review.
+  provenance:
+    evidence_ids:
+    - E-5f987b362b1a5a8bb7787033359862f9
+    source_ids:
+    - S-1fec7bd360ea5c4dbac55f31a4b4a6d1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-23T12:12:09.722Z / a74
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

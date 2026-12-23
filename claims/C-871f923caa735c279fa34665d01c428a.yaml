@@ -1,0 +1,36 @@
+id: C-871f923caa735c279fa34665d01c428a
+statement: 'Adynatos recorded UNKNOWN for ∀ d w z : ℤ, d%2=w%2 → d*(d^2+3*w^2)=4*(z^3+282)
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ebaea099c28a57e5bfb2799b4e9192f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for parity_282
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ d w z : ℤ, d%2=w%2 → d*(d^2+3*w^2)=4*(z^3+282)
+        → False'
+  provenance:
+    evidence_ids:
+    - E-ebaea099c28a57e5bfb2799b4e9192f8
+    source_ids:
+    - S-23d678566121594894be1c06f7ac0868
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 08c5bbdb1c9b55bd7ac943028d01f607dbaf3ff8aa5326566317bab22ace09f2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

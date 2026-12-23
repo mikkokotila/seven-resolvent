@@ -1,0 +1,37 @@
+id: C-1caaa237cb85553b8a5b1b9113e0eec4
+statement: Milfoil guidance at move 8 — The supplied review documents both cyclic
+  obstructions and a consistent triangle. Move 08 records the distinction and the
+  standing research workflow while preserving the earlier evidence files.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-b51570ac80da592d9cbc7d644355d4d8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 8. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A cyclic schema can still admit a global witness
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 8 — The supplied review documents both cyclic
+        obstructions and a consistent triangle. Move 08 records the distinction and
+        the standing research workflow while preserving the earlier evidence files.
+  provenance:
+    evidence_ids:
+    - E-b51570ac80da592d9cbc7d644355d4d8
+    source_ids:
+    - S-af321153019b517b833b9c5e702588fd
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:ea0b1461eaf3f5d53742d34e81da796b9161a65c65991d06b976457b73be4338
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

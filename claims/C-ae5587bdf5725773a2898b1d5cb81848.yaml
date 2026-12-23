@@ -1,0 +1,38 @@
+id: C-ae5587bdf5725773a2898b1d5cb81848
+statement: Milfoil guidance at move 22 — Yes. Once a matching certificate is validated,
+  the selector should stop refutation attempts confined to Godel.Derives. Preserve
+  modular facts for mixed integer proofs and keep the original integer goal open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-5a61a843415451f4a4b6588de7870716
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 22. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Prune only the certified modular refutation attempt
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 22 — Yes. Once a matching certificate is validated,
+        the selector should stop refutation attempts confined to Godel.Derives. Preserve
+        modular facts for mixed integer proofs and keep the original integer goal
+        open.
+  provenance:
+    evidence_ids:
+    - E-5a61a843415451f4a4b6588de7870716
+    source_ids:
+    - S-5c18caffc19b5c24b8b39414ccd7bc36
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:01be4fe8bd20bd4aef53c4c8f210e24c1c151a431fcd4177b8aeb45de78d2b23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

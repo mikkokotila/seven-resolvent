@@ -1,0 +1,11 @@
+id: R-6b973b1df7e65c5097a4aead66cd3598
+from: C-8f93cffc41b05b64b7fbe7845cd7a792
+to: C-738810cf756b5287be4cc231be965817
+type: dependency
+spec: structural:strong:outward
+reason: The inspected explicit norm criterion is for geometric divisors rather than
+  the requested arithmetic ideal characters, so it cannot fill the definition gap.
+uncertainty: medium
+evidence_ids:
+- E-98c33a251d285daa9683f31d9b7e2795
+state: active

@@ -1,0 +1,12 @@
+id: E-5e489778d40c578e84abae36372ca3e1
+kind: statement
+summary: Record the scoped result and the unresolved exact obstruction in one short
+  note.
+source_ids:
+- S-77bcadf66d335ee6b2aa112e2f2eb0bb
+independent: false
+limitations:
+- Historical response to move 96. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1c42555beab6520e9e7c9bfef855e920

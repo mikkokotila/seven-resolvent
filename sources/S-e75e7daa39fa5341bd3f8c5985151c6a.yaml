@@ -1,0 +1,25 @@
+id: S-e75e7daa39fa5341bd3f8c5985151c6a
+kind: model
+title: The full projection excludes no additional candidates
+uri: null
+date: '2026-12-21'
+locator: sha256:dfcaa9a0c7f7e964afeccf3f2ae5a52066bdbefdfc098956aa26f5413540f490
+excerpt: 'Under the stated no-rational-root hypothesis, the full projection test preserves
+  the original divisibility constraints. Its potential benefit is making exclusions
+  easier to discover or certify.
+
+  Adynatos move 13, 2026-12-21. Four supplied records are indexed separately in adynatos/evidence-13.md
+  with Resolvent 1.5 envelope references. Direct search reportedly returned UNKNOWN
+  throughout. Under the no-rational-root hypothesis, limit13 identifies the full projection
+  package with the original divisibility constraints. Simultaneous false positives
+  remain hypothetical, including (−91,−79,74) for 114. Dual-checker validation remains
+  unconfirmed. All seven denominator-one questions remain open.
+
+  The two directions of the equivalence reported in limit13, applied separately to
+  each pair sum of the same triple. The no-rational-root hypothesis is required for
+  the stated bound.
+
+  The admission supplies no completed Lean and Nanoda verification of all seven universal
+  inequalities and their simultaneous false positives. The proposed triple (−91,−79,74)
+  for 114 remains an unverified candidate.'
+access: inspected

@@ -1,0 +1,11 @@
+id: E-083cf533c26458d79894605f43ceadce
+kind: statement
+summary: Results by export, case, status and theorem · [["audit143","114","PROVED","SignedCubes.ProjectionTrial.projection_114"]]
+source_ids:
+- S-abc970a095065dc280a9228dba856731
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3c21e3bf4f7256b2bc05b6f055810521

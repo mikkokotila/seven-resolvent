@@ -1,0 +1,43 @@
+id: C-9a55e3080989561a846c8905124ea0da
+class: derived_inference
+statement: For rational coordinates (x,y,z,w) satisfying the Cassels–Guy equation
+  5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 displayed in Elsenhans and Jahnel (2012; inspected
+  2011 preprint), Remark 1.10, put K_a = Q(cuberoot(90)), a = x + cuberoot(90^2)y/15,
+  K_b = Q(cuberoot(30)), and b = z + cuberoot(30)w/3; then 5 N_{K_a/Q}(a) + 9 N_{K_b/Q}(b)
+  = 0.
+uncertainty: medium
+evidence_ids:
+- E-882612d014e05f09b68b59113e431016
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For rational coordinates (x,y,z,w) satisfying the Cassels–Guy equation
+        5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 displayed in Elsenhans and Jahnel (2012; inspected
+        2011 preprint), Remark 1.10, put K_a = Q(cuberoot(90)), a = x + cuberoot(90^2)y/15,
+        K_b = Q(cuberoot(30)), and b = z + cuberoot(30)w/3; then 5 N_{K_a/Q}(a) +
+        9 N_{K_b/Q}(b) = 0.
+  provenance:
+    evidence_ids:
+    - E-882612d014e05f09b68b59113e431016
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

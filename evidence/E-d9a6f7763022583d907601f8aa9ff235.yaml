@@ -1,0 +1,14 @@
+id: E-d9a6f7763022583d907601f8aa9ff235
+kind: derivation
+summary: PR 46, fb7f5ed, contains the order adjustment, small-field discriminant and
+  class certificates, and two Single proofs. All eight final statements compiled in
+  the fresh run. The index-two example uses T³=2 with generator T², independently
+  of the index-three case.
+source_ids:
+- S-b9865bf7567158448313fc0372ef2339
+independent: false
+limitations:
+- Nanoda and regression runs pending.
+premise_claim_ids: []
+claim_ids:
+- C-04466805e5d05a0b89f49da0ee1695f2

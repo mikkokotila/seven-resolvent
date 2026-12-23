@@ -1,0 +1,12 @@
+id: E-f33a5feeb1b15a18a6b0a877afe86a37
+kind: derivation
+summary: Touching equality at zero, a vanishing divisor and an exact polynomial quotient
+  all stayed UNKNOWN.
+source_ids:
+- S-bbee14ef29655775a306c02558e65c41
+independent: false
+limitations:
+- Regression sample only.
+premise_claim_ids: []
+claim_ids:
+- C-768d3f5860c158669174e690ee56c76c

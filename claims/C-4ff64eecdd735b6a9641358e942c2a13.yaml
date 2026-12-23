@@ -1,0 +1,44 @@
+id: C-4ff64eecdd735b6a9641358e942c2a13
+class: derived_inference
+statement: Atserias and Dalmau’s manuscript dated 2005-09-02 defines a Duplicator
+  certificate with p pebbles for a finite Boolean conjunctive normal form formula
+  F as a nonempty family H of partial assignments, each assigning at most p variables
+  and falsifying no input clause, closed under restriction, such that every member
+  assigning fewer than p variables extends within H to each requested variable.
+uncertainty: medium
+evidence_ids:
+- E-3525b511bc4b5efca343c61a129e0477
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Dalmau’s manuscript dated 2005-09-02 defines a Duplicator
+        certificate with p pebbles for a finite Boolean conjunctive normal form formula
+        F as a nonempty family H of partial assignments, each assigning at most p
+        variables and falsifying no input clause, closed under restriction, such that
+        every member assigning fewer than p variables extends within H to each requested
+        variable.
+  provenance:
+    evidence_ids:
+    - E-3525b511bc4b5efca343c61a129e0477
+    source_ids:
+    - S-f2759a62bac1542d9484ce39be534743
+    - S-d6fdad9c779c5f2790351bad0656b1f0
+    - S-2aaed135642158de9b990dfd7c7fcccb
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

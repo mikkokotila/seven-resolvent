@@ -1,0 +1,11 @@
+id: E-89f4bcfa93f557608f042298287a8b66
+kind: statement
+summary: What is supported independently of the ideal-class proof?
+source_ids:
+- S-c96769adde9154859eef9d581d09b738
+independent: false
+limitations:
+- Historical response to move 195. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-dddb19591ba7547f9d2dadb1d9acb9b8

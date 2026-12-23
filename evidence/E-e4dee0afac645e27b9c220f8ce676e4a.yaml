@@ -1,0 +1,11 @@
+id: E-e4dee0afac645e27b9c220f8ce676e4a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit147","commonPrime_2_10","PROVED","commonPrime_2_10"]]
+source_ids:
+- S-27b0ebf92ecc5c3f99b3baca313098ed
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-19412f6400b35f129ff190f1834e2552

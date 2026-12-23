@@ -1,0 +1,11 @@
+id: E-f607baac44dd54d29595ee5f13c97c79
+kind: derivation
+summary: The same family exclusion coexists with (-5)^3+4^3+4^3=3
+source_ids:
+- S-bb94f8e64bd057a582524c48c1d79b92
+independent: false
+limitations:
+- Disproves inference from a blocked family to surface-wide impossibility.
+premise_claim_ids: []
+claim_ids:
+- C-dc39c1da40605560a39ec9bb6bb70f8a

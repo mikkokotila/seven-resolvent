@@ -1,0 +1,33 @@
+id: C-a5641c30888953f591b8aa3a8d09fb6f
+statement: Adynatos recorded PROVED for ThreeCubes.Escapes 114
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b936ec89182554e8b57502d26c0f9cee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for ThreeCubes.Escapes 114
+  provenance:
+    evidence_ids:
+    - E-b936ec89182554e8b57502d26c0f9cee
+    source_ids:
+    - S-4144c1ffa2d253d0ae59a0145250bab5
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6aab0925c3837d3ff7c01ffacdc8a86fc0ea833b1e83045c82fb1a0e34c5ed4e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

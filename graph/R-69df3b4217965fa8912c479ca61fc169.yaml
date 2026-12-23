@@ -1,0 +1,13 @@
+id: R-69df3b4217965fa8912c479ca61fc169
+from: C-7546d55b839258b9aa00146ea060634f
+to: C-02612043e7c25e57b69d095d3e5d85d8
+reason: Proposed by the unfinished source review. The proof of Proposition 8.11 explicitly
+  uses the nonzero constant global invariant sum to make the integral Brauer-Manin
+  set empty and exclude integral points.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b76a3625b95b5dba9607863457dc90d1
+- E-45606542bb385d67a25414bd006068cb
+state: active

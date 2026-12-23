@@ -1,0 +1,10 @@
+id: Q-e97d5d96214e557e98e360c8cbca64dd
+question: What statement is safe to make for each of the seven unconditionally, with
+  no assumption that it has integer solutions?
+claim_ids:
+- C-a807fb2038f2529da7bda9a5f8d97bff
+- C-89fc7b0705a356e8a676551d403bf709
+- C-3a4082e4d7165b8ca3429c40d1e989a1
+- C-8ea0ca39c1f0546a877847a7956d1c08
+- C-4295201acb315493962c5edb0d477eff
+state: open

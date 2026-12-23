@@ -1,0 +1,36 @@
+id: C-3a741b9ec3f65fa7afe5c6fa905a07e1
+statement: 'Adynatos f421494 · feat: certify proportional quadratic root exclusions
+  and spacing bounds (#21)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a4acc99127d6520a9bffb0a5fb5c6129
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos f421494 · feat: certify proportional quadratic root exclusions
+        and spacing bounds (#21)'
+  provenance:
+    evidence_ids:
+    - E-a4acc99127d6520a9bffb0a5fb5c6129
+    source_ids:
+    - S-4b30ea467b84537d8e9f3430fa3f2922
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - f42149416c33db583a07955b5a1fd8965ff2d286
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-e315b3d7650052cb97c3146cee7954af
+kind: statement
+summary: The earlier report called all nine misses established impossibilities. That
+  assessment was too strong for q = 71 and is superseded by the source and local checks.
+source_ids:
+- S-53fc944bf042597f9043e16a86c59e07
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-4054068160e1584cad5d130b7fc75c9b

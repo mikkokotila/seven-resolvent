@@ -1,0 +1,11 @@
+id: R-ca9a52fcef9b5f4489ef1ae5a8f7ec32
+from: C-3328aa52da8e5df9a1b8a21add3c0aa7
+to: C-c0a0ce3e4bb5520e8fa34bcde54596f9
+type: dependency
+spec: structural:strong:outward
+reason: The graph-width theorem excludes width at most k whenever k<e(G), providing
+  the obstruction to which the game characterization is applied.
+uncertainty: medium
+evidence_ids:
+- E-8c5515b8e40653bba4b690f232193bae
+state: active

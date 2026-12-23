@@ -1,0 +1,35 @@
+id: C-07b590740c8c5542858c4b5208f7468a
+class: derived_inference
+statement: Colliot-Thélène and Wittenberg (2012) recall Ryley’s result that every
+  rational number a can be written as x³+y³+z³ with x,y,z rational.
+uncertainty: medium
+evidence_ids:
+- E-22812bcfdc3b5b5282ed9caf7e8471b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Colliot-Thélène and Wittenberg (2012) recall Ryley’s result that every
+        rational number a can be written as x³+y³+z³ with x,y,z rational.
+  provenance:
+    evidence_ids:
+    - E-22812bcfdc3b5b5282ed9caf7e8471b5
+    source_ids:
+    - S-740cf201e4e258babe55f45fb264a0cf
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

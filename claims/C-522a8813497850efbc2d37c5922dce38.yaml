@@ -1,0 +1,33 @@
+id: C-522a8813497850efbc2d37c5922dce38
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, y^4=x^8+2*x+25 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a34caa1e6e9f59509b1900ebaccf8273
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for octic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, y^4=x^8+2*x+25 → False'
+  provenance:
+    evidence_ids:
+    - E-a34caa1e6e9f59509b1900ebaccf8273
+    source_ids:
+    - S-47656e828759547d818d520a39762f00
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 460c30b336cf8083f4d0c1766030009f628702ff28a386c3b5946872e5c71418
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

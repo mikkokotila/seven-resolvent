@@ -1,0 +1,15 @@
+id: E-bdbeca0fbdd65ce1aa1254e26df72d6a
+kind: derivation
+summary: Lean accepted Offset.unbounded parameterized by a checked finite plan. It
+  proves arbitrarily large signed coordinates on which a compatible binary model exists
+  but every integer pair is excluded. Sample finite plan checks at 114 and 921 passed
+  Lean's kernel. Python candidates have been found at all seven targets and the represented
+  levels 3 and 6.
+source_ids:
+- S-19f44f0b26d95d138813315d599c5ee2
+independent: false
+limitations:
+- No validation claim for remaining instances before full export.
+premise_claim_ids: []
+claim_ids:
+- C-61e99a94af66515dbf14d79a889548a4

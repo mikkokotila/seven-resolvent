@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-e73be45f15945fecbae2cf0e610531c2
+id: C-59cdf1cd61e857bd8d43e1be220afbf1
+statement: Complete proofs concentrate on familiar pairings despite independently
+  established applicability of the alternative pairings.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Complete proofs concentrate on familiar pairings despite independently
+        established applicability of the alternative pairings.
+  provenance:
+    evidence_ids:
+    - E-e73be45f15945fecbae2cf0e610531c2
+    source_ids:
+    - S-14cde3bc758858db829b81b31cbb404b
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:040f0c712e9410e8e5d91b7c323b66a5ac207e9d68a28a0dc3d669bbd45f067c#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

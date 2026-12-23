@@ -1,0 +1,11 @@
+id: S-45ef2b61499b51e29f7f257bfe228752
+kind: reasoning
+title: Finite agreement test
+uri: null
+date: null
+locator: Planned godel/Density.lean on top of Scope.lean
+excerpt: For any compatible family of solutions for a target and any positive modulus
+  M, one can find another compatible family agreeing modulo M (hence on all its divisors)
+  admitting no ordinary integer lift. Use a rational representation with one noninteger
+  coordinate, keep the old family on primes of Md and use the rational point elsewhere.
+access: inspected

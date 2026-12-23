@@ -1,0 +1,16 @@
+id: E-933362aa6bf658dda8b81109ef750917
+kind: derivation
+summary: The joint experiment passed Lean and Nanoda including independent recheck,
+  18 roots and 4298 declarations. The same projection certified all targets 4 and
+  5 modulo 9. For 114,390,627,633,732,921,975 it certified the exact equivalence with
+  the remaining region, including the original equation, absolute total above 48 and
+  all retained filters. All seven remain UNKNOWN. Target 3 had its known solution
+  just outside. Target 6 stayed open even inside.
+source_ids:
+- S-9af1426ce3b65781930717ee22927778
+independent: false
+limitations:
+- Only the two controls close over unrestricted cube triples.
+premise_claim_ids: []
+claim_ids:
+- C-82787a5727b6521095a05b07f4663ed5

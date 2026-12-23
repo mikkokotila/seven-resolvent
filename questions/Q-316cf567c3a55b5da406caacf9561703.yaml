@@ -1,0 +1,9 @@
+id: Q-316cf567c3a55b5da406caacf9561703
+question: What caveat is needed if r or the auxiliary test modulus can change after
+  z is chosen? One sentence.
+claim_ids:
+- C-2a2f963246085c2180926946dfa2becd
+- C-661ee2092a095db4b86ef41a8737e0bc
+- C-891961837f8a5135a688a5309f9af7f4
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

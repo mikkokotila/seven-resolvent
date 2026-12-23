@@ -1,0 +1,18 @@
+id: E-e789d1914cb55775897daf654cb974c0
+kind: external
+summary: In the noncube case the known cyclic Brauer quotient means that cancelling
+  A suffices for orthogonality to the full group.
+source_ids:
+- S-5c1e5a392bae5357addcaa2c3d425de0
+- S-c4b8b98c99ec5df78ddebb871fa36131
+- S-b07602857dfd58d2a2bfa1b6914d701d
+- S-e2019dd119af560f8cdb1616d55c4ffe
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E14. The no-obstruction theorem reuses the
+  same group computation, local-solubility lemma and surjectivity result as E11–E15.'
+premise_claim_ids:
+- C-45bdd1ef3e20548fb22298fe2c67f3c8
+claim_ids: []

@@ -1,0 +1,39 @@
+id: C-b7e0392b37f05ee58ee2808e36972be5
+statement: Milfoil guidance at move 207 — Report 16/17 as automatic proof discovery
+  on the fixed benchmark using two supplied cancellation laws, with repeat replay
+  pending. Both frozen within-family trials returned UNKNOWN, leaving independent
+  law discovery and broader transfer unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-349da61aaba75928809b80b070af4c5a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 207. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: 16/17 establishes benchmark automation within a defined scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 207 — Report 16/17 as automatic proof discovery
+        on the fixed benchmark using two supplied cancellation laws, with repeat replay
+        pending. Both frozen within-family trials returned UNKNOWN, leaving independent
+        law discovery and broader transfer unestablished.
+  provenance:
+    evidence_ids:
+    - E-349da61aaba75928809b80b070af4c5a
+    source_ids:
+    - S-e8fefb817cd654a0b9f3667833931e59
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:64de493f7453030d427434b97adf2e65a5873bbc56a964ee65a593e76b9b6d44
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

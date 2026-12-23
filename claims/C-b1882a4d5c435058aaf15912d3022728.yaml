@@ -1,0 +1,41 @@
+id: C-b1882a4d5c435058aaf15912d3022728
+class: decision
+statement: Test automatic discovery from unannotated integer polynomials. Supply no
+  reductions, target names, or intermediate identities. Check independent transformations
+  and inputs with known solutions. Attempt exact unbounded refutations before partial
+  results. Ask Canary for a focused review on eliminating variables with a verified
+  link to the original problem.
+uncertainty: medium
+evidence_ids:
+- E-681161a0295f532490a5afb8952932cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed experiment after a1fe564
+    observed: {}
+  outcome:
+    name: Plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test automatic discovery from unannotated integer polynomials. Supply
+        no reductions, target names, or intermediate identities. Check independent
+        transformations and inputs with known solutions. Attempt exact unbounded refutations
+        before partial results. Ask Canary for a focused review on eliminating variables
+        with a verified link to the original problem.
+  provenance:
+    evidence_ids:
+    - E-681161a0295f532490a5afb8952932cd
+    source_ids:
+    - S-e7913dffb62c5db697e39c4e02dc40b8
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Original mathematical input vs hand-written research/refutation/Bridges.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

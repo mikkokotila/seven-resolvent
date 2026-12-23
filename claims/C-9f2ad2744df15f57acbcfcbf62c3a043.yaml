@@ -1,0 +1,37 @@
+id: C-9f2ad2744df15f57acbcfcbf62c3a043
+statement: Milfoil guidance at move 52 — The reported proof excludes every integer
+  pair at k = 114, z = −937. The separate unbounded construction excludes selected
+  sums. All seven original targets remain UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0b1e984276ac547f8d70a3fbc0767522
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 52. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Fixed-coordinate proof complete, universal coverage open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 52 — The reported proof excludes every integer
+        pair at k = 114, z = −937. The separate unbounded construction excludes selected
+        sums. All seven original targets remain UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-0b1e984276ac547f8d70a3fbc0767522
+    source_ids:
+    - S-2b8ad951abaa57ceb55f34630158ae25
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:127530a7eb523a6b93e242093af3223c8e47e1ad49f34633c020fe4522f94441
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

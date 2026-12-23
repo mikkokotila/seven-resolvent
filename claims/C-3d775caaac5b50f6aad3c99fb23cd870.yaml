@@ -1,0 +1,38 @@
+id: C-3d775caaac5b50f6aad3c99fb23cd870
+class: derived_inference
+statement: A temporary git archive of 15b7e09 changed the first 114 numerator from
+  19 to 20. Lean rejected 20^3+(-36)^3+35^3=114*3^3 as false in Case0.lean. The job
+  exited nonzero and the target output was absent.
+uncertainty: medium
+evidence_ids:
+- E-8ed9ca6633e15cf196f7cc9d585621aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the isolated mutation in godel/audit_replay.py.
+    observed: {}
+  outcome:
+    name: Witness corruption test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A temporary git archive of 15b7e09 changed the first 114 numerator from
+        19 to 20. Lean rejected 20^3+(-36)^3+35^3=114*3^3 as false in Case0.lean.
+        The job exited nonzero and the target output was absent.
+  provenance:
+    evidence_ids:
+    - E-8ed9ca6633e15cf196f7cc9d585621aa
+    source_ids:
+    - S-158224dc01c651fe9befa5cf9a039938
+    derivation:
+      kind: calculated
+      method: Run in clean archived checkout and assert the failure reason and missing
+        output
+      inputs:
+      - godel/mutation.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,30 @@
+id: S-5f6fbcbb41735b55a9907dd250718963
+kind: model
+title: Density of nonlifts cannot justify global exclusion
+uri: null
+date: '2026-12-21'
+locator: sha256:20f4c46faef216501bf9d105427b8c09c9934410ac8e1a77137c5c6b9d56cfaf
+excerpt: 'The reported soluble controls at k=3 and 6 show that dense nonlifting families
+  can coexist with integer solutions. The selector should close only the cases covered
+  by its proof.
+
+  Adynatos move 26, Gödel phase, 2026-12-21. The four supplied records dense26, control26,
+  adaptive26 and record26 are indexed in adynatos/evidence-26.md with their Resolvent
+  1.5 envelope references. Density and soluble controls advance move 25 to externally
+  reported formal results. Adaptive indistinguishability remains an informal consequence.
+  Recommend restricting exclusions to their proved scope and testing identical finite
+  transcripts against opposite liftability outcomes. No independent replay or experiment
+  occurred. All seven denominator-one questions remain UNKNOWN.
+
+  Recommended proof obligations for the selector. Each conclusion is restricted to
+  the domain its certificate covers.
+
+  Use k=3 and k=6. Present identical finite residue answers from a liftable family
+  and a matching nonlifting family. The selector must withhold a liftability verdict
+  from those answers alone. Supply the integer witness separately and require it to
+  establish existence even after the nonlifting evidence is admitted.
+
+  Use the growing equation from move 24 as the complementary control. Withhold its
+  universal exclusion certificate, then restore it. Only the complete certificate,
+  together with the integer correspondence, should authorize global exclusion.'
+access: inspected

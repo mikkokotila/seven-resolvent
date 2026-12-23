@@ -1,0 +1,15 @@
+id: Q-5a332eaa2d8c5139acdf1bf98a9d6d58
+question: What needs checking beyond the finite field counting step before this would
+  rule out a method on every branch?
+claim_ids:
+- C-bb1123a6a2875a8ca0cb7c40127067ae
+- C-dd3896678c365f30a48a229410a6414f
+- C-a4121568cd155d358b82785e1563d173
+- C-279c769dac0b5416879509a4ab4bf172
+- C-8faada3dca205a55bf87bf1f1feb76ec
+- C-49ed0dbad3ba5f10b33ad8f130a96798
+- C-b6f02751425c52659aaee54e93bd9f67
+- C-3bde6075870a5d2fbaeb0033a9a3ca7a
+- C-9c8d2b79a42d540094f2f50d4ab573c7
+- C-e57de0ed729355868f077e6eb8ca48f4
+state: open

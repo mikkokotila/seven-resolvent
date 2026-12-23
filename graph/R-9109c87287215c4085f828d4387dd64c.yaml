@@ -1,0 +1,11 @@
+id: R-9109c87287215c4085f828d4387dd64c
+from: C-9aa6047f8bda559881176856754c6cd8
+to: C-9a55e3080989561a846c8905124ea0da
+type: dependency
+spec: structural:strong:outward
+reason: The computed norms reduce the remaining zero-coordinate case to the source
+  cubic equation.
+uncertainty: medium
+evidence_ids:
+- E-ada2e529aa745c70907df75daee20534
+state: active

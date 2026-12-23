@@ -1,0 +1,36 @@
+id: C-31ca1887ac2750a6badf98b62e734adb
+statement: Research report a2 · TwoPhaseLocking and LastZero were candidate Petri-net
+  benchmark systems.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a998c0c2adc65ac7ba3332fdee8b7b63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a2 · TwoPhaseLocking and LastZero were candidate Petri-net
+        benchmark systems.
+  provenance:
+    evidence_ids:
+    - E-a998c0c2adc65ac7ba3332fdee8b7b63
+    source_ids:
+    - S-a0f42e25219e5bf8aa6402ae49c3404e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:03:26.115Z / a2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

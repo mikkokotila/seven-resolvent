@@ -1,0 +1,10 @@
+id: S-7200c46190485ce595ee1049877181ab
+kind: reasoning
+title: Minkowski bound
+uri: null
+date: null
+locator: Mathlib/NumberTheory/NumberField/ClassNumber.lean
+excerpt: We can also certify the numerical cutoff for any degree, number of complex
+  places and upper discriminant bound by natural arithmetic with 3.14 below pi. Applications
+  should cover degree 9 at 599 and 388, and smaller unrelated fields.
+access: inspected

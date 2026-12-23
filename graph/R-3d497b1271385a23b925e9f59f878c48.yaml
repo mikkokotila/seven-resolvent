@@ -1,0 +1,12 @@
+id: R-3d497b1271385a23b925e9f59f878c48
+from: C-4a591d2a53055618a242003287bcf59c
+to: C-32f03380e00553798b376651a3be0adf
+type: dependency
+spec: structural:strong:outward
+reason: 'C14 is needed for the explicit mathematical inference in C15. Substitute
+  p=3 into the source formula: (p-1)p=6, p+k p^2=3+9k, (1+p)^p=64 and the nontrivial
+  second root of unity is -1.'
+uncertainty: medium
+evidence_ids:
+- E-11e54df87c7e5a798cca523bd81a7b22
+state: active

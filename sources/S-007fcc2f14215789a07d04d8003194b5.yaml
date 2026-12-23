@@ -1,0 +1,10 @@
+id: S-007fcc2f14215789a07d04d8003194b5
+kind: publication
+title: 'Bell-Kochen-Specker theorem: A proof with 18 vectors'
+uri: https://arxiv.org/abs/quant-ph/9706009
+date: null
+locator: Abstract
+excerpt: The Bell–Kochen–Specker proof by Cabello, Estebaranz and García Alcaine uses
+  18 four-dimensional vectors. Our distinct proposed benchmark generates 24 canonical
+  integer directions and checks orthogonality directly in Lean.
+access: inspected

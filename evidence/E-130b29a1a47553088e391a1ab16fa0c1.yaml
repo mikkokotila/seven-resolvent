@@ -1,0 +1,20 @@
+id: E-130b29a1a47553088e391a1ab16fa0c1
+kind: external
+summary: The source distinguishes integer-valued rational-coefficient polynomials
+  and simultaneous joint intersectivity. The present compactness theorem is explicitly
+  restricted to integer coefficients and simultaneous roots.
+source_ids:
+- S-61b97c349fe255ca8ef3c37c41a6538c
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-1e49956e564652f8a99ee7a073c93a06
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The coefficient convention
+  and joint-intersectivity definition come from the same Bergelson-Leibman-Lesigne
+  investigation as E11-E12. This is useful scope evidence, not an additional counterexample
+  study.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-9e63ffda9f425c7485fb3d0de58c1435

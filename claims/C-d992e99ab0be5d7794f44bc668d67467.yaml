@@ -1,0 +1,36 @@
+id: C-d992e99ab0be5d7794f44bc668d67467
+statement: Adynatos recorded PROVED for Adynatos.Tangent.ExampleStep (1,1,1) (190)
+  (6,-3,1) (0,0,1) (4,5,1)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c822e03b098c548dae2a1bf2a737addb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for step_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.ExampleStep (1,1,1) (190)
+        (6,-3,1) (0,0,1) (4,5,1)
+  provenance:
+    evidence_ids:
+    - E-c822e03b098c548dae2a1bf2a737addb
+    source_ids:
+    - S-f9397e981a82500a9e60a343e51e5aaf
+    - S-7cd12ccd3faa5f14846b1b39157242bb
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d0350f07f3af86ab9279eec2216318e01b7e44bdaf788ab8c68dba2336e3351b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

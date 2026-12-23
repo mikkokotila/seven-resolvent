@@ -1,0 +1,37 @@
+id: C-1ffc002ec2a552829fba1d57e555f83a
+statement: Milfoil guidance at move 148 — Use a³=2, c³=5 and b=ac at p=2. The prescribed
+  images of a and b are both zero, so their product relation cannot distinguish the
+  valid relative root from the invalid one.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-765099d6a30b5b4cab317dc1c5c39aa5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 148. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Use p=2 to expose an invalid root quotient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 148 — Use a³=2, c³=5 and b=ac at p=2. The prescribed
+        images of a and b are both zero, so their product relation cannot distinguish
+        the valid relative root from the invalid one.
+  provenance:
+    evidence_ids:
+    - E-765099d6a30b5b4cab317dc1c5c39aa5
+    source_ids:
+    - S-fbf45ec4a6375f329662a74b32c25d06
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0374b2973f4414af9352ae78956d7d9605504850c77e9dfacdaced3453e573d4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

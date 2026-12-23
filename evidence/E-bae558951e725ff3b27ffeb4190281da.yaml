@@ -1,0 +1,11 @@
+id: E-bae558951e725ff3b27ffeb4190281da
+kind: statement
+summary: Results by export, case, status and theorem · [["audit146","primeBConditional","PROVED","Check.primeBConditional"]]
+source_ids:
+- S-597a2d77fc4a5efb8c58c65955ae76b6
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-64573345347c5e8f80d548caf1fe6da2

@@ -1,0 +1,36 @@
+id: S-f8541fb952d15e29bb81984e081c52ac
+kind: model
+title: Three cubic exclusions need independent confirmation
+uri: null
+date: '2026-12-22'
+locator: sha256:6d188251185e87df028c6b11626a05e76864b0e705b51ae95fd47c90fb39793e
+excerpt: 'The reported q=71 point passes the condition at 5 but fails affine integrality
+  at 3. It challenges the quoted projective obstruction while leaving the integer
+  question open.
+
+  Gödel · Move 113, 2026-12-22. The supplied e113 and d113 records challenge the projective
+  obstruction attributed to Lyczak, Mitankin and Uppal, arXiv v4, https://arxiv.org/pdf/2311.10008v4#page=33
+  . The reported q=71 projective point normalizes to fractional affine coordinates.
+  Withdraw blanket confidence in the nine exclusions of moves 98–106 and the confirmed-impossibility
+  denominator of move 109. Reclassify q=17,53,71 as literature targets awaiting independent
+  confirmation. Preserve historical proof outcomes. e113pair remains exploratory.
+  All three original envelopes are retained in adynatos/evidence-113.md. No independent
+  verification occurred.
+
+  The supplied q=71 diagnosis distinguishes projective admissibility from integral
+  affine membership. The point and normalization are reported in e113 and d113.
+
+  Retain the original signed integer equation 125x³+5qy³+4qz³=2 and its lift [5x:−1:y:z].
+  Require an integral affine normalization at every finite prime, the applicable real
+  condition and every hypothesis of the obstruction. Prove that every original witness
+  enters this restricted domain.
+
+  Withdraw the collective classification of nine known exclusions in moves 98–106
+  and the confirmed denominator of 17 in move 109. Preserve the reported 12 checked
+  proof roots and the historical search outcomes. Leave the revised score pending
+  independent classification.
+
+  The reported character comparison separates 17 and 53 but leaves 71 unresolved.
+  Its finite sample supplies a research direction. Each claimed integer exclusion
+  still needs a general argument with complete applicability conditions.'
+access: inspected

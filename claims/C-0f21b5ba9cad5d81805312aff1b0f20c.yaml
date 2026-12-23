@@ -1,0 +1,36 @@
+id: C-0f21b5ba9cad5d81805312aff1b0f20c
+class: derived_inference
+statement: Combined with standard functoriality and rational reciprocity, the constancy
+  of Prop 8.3 implies a nonempty integral BM set contrary to Prop 8.11 at q=71.
+uncertainty: medium
+evidence_ids:
+- E-e138177712ef5f0faf06c12bc23c744d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - v4, l=2,p=5,q=71
+    observed: {}
+  outcome:
+    name: Scope conflict
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Combined with standard functoriality and rational reciprocity, the constancy
+        of Prop 8.3 implies a nonempty integral BM set contrary to Prop 8.11 at q=71.
+  provenance:
+    evidence_ids:
+    - E-e138177712ef5f0faf06c12bc23c744d
+    source_ids:
+    - S-fd4c08a6613a5571b933f555eaeccc12
+    derivation:
+      kind: calculated
+      method: Keep real and every other local point rational and change only component
+        at 3.
+      inputs:
+      - transfer/IntegralPatch.lean and LMU 8.3,8.11
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

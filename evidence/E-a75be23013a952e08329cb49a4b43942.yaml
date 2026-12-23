@@ -1,0 +1,14 @@
+id: E-a75be23013a952e08329cb49a4b43942
+kind: external
+summary: Canary final audit exported 26 scoped claims after corrections. This batch
+  covers the middle nine records including the prime family, invariant reports and
+  map correction.
+source_ids:
+- S-264b2e0dd6d95ea596a7c916b3f9f210
+independent: false
+limitations:
+- The q=71 arithmetic contradicts the uniform projective assertion. Attribution only
+  for that claim, no independent verification of the full proof.
+premise_claim_ids: []
+claim_ids:
+- C-b0d2c077edd05d80b58941537336389b

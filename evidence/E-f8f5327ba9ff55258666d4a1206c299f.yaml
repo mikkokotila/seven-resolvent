@@ -1,0 +1,15 @@
+id: E-f8f5327ba9ff55258666d4a1206c299f
+kind: derivation
+summary: Five of nine previous misses now have original engine proofs. Six cases have
+  established impossibility arguments, two have proposed corrections and an independent
+  written argument, and for q=71 this particular global invariant cancels. No ordinary
+  target is solved by these findings. The next shared obligation is certifying the
+  local-to-principal passage and all field-specific hypotheses.
+source_ids:
+- S-3f4954f99a5152d8bce77e97610ce711
+independent: false
+limitations:
+- No assertion of an integer witness or open status in the literature for 71
+premise_claim_ids: []
+claim_ids:
+- C-bf72132aec0756e3b92380281ab58f67

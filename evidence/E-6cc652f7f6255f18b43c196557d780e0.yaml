@@ -1,0 +1,15 @@
+id: E-6cc652f7f6255f18b43c196557d780e0
+kind: derivation
+summary: The unrestricted equal-norm test masked an extra relation in the Cassels–Guy
+  case. Restricting to matched norm-prime generators reveals a nontrivial relation
+  on the d=6 and d=2 unit coordinates mod 3 and 9 respectively. A universal F3 linear
+  kernel search recovers candidates from primes up to 31.
+source_ids:
+- S-7fad1f463dd053bea2d79b33020d170b
+independent: false
+limitations:
+- Finite computations only. The original observation for unrestricted norms still
+  holds.
+premise_claim_ids: []
+claim_ids:
+- C-d4f9f3a8dc15546b838623c0f6ef1595

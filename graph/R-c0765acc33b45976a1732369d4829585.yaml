@@ -1,0 +1,11 @@
+id: R-c0765acc33b45976a1732369d4829585
+from: C-33220bd29d50581fbca974b61931a240
+to: C-0af45f196138561ea73cdf4e1ad80443
+type: dependency
+spec: structural:strong:outward
+reason: The local-solubility proof uses the chart isomorphism over Z[1/5]; the compatible
+  coordinate substitution supplies that isomorphism for the printed equations.
+uncertainty: medium
+evidence_ids:
+- E-32dbfce61b655ee18c65924c7f2b77a6
+state: active

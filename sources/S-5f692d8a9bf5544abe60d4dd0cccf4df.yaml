@@ -1,0 +1,9 @@
+id: S-5f692d8a9bf5544abe60d4dd0cccf4df
+kind: conversation
+title: Replay
+uri: null
+date: null
+locator: godel/replay.py --scope
+excerpt: Removed two redundant proof steps after a rewrite had closed their goals.
+  Preserved the first proof export and created a distinct second scope export.
+access: inspected

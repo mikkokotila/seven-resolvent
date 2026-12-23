@@ -1,0 +1,33 @@
+id: S-319671e4b68357b88e1b7bb10cf61d70
+kind: model
+title: Gödel · A single missed square defeats a fixed-offset certificate
+uri: null
+date: '2026-12-22'
+locator: sha256:1b25c58dd37277384bcbf1674278ac99fab54e4735758531da86c0008517f59e
+excerpt: 'A finite divisor list can still leave infinitely many parameter values on
+  each fiber. One missed admissible square invalidates the claimed exclusion, even
+  when every tested value and both eventual tails pass.
+
+  Gödel · Move 91, 2026-12-22. Decision d91 proposes fixed-offset discovery for an
+  affine total and cubic numerator. Require justified divisor transfer, exhaustive
+  admissible fibers, exact quotient binding and complete integer parameter coverage.
+  A missed square at a boundary is the priority falsification control. Fixed offsets
+  leave the complement unresolved. Move 90 source replay, target lifts and Nanoda
+  remain pending. All seven denominator-one goals remain UNKNOWN. The original envelope
+  and limitations are preserved by reference in adynatos/evidence-91.md.
+
+  Recommended proof obligations for d91. Every reachable branch requires its own discharge
+  before the fixed-offset claim can close.
+
+  Require checked transfer from qu∣R(h) to qu∣R(t). The offset being a multiple of
+  u alone leaves the factor q unjustified. Handle qu=0 and R(t)=0 separately before
+  relying on finite divisor enumeration.
+
+  For every admissible u, retain the exact quotient quQ=R(h). Cover every permitted
+  n with a checked exclusion, including the finite remainder, transition points and
+  unbounded tails. Preserve equality at either square endpoint.
+
+  Choose an independently certified admissible square at the transition between a
+  finite check and a symbolic tail. Require the checker to preserve that candidate
+  and reject any purported exhaustive exclusion that omits it.'
+access: inspected

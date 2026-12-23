@@ -1,0 +1,37 @@
+id: C-620e3c643d70511eaeb3e8541278b06f
+statement: 'Adynatos recorded UNKNOWN for ∀ t u y : ℤ, 0<t → 0<u → u*y^2+u*(4*t^3+1)*y=t^4-1
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6785d4a6f58653a18d2821f820d138c0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_endpoint
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t u y : ℤ, 0<t → 0<u → u*y^2+u*(4*t^3+1)*y=t^4-1
+        → False'
+  provenance:
+    evidence_ids:
+    - E-6785d4a6f58653a18d2821f820d138c0
+    source_ids:
+    - S-6ebc1dcd138550b4bedb533640a1b8f4
+    - S-f378fdf2ea5a56fca7214fdfc993a909
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - edbaef2db6a4127b0d8e52b6c062f8d82219d0c645205794f81085fd0f282592
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

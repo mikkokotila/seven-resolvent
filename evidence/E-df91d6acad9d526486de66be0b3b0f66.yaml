@@ -1,0 +1,12 @@
+id: E-df91d6acad9d526486de66be0b3b0f66
+kind: statement
+summary: Replace the scaled benchmark from scaled11 by (t²+1)²=(2t²+3)y so that divisors
+  at t=0 and 1 are coprime. Add degree two and degree four tests.
+source_ids:
+- S-b912e7e8dfd75b448dbff6576c4959af
+independent: false
+limitations:
+- Replay pending. Earlier proof retained.
+premise_claim_ids: []
+claim_ids:
+- C-7f1c4821f8895093b1d80672cb2121f1

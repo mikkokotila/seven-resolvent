@@ -1,0 +1,20 @@
+id: E-822bbeb3de8053359b58fba40a79d43c
+kind: external
+summary: The acquired documents cite Berend–Bilu (1996) and Lenstra (2005), establishing
+  those as relevant original-source leads. The linked gap separately records the operational
+  access limitation; no mathematical proposition is inferred from an acquisition receipt.
+source_ids:
+- S-c6a628cd167450378ce78499a780691e
+- S-209a557c72f857538734860ee1ccdb6b
+- S-469ea851bbb95c5da28b4659c22d4775
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. These are bibliography entries naming
+  Berend-Bilu and Lenstra, not inspected original evidence from those works. They
+  support identification of leads only; independence or the unavailable works'' substantive
+  content cannot be established.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-9e63ffda9f425c7485fb3d0de58c1435

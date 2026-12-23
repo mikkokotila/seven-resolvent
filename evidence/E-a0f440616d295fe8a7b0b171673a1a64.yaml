@@ -1,0 +1,13 @@
+id: E-a0f440616d295fe8a7b0b171673a1a64
+kind: derivation
+summary: First Canary audit classified 17 of 26 local-norm literature claims supported
+  and 9 requiring correction. The two immutable round-zero records were saved and
+  digests checked.
+source_ids:
+- S-75ff1f9a61ec51fe80a11dbf6148a612
+independent: false
+limitations:
+- Withhold all source conclusions until final export. Corrections ongoing.
+premise_claim_ids: []
+claim_ids:
+- C-40aaf4b5636552b893cc5825b2c1100f

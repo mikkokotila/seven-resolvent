@@ -1,0 +1,27 @@
+id: S-71f6adf95ec55a989cce6bc11a70c2e6
+kind: model
+title: Use extension failure to trigger a check. Require exhaustive proof to reject.
+uri: null
+date: '2026-12-21'
+locator: sha256:e381ea0af2307133beaf7cc03451a80985300e686d2f77fd79116b109a226cb6
+excerpt: 'All four quadratics reportedly pass every positive modulus. The integer
+  proofs separate P and R from the witnessed controls Q and S, establishing the value
+  of a stronger check within this restricted family.
+
+  Adynatos move 02, reported 2026-12-21. The twelve external reports are indexed in
+  adynatos/evidence-02.md, with original Resolvent 1.5 envelopes in admissions/02.json
+  and earlier records in admissions/01.json. The reported Lean proof now covers every
+  positive modulus. P and R have no integer roots, while Q and S have witnessed roots.
+  Projection loss alone cannot establish infeasibility. The scaled three-cubes witnesses
+  and the reported absence of the standard integral Brauer–Manin obstruction leave
+  all seven integer targets open. Require an exclusion covering every candidate at
+  t=1. Canary audit pending separately.
+
+  Decision rule informed by the supplied relations, paired, allmod and pilot reports.
+  Each outcome depends on what the evidence covers.
+
+  The b=2 witness and the shared-factor witness expose two separate limits of the
+  quadrics argument. Preserve the coefficient restriction and coprimality wherever
+  the proof uses them. For the seven cubes, require a reason that applies specifically
+  at t=1 and remains consistent with the reported scaled witnesses.'
+access: inspected

@@ -1,0 +1,11 @@
+id: E-bc3e56087fcf57dfa8024de650bf5c0e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit10","390","PROVED","SignedCubes.additive_390"]]
+source_ids:
+- S-2360f1a214b656c6aeb95c40e6dbf24f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-586d793fe948519a9445aff123cd98a3

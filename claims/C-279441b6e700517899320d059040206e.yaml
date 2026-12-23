@@ -1,0 +1,33 @@
+id: C-279441b6e700517899320d059040206e
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=921 → x+y+z≠237'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0e6490ab4e9b5d609bc6816cfe01fa31
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921_237
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=921 → x+y+z≠237'
+  provenance:
+    evidence_ids:
+    - E-0e6490ab4e9b5d609bc6816cfe01fa31
+    source_ids:
+    - S-c27bf548c9175133b7ce541f74e2cf32
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9ae2ff559a927f843983f3c251dbb08abeee1432d0f8e2420127f6c4a880a56d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

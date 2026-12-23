@@ -1,0 +1,12 @@
+id: E-fdeb173ea47b5090b429bf18ddba2665
+kind: statement
+summary: Results by export, case, status and theorem · [["audit55","pair_282","UNKNOWN",null]]
+source_ids:
+- S-78110d735715558da7d5c1b15c32bceb
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-499a8a5795805d61a141f6b10eb0de83

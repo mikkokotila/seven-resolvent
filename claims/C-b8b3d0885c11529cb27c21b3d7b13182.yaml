@@ -1,0 +1,37 @@
+id: C-b8b3d0885c11529cb27c21b3d7b13182
+statement: Milfoil guidance at move 124 — The missing theorem establishes Compatible
+  for every admissible prime. The existing conditional transfer theorem needs that
+  premise before either case study can yield a certified global exclusion.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f9090fdec73b5ede986f75aeb8782c0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 124. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Universal prime compatibility remains uncertified
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 124 — The missing theorem establishes Compatible
+        for every admissible prime. The existing conditional transfer theorem needs
+        that premise before either case study can yield a certified global exclusion.
+  provenance:
+    evidence_ids:
+    - E-f9090fdec73b5ede986f75aeb8782c0c
+    source_ids:
+    - S-f36ad9af19235d40be22cf9f861a0536
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:5bfb4dc4a1a7a182019ca7eda5b007954db959df93e07807a64ce2f58d2c51de
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

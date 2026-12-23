@@ -1,0 +1,39 @@
+id: C-2dd55151a9255fe1a5a2faf174856e1e
+class: derived_inference
+statement: Nordon’s Paris seminar dated 5 March 1973 explicitly cites Iskovskikh’s
+  1971 paper when stating that the Hasse principle fails for a pair of quadratic forms.
+uncertainty: medium
+evidence_ids:
+- E-d2a3ee95d3a85e878228540b07da3516
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Nordon’s Paris seminar dated 5 March 1973 explicitly cites Iskovskikh’s
+        1971 paper when stating that the Hasse principle fails for a pair of quadratic
+        forms.
+  provenance:
+    evidence_ids:
+    - E-d2a3ee95d3a85e878228540b07da3516
+    source_ids:
+    - S-db531e40bdb15ef9b2e4fca37e4fe724
+    - S-dbe11eff551e5cd0b1bcbb62eeea7095
+    - S-0a86b2561a415839b2b9cdd1790b4fb3
+    - S-900ac4e857b5529c93b49307cf71d696
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

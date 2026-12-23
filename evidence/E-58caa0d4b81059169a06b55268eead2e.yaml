@@ -1,0 +1,14 @@
+id: E-58caa0d4b81059169a06b55268eead2e
+kind: statement
+summary: Go after exact divisibility and squareness with the same solution-dependent
+  divisor. Keep the engine general and refutation-only. Compare newly exposed cases
+  beyond the seven. Build on ba21798 with the new divisor-cover rules. Canary review
+  started.
+source_ids:
+- S-1990e41ed6ab5d76801d9b123808c0aa
+independent: false
+limitations:
+- No claim that any total is impossible.
+premise_claim_ids: []
+claim_ids:
+- C-e2dc0aad9a8853bd831f534f44de5f07

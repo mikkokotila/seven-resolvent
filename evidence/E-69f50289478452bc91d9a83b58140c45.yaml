@@ -1,0 +1,17 @@
+id: E-69f50289478452bc91d9a83b58140c45
+kind: external
+summary: The theorem establishes orthogonal local points; the separate sufficiency
+  question shows why this statement alone does not establish an integer solution.
+source_ids:
+- S-ede1db0049715c39989981950010f53b
+- S-ce77ad21ba755ff18a2ec78bcfb92777
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E18. The limitation concerns the exact theorem
+  already supported by E14 and its own subsequent sufficiency questions, not a separate
+  source of corroboration.'
+premise_claim_ids:
+- C-d52007e221075eb79ea692706b7c86c0
+claim_ids: []

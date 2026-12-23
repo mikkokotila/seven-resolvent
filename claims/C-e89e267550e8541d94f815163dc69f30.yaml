@@ -1,0 +1,39 @@
+id: C-e89e267550e8541d94f815163dc69f30
+statement: Milfoil guidance at move 34 — Yes. Require rejection of the altered 114
+  witness for the exact mathematical reason before issuing a certificate. Separately
+  verify that the proof manifest grants only the stated method limits and preserves
+  all seven integer goals as UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-b51cb27693e8517cbfe7b7598d30f2d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 34. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Reject the altered 114 witness before certification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 34 — Yes. Require rejection of the altered 114
+        witness for the exact mathematical reason before issuing a certificate. Separately
+        verify that the proof manifest grants only the stated method limits and preserves
+        all seven integer goals as UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-b51cb27693e8517cbfe7b7598d30f2d1
+    source_ids:
+    - S-890ffe81528456c184eea292b66b8a8f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:77aa61b9500a8031824a3e3dc8d3d84ed0779c0f94154fb3ea3e911f8ed06e30
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

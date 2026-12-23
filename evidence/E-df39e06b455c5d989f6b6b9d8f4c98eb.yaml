@@ -1,0 +1,12 @@
+id: E-df39e06b455c5d989f6b6b9d8f4c98eb
+kind: statement
+summary: Results by export, case, status and theorem · [["audit73","orbit","PROVED","Check.orbit"],["audit84","orbit","PROVED","Check.orbit"]]
+source_ids:
+- S-519694f671575f798376d343325c0bee
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-036b7848a8a15f1289a637cc46299dee

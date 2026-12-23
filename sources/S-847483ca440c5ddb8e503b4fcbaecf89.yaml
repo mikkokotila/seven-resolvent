@@ -1,0 +1,10 @@
+id: S-847483ca440c5ddb8e503b4fcbaecf89
+kind: reasoning
+title: First joint control
+uri: null
+date: null
+locator: offsets/joint/audit.json
+excerpt: The first joint export before the updated parity screen passed Lean and Nanoda
+  and recheck.py for 16 roots and 18386 declarations. A stricter run for the seven
+  new examples is in progress. Original integer goals are still open.
+access: inspected

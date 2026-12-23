@@ -1,0 +1,16 @@
+id: E-e514b5a9181951d08e6fe5aa8801431a
+kind: statement
+summary: Discover polynomial frames by restricting the input to small integral affine
+  hyperplanes and grouping the restrictions that collapse to the same univariate polynomial
+  in a discovered parameter. Recover a common sum by solving a linear relation, then
+  check the full product identity from the original polynomial. Use a growth bound
+  on nonzero integer factors for a global refutation, and test the surviving unrestricted
+  region when growth fails.
+source_ids:
+- S-9e7f20e25c155b8db3002c082d71e966
+independent: false
+limitations:
+- Sufficient strategies only. No premise may drop a zero or exceptional branch.
+premise_claim_ids: []
+claim_ids:
+- C-044562cd25095fc0b47fd49666986e3c

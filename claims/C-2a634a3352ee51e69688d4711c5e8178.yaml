@@ -1,0 +1,35 @@
+id: C-2a634a3352ee51e69688d4711c5e8178
+class: observed_fact
+statement: Orevkov constructs first-order formulas with linear-length proofs using
+  cuts but no elementary upper bound in the family parameter on cut-free lengths.
+uncertainty: medium
+evidence_ids:
+- E-43014fd280f55cb2a5de308dd5c1b0dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Russian primary text, stated calculus and family.
+    observed: {}
+  outcome:
+    name: Нижние оценки увеличения сложности выводов после устранения сечений
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Orevkov constructs first-order formulas with linear-length proofs using
+        cuts but no elementary upper bound in the family parameter on cut-free lengths.
+  provenance:
+    evidence_ids:
+    - E-43014fd280f55cb2a5de308dd5c1b0dc
+    source_ids:
+    - S-1d7c4e27821b51e7b78c5f85d62ec98a
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - В.П. Оревков, 1979, pp.137–138
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

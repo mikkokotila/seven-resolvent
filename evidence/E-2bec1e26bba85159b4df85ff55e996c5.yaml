@@ -1,0 +1,16 @@
+id: E-2bec1e26bba85159b4df85ff55e996c5
+kind: derivation
+summary: Lean elaborated the source bridges for coloring, Schur triples, four-dimensional
+  orthogonal frames, parity and domino incidence, plus unbounded signed sum/product
+  triples and the signed cube identity. Python generated closed subtrees for all seven
+  at |x+y+z|≤48. The k=3 cutoff 2 has a candidate but k=6 cutoff 2 stays unresolved.
+  The original goals remain UNKNOWN.
+source_ids:
+- S-d440b896140a5a9d82b1f53ecdfdc64a
+independent: false
+limitations:
+- An outside branch is not eliminated. Earlier 6x6 board has 16976 proposed splits
+  at the larger budget and remains an unverified stress test.
+premise_claim_ids: []
+claim_ids:
+- C-1cfeef69f289560aa221df23521d6661

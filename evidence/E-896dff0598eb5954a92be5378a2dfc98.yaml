@@ -1,0 +1,16 @@
+id: E-896dff0598eb5954a92be5378a2dfc98
+kind: derivation
+summary: PR 49 merged at 2af9aef2b489747cc5b249526f908eae58338925 after 51 tests across
+  nine modules, bit-mis self-approval, and no open threads or configured CI. Original
+  Cassels–Guy affine statement exactly matches the benchmark and passes Lean and Nanoda
+  twice, 72107 declarations. Eight of nine initial misses are now certified, five
+  automatic and three assisted.
+source_ids:
+- S-66077a46f7545776a8395f9cc0ee7da1
+independent: false
+limitations:
+- No claim about the full projective theorem or original seven, q71 unproved. Ten
+  minute remote check scheduled.
+premise_claim_ids: []
+claim_ids:
+- C-b1cd4e608b7553ff8009351f1c3f43b3

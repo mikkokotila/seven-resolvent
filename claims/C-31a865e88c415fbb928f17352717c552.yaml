@@ -1,0 +1,40 @@
+id: C-31a865e88c415fbb928f17352717c552
+statement: Milfoil guidance at move 208 — Retain q=71 in the frozen benchmark as a
+  disputed-reference challenge, with both integer solvability and engine verdict UNKNOWN.
+  Report 16/17 as automatic proof coverage using two supplied cancellation laws, excluding
+  q=71 from accuracy and false-negative scoring until independently adjudicated.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-89452d19c3a157289b96e1be9a6f285b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 208. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: q=71 remains a disputed-reference benchmark
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 208 — Retain q=71 in the frozen benchmark as
+        a disputed-reference challenge, with both integer solvability and engine verdict
+        UNKNOWN. Report 16/17 as automatic proof coverage using two supplied cancellation
+        laws, excluding q=71 from accuracy and false-negative scoring until independently
+        adjudicated.
+  provenance:
+    evidence_ids:
+    - E-89452d19c3a157289b96e1be9a6f285b
+    source_ids:
+    - S-84581da8b3f6546290c2ae3eacd3c7d1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:5438726a14ab0b0aaf774109eb7e87b115eec6d9428519205fe911103a49cc42
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,50 @@
+id: C-2bfd389a352c5a6b9e6a7762ca04ea7e
+class: observed_fact
+statement: For a*u1^3+a*u2^3−2*b*u3^3=b with a,b are positive coprime integers, a≡17
+  (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak, Mitankin
+  and Uppal (2026, section 6) exclude global integral points by reciprocity because
+  the sum of inv_v(B′(P_v)) over all places is 1/3 or 2/3 in Q/Z for every integral
+  adele (P_v), with B′=Cor_{Q(ω)/Q}(−1/2,(u1+ω*u2)/(u1+u2))_ω, where ω is a fixed
+  primitive cube root of unity.
+uncertainty: medium
+evidence_ids:
+- E-7bb845915f705b5fad37daa301cfcedb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a*u1^3+a*u2^3−2*b*u3^3=b with a,b are positive coprime integers, a≡17
+        (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak,
+        Mitankin and Uppal (2026, section 6) exclude global integral points by reciprocity
+        because the sum of inv_v(B′(P_v)) over all places is 1/3 or 2/3 in Q/Z for
+        every integral adele (P_v), with B′=Cor_{Q(ω)/Q}(−1/2,(u1+ω*u2)/(u1+u2))_ω,
+        where ω is a fixed primitive cube root of unity.
+  provenance:
+    evidence_ids:
+    - E-7bb845915f705b5fad37daa301cfcedb
+    source_ids:
+    - S-2a3fea85a446566099f1c4d6b0c8bcf0
+    - S-af7ada23a962523a915e5c7e1a2b0804
+    - S-8c4a51218a6257f1b0b0335714fb6fe9
+    - S-5c369283acca5968b5318115519a7470
+    - S-8f146a3da3595414b0811112196d708d
+    - S-fbe859a0b1175c03b49d3d10a64f5e7e
+    - S-71c5e4b649665adb9bab0ff2dee525b3
+    - S-0c7148bb49fb508d8a786f459c848331
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

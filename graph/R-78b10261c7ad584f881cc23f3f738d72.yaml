@@ -1,0 +1,11 @@
+id: R-78b10261c7ad584f881cc23f3f738d72
+from: C-8f93cffc41b05b64b7fbe7845cd7a792
+to: C-8394edd05acc5a03979b1452debcae6e
+type: dependency
+spec: structural:strong:outward
+reason: The inspected account attributes the final idèle obstruction without reproducing
+  the original arithmetic character definitions, limiting what this run verified.
+uncertainty: medium
+evidence_ids:
+- E-99434c98ef8e5c5dbf1488fec16207b6
+state: active

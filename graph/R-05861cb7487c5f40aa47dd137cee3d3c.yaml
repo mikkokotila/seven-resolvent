@@ -1,0 +1,11 @@
+id: R-05861cb7487c5f40aa47dd137cee3d3c
+from: C-b7cf3ccf4cf95f8887545102ef82b473
+to: C-d52007e221075eb79ea692706b7c86c0
+type: dependency
+spec: structural:strong:outward
+reason: The theorem establishes orthogonal local points; the separate sufficiency
+  question shows why this statement alone does not establish an integer solution.
+uncertainty: medium
+evidence_ids:
+- E-69f50289478452bc91d9a83b58140c45
+state: active

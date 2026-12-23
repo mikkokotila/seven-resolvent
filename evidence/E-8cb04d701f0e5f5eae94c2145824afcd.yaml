@@ -1,0 +1,13 @@
+id: E-8cb04d701f0e5f5eae94c2145824afcd
+kind: statement
+summary: Canary export global-cubics carried 26 supported claims and withheld 0 candidates.
+  The source ledger retains 0 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-8caa581f20375f75b8059318ec654db0
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-f255b66eb6b45dd4a04f781a8b83f75f

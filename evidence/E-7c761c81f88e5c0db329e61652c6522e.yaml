@@ -1,0 +1,13 @@
+id: E-7c761c81f88e5c0db329e61652c6522e
+kind: statement
+summary: For a hypothetical solution, the absolute product of the three pair sums
+  cannot be a prime power or twice a prime power.
+source_ids:
+- S-8f021aa5f4f75cdbbfa97fdacd64e12e
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-aa0a1b9af43f5d238ea5eacea7c3f052

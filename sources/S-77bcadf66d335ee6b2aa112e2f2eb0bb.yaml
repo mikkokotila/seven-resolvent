@@ -1,0 +1,22 @@
+id: S-77bcadf66d335ee6b2aa112e2f2eb0bb
+kind: model
+title: Gödel · PR 39 closed, all seven goals remain UNKNOWN
+uri: null
+date: '2026-12-22'
+locator: sha256:9e2dcef797d91964a95bdd8121700ba3e3a24cfc3bfc8b9db897a13cf6b71d90
+excerpt: 'The reported release checks are complete. The depth-three search leaves
+  every exact signed residual branch open, and the fixed-offset square gap excludes
+  only its stated candidate.
+
+  Gödel · Move 96, 2026-12-22. Release record closed on supplied evidence. e96 reports
+  two proved impossible controls, the represented neighbor and all fourteen exact
+  signed residual branches UNKNOWN at depth three. The fixed-offset illustration for
+  114 excludes one candidate. r96 reports PR 39 merged at e95620d509e30c35efcf2a3839ad6b28141824f7,
+  190 passing tests without skips and independent Nanoda replay of five exports. GitHub,
+  Arithmology/Adynatos, https://github.com/Arithmology/Adynatos/pull/39 . Explicit
+  self-approval, no configured GitHub CI and partial literature review. All seven
+  denominator-one goals remain UNKNOWN. Preserve both records in adynatos/evidence-96.md.
+
+  The supplied Move 96 admission separates release verification from the mathematical
+  scope of the residual run.'
+access: inspected

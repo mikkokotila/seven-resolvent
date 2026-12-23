@@ -1,0 +1,12 @@
+id: E-d72f3c6a6f0557a1957a8eb311d8e749
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-5f1e20a6688b5c1f955610f4d886985d
+summary: The search needs the proposed rational separation as an additional premise
+  to close an ordered remainder within the fixed budget.
+claim_ids:
+- C-99ffdd9fb99057cb9f5698ba28341937

@@ -1,0 +1,15 @@
+id: E-f1fd7160744b5b94b2f81ce8ef8685a8
+kind: derivation
+summary: Canary first corrected audit now marks 24 of 26 records supported. Two documentary
+  statements C02 and C03 still require dependency links for scope caveats. C25 verifies
+  by substitution the mismatch of the printed map. Waiting for the final supported
+  bundle to keep the chain of premises intact.
+source_ids:
+- S-09f1f4df45055c329d34888db3dce081
+independent: false
+limitations:
+- No statement about mathematical impossibility based on this audit. Unsupported records
+  are withheld.
+premise_claim_ids: []
+claim_ids:
+- C-20352bcfd1645d968455e3a96e62cb2f

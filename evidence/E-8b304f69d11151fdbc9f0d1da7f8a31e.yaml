@@ -1,0 +1,11 @@
+id: E-8b304f69d11151fdbc9f0d1da7f8a31e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit85","blind6","PROVED","AdynatosClaim_blind6"]]
+source_ids:
+- S-00c095ddc3a35856be3a139ba477f530
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6cd61bf8959854f5aa723ace697fe80d

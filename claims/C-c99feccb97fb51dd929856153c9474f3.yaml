@@ -1,0 +1,33 @@
+id: C-c99feccb97fb51dd929856153c9474f3
+statement: Adynatos recorded PROVED for Passes 732 244
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-806f010b7a58530986692c623fce360e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for simultaneous_732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Passes 732 244
+  provenance:
+    evidence_ids:
+    - E-806f010b7a58530986692c623fce360e
+    source_ids:
+    - S-fae278152a875af1b866faf9a3836367
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e3596121fd782aabb1b307ade70cfb7dd189f2a6f47af9c6bcf2657bed30d909
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

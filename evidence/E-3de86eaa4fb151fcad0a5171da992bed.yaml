@@ -1,0 +1,21 @@
+id: E-3de86eaa4fb151fcad0a5171da992bed
+kind: external
+summary: For a*u1^3+a*u2^3−2*b*u3^3=b over Q, where a,b are positive coprime integers,
+  a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak,
+  Mitankin and Uppal (2026, Remark 6.1) obtain affine rational points by unirationality
+  of the smooth compactification a*x1^3+a*x2^3−2*b*x3^3=b*x0^3 containing [0:1:−1:0].
+source_ids:
+- S-2a3fea85a446566099f1c4d6b0c8bcf0
+- S-af7ada23a962523a915e5c7e1a2b0804
+- S-9df7fa2049e556f0a30c6d253b7ff04f
+- S-2d443e4bc0f45c2ca535b33912579dec
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Remark 6.1 for equation
+  (6.1). This evidence reuses the mathematical source family LMU2026 represented by
+  E03, E05 and E06 for the identical coefficient family; it is not an independently
+  observed or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-bbf3015a240d5110a3fe8a48913419c7

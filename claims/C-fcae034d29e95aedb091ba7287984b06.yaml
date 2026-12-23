@@ -1,0 +1,37 @@
+id: C-fcae034d29e95aedb091ba7287984b06
+class: derived_inference
+statement: A second replay certified the translated 114 with shift 10000 and the signed
+  unbounded rational restrictions for all seven. All seven original obligations remain
+  open pending the follow-up search.
+uncertainty: medium
+evidence_ids:
+- E-d0a6f04bced25a45af79e8275fad584e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 21 roots include seven conditionals
+    observed: {}
+  outcome:
+    name: Reduction replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A second replay certified the translated 114 with shift 10000 and the
+        signed unbounded rational restrictions for all seven. All seven original obligations
+        remain open pending the follow-up search.
+  provenance:
+    evidence_ids:
+    - E-d0a6f04bced25a45af79e8275fad584e
+    source_ids:
+    - S-2843220363e95ce898c0ea4f518db51f
+    derivation:
+      kind: calculated
+      method: Inspected checked results and pending obligations
+      inputs:
+      - reductions/final/inputs.json and audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

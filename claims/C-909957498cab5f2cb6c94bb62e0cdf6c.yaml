@@ -1,0 +1,37 @@
+id: C-909957498cab5f2cb6c94bb62e0cdf6c
+class: derived_inference
+statement: For ε in Q(β), the orbit ε,rε,r²ε has rational trace and norm −5q. Fixedness
+  would force ε to equal its trace divided by three, and −5q to be a rational cube.
+  Its valuation at 5 is one for q coprime to 5. Thus fixedness is impossible.
+uncertainty: medium
+evidence_ids:
+- E-fc6566a82d05530fbfab6282410e25a9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Every prime q in the stated family, including 17,53,71
+    observed: {}
+  outcome:
+    name: Fixedness contradicted by a norm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For ε in Q(β), the orbit ε,rε,r²ε has rational trace and norm −5q. Fixedness
+        would force ε to equal its trace divided by three, and −5q to be a rational
+        cube. Its valuation at 5 is one for q coprime to 5. Thus fixedness is impossible.
+  provenance:
+    evidence_ids:
+    - E-fc6566a82d05530fbfab6282410e25a9
+    source_ids:
+    - S-d2324ad9791c502f9166c3a4b8911597
+    derivation:
+      kind: calculated
+      method: Trace and valuation contradiction
+      inputs:
+      - global-cubics/source-audit/v4.txt, lines 942,1796,1815
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

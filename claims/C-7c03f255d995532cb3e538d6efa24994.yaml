@@ -1,0 +1,36 @@
+id: C-7c03f255d995532cb3e538d6efa24994
+statement: 'Adynatos ba21798 · feat: combine divisor obstructions across residue classes
+  (#38)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1e96d597290e52639a51b03563fde68e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos ba21798 · feat: combine divisor obstructions across residue
+        classes (#38)'
+  provenance:
+    evidence_ids:
+    - E-1e96d597290e52639a51b03563fde68e
+    source_ids:
+    - S-3c9e5cc5b3a55d71b4ae3e28739f0a93
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - ba21798a09000dbfdd3a623b34362f095342e103
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

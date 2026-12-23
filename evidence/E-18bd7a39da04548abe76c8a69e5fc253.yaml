@@ -1,0 +1,13 @@
+id: E-18bd7a39da04548abe76c8a69e5fc253
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-c58851aa7f30559c931b8744d92127cd
+source_ids:
+- S-9b75da63787a55fd98430c67def61524
+summary: Rewriting alone reproduces the joint configuration's exclusions in the original
+  candidate domain.
+claim_ids:
+- C-ee98a5aaa9f8538c967469ab7e5ec21c

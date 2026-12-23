@@ -1,0 +1,37 @@
+id: C-e986edce6ef6556c97f1265b3c71b776
+statement: Milfoil guidance at move 156 — Certify that every added generator has a
+  monic polynomial over ℤ. This establishes lattice integrality and permits a separate
+  discriminant reduction without requiring maximality.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e2b8d66c335d5a0dbc51f953d397d6e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 156. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Use the multiplication characteristic polynomial to certify integrality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 156 — Certify that every added generator has
+        a monic polynomial over ℤ. This establishes lattice integrality and permits
+        a separate discriminant reduction without requiring maximality.
+  provenance:
+    evidence_ids:
+    - E-e2b8d66c335d5a0dbc51f953d397d6e0
+    source_ids:
+    - S-a96430dd5638532cbb432f010afafc64
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0e9810a443c65d7a59bf74fcee344232f6e6981860e502ee33e33626d034d923
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

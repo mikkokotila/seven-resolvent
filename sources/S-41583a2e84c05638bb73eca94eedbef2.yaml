@@ -1,0 +1,10 @@
+id: S-41583a2e84c05638bb73eca94eedbef2
+kind: reasoning
+title: Coefficient-only trials
+uri: null
+date: null
+locator: engine/frames.py
+excerpt: Given only the coefficient map for x³+y³+z³−114, restriction search found
+  one frame. It recovered T=x+y+z, factors y+z, x+z, x+y, their sum 2T and scaled
+  product T³−114. A different xyz and linear input also produced its own frame.
+access: inspected

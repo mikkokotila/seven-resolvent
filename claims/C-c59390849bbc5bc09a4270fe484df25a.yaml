@@ -1,0 +1,37 @@
+class: forecast
+evidence_ids:
+- E-b6c0d63cd3f85452b7bf0e21065bdff2
+id: C-c59390849bbc5bc09a4270fe484df25a
+statement: The same synthesis rule generates previously unsupplied witness maps used
+  in exhaustive checked proofs across concealed unrelated eligible families, with
+  additional closures over the baseline.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:24fd1692180a73d7e9c310fb37c8a6475fc0bcab8503e19a368653db2a8f8a51#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The same synthesis rule generates previously unsupplied witness maps used
+        in exhaustive checked proofs across concealed unrelated eligible families,
+        with additional closures over the baseline.
+  provenance:
+    evidence_ids:
+    - E-b6c0d63cd3f85452b7bf0e21065bdff2
+    source_ids:
+    - S-0ab56009a5d556419057107a098833bb
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:24fd1692180a73d7e9c310fb37c8a6475fc0bcab8503e19a368653db2a8f8a51#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

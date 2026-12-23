@@ -1,0 +1,35 @@
+id: C-1710e63d565255da97839bf2db8c1019
+class: derived_inference
+statement: 'Canary godel supported claims in this batch: C15, C16, C17, C18, C19,
+  C20, C21, C22. Withheld identifiers, excluded from evidence: C05, C12, C13.'
+uncertainty: medium
+evidence_ids:
+- E-cd17771f4dcc5b34a6a54f6746735e9d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full-paper source audit. Refer to the attached envelopes by run ID and digest.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary godel supported claims in this batch: C15, C16, C17, C18, C19,
+        C20, C21, C22. Withheld identifiers, excluded from evidence: C05, C12, C13.'
+  provenance:
+    evidence_ids:
+    - E-cd17771f4dcc5b34a6a54f6746735e9d
+    source_ids:
+    - S-ccced24d7b735c1dbfcd8de91b25f605
+    derivation:
+      kind: calculated
+      method: Check source IDs, audit and native-to-connector claim mapping
+      inputs:
+      - canary/godel.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

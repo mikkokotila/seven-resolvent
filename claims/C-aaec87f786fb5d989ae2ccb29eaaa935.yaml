@@ -1,0 +1,42 @@
+id: C-aaec87f786fb5d989ae2ccb29eaaa935
+class: observed_fact
+statement: Frozen inputs match at depths three and six. Lean and Nanoda passed the
+  same 13 proof roots in both, 72029 declarations per independent replay. All five
+  new proofs use the stated new rule. Verified 21 source checks with 14621 declarations,
+  five prime-related auxiliary statements with 18722 declarations, all replayed independently.
+  200 tests passed in 32 modules including new character checks.
+uncertainty: medium
+evidence_ids:
+- E-ee40d642df0250d98bd39dc947d39d46
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - PR 41 head dd5eb94. Earlier redundant sequential job still running.
+    observed: {}
+  outcome:
+    name: Independent audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Frozen inputs match at depths three and six. Lean and Nanoda passed the
+        same 13 proof roots in both, 72029 declarations per independent replay. All
+        five new proofs use the stated new rule. Verified 21 source checks with 14621
+        declarations, five prime-related auxiliary statements with 18722 declarations,
+        all replayed independently. 200 tests passed in 32 modules including new character
+        checks.
+  provenance:
+    evidence_ids:
+    - E-ee40d642df0250d98bd39dc947d39d46
+    source_ids:
+    - S-0997c1c8254257eba98fd13154280f5f
+    derivation:
+      kind: calculated
+      method: read back claims, roots, inputs and all tests
+      inputs:
+      - global-cubics/post3.log, post6.log, ref.log, small599.log and audit_tests.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

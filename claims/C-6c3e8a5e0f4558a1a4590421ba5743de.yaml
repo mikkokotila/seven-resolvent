@@ -1,0 +1,39 @@
+id: C-6c3e8a5e0f4558a1a4590421ba5743de
+statement: Milfoil guidance at move 100 — Count verified built-in successes as engine
+  closures and identify them separately as existing method coverage. Evidence of transferable
+  discovery requires an independently discovered reduction that the final proof actually
+  uses.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-1efcb54acadf5697827a5c61e7b2b17e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 100. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Existing method coverage earns closure credit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 100 — Count verified built-in successes as engine
+        closures and identify them separately as existing method coverage. Evidence
+        of transferable discovery requires an independently discovered reduction that
+        the final proof actually uses.
+  provenance:
+    evidence_ids:
+    - E-1efcb54acadf5697827a5c61e7b2b17e
+    source_ids:
+    - S-25f739d2cc985210ae9b80d91e86f2ff
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b367fe57a26e34139bae9e11b89239541039e1dc0a73b34e0391d82aec635f46
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

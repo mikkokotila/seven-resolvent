@@ -1,0 +1,47 @@
+id: C-62a247e31ce95e11829717e818323cc2
+class: derived_inference
+statement: In Sharipov’s (2012) real perfect-cuboid equations, the exceptional reconstruction
+  locus D = (x1 + x2 + x3)² + (d1 + d2 + d3)² = 0 contains only the zero solution
+  after imposing the necessary biquadratic condition, and therefore contains no cuboid
+  with positive integer lengths.
+uncertainty: medium
+evidence_ids:
+- E-dafd7b5577335d778eddadc28d8e35a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C2 of RUN-0466761dda574020bf5a94dccecd5ba1
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In Sharipov’s (2012) real perfect-cuboid equations, the exceptional reconstruction
+        locus D = (x1 + x2 + x3)² + (d1 + d2 + d3)² = 0 contains only the zero solution
+        after imposing the necessary biquadratic condition, and therefore contains
+        no cuboid with positive integer lengths.
+  provenance:
+    evidence_ids:
+    - E-dafd7b5577335d778eddadc28d8e35a2
+    source_ids:
+    - S-16946a9b0bc3513dbc1e72b5c038ce99
+    - S-ca923e041b0e5bff86f14695cf3f9cd1
+    - S-5ad6186ad3f85b39ba2097f04270a253
+    - S-0aead67565f25e278542d49687d85a76
+    - S-5fb11be8d4b0563cbee97d4e32208727
+    - S-b3397c3bdffa55db8d11608a12deb837
+    - S-7ff3c8459d9c532588cfaa0ed11c4411
+    - S-e6e95b7a962b5851bd85a6d04a7ff76f
+    - S-c88c9f6168bf5704a152c2723f96aae4
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

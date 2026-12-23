@@ -1,0 +1,20 @@
+id: E-327af5f767c054eea2c86cd00d1e832f
+kind: external
+summary: The source identifies Q_p(zeta_p)/Q_p as tamely ramified of degree p-1. At
+  p=3 that degree is 2, which cannot divide 3 in a field tower, so a cubic extension
+  of Q_3 cannot contain zeta_3.
+source_ids:
+- S-3cc8bb89603d5f5a858e4031deb0fb39
+- S-bb339871beb35837bf40de9684579e08
+- S-5271aeb2a79b529a8ce38bec4b79baa7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C19. The cited theoretical reports are reused for those premises
+  and in the associated link-evidence records; they do not supply independent replications
+  of this derived proposition.'
+premise_claim_ids:
+- C-6ebcf33447d75333b333d90a927f18e9
+claim_ids:
+- C-10bbaf16dc9952a99c89c0d8d8724711

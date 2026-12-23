@@ -1,0 +1,15 @@
+id: E-214f61f21cd35ba6bd11d6903a325ea8
+kind: derivation
+summary: Lean accepted generic simpleOfPrime, onPowers, powerTransfer and alignedOfRoots.
+  An eligible lift at each root with character u suffices for character r times u
+  on all elements of norm p to power r. The proof consumes one, two or three powers
+  and terminates on units. Empty root lists use the scalar branch and units.
+source_ids:
+- S-38f075b991b65211806767e05760cbdc
+independent: false
+limitations:
+- Existence of one suitable lift per root is a premise. No assumption of uniqueness
+  of all lifts.
+premise_claim_ids: []
+claim_ids:
+- C-197309770bee5017b63981dadc8b754f

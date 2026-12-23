@@ -1,0 +1,11 @@
+id: R-2f30dd80c7ab5577b415348e78a0f6bf
+from: C-a1f9607f1e6852708ed5ef7979b300b9
+to: C-6715d1684f8e5969b8522db40218f09f
+reason: The fixed-sum stage strengthens the modular pilot by requiring exact squareness.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7af4d84e943754f9a507a7213af865f6
+- E-473cbb151cf9505fadc19b0827670b91
+state: active

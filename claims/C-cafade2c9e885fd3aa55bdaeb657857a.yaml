@@ -1,0 +1,42 @@
+id: C-cafade2c9e885fd3aa55bdaeb657857a
+statement: Canary export coupled carried 3 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c949f48ec32c532084880d7fbb90029a
+- E-cb1d19040f1c5f59be69f4613cf8e38c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · coupled
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export coupled carried 3 supported claims and withheld 0 candidates.
+        The source ledger retains 1 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-c949f48ec32c532084880d7fbb90029a
+    source_ids:
+    - S-b321d8067f0f5b9cbaa31fd1cb1e8f25
+    - S-c56c4188f08f5a33b92f83f544686c88
+    - S-ec117fbbaf645923ae9d2ac21e9a9f54
+    - S-87ccc152d244544b8fd74d6cc2b4b5fe
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-734f1ab2487a46709f3d307d7cef49c4 / 68a7ab844f34459c0c282155ce758b5c50ac295ec96ea9c83953ce08016f7698
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,16 @@
+id: E-217968f046525d0e954077a91955c60a
+kind: external
+summary: Definition 4.1 fixes the edge variables, vertex parity constraints and odd
+  total charge; Lemma 4.2 identifies the local clause-width bound by maximum degree.
+source_ids:
+- S-e5611755639f525a9a04a80b818a438a
+- S-770c08068b3851fda405a214dcba2601
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The encoding and local clause-width
+  fact come from Definition 4.1 and Lemma 4.2 of S-BW. They are reused in E17 and
+  E-count-scope; the edge count is not an independent observation.'
+premise_claim_ids: []
+claim_ids:
+- C-65d05fb2a8bc5c5ba452413329f54e5d

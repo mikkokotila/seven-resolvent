@@ -1,0 +1,19 @@
+id: S-43811c2a0dd25f1590737c86e493947c
+kind: model
+title: Gödel · Reciprocity remains an open condition
+uri: null
+date: '2026-12-21'
+locator: sha256:a541e98b31c4b65f108c51653c239886b46ae3fd52e39d9a34a4e4cf6cd2e01c
+excerpt: 'The test goes further only if the excluded slice also admits a pair (d,z)
+  satisfying the full published reciprocity conditions. That comparison remains unverified.
+
+  Gödel · Adynatos move 41, 2026-12-21. lean41 reports Lean acceptance of nine uniform
+  shift plans with 1373 leaves at base 8798f95. Independent Nanoda replay is pending.
+  recip41 proposes explicit excluded slices satisfying Booker and Sutherland''s admissibility
+  conditions. Joint residue compatibility, complete symbol evaluations and the corresponding
+  integer exclusions remain unverified here. All seven original targets remain UNKNOWN.
+  Separate envelopes retained in adynatos/evidence-41.md.
+
+  The proposed stronger comparison requires all three obligations on the same slice.
+  None of their conjunctions has been independently verified here.'
+access: inspected

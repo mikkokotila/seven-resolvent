@@ -1,0 +1,36 @@
+id: C-cdead1bfef8a58779a1d0048b1341be3
+statement: Research report a3 · External Petri nets could test transfer beyond the
+  original benchmark. They were optional.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-457498262cdf5f2a962abe3254fa9562
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a3 · External Petri nets could test transfer beyond the
+        original benchmark. They were optional.
+  provenance:
+    evidence_ids:
+    - E-457498262cdf5f2a962abe3254fa9562
+    source_ids:
+    - S-277aa38931c05573af6e4bc509711275
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:04:19.846Z / a3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

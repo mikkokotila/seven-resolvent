@@ -1,0 +1,33 @@
+id: C-a00e8ec718c8580cb3e36c0a69a94620
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 633 2 [(0,1,-1),(0,1,2),(0,2,1),(1,-2,1),(1,-1,0),(1,0,-1),(1,0,2),(1,1,-2),(1,2,0),(2,-1,-1),(2,0,1),(2,1,0)]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-de9302d2d1075698843674eb933bfd24
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 633 2 [(0,1,-1),(0,1,2),(0,2,1),(1,-2,1),(1,-1,0),(1,0,-1),(1,0,2),(1,1,-2),(1,2,0),(2,-1,-1),(2,0,1),(2,1,0)]
+  provenance:
+    evidence_ids:
+    - E-de9302d2d1075698843674eb933bfd24
+    source_ids:
+    - S-45c6b8bffce65f1aa4c034d2101fd9d7
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 032ffbf10b01270d14bfd00b7c026b5e66f157bda45a9a6b06ae14f523d955da
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

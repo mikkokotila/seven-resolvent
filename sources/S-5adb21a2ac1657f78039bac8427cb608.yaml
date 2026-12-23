@@ -1,0 +1,10 @@
+id: S-5adb21a2ac1657f78039bac8427cb608
+kind: conversation
+title: Test request
+uri: null
+date: null
+locator: admissions/43.reply.json
+excerpt: Verify a corrupted plan fails at the finite cover check. Preserve all unrestricted
+  goals as UNKNOWN and report the quantifier gap. Test a route to covering ALL shifts
+  via the control data before merging.
+access: inspected

@@ -1,0 +1,41 @@
+id: C-6c35fa1815c951a8a05fc8de297c6b7a
+class: derived_inference
+statement: Lean and Nanoda verified three polynomial refutations including 4t v(v+1)=t^3-3t+4.
+  At t=-4 the quotient is 3 with nonsquare discriminant 13. At t=-2 the rational discriminant
+  is zero but the quotient is -1/4. The proof covers all integers. The first generation
+  trial used a wrong theorem spelling and was repaired before replay.
+uncertainty: medium
+evidence_ids:
+- E-44faabf7db2c5ed7bd01e86927f3d3c2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three designed controls. Standalone replay of 3169 declarations.
+    observed: {}
+  outcome:
+    name: First coupling
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda verified three polynomial refutations including 4t v(v+1)=t^3-3t+4.
+        At t=-4 the quotient is 3 with nonsquare discriminant 13. At t=-2 the rational
+        discriminant is zero but the quotient is -1/4. The proof covers all integers.
+        The first generation trial used a wrong theorem spelling and was repaired
+        before replay.
+  provenance:
+    evidence_ids:
+    - E-44faabf7db2c5ed7bd01e86927f3d3c2
+    source_ids:
+    - S-6e6514f790595b33bfcdd025a510b5ce
+    derivation:
+      kind: calculated
+      method: Compared each individual condition and independently replayed generated
+        terms.
+      inputs:
+      - coupled/pre/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

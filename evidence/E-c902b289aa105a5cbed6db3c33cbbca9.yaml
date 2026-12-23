@@ -1,0 +1,19 @@
+id: E-c902b289aa105a5cbed6db3c33cbbca9
+kind: external
+summary: The cyclic obstruction establishes the reverse implication of the acyclicity
+  characterization.
+source_ids:
+- S-ffe9fce6a77f55a893d09a010ce67c4b
+- S-1940e2e08e0159a8963ee83f60bba50c
+- S-d8165eed1f6453bd9897462f2840e402
+- S-9e6697b711865ee08edbef7dc9b02f49
+- S-45343cbf333a50c4a47efde93b7c828e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

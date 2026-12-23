@@ -1,0 +1,35 @@
+id: C-b4dfa1fee3665d14a14f64415f22e893
+statement: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 x1 : ℤ, y0 = -5*x0-8*x1
+  ∧ y1 = -4*x0-2*x1 ∧ y2 = -x0-x1) ↔ -2*y0-3*y1+22*y2 = 0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b840a586760956c3abadba7a4c40f445
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for at53
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 x1 : ℤ, y0 = -5*x0-8*x1
+        ∧ y1 = -4*x0-2*x1 ∧ y2 = -x0-x1) ↔ -2*y0-3*y1+22*y2 = 0'
+  provenance:
+    evidence_ids:
+    - E-b840a586760956c3abadba7a4c40f445
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d9cb9af967287a480a4be36c82108b0f573f26ce65ab7f6462aac228856f33ed
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

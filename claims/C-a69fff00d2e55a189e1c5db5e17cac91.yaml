@@ -1,0 +1,37 @@
+id: C-a69fff00d2e55a189e1c5db5e17cac91
+class: derived_inference
+statement: PR 28 was self-approved by bit-mis for mikkokotila and merged by mikkokotila
+  at b7835f2. Verified the remote merge and a clean matching main checkout with the
+  same tree as fddb3c1. Scheduled the requested ten-minute verification.
+uncertainty: medium
+evidence_ids:
+- E-6b896750685b572082aef78035bf0b16
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos, 2026-12-21 19:56:44 UTC.
+    observed: {}
+  outcome:
+    name: PR 28
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 28 was self-approved by bit-mis for mikkokotila and merged by mikkokotila
+        at b7835f2. Verified the remote merge and a clean matching main checkout with
+        the same tree as fddb3c1. Scheduled the requested ten-minute verification.
+  provenance:
+    evidence_ids:
+    - E-6b896750685b572082aef78035bf0b16
+    source_ids:
+    - S-316111ec82c25c22a6b9c3be0e63183b
+    derivation:
+      kind: calculated
+      method: GitHub API and local diff
+      inputs:
+      - GitHub merge record
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

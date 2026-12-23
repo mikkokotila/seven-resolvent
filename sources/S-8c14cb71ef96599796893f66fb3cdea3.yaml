@@ -1,0 +1,10 @@
+id: S-8c14cb71ef96599796893f66fb3cdea3
+kind: reasoning
+title: First native comparison
+uri: null
+date: null
+locator: coupled/baseline/audit.json, coupled/native/audit.json
+excerpt: The old exhaustive engine already closed the original split control and a
+  variant. On the first seven inputs the new hook changes only the translated control.
+  Added two harder developmental controls with a quadratic divisor and a near neighbor.
+access: inspected

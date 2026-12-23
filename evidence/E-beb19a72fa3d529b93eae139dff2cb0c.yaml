@@ -1,0 +1,13 @@
+id: E-beb19a72fa3d529b93eae139dff2cb0c
+kind: derivation
+summary: The next discriminating test should ask what the exact simultaneous coordinate
+  restrictions preserve before projection. Extra digits of the certified character
+  pair cannot alone make the separation.
+source_ids:
+- S-5c7aa888754b5f628a2ba48ef495d09e
+independent: false
+limitations:
+- No impossibility and no existence conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-5524f5d8ff915d6eb1c6d471dd90b1bd

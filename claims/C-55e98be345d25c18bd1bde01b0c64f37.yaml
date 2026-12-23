@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-8fb63937810b50128ad4f1878167f451
+id: C-55e98be345d25c18bd1bde01b0c64f37
+statement: The restricted parametrization passes the coverage check despite omitting
+  the certified witness.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The restricted parametrization passes the coverage check despite omitting
+        the certified witness.
+  provenance:
+    evidence_ids:
+    - E-8fb63937810b50128ad4f1878167f451
+    source_ids:
+    - S-3339f4535c695a2a95602c613ae535e8
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

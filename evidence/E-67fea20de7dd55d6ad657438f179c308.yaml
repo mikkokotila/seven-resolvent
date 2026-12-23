@@ -1,0 +1,11 @@
+id: E-67fea20de7dd55d6ad657438f179c308
+kind: statement
+summary: Results by export, case, status and theorem · [["audit62","921","IMPOSSIBLE","SignedCubes.excluded_921"]]
+source_ids:
+- S-3ad0b9bcfc0957c7947bf6a491c5cf29
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c802d047aca652849e23d22b8267720d

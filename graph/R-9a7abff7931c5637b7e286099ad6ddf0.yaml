@@ -1,0 +1,11 @@
+id: R-9a7abff7931c5637b7e286099ad6ddf0
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-8d11930bc1885c86bcc32ffd8b3f9130
+type: dependency
+spec: structural:strong:outward
+reason: The documented difference between the two inspected mechanisms motivates checking
+  the requested arithmetic construction directly.
+uncertainty: medium
+evidence_ids:
+- E-d2ac9c9196275f11a88ca89681ce6285
+state: active

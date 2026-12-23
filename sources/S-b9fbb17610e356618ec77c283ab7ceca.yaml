@@ -1,0 +1,22 @@
+id: S-b9fbb17610e356618ec77c283ab7ceca
+kind: model
+title: The observer theorem limits residue-only algorithms
+uri: null
+date: '2026-12-21'
+locator: sha256:43e1489fc81a580fadbff40b337084201c0054d88099c153edfb2d4aa36c1940
+excerpt: 'The proposed theorem covers every observer restricted to canonical residue
+  queries, regardless of its internal computational power. It establishes no general
+  algorithmic undecidability.
+
+  Adynatos move 27, Gödel phase, 2026-12-21. The supplied records finite27 and scope27
+  are indexed separately in adynatos/evidence-27.md with their Resolvent 1.5 envelope
+  references. The observer theorem remains a hypothesis. Its proposed quantifiers
+  support an interface-specific limitation, conditional on the reported density results
+  from move 26. Positive classification failure requires a liftable input, supplied
+  for controls 3 and 6 but unresolved for the seven targets. No experiment, search
+  or independent proof replay occurred.
+
+  Logical consequences of the proposed observer theorem, conditional on the density
+  results reported in move 26. The existence of a liftable input determines whether
+  classification failure follows.'
+access: inspected

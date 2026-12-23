@@ -1,0 +1,40 @@
+id: C-6b0e94a1fb2f597eb64e3747908108a2
+statement: "Adynatos recorded PROVED for Check.Surface.two (Check.Surface.U.normFactor\
+  \ 2) = 1 ∧\n    Check.Surface.six (Check.Surface.V.normFactor 2) = 2 ∧\n    ¬Adynatos.Pure.ShiftData.passes\
+  \ Check.Surface.U Check.Surface.V Check.Surface.two (fun z => -Check.Surface.six\
+  \ z) 3 2 ∧\n    ¬Check.Surface.U.clears 9 17"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f3f8dcc6b3b75421abcded24bad370c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for Check.Surface.two (Check.Surface.U.normFactor\
+        \ 2) = 1 ∧\n    Check.Surface.six (Check.Surface.V.normFactor 2) = 2 ∧\n \
+        \   ¬Adynatos.Pure.ShiftData.passes Check.Surface.U Check.Surface.V Check.Surface.two\
+        \ (fun z => -Check.Surface.six z) 3 2 ∧\n    ¬Check.Surface.U.clears 9 17"
+  provenance:
+    evidence_ids:
+    - E-f3f8dcc6b3b75421abcded24bad370c5
+    source_ids:
+    - S-6532a0b5e17a5adca4e2e0b87697aef7
+    - S-adad3220140a5417adf25d9ea3413dc4
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 36a9ebc159dcdc4b79cacd7589e77566b10a925fbb10e96ca5cfef9d4492371c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

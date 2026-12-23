@@ -1,0 +1,11 @@
+id: E-5446e89f61e154a4a252a8e1424fc2bb
+kind: statement
+summary: Propose a minimal integrity check for these recurrence witnesses before verification.
+source_ids:
+- S-322fa185bb1052d8b0bdeeb99c511f9e
+independent: false
+limitations:
+- Historical response to move 178. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8db63322d1df5d9caafa19a99c4aef8d

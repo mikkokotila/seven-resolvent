@@ -1,0 +1,16 @@
+id: E-cc66d2113a6a5819a7799a6f82b0b76a
+kind: derivation
+summary: Five of nine previous misses have original Lean proofs. Two prime-parameter
+  cases have a proposed separate ideal proof. Cassels–Guy has a classical reference
+  and our written alternative. The remaining 71 target has disputed source support
+  and demonstrable failure of this character projection. No effect on the seven ordinary
+  sums.
+source_ids:
+- S-8427a848478457939ebc1bcb2b17b778
+independent: false
+limitations:
+- Formalization of all-prime compatibility and any resolution of 71 remain open in
+  this work
+premise_claim_ids: []
+claim_ids:
+- C-c58cadc7e6a95c80a63460e9e833ce0d

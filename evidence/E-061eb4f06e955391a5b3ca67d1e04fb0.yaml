@@ -1,0 +1,11 @@
+id: E-061eb4f06e955391a5b3ca67d1e04fb0
+kind: statement
+summary: Retain the distinction between prime-table success and unbounded certification.
+source_ids:
+- S-fbb3c2673da357a683ab1d2bed08751a
+independent: false
+limitations:
+- Historical response to move 126. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-f9bdc9755cad5d5c97e57d4b12fce612

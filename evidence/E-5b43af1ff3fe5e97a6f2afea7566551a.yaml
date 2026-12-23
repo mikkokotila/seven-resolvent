@@ -1,0 +1,21 @@
+id: E-5b43af1ff3fe5e97a6f2afea7566551a
+kind: external
+summary: The denominator coefficient cuberoot(30)/3 belongs to K_b; rational z and
+  w therefore give a value in K_b. The rational-coordinate condition separates evaluated
+  values from the original form.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C02b; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+claim_ids:
+- C-a9e9d25b9d505cfc87445fc2495c1797

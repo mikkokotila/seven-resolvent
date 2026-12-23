@@ -1,0 +1,11 @@
+id: E-f96f2f045e2f5618aa960d099dd904a8
+kind: statement
+summary: Results by export, case, status and theorem · [["audit151","parameter107","PROVED","Check.parameter107"]]
+source_ids:
+- S-490baea0a7985e98b9af5aceade8ed28
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-122ba81b468c53ed9fa958a12f8e0fe2

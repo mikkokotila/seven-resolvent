@@ -1,0 +1,14 @@
+id: Q-27e070683ed25733b76e174f0b40f0a9
+question: Can the search recover ordinary and concealed frames from coefficients alone,
+  close unbounded controls by a proved inequality, and reject tampered identities?
+claim_ids:
+- C-044562cd25095fc0b47fd49666986e3c
+- C-e227cb47d3a559d5a058fc3b0aeab7ee
+- C-7a7e60f2ce26543fac4fc2a43322eb83
+- C-7704bae6cd6e5897aaa8892c32aa9678
+- C-9e5a9cfd82d25daa8a7db4055da49547
+- C-9c1d465c7df15c4485d599a11170e84b
+- C-772594fd00d65ce199a57849e05034f2
+- C-8a255266181358b0ad16ae163b5735eb
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

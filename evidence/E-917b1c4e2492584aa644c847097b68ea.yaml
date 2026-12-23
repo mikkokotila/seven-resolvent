@@ -1,0 +1,13 @@
+id: E-917b1c4e2492584aa644c847097b68ea
+kind: statement
+summary: The next step was to derive exhaustive alternatives and require a checked
+  cover before closing a goal.
+source_ids:
+- S-8dc7292729ab565f9993fe416de529ef
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-4eec3d4634f95bdeb69dc859a7f6f5f3

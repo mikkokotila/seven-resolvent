@@ -1,0 +1,34 @@
+id: C-25b9e411a32459949faa2747e7869078
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, (a^4+b^4=7 ∨ a^3-b^3=1) → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5125c1abcd0d51cc84f0698ba7af49c0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, (a^4+b^4=7 ∨ a^3-b^3=1) →
+        False)'
+  provenance:
+    evidence_ids:
+    - E-5125c1abcd0d51cc84f0698ba7af49c0
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d31726c8a1feb977e47e3e79bbb29988598c8d72f92c4768c156943b64c25118
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,45 @@
+id: C-da190b559af55e44a46ce17c2e1968ad
+class: observed_fact
+statement: Urquhart (1987), Theorem 5.7, proves that every resolution refutation of
+  his odd-charge graph-parity CNF family S_m, constructed by adding a chain along
+  each side of a bipartite expander with maximum resulting degree at most seven, contains
+  at least c^n distinct clauses for a fixed c>1 and sufficiently large m, where n=m²
+  and the input length is O(n).
+uncertainty: medium
+evidence_ids:
+- E-80934d2e40ee571590bfe21c36dd7ced
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C18 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Urquhart (1987), Theorem 5.7, proves that every resolution refutation
+        of his odd-charge graph-parity CNF family S_m, constructed by adding a chain
+        along each side of a bipartite expander with maximum resulting degree at most
+        seven, contains at least c^n distinct clauses for a fixed c>1 and sufficiently
+        large m, where n=m² and the input length is O(n).
+  provenance:
+    evidence_ids:
+    - E-80934d2e40ee571590bfe21c36dd7ced
+    source_ids:
+    - S-3c564f75d7e45d95a15c9edec1035bf0
+    - S-ff5c87d8d7ba5484a37c2bfc24272f39
+    - S-cd4f3c376ea65a7d99f57ca8aa01c559
+    - S-b2a8fb13e0675e4c9a071badd25272f9
+    - S-5998b012df8a5a6ead2f6676fb3cd32a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

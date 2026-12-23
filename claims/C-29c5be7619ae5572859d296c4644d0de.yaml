@@ -1,0 +1,37 @@
+id: C-29c5be7619ae5572859d296c4644d0de
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 0<x → 0<y → 0<z → x^3+y^3=z^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-47b6dd32954c5f95ad9bf9fd7dc0ad63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for fermat_three
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 0<x → 0<y → 0<z → x^3+y^3=z^3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-47b6dd32954c5f95ad9bf9fd7dc0ad63
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d4c30f717a6e9c928daae8a127bf9b063f5fbe937a648868c52cd3b9bd6b4331
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

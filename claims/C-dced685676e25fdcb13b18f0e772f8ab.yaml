@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-1219bfdcf337527ebbc4f83a757d6db7
+id: C-dced685676e25fdcb13b18f0e772f8ab
+statement: The rewrite-only configuration reproduces the closures, or the successful
+  proofs contain no dependency on the proposed joint exclusion.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The rewrite-only configuration reproduces the closures, or the successful
+        proofs contain no dependency on the proposed joint exclusion.
+  provenance:
+    evidence_ids:
+    - E-1219bfdcf337527ebbc4f83a757d6db7
+    source_ids:
+    - S-3eadfde3be5c59d092b61ee167d9cd92
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

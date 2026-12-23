@@ -1,0 +1,12 @@
+id: R-ebb0bde165f65d4e8d5665f78f54e4bc
+from: C-c39d667ecb1158feabea9840732587ac
+to: C-9b375308f92359bd9973e04f54285fb6
+reason: The separate core and branch tests together account for all target statements
+  at the larger search depth.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-474f449e258d5708a28c845725f523ed
+- E-2f7f86b314de55189ec4837dda278528
+state: active

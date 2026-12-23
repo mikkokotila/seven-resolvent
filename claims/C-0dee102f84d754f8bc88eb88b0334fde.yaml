@@ -1,0 +1,39 @@
+id: C-0dee102f84d754f8bc88eb88b0334fde
+class: observed_fact
+statement: Wrote source comparison and proof boundaries for the affine conflict at
+  71 in arguments.md, discovery in transfer.md and independent transfer checks. Source
+  review confirms the text of 8.3 and 8.11 in v4 and Poonen section 3.1. A direct
+  keyword search yielded no further usable resolution.
+uncertainty: medium
+evidence_ids:
+- E-d2ba470fddcd54498c57999c32de3728
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Literature crosscheck limited to cited text and title queries
+    observed: {}
+  outcome:
+    name: Affine argument scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Wrote source comparison and proof boundaries for the affine conflict at
+        71 in arguments.md, discovery in transfer.md and independent transfer checks.
+        Source review confirms the text of 8.3 and 8.11 in v4 and Poonen section 3.1.
+        A direct keyword search yielded no further usable resolution.
+  provenance:
+    evidence_ids:
+    - E-d2ba470fddcd54498c57999c32de3728
+    source_ids:
+    - S-13382ea5ac9a5719a14e511ee07aae77
+    derivation:
+      kind: reported
+      method: Inspected statements and write-up
+      inputs:
+      - research/known_cubics/arguments.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

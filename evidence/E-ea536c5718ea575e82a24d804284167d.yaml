@@ -1,0 +1,19 @@
+id: E-ea536c5718ea575e82a24d804284167d
+kind: external
+summary: The nonzero invariant sum is the endpoint of the explicit cyclic proof compared
+  with the original idèle lemma.
+source_ids:
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L34 supplies the source-bound
+  C16 -> C22a relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-8fb3093bf50e52b98f05ad7f5079ac5a
+claim_ids: []

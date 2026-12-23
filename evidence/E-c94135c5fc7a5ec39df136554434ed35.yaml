@@ -1,0 +1,20 @@
+id: E-c94135c5fc7a5ec39df136554434ed35
+kind: external
+summary: For a1*u1^3+a2*u2^3+a3*u3^3=a0 over Q with nonzero coefficients, Lyczak,
+  Mitankin and Uppal (2026, Theorem 1.1) identify an additional transcendental Z/2Z
+  factor in Br(U) precisely when a1*a2*a3 is 2 modulo Q*^3, bounding the applicability
+  of a computation restricted to the algebraic cubic class.
+source_ids:
+- S-a8dd28cd9323587f8fa30a06e06aba60
+- S-71cd20082e7253a1bcc5531b7eea9733
+- S-f228b16c40c153ccb0ef65dbcb022fee
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Theorem 1.1 and its
+  proof conclusion. This evidence reuses the mathematical source family LMU2026 represented
+  by E09 and EL26 for its section 8 application; it is not an independently observed
+  or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-08e38ea196dd5f7b8507ab5e7f737a7c

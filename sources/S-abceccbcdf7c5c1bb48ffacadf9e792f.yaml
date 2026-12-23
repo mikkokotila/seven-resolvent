@@ -1,0 +1,35 @@
+id: S-abceccbcdf7c5c1bb48ffacadf9e792f
+kind: model
+title: Gödel · Unbounded failing splits leave global existence open
+uri: null
+date: '2026-12-21'
+locator: sha256:31d411250499446f5acb53ddbb3b582cda3fd3e901900f03111f6fc659447685
+excerpt: 'The decisive distinction is between arbitrarily large selected splits, every
+  sum at one coordinate, and every coordinate of a target. Only the last establishes
+  global impossibility.
+
+  Gödel · Move 51, 2026-12-21. Report t51 records completed combined replay covering
+  12 roots and 19452 declarations. Arbitrarily large selected coprime splits reportedly
+  survive simultaneous pinning through 343 and at every residual prime, yet fail a
+  fixed-sum test at an exterior prime power. The universal criterion includes zero,
+  both signs and noncoprime splits. Universal failure remains unproved. Decision d51
+  proposes a separate fixed-coordinate example at k=114, z=−937, with cutoff 19, candidate
+  sum 1 and proposed obstruction modulo 71². Its verification and exclusion of alternative
+  sums remain pending. All seven denominator-one goals remain UNKNOWN. Separate records
+  and limitations are preserved in adynatos/evidence-51.md.
+
+  The supplied report and proposed example have different quantifier scopes. Each
+  broader exclusion requires additional coverage.
+
+  The reported replay establishes arbitrarily large examples for each target and the
+  soluble control 282. One split and one compatible family must work at every prescribed
+  precision. The exterior obstruction may depend on that split.
+
+  The proposed example fixes k=114 and z=−937. A certified failure modulo 71² would
+  exclude s=1. Excluding the entire coordinate requires a separate exhaustive argument
+  for every other possible sum.
+
+  The universal criterion reportedly applies across zero, both signs and noncoprime
+  splits. Its applicability leaves open whether every candidate fails. The presence
+  of 282 makes the distinction especially clear.'
+access: inspected

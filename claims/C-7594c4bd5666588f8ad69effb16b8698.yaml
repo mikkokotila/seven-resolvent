@@ -1,0 +1,38 @@
+id: C-7594c4bd5666588f8ad69effb16b8698
+class: observed_fact
+statement: Merge 45 confirmed ten minutes later. Both generator replays for PR 46
+  passed including Nanoda checking 71899 declarations. Five new tests passed. Archived
+  all 3 stages and verified all 127 files against the originals.
+uncertainty: medium
+evidence_ids:
+- E-0625b3584f3a5251b36229c560a58fc9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 30 roots across the different stages, including overlapping statements and
+        auxiliary guards.
+    observed: {}
+  outcome:
+    name: Prime generator replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Merge 45 confirmed ten minutes later. Both generator replays for PR 46
+        passed including Nanoda checking 71899 declarations. Five new tests passed.
+        Archived all 3 stages and verified all 127 files against the originals.
+  provenance:
+    evidence_ids:
+    - E-0625b3584f3a5251b36229c560a58fc9
+    source_ids:
+    - S-0a7e729e33145f778a1157c826fecf80
+    derivation:
+      kind: calculated
+      method: Inspect replay and verify archive
+      inputs:
+      - local-norm/generators.rechecked, orders.log, Certificates.md, global-cubics/ideals/pr45-confirmed.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

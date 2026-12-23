@@ -1,0 +1,13 @@
+id: E-d1cc322e5e0253bfadc0bdf3d6654873
+kind: external
+summary: Fesenko emphasizes explicit computation with Milnor K groups in higher-dimensional
+  local class field theory for mixed characteristic.
+source_ids:
+- S-c444920c6be256b4b766a3ddff0c9828
+independent: false
+limitations:
+- Distinct field setting. No direct improvement to the present degree-nine Minkowski
+  bound.
+premise_claim_ids: []
+claim_ids:
+- C-cc5efc6d1e5454499ee5d84f010a9ba2

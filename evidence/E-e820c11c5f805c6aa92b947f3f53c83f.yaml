@@ -1,0 +1,13 @@
+id: E-e820c11c5f805c6aa92b947f3f53c83f
+kind: derivation
+summary: Given only the coefficient map for x³+y³+z³−114, restriction search found
+  one frame. It recovered T=x+y+z, factors y+z, x+z, x+y, their sum 2T and scaled
+  product T³−114. A different xyz and linear input also produced its own frame.
+source_ids:
+- S-41583a2e84c05638bb73eca94eedbef2
+independent: false
+limitations:
+- Neither proposal is a proof until replay.
+premise_claim_ids: []
+claim_ids:
+- C-0a955a9c37255ab28eb0ad0fa44744d9

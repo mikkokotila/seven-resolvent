@@ -1,0 +1,11 @@
+id: E-b3e5802f9e305091bf59b35f187a4f07
+kind: statement
+summary: Results by export, case, status and theorem · [["audit147","extraRoot","PROVED","Check.extraRoot"]]
+source_ids:
+- S-27b0ebf92ecc5c3f99b3baca313098ed
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-57f9ef15aa7056c484d30f93fefd7378

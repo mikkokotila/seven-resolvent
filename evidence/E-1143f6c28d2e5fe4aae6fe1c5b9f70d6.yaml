@@ -1,0 +1,14 @@
+id: E-1143f6c28d2e5fe4aae6fe1c5b9f70d6
+kind: derivation
+summary: PR 47 merged at 797bd53a099cdcaa6916c0c48042ea394ea1ef1d with disclosed bit-mis
+  self-approval after green checks. Local main matches. PR 46 rechecked merged after
+  ten minutes. The 175-file 361855366-byte archive includes all 37 roots in independent
+  stages tested against the manifests.
+source_ids:
+- S-b48dfd85955b5a6bb5135340925d09bd
+independent: false
+limitations:
+- Two reductions remain conditional. No configured GitHub CI.
+premise_claim_ids: []
+claim_ids:
+- C-b7c59dfa6e665f3d89babc33173e5c10

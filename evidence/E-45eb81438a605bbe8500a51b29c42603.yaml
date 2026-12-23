@@ -1,0 +1,12 @@
+id: E-45eb81438a605bbe8500a51b29c42603
+kind: statement
+summary: What minimal common interface passes this to ideal generators without assuming
+  that either summand vanishes separately?
+source_ids:
+- S-d68bf86377c458229bb2af55d01779c4
+independent: false
+limitations:
+- Historical response to move 176. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8178676d5efe591daa801f3d8943ffde

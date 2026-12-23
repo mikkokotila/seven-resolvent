@@ -1,0 +1,11 @@
+id: S-722849be1d955b88980c1e4d8b3ff79a
+kind: reasoning
+title: First replay
+uri: null
+date: null
+locator: reductions/verified/audit.json
+excerpt: Standalone conditional 114 passed. After fixing generated proof indentation,
+  the first batch passed Lean and Nanoda with 16 roots and 4330 declarations. For
+  all seven the rational cuts 11/32 and 12/32 are certified on surviving branches.
+  The 25-claim follow-up is pending.
+access: inspected

@@ -1,0 +1,11 @@
+id: R-db4f4c0cb57d5ff5a7eefd8687740605
+from: C-d52007e221075eb79ea692706b7c86c0
+to: C-45bdd1ef3e20548fb22298fe2c67f3c8
+type: dependency
+spec: structural:strong:outward
+reason: In the noncube case the known cyclic Brauer quotient means that cancelling
+  A suffices for orthogonality to the full group.
+uncertainty: medium
+evidence_ids:
+- E-e789d1914cb55775897daf654cb974c0
+state: active

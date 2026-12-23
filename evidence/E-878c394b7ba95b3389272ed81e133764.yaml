@@ -1,0 +1,14 @@
+id: E-878c394b7ba95b3389272ed81e133764
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","four_variables","PROVED","AdynatosClaim_four_variables"],["audit169","four_variables","PROVED","AdynatosClaim_four_variables"],["audit167","four_variables","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-35418affd36a5cdfbff057a5005879ab

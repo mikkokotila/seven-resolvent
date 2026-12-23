@@ -1,0 +1,33 @@
+id: C-eb1680bde0f25d54bdc553faf58af3d4
+statement: Adynatos recorded PROVED for Adynatos.FamilyCover.Covers [⟨0,2,2⟩,⟨0,4,3⟩,⟨0,4,5⟩,⟨1,0,0⟩]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9e59401304305831a0cbad9304f5f6ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for all
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.FamilyCover.Covers [⟨0,2,2⟩,⟨0,4,3⟩,⟨0,4,5⟩,⟨1,0,0⟩]
+  provenance:
+    evidence_ids:
+    - E-9e59401304305831a0cbad9304f5f6ed
+    source_ids:
+    - S-d6a29f1baa575d2a836b0d4a4ba1e132
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9e3943d21c4819eb88f26651143b9c1eeb2710ae9718f489054e770b6903d1b1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

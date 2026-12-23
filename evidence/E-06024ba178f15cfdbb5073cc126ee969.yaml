@@ -1,0 +1,19 @@
+id: E-06024ba178f15cfdbb5073cc126ee969
+kind: external
+summary: The source explicitly places this example among intersective polynomials
+  without rational roots. Arithmetic checking also confirms that 5, 41 and 205 are
+  nonsquare positive integers; the verification file is not an evidence source. Since
+  the assertion is about a factorised polynomial over Q, a rational zero would have
+  to be a rational square root of one of these nonsquares.
+source_ids:
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-9ddd9d40f3b956beb5328a568f6642ec
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The rational-root exclusion
+  concerns the identical polynomial and passages as E11. Distinct local and rational
+  endpoints do not create independent evidence families.'
+premise_claim_ids: []
+claim_ids:
+- C-c0f3e36063585bf0818b89160bd56092

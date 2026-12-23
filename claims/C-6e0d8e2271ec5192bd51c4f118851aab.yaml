@@ -1,0 +1,35 @@
+id: C-6e0d8e2271ec5192bd51c4f118851aab
+class: observed_fact
+statement: Adynatos has an escape theorem for any finite list of positive moduli and
+  sparse rays assuming local solvability.
+uncertainty: medium
+evidence_ids:
+- E-a2e3af75f0d85b8ea7062aae54879937
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three cubes, branch tested on 114,390,627,633,732,921,975.
+    observed: {}
+  outcome:
+    name: Adynatos
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos has an escape theorem for any finite list of positive moduli
+        and sparse rays assuming local solvability.
+  provenance:
+    evidence_ids:
+    - E-a2e3af75f0d85b8ea7062aae54879937
+    source_ids:
+    - S-749d6086c01b57c385a2c4671d393cd1
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Coverage.lean, Escapes and escape
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

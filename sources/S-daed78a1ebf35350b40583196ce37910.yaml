@@ -1,0 +1,57 @@
+id: S-daed78a1ebf35350b40583196ce37910
+kind: conversation
+title: Adynatos research history · a19
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T19:54:34.984Z / a19
+excerpt: 'Assistant report a19
+
+  [PR #1](https://github.com/Arithmology/Adynatos/pull/1) approved as `bit-mis` through
+  self-review and merged into `main` as `mikkokotila`.
+
+
+  **Adynatos now discovers intermediate arguments automatically.**
+
+
+  - Verified proofs increased from **25 to 35** on identical inputs.
+
+  - All 22 tests passed.
+
+  - Lean and Nanoda verified every generated proof.
+
+  - All seven unrestricted three-cubes problems remain open.
+
+
+  Local and remote are synchronized.
+
+
+  [Benchmark comparison] · [Verified proofs]
+
+  Earlier observations in this exchange
+
+  p95 · I’ll read the project instructions, sync with GitHub, and use the missed proofs
+  to measure whether Adynatos can discover intermediate arguments on its own.
+
+  p96 · I found two gaps. The engine can miss a theorem when the goal supplies an
+  argument that the hypotheses leave unspecified. It also can’t invent a modular argument
+  from an integer equation. I’ll address both without hard-coding any pilot target
+  or modulus.
+
+  p97 · The new search closed the missed power-divisibility proof. It also worked
+  with an arbitrary exponent and left a false variant unproved. I’m now testing whether
+  the engine can discover residue restrictions and emit proofs Lean can check independently.
+
+  p98 · Adynatos now discovers modulo 9 for both 4 and 5. Lean and Nanoda verified
+  the proofs. The three known representable controls stayed unproved, as did all seven
+  open targets. I also confirmed the new search can combine image and subset facts
+  in a set-theory proof.
+
+  p100 · [PR #1](https://github.com/Arithmology/Adynatos/pull/1) is open. All 22 tests
+  passed locally, and Lean and Nanoda verified 35 proofs across 60 inputs. I’ll compare
+  the same inputs against `main` and monitor the PR for review.
+
+  p101 · On the same 60 statements and three-round limit, verified proofs rose from
+  25 to 35. All 25 earlier proofs still passed. The ten gains include set theory and
+  arithmetic examples beyond the cubes pilot. The PR is conflict-free and awaiting
+  approval.'
+access: inspected

@@ -1,0 +1,19 @@
+id: E-7ca7de6cf17450499e68037b251514b8
+kind: external
+summary: The universal quantification removes trust in proof-oracle correctness, while
+  the conclusion remains about the input formula representation.
+source_ids:
+- S-2b96873fcd6458f2a34886ba6d2d1624
+- S-da81e77ad77f5bfea8c573e9e6a58e88
+- S-d8d54428ec41510f991dc4a0b61ca66f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-48b5d8c68b245a5e9b6df1e22ba3027e

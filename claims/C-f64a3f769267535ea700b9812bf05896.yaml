@@ -1,0 +1,37 @@
+id: C-f64a3f769267535ea700b9812bf05896
+statement: 'Adynatos recorded PROVED for (Adynatos.Offset.Progression 6 819 ∧ Adynatos.Offset.Unbounded
+  6) ∧ ∃ x y z : ℤ, x^3+y^3+z^3=6'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3aaf220114b950658811ac5426b4794e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for (Adynatos.Offset.Progression 6 819 ∧ Adynatos.Offset.Unbounded
+        6) ∧ ∃ x y z : ℤ, x^3+y^3+z^3=6'
+  provenance:
+    evidence_ids:
+    - E-3aaf220114b950658811ac5426b4794e
+    source_ids:
+    - S-52b9c3f624c55bdd8f7970a29298c3d0
+    - S-d01eaa3c01385fe5ba08fc7acb39e03c
+    - S-1e7870e6038652d8b559d135cae9112c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9c513b346e24318d7b86753dab156120ad7bf5ecb92c5ddadb84d1fd50b411f7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

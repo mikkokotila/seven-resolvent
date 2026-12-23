@@ -1,0 +1,11 @@
+id: S-5681707748ea5c28af0c25e78825dea2
+kind: reasoning
+title: Full ring gates
+uri: null
+date: null
+locator: cassels/{LocalFiltration,JointProjection}.lean
+excerpt: 'Development Lean accepts indexExact by maximal ideal above the prime, Mark.size
+  by absolute ideal norms, and cancelJoint: two cubic bases, odd precision, prime
+  index, nilpotence, residue-one clauses and local joint factor markings imply zero
+  for every admissible joint marking.'
+access: inspected

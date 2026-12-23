@@ -1,0 +1,13 @@
+id: E-023b886b3e9258b284ee2c54548da757
+kind: statement
+summary: Combining Adynatos and Grind closed 16 of 16 sample problems versus 14 and
+  8 separately. Four false controls remained unproved.
+source_ids:
+- S-4463884d8b1454c2bc817aacb084775f
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-0170b96737dc5d7ea85e2d38fe3710b2

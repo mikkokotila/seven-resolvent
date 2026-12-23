@@ -1,0 +1,46 @@
+id: C-05c1bdd87f2b5cbc8b3913030eaec095
+statement: The first corrected audit marked C16 supported within its stated scope.
+  Browning and Wilsch (2025, introduction and Section 4) state the asymptotic N_U(B)~c_k(log
+  B)^(r-1) for the cubic norm surface N_K/Q(x,y,z)=k only after assuming U(Z) is nonempty,
+  with k a nonzero integer, B the maximum absolute coordinate bound tending to infinity,
+  and r the number of infinite places of K.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-095bd3f39471569282c428252898b5d4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C16 supported within its stated scope.
+        Browning and Wilsch (2025, introduction and Section 4) state the asymptotic
+        N_U(B)~c_k(log B)^(r-1) for the cubic norm surface N_K/Q(x,y,z)=k only after
+        assuming U(Z) is nonempty, with k a nonzero integer, B the maximum absolute
+        coordinate bound tending to infinity, and r the number of infinite places
+        of K.
+  provenance:
+    evidence_ids:
+    - E-095bd3f39471569282c428252898b5d4
+    source_ids:
+    - S-72bb98a845755a10a7003c3548c46462
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C16 / W4413307101-p0002,
+        W4413307101-p0003, W4413307101-p0004, W4413307101-p0005, W4413307101-p0016,
+        W4413307101-p0021, W4413307101-p0022, W4413307101-p0023, W4413307101-p0049,
+        W4413307101-p0369, W4413307101-p0370, W4413307101-p0723
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

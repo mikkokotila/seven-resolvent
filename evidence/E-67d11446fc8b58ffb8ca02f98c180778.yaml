@@ -1,0 +1,14 @@
+id: E-67d11446fc8b58ffb8ca02f98c180778
+kind: statement
+summary: Results by export, case, status and theorem · [["audit88","family","PROVED","Check.parameterFamily"],["audit150","family","PROVED","Check.parameterFamily"],["audit151","family","PROVED","Check.parameterFamily"],["audit155","family","PROVED","Check.parameterFamily"]]
+source_ids:
+- S-466b83b894d85fb99029931dcd00bdba
+- S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+- S-490baea0a7985e98b9af5aceade8ed28
+- S-7f9727f4af385bc89267fc3af0cc4d55
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-de0232017c7b5729b242d3566f82d722

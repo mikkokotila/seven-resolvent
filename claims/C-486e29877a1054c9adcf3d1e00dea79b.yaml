@@ -1,0 +1,33 @@
+id: C-486e29877a1054c9adcf3d1e00dea79b
+statement: Adynatos recorded PROVED for Trials.Limit 633
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c9866077032253fe8f936d43aa0a052f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for limit633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trials.Limit 633
+  provenance:
+    evidence_ids:
+    - E-c9866077032253fe8f936d43aa0a052f
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b0d2d4fd5731d4bc804fda59bac39ff6356b2b02a8aa345695fe8b1810029242
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

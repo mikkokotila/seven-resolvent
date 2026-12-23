@@ -1,0 +1,37 @@
+id: C-e149a929bc4b56fb8441d4156ba58fac
+class: derived_inference
+statement: For a separable Eisenstein extension L=K(pi) of degree n over a complete
+  discretely valued field K, {1,pi,...,pi^(n-1)} is an O_K-basis of O_L.
+uncertainty: medium
+evidence_ids:
+- E-a4e856979c7654bfa1c3929160c0a584
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a separable Eisenstein extension L=K(pi) of degree n over a complete
+        discretely valued field K, {1,pi,...,pi^(n-1)} is an O_K-basis of O_L.
+  provenance:
+    evidence_ids:
+    - E-a4e856979c7654bfa1c3929160c0a584
+    source_ids:
+    - S-48230045b41e5aceacff18b41ec0e3db
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-1526a97cf23b5807bab8f4e1242fd451
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

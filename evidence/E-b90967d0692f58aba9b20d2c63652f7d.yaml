@@ -1,0 +1,13 @@
+id: E-b90967d0692f58aba9b20d2c63652f7d
+kind: derivation
+summary: For 3 and 6 there exist compatible families with actual integer lifts, yet
+  every finite observation from each such family can be matched by a compatible family
+  that does not lift.
+source_ids:
+- S-6ef5e69264e45340b6a8426ad6e9d20f
+independent: false
+limitations:
+- Disproves moving from a dense set of nonlifting models to absence of liftable models.
+premise_claim_ids: []
+claim_ids:
+- C-2813c0e1c50853d3934ee1cb115bfee6

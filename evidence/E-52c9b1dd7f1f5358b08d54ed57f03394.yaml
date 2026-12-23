@@ -1,0 +1,17 @@
+id: E-52c9b1dd7f1f5358b08d54ed57f03394
+kind: derivation
+summary: We can try to bypass ideal residue degrees entirely. For norm p use transfer
+  via primitivity from the prime norm. For p to higher powers use an arbitrary common
+  character value per prime on one side and its negative on the other, vacuous for
+  empty root lists. Iterate the complementary quadratic, linear and scalar element
+  factorizations already in rightPower. Adjust principal generators of the projected
+  ideals to the suborders while preserving norm.
+source_ids:
+- S-1a1f4f86023b5371940e2c4e25bc4d67
+independent: false
+limitations:
+- Needs verified alignment for every prime with p squared within cutoff. Does not
+  cover primes dividing 15.
+premise_claim_ids: []
+claim_ids:
+- C-e92d9af4920a528898622cc7b422ea84

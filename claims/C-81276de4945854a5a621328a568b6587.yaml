@@ -1,0 +1,37 @@
+id: C-81276de4945854a5a621328a568b6587
+statement: Milfoil guidance at move 39 — Even if certified, choosing one shift j for
+  each eligible t would exclude every integer pair on the selected slices, while global
+  impossibility requires exclusion for every signed z.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-9c1a7c559cc35e2f93008291c3151c92
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 39. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The missing quantifier is ∀z ∈ ℤ
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 39 — Even if certified, choosing one shift j
+        for each eligible t would exclude every integer pair on the selected slices,
+        while global impossibility requires exclusion for every signed z.
+  provenance:
+    evidence_ids:
+    - E-9c1a7c559cc35e2f93008291c3151c92
+    source_ids:
+    - S-61321a406cd956ed99258dab9712faf7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:eb9f3228b688b5c4a74f2a6cee9bd90abcc87b66233878b69eddb0827956f9f2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

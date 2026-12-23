@@ -1,0 +1,13 @@
+id: E-d0b98039f20d5a948ed75864614cdab8
+kind: statement
+summary: Select (t^4+t^2+3)y^3=t^2+1 to exercise division without an earlier factor
+  split. Keep the trace assertions. Selection searched for examples passing small
+  fixed modular tests.
+source_ids:
+- S-0b497d67919252f392768654a5f982de
+independent: false
+limitations:
+- Designed regression, no claim of independent evaluation or of passing all moduli.
+premise_claim_ids: []
+claim_ids:
+- C-6f67998de08456f2ba7d137cc845932b

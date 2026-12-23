@@ -1,0 +1,9 @@
+id: S-b912e7e8dfd75b448dbff6576c4959af
+kind: conversation
+title: Improved controls
+uri: null
+date: null
+locator: benchmarks/integrality.json, test_integrality.py
+excerpt: Replace the scaled benchmark from scaled11 by (t²+1)²=(2t²+3)y so that divisors
+  at t=0 and 1 are coprime. Add degree two and degree four tests.
+access: inspected

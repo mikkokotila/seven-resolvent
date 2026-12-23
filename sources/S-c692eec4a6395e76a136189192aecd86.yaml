@@ -1,0 +1,12 @@
+id: S-c692eec4a6395e76a136189192aecd86
+kind: reasoning
+title: Diagnostic trace
+uri: null
+date: null
+locator: seven-e9b51d4/trace.json and trace.py
+excerpt: Verified the supplemental paired_forms driver reached all 42 target and branch
+  statements, found no maps there, and reached the positive q=431 control. Enabled
+  at depth 3 the control used the regenerated AdynatosStep0 and grind. Disabled it
+  returned depth 0. The step and plan exactly match the prior independently replayed
+  proof.
+access: inspected

@@ -1,0 +1,40 @@
+id: C-ea30609b231a55b4863e50c53f1714b9
+statement: Adynatos recorded IMPOSSIBLE for Separated [0] [5] [(0, 6), (0, 8), (1,
+  7), (1, 9), (4, 8), (4, 10), (5, 9), (5, 11), (6, 10), (6, 2), (7, 11), (7, 3),
+  (8, 2), (8, 0), (9, 3), (9, 1), (10, 0), (10, 4), (11, 1), (11, 5), (2, 4), (2,
+  6), (3, 5), (3, 7)]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-614855a7116b51c58ec489d87fe859ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for graph
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded IMPOSSIBLE for Separated [0] [5] [(0, 6), (0, 8), (1,
+        7), (1, 9), (4, 8), (4, 10), (5, 9), (5, 11), (6, 10), (6, 2), (7, 11), (7,
+        3), (8, 2), (8, 0), (9, 3), (9, 1), (10, 0), (10, 4), (11, 1), (11, 5), (2,
+        4), (2, 6), (3, 5), (3, 7)]
+  provenance:
+    evidence_ids:
+    - E-614855a7116b51c58ec489d87fe859ed
+    source_ids:
+    - S-74018334488e58e2b13b8c605f901c99
+    - S-ddb3899f08705227866d3204feab0b2c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - db0e2405ca5281ec61d0ba19aca782dea904b9626db3275d25e0a8e67d68cb77
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

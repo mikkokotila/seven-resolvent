@@ -1,0 +1,37 @@
+id: C-490b7c0e0d8f5e11a604da9b47533e1d
+statement: 'Adynatos recorded UNKNOWN for ∀ a b : ℕ, Even (a*b) → Odd a → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6b21754c87f956cd8ab14852f062fb72
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b : ℕ, Even (a*b) → Odd a → False'
+  provenance:
+    evidence_ids:
+    - E-6b21754c87f956cd8ab14852f062fb72
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7e0cc226cb9028daf28708c04b9bd2cc98e7e41add23a8f0aaec7910bad5a6a1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

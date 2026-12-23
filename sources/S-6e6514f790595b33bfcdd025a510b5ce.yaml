@@ -1,0 +1,11 @@
+id: S-6e6514f790595b33bfcdd025a510b5ce
+kind: reasoning
+title: First coupling
+uri: null
+date: null
+locator: coupled/pre/audit.json
+excerpt: Lean and Nanoda verified three polynomial refutations including 4t v(v+1)=t^3-3t+4.
+  At t=-4 the quotient is 3 with nonsquare discriminant 13. At t=-2 the rational discriminant
+  is zero but the quotient is -1/4. The proof covers all integers. The first generation
+  trial used a wrong theorem spelling and was repaired before replay.
+access: inspected

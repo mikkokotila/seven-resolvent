@@ -1,0 +1,42 @@
+id: C-e3bcd29b4c825e079037f9336afe2b37
+class: derived_inference
+statement: 'Bright (2010), Theorem 2.1, proves constancy of A: X(k) to Q/Z for A in
+  Br_1(X) when a smooth proper p-adic model has geometrically integral generic and
+  special fibres, torsion-free geometric Picard group, and vanishing H^1(O) on the
+  geometric special fibre.'
+uncertainty: medium
+evidence_ids:
+- E-6486320a52ec5b89a550d0c1ea91513a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C18 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Bright (2010), Theorem 2.1, proves constancy of A: X(k) to Q/Z for A
+        in Br_1(X) when a smooth proper p-adic model has geometrically integral generic
+        and special fibres, torsion-free geometric Picard group, and vanishing H^1(O)
+        on the geometric special fibre.'
+  provenance:
+    evidence_ids:
+    - E-6486320a52ec5b89a550d0c1ea91513a
+    source_ids:
+    - S-21539eb9c0915ad3856bdb18de3760d6
+    - S-40bfd54c9a8c58cfbdc6bcdfe05548eb
+    - S-bf0b447906d05cf997dc58580dd333d7
+    - S-4bf9d34ea38154bdb436051ff0dc9336
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

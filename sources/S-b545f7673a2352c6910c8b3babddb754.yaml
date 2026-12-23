@@ -1,0 +1,100 @@
+id: S-b545f7673a2352c6910c8b3babddb754
+kind: conversation
+title: Adynatos research history · a47
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T14:04:39.238Z / a47
+excerpt: 'Assistant report a47
+
+  **Adynatos has advanced, but all seven problems remain open.**
+
+
+  The universal engine now handles quadratic roots that grow proportionally to their
+  coefficients.
+
+
+  - Proved two independent impossibility problems completely.
+
+  - Proved that, for every fixed quotient, arbitrarily long intervals contain no integer
+  roots.
+
+  - Excluded 42 individual candidates that survived all modular checks through 256.
+
+  - Found zero squares among 42,000 additional candidates tested numerically.
+
+
+  All formal proofs passed Lean and Nanoda. All 122 tests passed.
+
+
+  **The remaining gap** is eliminating isolated roots while allowing the quotient
+  to grow without bound. That is the next capability I would develop.
+
+
+  [PR #21](https://github.com/Arithmology/Adynatos/pull/21) merged following authorized
+  self-approval. [Download the verified proofs].
+
+  Earlier observations in this exchange
+
+  p289 · I’ll check the latest code, then test a general approach that keeps both
+  leading terms of the quadratic. I’ll use the three quotient classes that defeated
+  the last method as the main test.
+
+  p291 · The search now uses the full leading quadratic when the slope is rational.
+  For irrational slopes, I’ve derived an explicit spacing bound and am formalizing
+  the argument in Lean. It would limit how often a family can contain roots while
+  leaving isolated candidates open.
+
+  p292 · Lean checked the central spacing lemma. It rules out four distinct root-producing
+  inputs in a sufficiently distant interval of any chosen width. I’m now connecting
+  that result to the original equations and checking that the examples pass the earlier
+  filters.
+
+  p293 · Lean and Nanoda verified two complete exclusions for rational growth rates.
+  The three controls stayed unresolved as expected. I’m now testing the irrational
+  case, where the proof limits how often roots can occur.
+
+  p294 · The new argument uses the discriminant to rule out clusters of integer roots,
+  even when the roots grow as fast as the coefficients. I’m checking it against a
+  Pell equation with infinitely many solutions to make sure Adynatos preserves that
+  distinction.
+
+  p295 · All three spacing proofs passed Lean and Nanoda, including the Pell control.
+  I found a way to keep the divisor quotient arbitrary in the proof. That would let
+  us cover every possible solution while making clear how the bound depends on that
+  quotient.
+
+  p296 · Lean checked the first proof with both the target and the quotient left symbolic.
+  I’m now connecting it to three choices of slope and checking that the conversion
+  preserves every signed solution.
+
+  p297 · The conversion now checks in Lean for all three slopes. Every exact solution
+  enters each one. The bound still depends on the quotient, so I’m testing what it
+  can exclude among candidates that pass the earlier filters.
+
+  p298 · I found candidates for all 42 combinations of target, sign and slope that
+  pass every modulus from 2 through 256. Lean also checked a stronger consequence
+  of the spacing bound. For each fixed quotient, sufficiently distant blocks contain
+  arbitrarily long runs with no integer root.
+
+  p299 · Lean and Nanoda verified the spacing result for all seven targets, both signs
+  and every integer quotient. None of the seven is proved impossible. I’m now checking
+  individual exclusions against the 42 modular survivors and testing the same transformation
+  on known solutions.
+
+  p300 · All 131 known representations survived the transformation in both factor
+  orders across all three slopes. I’m now testing 42,000 large candidates that pass
+  the modular checks and recording the exact square tests separately from the formal
+  proofs.
+
+  p301 · Lean and Nanoda ruled out an integer root for each of the 42 individual candidates,
+  including the ones for 114. Those proofs also confirm that the previous two inequalities
+  and every modulus through 256 let the candidates through.
+
+  p302 · The proof archive is built. I’m replaying it from a fresh extraction and
+  checking that the generated statements match the repository. The tests also confirmed
+  that Lean rejects a spacing claim with its threshold removed.
+
+  p304 · PR #21 is merged and local `main` matches GitHub. All 122 tests passed, all
+  four proof exports replayed successfully, and the 42,000 sampled discriminants contained
+  zero squares.'
+access: inspected

@@ -1,0 +1,33 @@
+id: C-39e18ff07c0e5b499c3e94080e1c864d
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(-179)^3=921 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d9570f8e0c7a50e4aadbb6ac5cd3cebb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level_921_neg
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^3+y^3+(-179)^3=921 → False'
+  provenance:
+    evidence_ids:
+    - E-d9570f8e0c7a50e4aadbb6ac5cd3cebb
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 50ffd43d2933261f4b3519eac4df055031bc7596af99ffd7fa0a533af1f7f5d2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

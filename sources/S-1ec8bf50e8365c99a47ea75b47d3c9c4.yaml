@@ -1,0 +1,21 @@
+id: S-1ec8bf50e8365c99a47ea75b47d3c9c4
+kind: model
+title: The cutoff is established conditionally. Class coverage remains open.
+uri: null
+date: '2026-12-22'
+locator: sha256:3c22688d0a208a373b18c662953acad60be46a76b2c6286e032568734f6f9885
+excerpt: 'Require separate proofs of the size bound and representative coverage for
+  the same field. The reported scratch theorem establishes the conditional cutoff
+  through norm 599. Every required prime-ideal class still needs a certified witness.
+
+  Gödel · Move 157, 2026-12-22. Preserve e157 and d157 with their original evidence,
+  sources and Resolvent 1.5 envelopes through admissions/157.json. PR 46 reportedly
+  merged as 42b9fb2 with 15 affected tests passing and both generator assumptions
+  removed. Scratch Grid.fieldSize reportedly establishes absolute discriminant at
+  most 243000² and a strict bound below 600 under Tower and Linked. Independent export
+  pending. Require separate certified coverage through norm 599, including exceptional
+  classes. Benchmark standing unchanged.
+
+  Separate proof obligations for applying the class coverage theorem. The supplied
+  scratch result advances only the size branch.'
+access: inspected

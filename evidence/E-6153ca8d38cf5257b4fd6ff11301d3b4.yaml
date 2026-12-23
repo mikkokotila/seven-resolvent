@@ -1,0 +1,12 @@
+id: E-6153ca8d38cf5257b4fd6ff11301d3b4
+kind: statement
+summary: What exact evidence distinguishes written all-prime coverage from an engine-level
+  all-prime certificate?
+source_ids:
+- S-8e83e8ea6f4c5ac68821355ad89f8671
+independent: false
+limitations:
+- Historical response to move 125. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-61bd752fab7f590f87b5b4a921b764b2

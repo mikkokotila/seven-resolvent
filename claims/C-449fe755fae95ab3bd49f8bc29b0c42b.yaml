@@ -1,0 +1,42 @@
+id: C-449fe755fae95ab3bd49f8bc29b0c42b
+class: derived_inference
+statement: Lean and Nanoda verified Checked.limit114, limit390, limit627, limit633,
+  limit732, limit921 and limit975. On both signs, for every finite list of positive
+  moduli and every size bound, common integer H,u,v exist above the bound satisfying
+  all exact band inequalities and both the product and square identities modulo every
+  listed modulus. The generic lemma lifts u first, H next, v last.
+uncertainty: medium
+evidence_ids:
+- E-1e2061fdfe0652428cedcb4e81637fcc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - These 14 relaxed branches only, 3638 declarations independently replayed.
+    observed: {}
+  outcome:
+    name: Residual survival
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda verified Checked.limit114, limit390, limit627, limit633,
+        limit732, limit921 and limit975. On both signs, for every finite list of positive
+        moduli and every size bound, common integer H,u,v exist above the bound satisfying
+        all exact band inequalities and both the product and square identities modulo
+        every listed modulus. The generic lemma lifts u first, H next, v last.
+  provenance:
+    evidence_ids:
+    - E-1e2061fdfe0652428cedcb4e81637fcc
+    source_ids:
+    - S-e8f8e1c611535a6eb67f94c528e443fe
+    derivation:
+      kind: calculated
+      method: Audited SignedBands.lean, BandLimit.lean, seven source certificates
+        and repeat Lean and Nanoda replay.
+      inputs:
+      - reductions/limits/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

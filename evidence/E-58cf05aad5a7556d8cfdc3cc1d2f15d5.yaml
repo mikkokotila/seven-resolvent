@@ -1,0 +1,12 @@
+id: E-58cf05aad5a7556d8cfdc3cc1d2f15d5
+kind: external
+summary: 'feat: certify integrality gaps and test global projection bounds (#28)'
+source_ids:
+- S-fcc4bc7cd52b5e75ad2ce71e7a1dc0e9
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-86db14618dc65728b56da72395ce5dfb

@@ -1,0 +1,38 @@
+id: C-3f530e591e125b9fa2533a668c49330d
+class: derived_inference
+statement: For B=(9-2b²)proj(y,z) in the order b³=10 the exact integer image has equation
+  4A+B1+18C=0. The inverse is y=A+4C,z=A+5C. A first-side vector has form (5x,-1,0)
+  precisely under the two coordinate conditions and divisibility by 5.
+uncertainty: medium
+evidence_ids:
+- E-de46e72d521e548e9bed5d66689558bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All signed integers
+    observed: {}
+  outcome:
+    name: Exact lattice
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For B=(9-2b²)proj(y,z) in the order b³=10 the exact integer image has
+        equation 4A+B1+18C=0. The inverse is y=A+4C,z=A+5C. A first-side vector has
+        form (5x,-1,0) precisely under the two coordinate conditions and divisibility
+        by 5.
+  provenance:
+    evidence_ids:
+    - E-de46e72d521e548e9bed5d66689558bd
+    source_ids:
+    - S-4e178ae9c56a5f12afb6f36e2c7142a9
+    derivation:
+      kind: calculated
+      method: Multiply and substitute both ways
+      inputs:
+      - cassels/isolate.py and research/known_cubics/ProjectionLimit.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

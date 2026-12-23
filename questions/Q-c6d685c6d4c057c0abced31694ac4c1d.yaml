@@ -1,0 +1,14 @@
+id: Q-c6d685c6d4c057c0abced31694ac4c1d
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/godel/observer/audit.json?
+claim_ids:
+- C-2549ee1ede2c5972bb4cacdf2940cb9f
+- C-95c0cb2e6c0e5e0ea04cbf4c7bf7dfde
+- C-4508d9fbe3fd53f0baea23b5a6dd1eac
+- C-f1e141fca6fa525b8158210e0ef7a81a
+- C-575ca5942557574abab4ddac96f52e66
+- C-59253eff7b1958c09cc54342dc7e75c9
+- C-07de1bb3052c5304a4b05a6097930242
+- C-c534afb8bafe5512a616319aab3dca93
+- C-d2ee2734a7595aa699b6b11d52b204b3
+- C-4295201acb315493962c5edb0d477eff
+state: open

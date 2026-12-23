@@ -1,0 +1,11 @@
+id: E-cba07871d4cd53bda58318c62e218959
+kind: statement
+summary: Results by export, case, status and theorem · [["audit48","overlapping","PROVED","FamilyAudit.case4"]]
+source_ids:
+- S-d6a29f1baa575d2a836b0d4a4ba1e132
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3909701593d4598ca25167fbe449c304

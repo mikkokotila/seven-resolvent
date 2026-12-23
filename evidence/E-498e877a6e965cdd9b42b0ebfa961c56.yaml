@@ -1,0 +1,14 @@
+id: E-498e877a6e965cdd9b42b0ebfa961c56
+kind: statement
+summary: Results by export, case, status and theorem · [["audit130","hiddenGap","UNKNOWN",null],["audit131","hiddenGap","PROVED","AdynatosClaim_hiddenGap"],["audit140","hiddenGap","PROVED","AdynatosClaim_hiddenGap"]]
+source_ids:
+- S-63cc7cd0f5cc552f829170885d6a0852
+- S-edfe4bda05b85b4eb24a51fdbf592156
+- S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-9261280eece1561db5327cc7217b2f38

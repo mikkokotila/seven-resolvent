@@ -1,0 +1,37 @@
+id: C-3ae51e0b01dc54c1a9abf2f777cf4198
+class: observed_fact
+statement: PR 48 updated at c71f37b1204c679b23221e4e699097420a9d32cb including the
+  four exception witnesses. Lean compiled all nine roots conditional only on a Linked
+  Tower for 17,53. Independent rechecks are pending.
+uncertainty: medium
+evidence_ids:
+- E-1d24557ad9b9508cbd7c59f2b2a69fe0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Displayed bases and link.
+    observed: {}
+  outcome:
+    name: Integration
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 48 updated at c71f37b1204c679b23221e4e699097420a9d32cb including the
+        four exception witnesses. Lean compiled all nine roots conditional only on
+        a Linked Tower for 17,53. Independent rechecks are pending.
+  provenance:
+    evidence_ids:
+    - E-1d24557ad9b9508cbd7c59f2b2a69fe0
+    source_ids:
+    - S-8cba2164a6dd5c06b8b3e048713482c7
+    derivation:
+      kind: calculated
+      method: Compile generated applications and separate proofs.
+      inputs:
+      - local-norm/classes.log and batch48.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,17 @@
+id: E-2b18088f04e35e779378cd9f9057ce29
+kind: external
+summary: The boundary-variable lemma turns that balanced support set into at least
+  e(G) literals in a clause.
+source_ids:
+- S-2958d374e3c251bba156d924e5d42e07
+- S-18090a9ce1ed5ccc8a7179c3b6bae6c4
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The boundary-variable lemma
+  converts the balanced support to clause width in S-BW, supporting C15→C16. This
+  repeats E15 and E16, rather than furnishing another theoretical investigation.'
+premise_claim_ids:
+- C-485ea2d1cef35a0e868bf785ce9fb51c
+claim_ids: []

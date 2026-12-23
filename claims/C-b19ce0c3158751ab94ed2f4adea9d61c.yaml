@@ -1,0 +1,37 @@
+id: C-b19ce0c3158751ab94ed2f4adea9d61c
+class: observed_fact
+statement: Automatic search indicates six exclusions in twelve changed coefficient
+  trials. Original assisted tower regression passed. Running full benchmark and holdout
+  certification, source separation and negative tests.
+uncertainty: medium
+evidence_ids:
+- E-efc4299a697d5893ba05698b7e6001e8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Coefficients chosen without a success filter
+    observed: {}
+  outcome:
+    name: Transfer controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Automatic search indicates six exclusions in twelve changed coefficient
+        trials. Original assisted tower regression passed. Running full benchmark
+        and holdout certification, source separation and negative tests.
+  provenance:
+    evidence_ids:
+    - E-efc4299a697d5893ba05698b7e6001e8
+    source_ids:
+    - S-2b7e6dd727d2529cb37ab60237392863
+    derivation:
+      kind: calculated
+      method: Enumerated fixed ranges and compiled tower
+      inputs:
+      - transfer/hold.log and old_tower
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

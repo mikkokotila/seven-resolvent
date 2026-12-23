@@ -1,0 +1,17 @@
+id: E-ab76059e07ab546eb15d82faa87829cf
+kind: external
+summary: The exact indexing in the characterization converts width-k impossibility
+  into Duplicator survival with k+1 pebbles.
+source_ids:
+- S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+- S-2958d374e3c251bba156d924e5d42e07
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The S-AD characterization fixes
+  k+1 pebbles for width k, while the S-BW theorem excludes that width in the required
+  range, supporting C06→C17. The source combination is deductive, not independent
+  corroboration.'
+premise_claim_ids:
+- C-1ab52e8f77b957869d896d9c389376c1
+claim_ids: []

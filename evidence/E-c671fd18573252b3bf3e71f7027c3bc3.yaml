@@ -1,0 +1,15 @@
+id: E-c671fd18573252b3bf3e71f7027c3bc3
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","fourth_difference","PROVED","AdynatosClaim_fourth_difference"],["audit180","fourth_difference","PROVED","AdynatosClaim_fourth_difference"],["audit179","fourth_difference","UNKNOWN",null],["audit181","fourth_difference","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-112f7cfa551b52809421e2b5850663ef
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-be86c0a9e19c5451bba1cf282ede9a59

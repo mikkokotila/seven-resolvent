@@ -1,0 +1,18 @@
+id: E-9009d4215cab5bbc9ef48dcd10d4a3db
+kind: external
+summary: The displayed joint bag supplies the three exact marginals; this bounds the
+  universal quantifier in the structural characterization.
+source_ids:
+- S-878c7e321dd955a28db2f5bae17a3272
+- S-339e6ae983125a2e89479b63e435a7f1
+- S-c65958d14e9d5f208b304d3836d962c2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-cc7b3fd51e015664905027d7a4885a8a

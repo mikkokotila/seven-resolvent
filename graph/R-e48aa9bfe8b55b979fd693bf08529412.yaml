@@ -1,0 +1,11 @@
+id: R-e48aa9bfe8b55b979fd693bf08529412
+from: C-c271b305cccd5cd1b212d2eaef5d9296
+to: C-9b375308f92359bd9973e04f54285fb6
+reason: The sign tests at both depths complete the reported retest for this target.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-4d22ca73162650bf83d75ba518c05402
+- E-2f7f86b314de55189ec4837dda278528
+state: active

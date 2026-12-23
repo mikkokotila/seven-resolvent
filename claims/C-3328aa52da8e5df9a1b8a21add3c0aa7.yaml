@@ -1,0 +1,45 @@
+id: C-3328aa52da8e5df9a1b8a21add3c0aa7
+class: derived_inference
+statement: Combining Atserias and Dalmau’s 2005 manuscript with Ben-Sasson and Wigderson’s
+  2002 manuscript guarantees a Duplicator family with k+1 pebbles for every odd-charge
+  Tseitin formula on a finite connected graph with at least two vertices and maximum
+  degree d whenever d ≤ k < e(G), where e(G) is the minimum edge boundary of a vertex
+  set of size between |V(G)|/3 and 2|V(G)|/3.
+uncertainty: medium
+evidence_ids:
+- E-7cff0fdcf3b05cdc8decdff493464c0f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C17 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Combining Atserias and Dalmau’s 2005 manuscript with Ben-Sasson and Wigderson’s
+        2002 manuscript guarantees a Duplicator family with k+1 pebbles for every
+        odd-charge Tseitin formula on a finite connected graph with at least two vertices
+        and maximum degree d whenever d ≤ k < e(G), where e(G) is the minimum edge
+        boundary of a vertex set of size between |V(G)|/3 and 2|V(G)|/3.
+  provenance:
+    evidence_ids:
+    - E-7cff0fdcf3b05cdc8decdff493464c0f
+    source_ids:
+    - S-f3fce47ff6bb54128ee7ced9c3a2a8e1
+    - S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+    - S-770c08068b3851fda405a214dcba2601
+    - S-2958d374e3c251bba156d924e5d42e07
+    - S-b5b86ab7ff925b56a3bb5cdc5764191e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-a3fb2dc678a65f0e889ae22c02e8cc88
+kind: derivation
+summary: PR 51 remained merged at the ten-minute follow-up. All 22 integration tests
+  in the five affected modules passed together without skips on main ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+  The fresh automatic export independently replayed. The local main was clean.
+source_ids:
+- S-66e5bd4046de554eb1b5a80e68da0352
+independent: false
+limitations:
+- Remote repository has no configured CI, so the results are local.
+premise_claim_ids: []
+claim_ids:
+- C-500fc6bc666f5d8ea0ff90ba4fadaee0

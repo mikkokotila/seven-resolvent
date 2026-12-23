@@ -1,0 +1,13 @@
+id: E-d2a38227e4565cdd89a20093c11cfdf9
+kind: statement
+summary: Independently prove simultaneous modular solubility for the seven weighted
+  inputs, including the precise affine Cassels and Guy chart. Use a finite-field sumset
+  argument, prime-power lifting and CRT. Score this separately from automated refutation.
+source_ids:
+- S-64f3bca351ea51628eea7fd81ec33620
+independent: false
+limitations:
+- A hand-written validation lemma is not an engine discovery.
+premise_claim_ids: []
+claim_ids:
+- C-e0aea80d93c45ed5914b4b103f347e31

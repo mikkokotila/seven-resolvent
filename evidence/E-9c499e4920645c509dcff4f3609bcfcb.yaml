@@ -1,0 +1,25 @@
+id: E-9c499e4920645c509dcff4f3609bcfcb
+kind: external
+summary: The introduction fixes K as finite over Q_p, Section 5 defines the break
+  using a nonidentity automorphism, and Lemma 5.3 specifies a generator sigma and
+  uniformizers with N(pi_L)=pi_K. This ramified prime-degree extension is totally
+  ramified, so the residue fields coincide. The normalized break makes (sigma(pi_L)/pi_L-1)/pi_L^v
+  a unit, whose residue bar(epsilon) is therefore nonzero. Lemma 5.3 gives the additive
+  residue-field map a -> a^p-bar(epsilon)^(p-1)a and its order-p kernel. This is a
+  residue-field kernel statement, not a statement about all norms in the valuation
+  ring.
+source_ids:
+- S-8e6d0a9b64c0500ebd3194f90a52e40c
+- S-a1f0581d6ebf5a42b322c6cdfa5c8964
+- S-b438a1f9bc4e564ab02e1ae2a2e2e838
+- S-a5fd6f97c195591fb2f158aef72d60d7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-bb7a6ab05f2557cdb1f831bfd01fd176

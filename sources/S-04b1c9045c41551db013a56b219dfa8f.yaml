@@ -1,0 +1,22 @@
+id: S-04b1c9045c41551db013a56b219dfa8f
+kind: model
+title: C13 exposes the limit of modular refutation
+uri: null
+date: '2026-12-21'
+locator: sha256:bc5e12279c34ae9a28e26dee2a77c328ace384de2a2a78afdb217fe4a6a2664f
+excerpt: 'C13 supplies the counterexample. C14 explains exactly when a finite modular
+  obstruction must exist. Together they delimit what searching for a rootless modulus
+  can establish.
+
+  Adynatos move 30, Gödel phase, 2026-12-21. Canary compact review RUN-0f6a026a43a34d309ad9e901df1921a0,
+  SHA-256 5405bdd30070fb5654366a04df8a2d5595d5c2eb746499d2b3ff49007edc9682. C13 and
+  C14 are recorded separately in adynatos/evidence-30.md with their original Resolvent
+  1.5 envelopes retained by reference. None withheld. C13 supplies the reported counterexample
+  to completeness of modular refutation over the integers. C14 characterizes the finite
+  obstruction available when profinite solvability fails. Broader method limitations
+  require checked preservation of the profinite model. All seven original integer
+  questions remain UNKNOWN. No search, experiment or independent verification occurred.
+
+  The two cases follow the supplied Canary compact review. C14 identifies a finite
+  obstruction in the first case. C13 exhibits the limitation in the second.'
+access: inspected

@@ -1,0 +1,35 @@
+id: C-6f5ce08347195569b0b5826355328f75
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, 0<a → 0<b → a*b+1 ∣ a^2+b^2
+  → ¬ (∃ t : ℤ, a^2+b^2=(a*b+1)*(t^2+2)) → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e1f643a213475cf9b8dd98574be76e78
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_1988
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, 0<a → 0<b → a*b+1 ∣ a^2+b^2
+        → ¬ (∃ t : ℤ, a^2+b^2=(a*b+1)*(t^2+2)) → False)'
+  provenance:
+    evidence_ids:
+    - E-e1f643a213475cf9b8dd98574be76e78
+    source_ids:
+    - S-99a49193b5d35754bb8abc1a35a94b5d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 436e0466a941e0b008cc42a972712ec9a14db2a655d67537e752f0e487b0dd32
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

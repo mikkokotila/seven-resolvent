@@ -1,0 +1,14 @@
+id: E-91dd02d1032a5d018ca62ba72e56338d
+kind: derivation
+summary: We should next seek a class-group certificate that writes each excluded prime
+  or its inverse as a product of marked classes, using only small norm divisibility
+  relations.
+source_ids:
+- S-d7cfb04222d0546bba4df3b3635dc638
+independent: false
+limitations:
+- A small rational norm alone does not select which prime above 3 or 5 occurs, or
+  prove that all primes above it occur in the supplied relations.
+premise_claim_ids: []
+claim_ids:
+- C-89dbfb1c530d5950aaaaa7774ae62dac

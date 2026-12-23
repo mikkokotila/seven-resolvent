@@ -1,0 +1,37 @@
+id: C-a74327714a36522f9437e96a92813e97
+statement: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∀ L : ℤ,
+  ∃ a b c : ℤ, L<a ∧ a<b ∧ b<c ∧ ∀ m ∈ ms, (5)*a*b*c + (-2)*a + (-2)*b + (-2)*c +
+  (-3) ≡ 0 [ZMOD m]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0123dfb9a7f05ae5b52052f9bc087a54
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for local_growth
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∀ L : ℤ,
+        ∃ a b c : ℤ, L<a ∧ a<b ∧ b<c ∧ ∀ m ∈ ms, (5)*a*b*c + (-2)*a + (-2)*b + (-2)*c
+        + (-3) ≡ 0 [ZMOD m]'
+  provenance:
+    evidence_ids:
+    - E-0123dfb9a7f05ae5b52052f9bc087a54
+    source_ids:
+    - S-1bd3df5ae6c15e2fae57572f85a9b184
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - df37c325e5f46ccecb2bac0d864c4fa52fe8f2cfa9787dacaa9f08eb5dbdc39b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

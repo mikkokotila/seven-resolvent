@@ -1,0 +1,20 @@
+id: S-6593d65ceee3581d9f58926cbab8a5f7
+kind: model
+title: Two support certificates could replace a splitting theorem
+uri: null
+date: '2026-12-22'
+locator: sha256:64e7a65e7d34f83e68ad710e3662f0445dc58dce8746a14a42122315300b82e5
+excerpt: 'Isolate one prime P above each exceptional p. Require a second principal
+  relation covering every prime above p, with at most one further prime occurring
+  to the first power after removing P’s contribution.
+
+  Gödel · Move 163, 2026-12-22. Preserved e163, e163b and d163 with their Resolvent
+  1.5 envelopes. Reported Lean acceptance advances prime-power induction and conditional
+  nonexceptional coverage through 599. Integrated replay remains pending. Proposed
+  exceptional support certificates use the relations of move 119, with one isolated
+  prime and at most one remaining simple prime per rational prime. Linked tower construction
+  and exceptional coverage remain open. Benchmark standing unchanged.
+
+  Proposed proof obligations using the principal elements supplied in move 119. Both
+  branches require certified norms and marked nonexceptional cofactors.'
+access: inspected

@@ -1,0 +1,24 @@
+id: E-6bd55668cf51560f9f60593ec0a16dcf
+kind: external
+summary: Definition 4.9 fixes the base surface, nonzero Brauer quotient modulo constants,
+  splitting field and domain F(S). Its requirement is existence of a divisor whose
+  norm is div(Psi) and nonexistence of a principal divisor with that norm; merely
+  choosing one nonprincipal preimage is not enough. Lemma 4.16 and Theorem 4.18 specify
+  the cyclic cubic extension. These are geometric divisors, not arithmetic ideals.
+source_ids:
+- S-9bea736556f85c38a1830393383c6a25
+- S-b112708888eb56f6b4bad1d8d4a35fee
+- S-1a5ad11e89425c3c92ce6480e0788aab
+- S-94b152a00f575e8aa6027f5358d95082
+- S-509dabc055bc59f7babe3697b3668702
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C21; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-738810cf756b5287be4cc231be965817

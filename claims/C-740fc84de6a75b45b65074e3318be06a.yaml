@@ -1,0 +1,37 @@
+id: C-740fc84de6a75b45b65074e3318be06a
+class: derived_inference
+statement: Discharge the last and zero residue gates by pushing congruences through
+  one integral coordinate system per field. For the zero gate only one failed norm
+  coprimality condition is needed.
+uncertainty: medium
+evidence_ids:
+- E-ee089d593aa952119097b5222ef9157c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full integer bases for target cubic orders
+    observed: {}
+  outcome:
+    name: Two residue gates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Discharge the last and zero residue gates by pushing congruences through
+        one integral coordinate system per field. For the zero gate only one failed
+        norm coprimality condition is needed.
+  provenance:
+    evidence_ids:
+    - E-ee089d593aa952119097b5222ef9157c
+    source_ids:
+    - S-7573377f828a5d669f0448dcdd96fda5
+    derivation:
+      kind: calculated
+      method: Admissible marking requires both coprimalities
+      inputs:
+      - cassels/JointProjection.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

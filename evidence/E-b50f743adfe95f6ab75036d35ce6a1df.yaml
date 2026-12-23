@@ -1,0 +1,16 @@
+id: E-b50f743adfe95f6ab75036d35ce6a1df
+kind: derivation
+summary: Symbolic offset recovery and translating the hidden parameter to center its
+  sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic remainder for
+  mixed translations with last shifts 1, 2, −27, and 10000. The former failure at
+  2 is corrected. The affine search recovered offsets as large as 10001 without enumerating
+  them.
+source_ids:
+- S-10ea25d48a3c5b23a718b92c9bf66b74
+independent: false
+limitations:
+- The affine directions remain bounded, and sections leaving the offset unconstrained
+  use a finite fallback. This measures invariance, not completeness.
+premise_claim_ids: []
+claim_ids:
+- C-cf723a8cca82564da7ab5c93367eab25

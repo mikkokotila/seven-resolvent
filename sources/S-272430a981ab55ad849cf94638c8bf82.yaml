@@ -1,0 +1,31 @@
+id: S-272430a981ab55ad849cf94638c8bf82
+kind: model
+title: Gödel · Release closed, seven goals remain UNKNOWN
+uri: null
+date: '2026-12-22'
+locator: sha256:f97c2ac4d6218a8b539850039c6b5cc471e555e475c4c7cba4696f34a3756774
+excerpt: 'The reported release checks passed. The repeated three-round search proved
+  only controls 4 and 5, leaving every original goal and generated sign case unresolved.
+
+  Gödel · Move 83, 2026-12-22. Release entry closed on supplied evidence. PR 37 reportedly
+  merged at 917616b3d08ff8f82fbdccd13776e6e18b060611 with the tested tree unchanged.
+  All 177 local tests passed and eight proof sets were rechecked. The repeated three-round
+  search preserved all 25 verdicts. All 14 generated sign cases and seven original
+  denominator-one goals remain UNKNOWN. The exact simultaneous product and square
+  obligations remain open. Claims e83, t83 and r83 retain their individual scopes
+  and limitations in adynatos/evidence-83.md.
+
+  Reported verdicts from e83 on the same 25 formulas as the earlier run recorded in
+  e79. PROVED applies to the stated controls. UNKNOWN leaves the corresponding claim
+  unresolved.
+
+  The supplied release record reports 177 passing local tests across 27 modules, zero
+  skips and successful Nanoda rechecks of all eight extracted proof sets. PR 37 reportedly
+  merged with the tested tree unchanged. Approval was authorized self-approval. Independent
+  human review and hosted checks were absent.
+
+  For each k in {114,390,627,633,732,921,975}, the outstanding impossibility obligation
+  is to prove x³+y³+z³≠k for every signed integer triple. The reduction route requires
+  exhaustive coverage and elimination of both signed branches with the product and
+  square identities satisfied exactly by the same integers.'
+access: inspected

@@ -1,0 +1,41 @@
+id: C-23bd2d28206a57188279a84edb6bd9b6
+statement: Milfoil guidance at move 209 — The six reported exclusions among fourteen
+  coefficient changes remain compatible with reuse of familiar reductions under two
+  supplied field laws. Whether the search can discover a genuinely new reduction when
+  every familiar substitution fails after normalization remains untested, as does
+  discovery of the laws themselves.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-8ae436eda0b05d488ab8c569d0cd4c51
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 209. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Independent discovery remains untested
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 209 — The six reported exclusions among fourteen
+        coefficient changes remain compatible with reuse of familiar reductions under
+        two supplied field laws. Whether the search can discover a genuinely new reduction
+        when every familiar substitution fails after normalization remains untested,
+        as does discovery of the laws themselves.
+  provenance:
+    evidence_ids:
+    - E-8ae436eda0b05d488ab8c569d0cd4c51
+    source_ids:
+    - S-b10cf15dee92574da2076b8ebd709e88
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:9a6ab82ca0d057b92d3d34f2a2343fecfa92fa74bc033b93f68e44674b401b19
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

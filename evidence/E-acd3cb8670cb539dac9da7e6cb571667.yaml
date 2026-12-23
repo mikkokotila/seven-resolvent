@@ -1,0 +1,12 @@
+id: E-acd3cb8670cb539dac9da7e6cb571667
+kind: statement
+summary: What precise step could fail? Check in particular whether degree three projections
+  need generators and whether L sign adjustment preserves the derivative character.
+source_ids:
+- S-f2d31ad3e5535af496a23d5cb888fa6e
+independent: false
+limitations:
+- Historical response to move 119. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-5b21fd0b05f15d7dbcec383bfe4bf0a4

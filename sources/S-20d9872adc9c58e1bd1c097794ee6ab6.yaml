@@ -1,0 +1,12 @@
+id: S-20d9872adc9c58e1bd1c097794ee6ab6
+kind: conversation
+title: Current plan
+uri: null
+date: null
+locator: engine/refutation.py
+excerpt: Use one branch constructor and search policy over source-level constraints.
+  Test graph noncolorability, monochromatic sums, a parity contradiction and unbounded
+  product-sum equations. On signed cubes split on the total and the smallest pair
+  sum. Preserve an explicit open branch for the unbounded tail. Check whether certificates
+  also transfer to other integer product problems.
+access: inspected

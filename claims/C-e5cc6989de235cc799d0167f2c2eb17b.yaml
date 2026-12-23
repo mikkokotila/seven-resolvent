@@ -1,0 +1,37 @@
+id: C-e5cc6989de235cc799d0167f2c2eb17b
+statement: Adynatos recorded PROVED for (((-1328):ℤ)^3+(1060)^3+(1048)^3=-960 ∧ SignedCubes.RootTrial.Passes
+  (-960) 780 280) ∧ (((-1592):ℤ)^… [full statement in long-statement artifact, SHA-256
+  e6b411258e5482b54117baff9e0da9f0640502d29da437c598fc8ed25d443cb9]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0f13fe8778ad5c6bb52e682603eb901f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol112
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-1328):ℤ)^3+(1060)^3+(1048)^3=-960 ∧ SignedCubes.RootTrial.Passes
+        (-960) 780 280) ∧ (((-1592):ℤ)^… [full statement in long-statement artifact,
+        SHA-256 e6b411258e5482b54117baff9e0da9f0640502d29da437c598fc8ed25d443cb9]
+  provenance:
+    evidence_ids:
+    - E-0f13fe8778ad5c6bb52e682603eb901f
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e6b411258e5482b54117baff9e0da9f0640502d29da437c598fc8ed25d443cb9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

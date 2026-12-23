@@ -1,0 +1,12 @@
+id: E-34d98edb64c35548afac43bab6bce598
+kind: external
+summary: 'feat: exclude shared prime factors of quadratic norms (#16)'
+source_ids:
+- S-e7474660e71f5ba88b2abd57c1634e15
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-e595267c736e54abae8804bf9f5dc16a

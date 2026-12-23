@@ -1,0 +1,10 @@
+id: S-95c0494533a254c9927435baa5accde6
+kind: conversation
+title: Regression scope
+uri: null
+date: null
+locator: work/ScaleSearch/suite.py and synced.log
+excerpt: Stopped the superseded preliminary regression after 56 completed tests. Restarted
+  all 142 tests in 23 modules on the synchronized revision. Also rerun the original
+  signed targets after incorporating the cubic rule.
+access: inspected

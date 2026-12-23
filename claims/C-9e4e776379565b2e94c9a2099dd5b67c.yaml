@@ -1,0 +1,43 @@
+id: C-9e4e776379565b2e94c9a2099dd5b67c
+class: observed_fact
+statement: Lean accepted a generic construction of cubic bases and embeddings, irreducibility
+  by residue, and the four required irreducibility checks. The two rational cubics
+  reduce modulo 7. A residue map at 31 sends a to 4, excluding cubic roots of 5 over
+  K. A residue map at 37 sends b to 7, w to 19, and excludes roots of the relative
+  polynomial over L.
+uncertainty: medium
+evidence_ids:
+- E-80a424c64ae15f28b4dcc1139c071b57
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Irreducibility by reduction after proving integrality in the base ring for
+        any hypothetical root.
+    observed: {}
+  outcome:
+    name: Residue checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted a generic construction of cubic bases and embeddings, irreducibility
+        by residue, and the four required irreducibility checks. The two rational
+        cubics reduce modulo 7. A residue map at 31 sends a to 4, excluding cubic
+        roots of 5 over K. A residue map at 37 sends b to 7, w to 19, and excludes
+        roots of the relative polynomial over L.
+  provenance:
+    evidence_ids:
+    - E-80a424c64ae15f28b4dcc1139c071b57
+    source_ids:
+    - S-2715f582ed0251fa8d5638cc4d750fb5
+    derivation:
+      kind: calculated
+      method: Apply degree-three criterion, integral closure, residue maps and kernel
+        decisions.
+      inputs:
+      - local-norm/CubicBuild.lean and Four.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

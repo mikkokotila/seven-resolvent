@@ -1,0 +1,11 @@
+id: R-6a50d34b74425d5eb2a99cbdf7a78e93
+from: C-0ff7c7ddf4f55ea1ba5a514864f05a9e
+to: C-556180865fd751c4bd9c34f720c89937
+type: dependency
+spec: structural:strong:outward
+reason: The norm choice in Lemma 8.7 is used to control extra bad places and simplify
+  the invariant computations in Proposition 8.8.
+uncertainty: medium
+evidence_ids:
+- E-acbf6496597e5334a5802d28bfa5b9da
+state: active

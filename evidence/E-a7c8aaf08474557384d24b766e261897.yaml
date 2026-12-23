@@ -1,0 +1,12 @@
+id: E-a7c8aaf08474557384d24b766e261897
+kind: statement
+summary: Results by export, case, status and theorem · [["audit5","nonprimitive","IMPOSSIBLE","Certified.result1"],["audit176","products_nonprimitive","IMPOSSIBLE","Certified.result1"]]
+source_ids:
+- S-e943d64875a2576ea5d9f9cd0a0e1e35
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3975773a814f56fa9a1fd1117541e59b

@@ -1,0 +1,41 @@
+class: observed_fact
+evidence_ids:
+- E-cc63baa92b835e06aec2b5091c268491
+id: C-13f8ac0e05fa59ccb769353883693206
+statement: User reported “Frozen depth-three run replayed 8 original proofs among
+  17 known impossibilities. Three direct modular, three dedicated descent, two reduction
+  and growth. None of seven weighted affine cases closed. No Selmer or Fermat closure.
+  Zero false closures on seven controls. No intermediate step proposed on the seven
+  weighted inputs.”
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#report
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: User reported “Frozen depth-three run replayed 8 original proofs among
+        17 known impossibilities. Three direct modular, three dedicated descent, two
+        reduction and growth. None of seven weighted affine cases closed. No Selmer
+        or Fermat closure. Zero false closures on seven controls. No intermediate
+        step proposed on the seven weighted inputs.”
+  provenance:
+    evidence_ids:
+    - E-cc63baa92b835e06aec2b5091c268491
+    source_ids:
+    - S-2010728e2a8d54218848601121504b81
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#report
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

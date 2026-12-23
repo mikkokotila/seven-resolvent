@@ -1,0 +1,38 @@
+id: C-2c676de2439957a783b0e6570267c260
+class: observed_fact
+statement: 'Python found primitive equal-norm pairs prime to 15 for all nine residue
+  images of the 71 projection: first triple (0,-1,0) mod 5 and second (6i,3i,5+3j)
+  mod 9 for i,j mod 3. Development Lean accepts the generic cubic correction identity.'
+uncertainty: medium
+evidence_ids:
+- E-9317405ce49e5793840f0fb4ad32efad
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite witness search and algebraic identity.
+    observed: {}
+  outcome:
+    name: Nine residue witnesses
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Python found primitive equal-norm pairs prime to 15 for all nine residue
+        images of the 71 projection: first triple (0,-1,0) mod 5 and second (6i,3i,5+3j)
+        mod 9 for i,j mod 3. Development Lean accepts the generic cubic correction
+        identity.'
+  provenance:
+    evidence_ids:
+    - E-9317405ce49e5793840f0fb4ad32efad
+    source_ids:
+    - S-ee5d05874e7d5c069adedf4105764929
+    derivation:
+      kind: calculated
+      method: Exact triple arithmetic, adjugate gcd and Lean expansion
+      inputs:
+      - cassels/shadow.py,shadow.json,CharacterPrecision.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

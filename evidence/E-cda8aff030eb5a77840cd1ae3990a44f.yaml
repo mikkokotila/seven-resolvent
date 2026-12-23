@@ -1,0 +1,12 @@
+id: E-cda8aff030eb5a77840cd1ae3990a44f
+kind: statement
+summary: Critically inspect the single-place repair for a hidden arithmetic or functoriality
+  gap. Which hypotheses must stay explicit in a generic certificate?
+source_ids:
+- S-8721189b4a365c8cbeb1e7dd26cf3c27
+independent: false
+limitations:
+- Historical response to move 204. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-5abcf9660d115339bafe6346f3e62c7c

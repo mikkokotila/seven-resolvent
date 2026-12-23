@@ -1,0 +1,11 @@
+id: R-ae4e51d022b853dabe42a7778de1df49
+from: C-75232f67a50f5570b04819a63b226f42
+to: C-29ea8c17d9635fa0bfd760c3220bd404
+type: dependency
+spec: narrative:strong:outward
+reason: The exact-monoid portion of the comparison requires Theorem 1’s algebraic
+  transportation condition for the guarantee over all acyclic schemas.
+uncertainty: medium
+evidence_ids:
+- E-d3660f8a403d5221b23928173b04d4d9
+state: active

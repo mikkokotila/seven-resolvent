@@ -1,0 +1,38 @@
+id: C-458e01531e0b52c68a4799edc8486463
+statement: 'Adynatos recorded UNKNOWN for ∀ a b : ℕ, Even (a+b) → Odd a → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9946d81e1fde5c13bc6eccd33be36452
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_even
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b : ℕ, Even (a+b) → Odd a → False'
+  provenance:
+    evidence_ids:
+    - E-9946d81e1fde5c13bc6eccd33be36452
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 03cba4760cdf1085873cc2d496466d4b426cea53f18987ba12db11b4dc8be0e7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

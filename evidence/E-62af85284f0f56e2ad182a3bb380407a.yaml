@@ -1,0 +1,12 @@
+id: E-62af85284f0f56e2ad182a3bb380407a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit5","linear_offset","IMPOSSIBLE","Certified.result0"],["audit176","products_linear_offset","IMPOSSIBLE","Certified.result0"]]
+source_ids:
+- S-e943d64875a2576ea5d9f9cd0a0e1e35
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a9c39f1e95d350b783af93c8820c8e7a

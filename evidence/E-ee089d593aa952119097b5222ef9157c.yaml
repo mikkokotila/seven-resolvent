@@ -1,0 +1,13 @@
+id: E-ee089d593aa952119097b5222ef9157c
+kind: derivation
+summary: Discharge the last and zero residue gates by pushing congruences through
+  one integral coordinate system per field. For the zero gate only one failed norm
+  coprimality condition is needed.
+source_ids:
+- S-7573377f828a5d669f0448dcdd96fda5
+independent: false
+limitations:
+- Needs modular character and norm checks.
+premise_claim_ids: []
+claim_ids:
+- C-740fc84de6a75b45b65074e3318be06a

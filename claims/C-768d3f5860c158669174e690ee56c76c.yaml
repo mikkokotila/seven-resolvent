@@ -1,0 +1,35 @@
+id: C-768d3f5860c158669174e690ee56c76c
+class: derived_inference
+statement: Touching equality at zero, a vanishing divisor and an exact polynomial
+  quotient all stayed UNKNOWN.
+uncertainty: medium
+evidence_ids:
+- E-f33a5feeb1b15a18a6b0a877afe86a37
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three soluble controls touch, zero, integer.
+    observed: {}
+  outcome:
+    name: Negative controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Touching equality at zero, a vanishing divisor and an exact polynomial
+        quotient all stayed UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-f33a5feeb1b15a18a6b0a877afe86a37
+    source_ids:
+    - S-bbee14ef29655775a306c02558e65c41
+    derivation:
+      kind: calculated
+      method: Checked benchmark results
+      inputs:
+      - work/ScaleSearch/controls01/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

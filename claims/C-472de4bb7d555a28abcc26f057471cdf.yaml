@@ -1,0 +1,37 @@
+id: C-472de4bb7d555a28abcc26f057471cdf
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=2 → ∃
+  p : ℕ, p.Prime ∧ 97 < p ∧ (p:ℤ) ∣ 125*x^3-2 ∧ ¬ Adynatos.Pure.Compatible 2 10 Adynatos.Pure.left
+  Adynatos.Pure.right p'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a337c33fce2556228a0aed8e1330057c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeA
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=2 → ∃
+        p : ℕ, p.Prime ∧ 97 < p ∧ (p:ℤ) ∣ 125*x^3-2 ∧ ¬ Adynatos.Pure.Compatible 2
+        10 Adynatos.Pure.left Adynatos.Pure.right p'
+  provenance:
+    evidence_ids:
+    - E-a337c33fce2556228a0aed8e1330057c
+    source_ids:
+    - S-2e0590107b0253c5b637030d0d5f286e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 51635b9408850b37ace82ccf5596e7b8ecd59680fd223e150a0b24ceb503c144
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

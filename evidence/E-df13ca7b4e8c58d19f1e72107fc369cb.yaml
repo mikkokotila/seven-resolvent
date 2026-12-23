@@ -1,0 +1,11 @@
+id: E-df13ca7b4e8c58d19f1e72107fc369cb
+kind: statement
+summary: Results by export, case, status and theorem · [["audit54","quartic_product","PROVED","ExactCases.case1"]]
+source_ids:
+- S-485e13c3429c5fa7a0bc8da2791de49b
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-58c0842bef1859f5bf46aff8fd2f12b1

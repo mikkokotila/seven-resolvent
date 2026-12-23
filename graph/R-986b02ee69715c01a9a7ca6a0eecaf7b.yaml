@@ -1,0 +1,11 @@
+id: R-986b02ee69715c01a9a7ca6a0eecaf7b
+from: C-f71557b7ba375ae88f9e6816daf5e7a2
+to: C-445d86df02425419953496adb1782f3b
+type: dependency
+spec: structural:strong:outward
+reason: The elementary factor argument depends on the specific adjacent factors x²−2
+  and 3−x², whose homogenizations add to n².
+uncertainty: medium
+evidence_ids:
+- E-1f351fcc31225c2e84738601137cded5
+state: active

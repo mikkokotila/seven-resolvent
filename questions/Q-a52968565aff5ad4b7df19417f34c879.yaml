@@ -1,0 +1,11 @@
+id: Q-a52968565aff5ad4b7df19417f34c879
+question: Which control would reveal incorrect transfer from a finite truncation to
+  an unbounded problem?
+claim_ids:
+- C-d94b20c9dff95606b8441d85a4c2f744
+- C-eb384c92501350cda680d26978a5b8b6
+- C-5b4a8b21bf275c1a9da691768cc295f4
+- C-4d806cd707665f24b3a6b5d5ad84b3e4
+- C-f217a23ce1db55ee93ca5fd73d2a462a
+- C-c47937bae51d5d83a007991a8cd0adff
+state: open

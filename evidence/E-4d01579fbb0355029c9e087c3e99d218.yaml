@@ -1,0 +1,15 @@
+id: E-4d01579fbb0355029c9e087c3e99d218
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","control_shifted_product","UNKNOWN",null],["audit179","control_shifted_product","UNKNOWN",null],["audit180","control_shifted_product","UNKNOWN",null],["audit181","control_shifted_product","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-112f7cfa551b52809421e2b5850663ef
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-393b3bec1a2056378a1a004c3c781c96

@@ -1,0 +1,10 @@
+id: S-3398de0902755a7992ca0c82bc8f1ad6
+kind: reasoning
+title: Direct norm refutations
+uri: null
+date: null
+locator: local-norm/Mock.lean and NormExclusion.lean
+excerpt: The generated Lean file compiled both universal refutations form(0,0,7) =
+  2d³ and form(-3,0,3) = 2d³ with d nonzero. Automated search selects p=7 depth 1
+  and p=3 depth 2 respectively.
+access: inspected

@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-13de7763ea425d44820bb9a23e5e3ad7
+id: C-ce52d83fdba35244a678c655e57f043b
+statement: The retained branch passes its arithmetic checks, but the incomplete coverage
+  claim is rejected.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The retained branch passes its arithmetic checks, but the incomplete coverage
+        claim is rejected.
+  provenance:
+    evidence_ids:
+    - E-13de7763ea425d44820bb9a23e5e3ad7
+    source_ids:
+    - S-aa1e036e6f5c5085925b6f33a2827bff
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

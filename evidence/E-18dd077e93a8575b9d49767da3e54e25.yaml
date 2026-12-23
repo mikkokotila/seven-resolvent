@@ -1,0 +1,12 @@
+id: E-18dd077e93a8575b9d49767da3e54e25
+kind: derivation
+summary: Three-round proof search against the original signed cube equations found
+  no contradiction for the seven targets or controls 3 and 6.
+source_ids:
+- S-e3bc112c894c5468bf6802e85a659495
+independent: false
+limitations:
+- No proof was exported for an UNKNOWN.
+premise_claim_ids: []
+claim_ids:
+- C-636e56e75eae570bb41276b70a58d00f

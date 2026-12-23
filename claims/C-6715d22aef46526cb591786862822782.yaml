@@ -1,0 +1,35 @@
+id: C-6715d22aef46526cb591786862822782
+statement: The saved witness (-80538738812075974, 80435758145817515, 12602123297335631)
+  gives a sum of three signed cubes equal to 42.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f1df549872485e1f9cd5d602e3ff21f2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Original 1–99 signed-integer control panel, with zero and repetitions allowed.
+    observed: {}
+  outcome:
+    name: Signed-cube baseline · 42
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved witness (-80538738812075974, 80435758145817515, 12602123297335631)
+        gives a sum of three signed cubes equal to 42.
+  provenance:
+    evidence_ids:
+    - E-f1df549872485e1f9cd5d602e3ff21f2
+    source_ids:
+    - S-e58b885e81015149aafb3800cd4b4521
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/Three_Cubes/evidence.json / d4933dfba0e58a6f1cda03576e8b42281adafe8a0f2ec30db5d42da6fbe2f8c4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

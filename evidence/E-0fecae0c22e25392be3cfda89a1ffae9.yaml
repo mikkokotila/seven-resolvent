@@ -1,0 +1,16 @@
+id: E-0fecae0c22e25392be3cfda89a1ffae9
+kind: derivation
+summary: For each p dividing the common norm and each root in the first order require
+  one norm p lift with a compatible lift for each root in the second. The second projection
+  may be a scalar multiple of p, divisible by a linear lift or divisible by the adjugate
+  of a lift. Strip respectively 3, 1 or 2 powers of the same first-side lift via the
+  nonzero adjugate.
+source_ids:
+- S-824f2141d94d5084b45616fe76bd19b3
+independent: false
+limitations:
+- Outline pending Lean. An all-prime conclusion must never be inferred from a bounded
+  table.
+premise_claim_ids: []
+claim_ids:
+- C-61a76a75c928514ea9f95ee84cdd1969

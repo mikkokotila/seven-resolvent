@@ -1,0 +1,36 @@
+id: C-7b77820a5a465f949e74f9abd9fc5e70
+statement: 'Adynatos 6647f82 · feat: certify quadratic root exclusions over unbounded
+  families (#20)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e31d43dc278356ad9217b3960f16dc68
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 6647f82 · feat: certify quadratic root exclusions over unbounded
+        families (#20)'
+  provenance:
+    evidence_ids:
+    - E-e31d43dc278356ad9217b3960f16dc68
+    source_ids:
+    - S-85fd6a4773a759ce9b548d241360d8e7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 6647f82d8b85fd59c7a3c8e3d3c314e0b214204a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

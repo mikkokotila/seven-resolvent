@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-826d8f01af5b59659bd92cefbfceec40
+id: C-bcac19f405215b15a687fbc935d6b490
+statement: The checker requires a separate certified character conflict on every surviving
+  signed branch.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker requires a separate certified character conflict on every
+        surviving signed branch.
+  provenance:
+    evidence_ids:
+    - E-826d8f01af5b59659bd92cefbfceec40
+    source_ids:
+    - S-54d8060017f350c4abf7a1843f9cf198
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

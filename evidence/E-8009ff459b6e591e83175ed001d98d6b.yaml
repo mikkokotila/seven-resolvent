@@ -1,0 +1,12 @@
+id: E-8009ff459b6e591e83175ed001d98d6b
+kind: derivation
+summary: The soluble target 3 has an integer point and also blocks the plain modular
+  calculus.
+source_ids:
+- S-db2eb81e463b5b01ab986b0b00d04d5a
+independent: false
+limitations:
+- Method obstruction is compatible with actual solutions.
+premise_claim_ids: []
+claim_ids:
+- C-44110b189f4257ae998bf43662aa500c

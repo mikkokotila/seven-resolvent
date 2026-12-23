@@ -1,0 +1,37 @@
+id: C-b52fb1023bca56b98cd3d3ba748db207
+class: observed_fact
+statement: The verified archive digest is 5b76a572eeec37e8810b5ac80ad69e884740c8589b3d73b08113509dcee21948.
+  Replayed positive controls and auxiliary arithmetic lemmas. Local repository is
+  clean and synchronized. No implementation changes.
+uncertainty: medium
+evidence_ids:
+- E-4adc8f7512e052b6b8bfd3e5653bbc91
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Retest packaging
+    observed: {}
+  outcome:
+    name: Archive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The verified archive digest is 5b76a572eeec37e8810b5ac80ad69e884740c8589b3d73b08113509dcee21948.
+        Replayed positive controls and auxiliary arithmetic lemmas. Local repository
+        is clean and synchronized. No implementation changes.
+  provenance:
+    evidence_ids:
+    - E-4adc8f7512e052b6b8bfd3e5653bbc91
+    source_ids:
+    - S-dbd0b6e4558450d78c86cd903c88ec1d
+    derivation:
+      kind: calculated
+      method: Checked each manifest, archive member digest, ZIP CRC and outer digest.
+      inputs:
+      - Adynatos_Seven_e9b51d4/Seven-retest.zip, Results.md and seven-e9b51d4/review.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

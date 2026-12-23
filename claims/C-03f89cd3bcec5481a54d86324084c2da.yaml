@@ -1,0 +1,41 @@
+id: C-03f89cd3bcec5481a54d86324084c2da
+class: derived_inference
+statement: The checked roots local_growth and exclude_growth prove that 5abc=2(a+b+c)+3
+  admits arbitrarily large common modular triples for any finite list of positive
+  moduli, and has no integer solution. local_mixed and exclude_mixed repeat this on
+  a transformed version. The control at target −1 receives the local certificate only
+  and an open equation.
+uncertainty: medium
+evidence_ids:
+- E-e173492cfc865b4f93a82f8d81abd6e7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Combined batch, 21 checked roots, 4573 declarations
+    observed: {}
+  outcome:
+    name: Global and local replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checked roots local_growth and exclude_growth prove that 5abc=2(a+b+c)+3
+        admits arbitrarily large common modular triples for any finite list of positive
+        moduli, and has no integer solution. local_mixed and exclude_mixed repeat
+        this on a transformed version. The control at target −1 receives the local
+        certificate only and an open equation.
+  provenance:
+    evidence_ids:
+    - E-e173492cfc865b4f93a82f8d81abd6e7
+    source_ids:
+    - S-4131f13096a4538793426c0de78b729f
+    derivation:
+      kind: calculated
+      method: Lean, Nanoda and independent recheck
+      inputs:
+      - reductions/final/audit.json and obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

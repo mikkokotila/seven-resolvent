@@ -1,0 +1,14 @@
+id: E-7fe7e832df0f5854b2b8af6ba8ce165e
+kind: external
+summary: The orbit proof and twenty one unchanged earlier validations passed Lean,
+  Nanoda and replay with 15512 declarations. Equation (4.6) of the audited paper gives
+  for the local unit u=1+cλ+... the symbol (u,2)=-c in thirds, since −2≡1+λ² modulo
+  λ³ for λ=1−ω and −1 is a cube.
+source_ids:
+- S-e2972b8b979458dfa148dcb8d8377a06
+independent: false
+limitations:
+- Formal checks cover the orbit, not the symbol formula
+premise_claim_ids: []
+claim_ids:
+- C-e53da9f58fd357dcacfe33b96fca89bc

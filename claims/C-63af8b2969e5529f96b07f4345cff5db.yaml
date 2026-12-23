@@ -1,0 +1,43 @@
+id: C-63af8b2969e5529f96b07f4345cff5db
+class: derived_inference
+statement: Over all of 𝔽₂, h′(T)=4T³−5 has remainder 1 at both 0 and 1. The derivative
+  g′(T)=3T² has remainders 0 and 1 respectively. Z3 supports that every binary root
+  of g is simple.
+uncertainty: medium
+evidence_ids:
+- E-36a08d64e28554199cbaaac4beafec19
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"modulus":2,"symbols":10,"width":4}
+      - controls={"multiplier":[0,1]}
+      - hypotheses={"enlarged_derivative":{"word":4005},"relative_derivative":{"word":300}}
+      - targets={"state":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Over all of 𝔽₂, h′(T)=4T³−5 has remainder 1 at both 0 and 1. The derivative
+        g′(T)=3T² has remainders 0 and 1 respectively. Z3 supports that every binary
+        root of g is simple.
+  provenance:
+    evidence_ids:
+    - E-36a08d64e28554199cbaaac4beafec19
+    source_ids:
+    - S-dd00b9355e32545189e120f8f22d3167
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"modulus":2,"symbols":10,"width":4}
+      - controls = {"multiplier":[0,1]}
+      - hypotheses = {"enlarged_derivative":{"word":4005},"relative_derivative":{"word":300}}
+      - targets = {"state":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

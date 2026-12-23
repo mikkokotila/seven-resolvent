@@ -1,0 +1,38 @@
+id: C-6b2f648e2ab45e96bd690ee8513cd26b
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x*z+1=34*y^2 → z=x
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-87fcc65005de5dccaa47298f66f080df
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for hiddenNorm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x*z+1=34*y^2 →
+        z=x → False'
+  provenance:
+    evidence_ids:
+    - E-87fcc65005de5dccaa47298f66f080df
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 43b34e5189b1b114458ab05952cb6c446e5da960fc01c192b3192889b00d4f53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

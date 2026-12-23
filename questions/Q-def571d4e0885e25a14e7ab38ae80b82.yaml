@@ -1,0 +1,11 @@
+id: Q-def571d4e0885e25a14e7ab38ae80b82
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Tangent_Cover.zip!controls/audit.json?
+claim_ids:
+- C-eb9694df4a8759e79e391c4c92540e0c
+- C-916375ba589551ae8f32ea6fe74fff20
+- C-ae73718606825b27aae73fdf4f3bbd03
+- C-4c0ae2d0c46e503f9f7d3ba78a615d85
+- C-86445cbb4132524b83f23f0d3d2cf56d
+- C-3fb15ca6fef65a13b471a17135e7a0d4
+- C-6a0227eff3c85dc6b8a5a88f948dea62
+state: open

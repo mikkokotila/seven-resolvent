@@ -1,0 +1,38 @@
+id: C-14acf89d73395b94ac1e76929b29e755
+statement: Milfoil guidance at move 114 — Matching norms could force a character relation
+  without unique factorization through well-founded induction. The decisive obligation
+  is a valid, character-preserving reduction for every nonterminal admissible pair.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0359e8e408c35509a855171d11248084
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 114. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Paired-norm transfer needs an exhaustive descent proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 114 — Matching norms could force a character
+        relation without unique factorization through well-founded induction. The
+        decisive obligation is a valid, character-preserving reduction for every nonterminal
+        admissible pair.
+  provenance:
+    evidence_ids:
+    - E-0359e8e408c35509a855171d11248084
+    source_ids:
+    - S-ac6066843e8e53a690014c3d478a3e5f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:abd3a0ff98b3c249d4282b75dc748e0f8473b65a156fcad5dcc9c7b71df3c403
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

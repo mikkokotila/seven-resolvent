@@ -1,0 +1,36 @@
+id: C-e595267c736e54abae8804bf9f5dc16a
+statement: 'Adynatos c053e94 · feat: exclude shared prime factors of quadratic norms
+  (#16)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-34d98edb64c35548afac43bab6bce598
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos c053e94 · feat: exclude shared prime factors of quadratic norms
+        (#16)'
+  provenance:
+    evidence_ids:
+    - E-34d98edb64c35548afac43bab6bce598
+    source_ids:
+    - S-e7474660e71f5ba88b2abd57c1634e15
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - c053e94d1358b5c26a97b626b1d238fcd07b5141
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-89dbfb1c530d5950aaaaa7774ae62dac
+class: derived_inference
+statement: We should next seek a class-group certificate that writes each excluded
+  prime or its inverse as a product of marked classes, using only small norm divisibility
+  relations.
+uncertainty: medium
+evidence_ids:
+- E-91dd02d1032a5d018ca62ba72e56338d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidates are the norms 460 and 768, also c and 1+a for the other primes.
+    observed: {}
+  outcome:
+    name: Exceptional support reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We should next seek a class-group certificate that writes each excluded
+        prime or its inverse as a product of marked classes, using only small norm
+        divisibility relations.
+  provenance:
+    evidence_ids:
+    - E-91dd02d1032a5d018ca62ba72e56338d
+    source_ids:
+    - S-d7cfb04222d0546bba4df3b3635dc638
+    derivation:
+      kind: calculated
+      method: Analyze support of principal ideals and use bounded prime factor witnesses.
+      inputs:
+      - research/known_cubics/compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

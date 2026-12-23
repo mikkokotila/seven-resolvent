@@ -1,0 +1,33 @@
+id: C-45500b857a2b58a5bcf77d7b52579dd8
+statement: Adynatos recorded PROVED for SignedCubes.FullResult 732
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bda08d41f8265bef8e4a6288f14155ba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.FullResult 732
+  provenance:
+    evidence_ids:
+    - E-bda08d41f8265bef8e4a6288f14155ba
+    source_ids:
+    - S-19240c39b1df5c6e810a5f0421541f1f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - bde0b5dc10a3d3ada849175786f8a043296b468edd4dad8501fa3744282def23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

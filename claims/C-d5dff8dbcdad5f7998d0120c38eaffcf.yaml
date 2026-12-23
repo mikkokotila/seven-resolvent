@@ -1,0 +1,38 @@
+id: C-d5dff8dbcdad5f7998d0120c38eaffcf
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 17*x^3+17*y^3-22*z^3=12 →
+  False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-dac65609dec4579eb20a7df91010d42b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for representedEqual
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 17*x^3+17*y^3-22*z^3=12
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-dac65609dec4579eb20a7df91010d42b
+    source_ids:
+    - S-6390e4ea409c56eca67df4c8a6717326
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8c263aa205513339e93e4ef52b1ad7d217a5b426d370af5b96b1d1011baddb7f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

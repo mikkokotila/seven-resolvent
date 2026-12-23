@@ -1,0 +1,39 @@
+id: C-97866bbd5e6954d684d2dcb440131519
+statement: Milfoil guidance at move 81 — The strongest evidence would be an UNKNOWN-to-PROVED
+  change whose checked source proof uses the discovered reduction and whose closure
+  repeats. Count related variants separately for robustness and together for mathematical
+  coverage.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-45c34d86af6554e796a2c81008e893f7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 81. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A new closure needs a traceable reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 81 — The strongest evidence would be an UNKNOWN-to-PROVED
+        change whose checked source proof uses the discovered reduction and whose
+        closure repeats. Count related variants separately for robustness and together
+        for mathematical coverage.
+  provenance:
+    evidence_ids:
+    - E-45c34d86af6554e796a2c81008e893f7
+    source_ids:
+    - S-32db0c30a66b52dc85bd43a4309102d0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

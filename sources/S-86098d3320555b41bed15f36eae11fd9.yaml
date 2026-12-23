@@ -1,0 +1,10 @@
+id: S-86098d3320555b41bed15f36eae11fd9
+kind: reasoning
+title: Local scratch proof
+uri: null
+date: null
+locator: Adaptive.lean
+excerpt: Lean elaborated the generic cofactor proof for every n>1 and surjective powers.
+  For coprime s,q and a square residue modulo 12V, a primitive seed pair with x+y=s
+  and y a unit modulo V also elaborated.
+access: inspected

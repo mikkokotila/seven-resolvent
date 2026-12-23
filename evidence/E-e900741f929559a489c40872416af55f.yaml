@@ -1,0 +1,14 @@
+id: E-e900741f929559a489c40872416af55f
+kind: derivation
+summary: Standalone Lean verified the conditional moving gap and conditional unbounded
+  exact-divisibility survivors both inside and outside it. Both use a single quotient.
+  The shift of h by 3u times a multiple of the modulus preserves Q modulo that modulus.
+source_ids:
+- S-2580ca3717e65fa099acd5e6a9f22343
+independent: false
+limitations:
+- Full source composition, target lifts and Nanoda pending. Congruence witnesses may
+  vary with the list.
+premise_claim_ids: []
+claim_ids:
+- C-e2880e9567225b83a600fe482cbae83e

@@ -1,0 +1,39 @@
+id: C-10bbaf16dc9952a99c89c0d8d8724711
+class: derived_inference
+statement: Pisolkar’s primary-unit Theorem 1.2 cannot be applied directly with p=3
+  to a degree-3 extension of Q_3, because its required primitive third root of unity
+  generates a degree-2 extension of Q_3.
+uncertainty: medium
+evidence_ids:
+- E-327af5f767c054eea2c86cd00d1e832f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C26 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pisolkar’s primary-unit Theorem 1.2 cannot be applied directly with p=3
+        to a degree-3 extension of Q_3, because its required primitive third root
+        of unity generates a degree-2 extension of Q_3.
+  provenance:
+    evidence_ids:
+    - E-327af5f767c054eea2c86cd00d1e832f
+    source_ids:
+    - S-3cc8bb89603d5f5a858e4031deb0fb39
+    - S-bb339871beb35837bf40de9684579e08
+    - S-5271aeb2a79b529a8ce38bec4b79baa7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C26
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

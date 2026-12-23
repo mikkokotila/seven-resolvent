@@ -1,0 +1,12 @@
+id: E-50bc4c0a13a45f6da8a51b93cdf864b5
+kind: statement
+summary: Results by export, case, status and theorem · [["audit20","control_reversed","UNKNOWN",null]]
+source_ids:
+- S-b1fb820da9ee50c6a75646c5b353fa04
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-52d53e6981e0516ebe149b93890e153b

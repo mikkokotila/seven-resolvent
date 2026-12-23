@@ -1,0 +1,12 @@
+id: S-b3c7662fa5b3507db4afdebef8209ba7
+kind: reasoning
+title: Local and global transfer
+uri: null
+date: null
+locator: global-cubics/cglocal.py and cgvalues
+excerpt: For Cassels–Guy take K=Q(a), a³=2, L=Q(b), b³=6, F=K(s), s=(1+a)/c, c³=3.
+  Then s³=1+a+a² and s-1 is Eisenstein at 1+a. Discriminant upper bound gives Minkowski
+  cutoff 388. The paired characters cancel on -1 and 1+(s-1)^i for i=1 to 17, generating
+  units mod 9 at the unique 3-adic prime. The principal relation from s-1 of norm
+  6 removes the unique prime over 3.
+access: inspected

@@ -1,0 +1,35 @@
+id: C-8f4671c8637c52069d5c5d805a2e33f4
+class: derived_inference
+statement: 'Canary reciprocity supported claims in this batch: C1, C2, C3, C4, C7.
+  Withheld identifiers, excluded from evidence: C5, C6, C8.'
+uncertainty: medium
+evidence_ids:
+- E-4c08ee86281e5b76a662b7a62da9a549
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full-paper source audit. Refer to the attached envelopes by run ID and digest.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary reciprocity supported claims in this batch: C1, C2, C3, C4, C7.
+        Withheld identifiers, excluded from evidence: C5, C6, C8.'
+  provenance:
+    evidence_ids:
+    - E-4c08ee86281e5b76a662b7a62da9a549
+    source_ids:
+    - S-4223c2dc92485683ab7b58ac90f10f3a
+    derivation:
+      kind: calculated
+      method: Check source IDs, audit and native-to-connector claim mapping
+      inputs:
+      - canary/reciprocity.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

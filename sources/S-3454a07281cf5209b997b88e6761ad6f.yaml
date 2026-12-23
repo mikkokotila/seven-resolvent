@@ -1,0 +1,10 @@
+id: S-3454a07281cf5209b997b88e6761ad6f
+kind: reasoning
+title: Batch timing
+uri: null
+date: null
+locator: seven-e9b51d4/signed/Requests6.lean, signed.py, core6/Requests.lean
+excerpt: Split the six-round run into the completed 19-statement core and 28 separate
+  signed probes and stopped the duplicate six-round serial job after comparing identical
+  core requests, Steps.lean and probe code. Three-round serial check continues.
+access: inspected

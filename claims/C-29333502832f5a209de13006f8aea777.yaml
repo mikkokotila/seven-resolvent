@@ -1,0 +1,40 @@
+id: C-29333502832f5a209de13006f8aea777
+class: derived_inference
+statement: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over Q(zeta_3),
+  Kresch and Tschinkel (2008; inspected 2006 preprint), §9, compute inv_v A(P) = 2/3
+  in Q/Z at every P in X(k_v), where v = (sqrt(-3)) and A is their chosen cyclic Brauer
+  class.'
+uncertainty: medium
+evidence_ids:
+- E-367de3bbe61d540a849141f827c55ace
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C13 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 over Q(zeta_3),
+        Kresch and Tschinkel (2008; inspected 2006 preprint), §9, compute inv_v A(P)
+        = 2/3 in Q/Z at every P in X(k_v), where v = (sqrt(-3)) and A is their chosen
+        cyclic Brauer class.'
+  provenance:
+    evidence_ids:
+    - E-367de3bbe61d540a849141f827c55ace
+    source_ids:
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C13
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,15 @@
+id: E-0ab109b8fd8d5cd4801c95c0c91be858
+kind: statement
+summary: Test both unbounded tails by translated polynomial inequalities. For q>0
+  and nonzero integer product qabc=R with sum S, necessity q(|S|−2)≤|R| can refute
+  a tail. When 27R>qS³ and S positive, the two smallest absolute factors must instead
+  be negative. Normalize the opposite sign by negating all factors. Test every boundary
+  and keep failures.
+source_ids:
+- S-776f24c6ab8a56db8034392e1b2e8ff9
+independent: false
+limitations:
+- Zero products must not be excluded by either unsupported sign reasoning or division.
+premise_claim_ids: []
+claim_ids:
+- C-aadadb113ba754b6abb144867e317927

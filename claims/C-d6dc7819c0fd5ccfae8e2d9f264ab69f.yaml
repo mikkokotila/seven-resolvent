@@ -1,0 +1,38 @@
+id: C-d6dc7819c0fd5ccfae8e2d9f264ab69f
+statement: Milfoil guidance at move 23 — Yes. A checked compatible model justifies
+  stopping refutation within its certified calculus. Adding liftability requires fresh
+  justification before that restriction can be reused.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ff1c836eba4755629088acb5dcf3ab3b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 23. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A modular certificate can stop one method while keeping the integer question
+      open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 23 — Yes. A checked compatible model justifies
+        stopping refutation within its certified calculus. Adding liftability requires
+        fresh justification before that restriction can be reused.
+  provenance:
+    evidence_ids:
+    - E-ff1c836eba4755629088acb5dcf3ab3b
+    source_ids:
+    - S-5800001efc705dd5a61608f18db6ea44
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:cc2e01564f0b71db27422a2d4adde3a665945b56c3221ee2fb28a7a5b00e4384
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

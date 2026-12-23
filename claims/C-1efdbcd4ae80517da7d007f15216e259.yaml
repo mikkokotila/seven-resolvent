@@ -1,0 +1,37 @@
+id: C-1efdbcd4ae80517da7d007f15216e259
+class: observed_fact
+statement: 3 existing ideal class tests passed, including absent representative and
+  cutoff tests. Five conditional coverage statements replayed in Lean and Nanoda with
+  no errors.
+uncertainty: medium
+evidence_ids:
+- E-819e603aeb765cf59a2346df11c48b33
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local rerun after generalizing ClassCoverage.lean to relations
+    observed: {}
+  outcome:
+    name: Coverage regression
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 3 existing ideal class tests passed, including absent representative and
+        cutoff tests. Five conditional coverage statements replayed in Lean and Nanoda
+        with no errors.
+  provenance:
+    evidence_ids:
+    - E-819e603aeb765cf59a2346df11c48b33
+    source_ids:
+    - S-a7b5266f9eeb5ab4aa3fb3b8bdbccf0c
+    derivation:
+      kind: calculated
+      method: Run unit tests, export, independent replay
+      inputs:
+      - global-cubics/ideals/tc44.log, cc44.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-1fd393c939e45e049c95690b6ac7fa0d
+from: C-8c668e5529f35c97b873977e5d9f03a4
+to: C-6730084856655c1ebf25fe47525ddc28
+type: dependency
+spec: structural:strong:outward
+reason: A common root modulo the least common multiple satisfies every prescribed
+  lower-modulus congruence because polynomial roots are preserved by reduction.
+uncertainty: medium
+evidence_ids:
+- E-e7e23aade07d59cda83e6aea3c45719a
+state: active

@@ -1,0 +1,37 @@
+id: C-37e8f08a94d25423b8058979660960e8
+statement: Milfoil guidance at move 198 — The reported proof excludes eventually periodic
+  tests of the signed norm alone across every allowed ternary branch. Exact norm equality
+  and additional ideal-lift conditions remain unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e5e26a60c93654d2b1ef3ba0ee5e1ed0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 198. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Periodic separation fails at q=71. The integer verdict remains UNKNOWN.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 198 — The reported proof excludes eventually
+        periodic tests of the signed norm alone across every allowed ternary branch.
+        Exact norm equality and additional ideal-lift conditions remain unresolved.
+  provenance:
+    evidence_ids:
+    - E-e5e26a60c93654d2b1ef3ba0ee5e1ed0
+    source_ids:
+    - S-e4e52207ed8e53cbac813fef2295ea4b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:8fdd445ce8aadb799b353203bcce65150b5398cea914360f26cc17b8d071b5a4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

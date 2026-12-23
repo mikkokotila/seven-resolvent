@@ -1,0 +1,36 @@
+id: C-6646ce7de09259b581ab7a02609fbb57
+statement: Research report a71 · Work on the active research goal was paused after
+  PR 53. The last Canary investigation was unfinished.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-24977fcf5c0c539a960700244409da66
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a71
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a71 · Work on the active research goal was paused after
+        PR 53. The last Canary investigation was unfinished.
+  provenance:
+    evidence_ids:
+    - E-24977fcf5c0c539a960700244409da66
+    source_ids:
+    - S-79475f8069a1575b9b52234395898895
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T21:29:57.034Z / a71
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

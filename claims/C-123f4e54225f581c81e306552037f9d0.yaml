@@ -1,0 +1,39 @@
+id: C-123f4e54225f581c81e306552037f9d0
+class: observed_fact
+statement: Cambridge confirms the original article by Cassels and Guy, Mathematika
+  13 (1966), 111–120. The publisher preview does not supply the complete proof here.
+  A fresh depth-three run on all 24 cases started at ffc6bae to check the original
+  automatic score.
+uncertainty: medium
+evidence_ids:
+- E-095725c5718b5a6aac21703500bebc83
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Publication metadata and experiment tracking
+    observed: {}
+  outcome:
+    name: Bibliography and replication
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cambridge confirms the original article by Cassels and Guy, Mathematika
+        13 (1966), 111–120. The publisher preview does not supply the complete proof
+        here. A fresh depth-three run on all 24 cases started at ffc6bae to check
+        the original automatic score.
+  provenance:
+    evidence_ids:
+    - E-095725c5718b5a6aac21703500bebc83
+    source_ids:
+    - S-c25532caae105a0285ba90ea8d3fefda
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Cambridge article preview and cassels/automatic51.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

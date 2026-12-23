@@ -1,0 +1,11 @@
+id: R-6d57e55e8f0b504fa38324795b87c890
+from: C-74310e51215056609312c0ea2817e73e
+to: C-de690d76614956df8d78c75087638646
+reason: The second snapshot adds two exclusions to the same nine-miss panel.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9136d0dcdd2057a285bceabb16925918
+- E-dadf53ac0a175b73942b9a9c2a0b2570
+state: active

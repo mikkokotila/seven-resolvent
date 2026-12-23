@@ -1,0 +1,39 @@
+id: C-d7556c352d245462a0cd96a829dfbd9e
+class: observed_fact
+statement: For five-colorings of integers 1 through 161 excluding monochromatic a+b=c,
+  Heule (2018) certifies that satisfiability of the original formula F^5_161 implies
+  satisfiability of the symmetry-reduced formula R^5_161.
+uncertainty: medium
+evidence_ids:
+- E-2183d4f619705ab594621a2d153bb86c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C19 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For five-colorings of integers 1 through 161 excluding monochromatic a+b=c,
+        Heule (2018) certifies that satisfiability of the original formula F^5_161
+        implies satisfiability of the symmetry-reduced formula R^5_161.
+  provenance:
+    evidence_ids:
+    - E-2183d4f619705ab594621a2d153bb86c
+    source_ids:
+    - S-2c3b04bcdc1f5469887bb93f9a098105
+    - S-189a6d17d885553887a8ddab070d94b7
+    - S-69d2dc1c11405d4fb68de806da7099d1
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C19
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

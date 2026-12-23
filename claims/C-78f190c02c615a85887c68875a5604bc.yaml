@@ -1,0 +1,38 @@
+id: C-78f190c02c615a85887c68875a5604bc
+class: derived_inference
+statement: For the q=17 surface 125*u1^3+85*u2^3+68*u3^3=2 in Lyczak, Mitankin and
+  Uppal (2026, Proposition 8.11), direct exact substitution gives the rational point
+  (−1/10,1/2,−1/2).
+uncertainty: medium
+evidence_ids:
+- E-85c2c8d6219d5a45b4f5c6ccc1c90d64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C13 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the q=17 surface 125*u1^3+85*u2^3+68*u3^3=2 in Lyczak, Mitankin and
+        Uppal (2026, Proposition 8.11), direct exact substitution gives the rational
+        point (−1/10,1/2,−1/2).
+  provenance:
+    evidence_ids:
+    - E-85c2c8d6219d5a45b4f5c6ccc1c90d64
+    source_ids:
+    - S-384ce112633359e6996032f06415e85e
+    - S-89c60d91bb84586594a475685052c103
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C13
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

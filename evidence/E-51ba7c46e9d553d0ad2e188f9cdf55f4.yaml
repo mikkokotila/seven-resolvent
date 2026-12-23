@@ -1,0 +1,20 @@
+id: E-51ba7c46e9d553d0ad2e188f9cdf55f4
+kind: external
+summary: The comparison keeps the graph family and n=m² scale fixed while changing
+  the proof system; explicit axiomatic refutations prevent interpreting the resolution
+  lower bound as absence of proofs in propositional logic.
+source_ids:
+- S-5998b012df8a5a6ead2f6676fb3cd32a
+- S-5959b2b08e535c99907b392641f1d800
+- S-a7101e19cdd454a8975ad4589faa41c1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The proof-system conclusion
+  compares C18 and C19, whose IDs are correctly recorded. Both sides come from S-U
+  and the same construction, so the comparison adds no independent study family.'
+premise_claim_ids:
+- C-da190b559af55e44a46ce17c2e1968ad
+- C-1244522c822953b0bc2bb0562349b36a
+claim_ids:
+- C-f8c835a74b325888a2270ab936e71f59

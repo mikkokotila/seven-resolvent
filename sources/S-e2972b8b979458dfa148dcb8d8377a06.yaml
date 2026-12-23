@@ -1,0 +1,11 @@
+id: S-e2972b8b979458dfa148dcb8d8377a06
+kind: publication
+title: First digit at 3
+uri: https://arxiv.org/pdf/2311.10008v4#page=17
+date: null
+locator: p.17 equations (4.5) and (4.6), source-audit/v43
+excerpt: The orbit proof and twenty one unchanged earlier validations passed Lean,
+  Nanoda and replay with 15512 declarations. Equation (4.6) of the audited paper gives
+  for the local unit u=1+cλ+... the symbol (u,2)=-c in thirds, since −2≡1+λ² modulo
+  λ³ for λ=1−ω and −1 is a cube.
+access: inspected

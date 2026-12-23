@@ -1,0 +1,20 @@
+id: E-f734690ace555fd5adf583f992d3a6de
+kind: external
+summary: A projective Q-point is a nonzero rational tuple up to common nonzero rational
+  scaling. Multiplication by a common denominator gives a nonzero integer tuple because
+  the equation is homogeneous of degree 3; any such integer tuple gives a projective
+  Q-point. A greatest-common-divisor division can make the integer tuple primitive.
+  The all-zero tuple is excluded. These are deductions from the sourced projective
+  homogeneous scope.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Denominator clearing is a logical
+  consequence of the same sourced homogeneous projective equation with premise C1,
+  not a further independent mathematical investigation of the counterexample.'
+premise_claim_ids:
+- C-d232b10963345e27bba648b8ef376416
+claim_ids:
+- C-34d2554190245aa09443f1513c282f5f

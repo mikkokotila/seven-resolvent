@@ -1,0 +1,13 @@
+id: E-63c3abd8ff54537286fb42c3954795fb
+kind: derivation
+summary: PR 49 remained merged at the ten-minute follow-up. The four-stage archive
+  matched all counted inputs exactly and all 178 archived files passed integrity checking.
+  Replaying the extracted package started.
+source_ids:
+- S-9d126574f1095192af016684cd0c62fa
+independent: false
+limitations:
+- A stored proof is different from automatic rediscovery.
+premise_claim_ids: []
+claim_ids:
+- C-137524beec8950b6a5f6b8a7422c68f8

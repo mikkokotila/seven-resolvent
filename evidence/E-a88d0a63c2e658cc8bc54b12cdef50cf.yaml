@@ -1,0 +1,11 @@
+id: E-a88d0a63c2e658cc8bc54b12cdef50cf
+kind: statement
+summary: Which result actually survives the change of field?
+source_ids:
+- S-4d340efcf55d545eb3542fb24278c6f3
+independent: false
+limitations:
+- Historical response to move 160. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-2bb5c435e05b58db8df2916c9f0c95ef

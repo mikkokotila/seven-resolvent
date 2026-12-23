@@ -1,0 +1,17 @@
+id: E-915fdb41f9f8506e97a208e15d9b07e7
+kind: external
+summary: The sourced equation is the input to the explicitly derived two-quadrics
+  recasting; elimination on t=1 gives exactly that equation.
+source_ids:
+- S-a093ce117d945798b052fa5c520bcab5
+- S-b9f4933ebbb157dfa5da1fb89929d5e7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E04. The algebraic chart reconstruction uses
+  the exact equation already represented by E01. A new algebraic manipulation is not
+  a new source family.'
+premise_claim_ids:
+- C-445d86df02425419953496adb1782f3b
+claim_ids: []

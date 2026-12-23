@@ -1,0 +1,39 @@
+id: C-e5a47ea775635107bfd0c86f778f7b99
+class: observed_fact
+statement: Lean, Nanoda and replay validated all twelve changes against any finite
+  list of positive moduli plus the two represented controls. A deliberately false
+  Python predictor proposed exclusion of a represented equation and Lean rejected
+  it at the character test.
+uncertainty: medium
+evidence_ids:
+- E-ee6cba22e5c45cb0bebfb37ebd17d234
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Transfer controls
+    observed: {}
+  outcome:
+    name: Independent modular and negative controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean, Nanoda and replay validated all twelve changes against any finite
+        list of positive moduli plus the two represented controls. A deliberately
+        false Python predictor proposed exclusion of a represented equation and Lean
+        rejected it at the character test.
+  provenance:
+    evidence_ids:
+    - E-ee6cba22e5c45cb0bebfb37ebd17d234
+    source_ids:
+    - S-631962c1f9d057dd8ddae217048e2af4
+    derivation:
+      kind: calculated
+      method: 14623 declarations and negative test
+      inputs:
+      - transfer/lift53 and transfer/tpair.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

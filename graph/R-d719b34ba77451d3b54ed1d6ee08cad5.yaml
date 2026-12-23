@@ -1,0 +1,11 @@
+id: R-d719b34ba77451d3b54ed1d6ee08cad5
+from: C-6c5f48b3ede450deba41e6f21c7e1ef1
+to: C-840f0547cc77519180b30face36cc43b
+type: dependency
+spec: structural:strong:outward
+reason: The finite-system compactness theorem converts the source-stated all-moduli
+  roots of the quadratic product into a compatible profinite root.
+uncertainty: medium
+evidence_ids:
+- E-09c645b3a7655ae293b0e3aa464070da
+state: active

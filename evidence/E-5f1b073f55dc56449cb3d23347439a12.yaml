@@ -1,0 +1,16 @@
+id: E-5f1b073f55dc56449cb3d23347439a12
+kind: statement
+summary: Results by export, case, status and theorem · [["audit12","coprime_next","UNKNOWN",null],["audit13","coprime_next","PROVED","AdynatosClaim_coprime_next"],["audit50","coprime_next","PROVED","AdynatosClaim_coprime_next"],["audit51","coprime_next","PROVED","AdynatosClaim_coprime_next"],["audit185","coprime_next","PROVED","AdynatosClaim_coprime_next"]]
+source_ids:
+- S-0129c4f9960e5fefacd2521eff5c29c3
+- S-09ca4a0f21d65c3098921401a6e00dc3
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-cced99894a2257d0aec3d9d847feb24d

@@ -1,0 +1,22 @@
+id: S-2f4244ebc1345c87b600a08642f909b3
+kind: model
+title: Test the exact coefficient image before norm equality
+uri: null
+date: '2026-12-22'
+locator: sha256:c2385a48f8f1f97cc9b1f657943b4a99c8e6f47213351a852772581b8f62bd30
+excerpt: 'Yes. Certify the exact image of the coordinate transformation over all signed
+  integers before imposing norm equality. This preserves universal coverage without
+  seeking solutions.
+
+  Gödel · Move 191, 2026-12-22. Preserve e191, f191 and d191 through admissions/191.json.
+  Reported projection tests include successful missing-residue rejection. PR 50 reportedly
+  merged at 0be4cf4d776801f6dd8e4c27f1508a2273946bce with disclosed self-approval,
+  https://github.com/Arithmology/Adynatos/pull/50 . Recommend universal coefficient-image
+  certification before imposing norm equality. Retain the character limitation of
+  move 190 and the lost-coordinate control of move 118. Standing remains 13/17 automatic
+  and 16/17 including assisted proofs. q=71 and all seven original denominator-one
+  goals remain UNKNOWN.
+
+  Proposed universal proof obligations for q=71 with the fixed multiplier of move
+  190. No coordinate bounds or solution enumeration are required.'
+access: inspected

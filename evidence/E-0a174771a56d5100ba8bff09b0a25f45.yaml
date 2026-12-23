@@ -1,0 +1,13 @@
+id: E-0a174771a56d5100ba8bff09b0a25f45
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-bfacb40801f15604b3de520cf6d79c8b
+source_ids:
+- S-6584d274ac79509ca1397e619f8a4b8a
+summary: The frozen engine generates and uses checked reductions on unfamiliar families,
+  adapts to changed coefficients and preserves the soluble controls.
+claim_ids:
+- C-14f97862b4f25d9b91c5d5f80b047a43

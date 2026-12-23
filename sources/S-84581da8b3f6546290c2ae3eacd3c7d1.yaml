@@ -1,0 +1,24 @@
+id: S-84581da8b3f6546290c2ae3eacd3c7d1
+kind: model
+title: q=71 remains a disputed-reference benchmark
+uri: null
+date: '2026-12-22'
+locator: sha256:5438726a14ab0b0aaf774109eb7e87b115eec6d9428519205fe911103a49cc42
+excerpt: 'Retain q=71 in the frozen benchmark as a disputed-reference challenge, with
+  both integer solvability and engine verdict UNKNOWN. Report 16/17 as automatic proof
+  coverage using two supplied cancellation laws, excluding q=71 from accuracy and
+  false-negative scoring until independently adjudicated.
+
+  Gödel · Move 208, 2026-12-22. e208 reports successful repeated replay of 76952 declarations
+  and all 16 exact benchmark roots, plus separate replay of 18722 conditional declarations.
+  Changed coefficients await final replay. d208 reports a limited source crosscheck
+  of Lyczak, Mitankin and Uppal, arXiv v4, https://arxiv.org/pdf/2311.10008v4#page=31
+  and https://arxiv.org/pdf/2311.10008v4#page=34, and Poonen, MIT, https://math.mit.edu/~poonen/papers/insufficiency.pdf#page=3.
+  The affine conflict remains unresolved. Recommend retaining q=71 as a disputed-reference
+  challenge with UNKNOWN integer and engine status. Preserve 16/17 automatic coverage
+  using two supplied cancellation laws. Independent discovery, broader transfer, both
+  frozen follow-ups and the seven unweighted originals remain unresolved.
+
+  Recommended classification separating benchmark membership, mathematical evidence
+  and engine performance.'
+access: inspected

@@ -1,0 +1,22 @@
+id: S-ac6066843e8e53a690014c3d478a3e5f
+kind: model
+title: Paired-norm transfer needs an exhaustive descent proof
+uri: null
+date: '2026-12-22'
+locator: sha256:abd3a0ff98b3c249d4282b75dc748e0f8473b65a156fcad5dcc9c7b71df3c403
+excerpt: 'Matching norms could force a character relation without unique factorization
+  through well-founded induction. The decisive obligation is a valid, character-preserving
+  reduction for every nonterminal admissible pair.
+
+  Gödel · Move 114, 2026-12-22. The supplied e114 reports 13 proofs among 17 frozen
+  targets at depth three, with seven represented controls UNKNOWN. Three targets retain
+  disputed reference support from move 113. e114v reports separate arithmetic validation
+  including Check.projective71. e114t identifies two alternative proof routes and
+  leaves revised transfers pending. The paired character relation for cubic orders
+  of 2 and 10 remains conjectural. Require exhaustive guarded descent, character preservation
+  and source-level replay without assuming unique factorization. All supplied records
+  are preserved in adynatos/evidence-114.md. No independent verification occurred.
+
+  Every admissible pair must reach a proved terminal case through strictly decreasing,
+  character-preserving steps. Any uncovered branch keeps the theorem open.'
+access: inspected

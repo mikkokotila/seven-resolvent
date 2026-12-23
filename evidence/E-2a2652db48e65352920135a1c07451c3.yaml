@@ -1,0 +1,17 @@
+id: E-2a2652db48e65352920135a1c07451c3
+kind: external
+summary: Remark 1.10 explains the failure of the original ratio to represent a nonconstant
+  Brauer class by the vanishing Brauer quotient over the enlarged field E.
+source_ids:
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L08 supplies the source-bound
+  C07 -> C08 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids: []

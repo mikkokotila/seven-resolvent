@@ -1,0 +1,37 @@
+id: C-f5c6616b81235b5e86ac33f205eb782f
+class: derived_inference
+statement: Extend the character search with exact local generator pairs computed until
+  the first cleared power. Ask Lean to recompute the full sequence from the polynomial
+  coefficients and test false opposite sign and one-short precision.
+uncertainty: medium
+evidence_ids:
+- E-de8a93eb366152099b10e5a53df6558a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Generic paired cubic orders
+    observed: {}
+  outcome:
+    name: Discover joint character constraints
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Extend the character search with exact local generator pairs computed
+        until the first cleared power. Ask Lean to recompute the full sequence from
+        the polynomial coefficients and test false opposite sign and one-short precision.
+  provenance:
+    evidence_ids:
+    - E-de8a93eb366152099b10e5a53df6558a
+    source_ids:
+    - S-413b2d84fb3f5f1791a048de2bb471a1
+    derivation:
+      kind: calculated
+      method: Add finite linear constraints before ranking and formal replay
+      inputs:
+      - engine/norm_characters.py and cassels/ShiftNorm.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1
