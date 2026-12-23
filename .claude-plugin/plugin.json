@@ -1,0 +1,24 @@
+{
+  "name": "resolvent",
+  "displayName": "Resolvent",
+  "version": "1.11.0",
+  "description": "Research and refine questions, read your Resolvent world model, or explicitly add selected findings and discussion through your authorized GitHub connection.",
+  "author": {
+    "name": "Autonomio",
+    "url": "https://autonom.io"
+  },
+  "homepage": "https://autonom.io",
+  "keywords": [
+    "research",
+    "world-model",
+    "github",
+    "evidence"
+  ],
+  "icon": "./assets/resolvent.png",
+  "license": "MIT",
+  "mcpServers": "./.codex-plugin/legacy-mcp.json",
+  "documentationUrl": "https://resolvent.autonom.io",
+  "supportUrl": "https://resolvent.autonom.io/support",
+  "privacyPolicyUrl": "https://resolvent.autonom.io/privacy",
+  "termsOfServiceUrl": "https://resolvent.autonom.io/terms"
+}

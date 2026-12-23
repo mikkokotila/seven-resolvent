@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolvent"
+  short_description: "Research with your world model"
+  default_prompt: "Use $resolvent to research this question with me; add to the world model only when I ask."

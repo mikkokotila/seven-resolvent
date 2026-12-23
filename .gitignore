@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.resolvent/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+scripts/workflow_mcp/node_modules/
+scripts/workflow_mcp/.wrangler/
+scripts/workflow_mcp/build/

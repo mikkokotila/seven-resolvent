@@ -1,0 +1,52 @@
+{
+  "version": "1.4",
+  "kind": "model_tooling",
+  "authority": "Externally supplied model judgments through existing independently reviewed PRs",
+  "input_protocol": "1.2 unchanged",
+  "formats": {"query": "1.1", "research_state": "1.2", "admission_closure": "1.3", "maintenance": "1.3"},
+  "read_interface": "scripts/query_knowledge.py: Knowledge and local CLI",
+  "reads": {
+    "candidates": "Keyword-overlap candidates or paginated enumeration by canonical kind; selection reasons, never semantic identity",
+    "context": "Record/group neighbourhood cards for comparison, linkage or reassessment; no behavior execution",
+    "research_state": "Portable question neighbourhood, support chains and preserved producer review history; default byte-bounded JSON text pages, explicit complete export",
+    "passage": "Native text field or complete record/operation JSON in byte-bounded character ranges",
+    "assessments": "Immutable supplied grades with any preserved writer grade, audit review, prior check against the read revision and review horizon, plus reassessments, with explicit current result",
+    "changes": "Canonical changes between pinned packages plus new model operations",
+    "lineage": "Existing source/evidence lineage cues as paginated cards; lineage-flag expands members",
+    "recent": "Whole recent-maintenance input in one response: unresolved pending operations from accepted windows, window with the sources and questions it added, every added claim with its support, compare_with targets by shared source, shared question or capped keyword overlap with existing links and decision references, shape (generated whole-model counts) and previous_brief (the last nightly brief's text, or null)"
+  },
+  "read_bounds": {"default_items": 20, "maximum_items": 100, "maximum_bytes": 32768, "continuation": "next_offset at the same pinned build", "complete_reads": ["recent"]},
+  "research_state_interface": {"schema": "docs/schemas/research-state.schema.json", "selector": "canonical Q ID, or exact preserved external reference plus submission JSON pointer", "repository": "caller-supplied selected repository identity", "pagination": "character offsets in serialized portable JSON; same build, selection and state_sha256", "complete": "explicit local full object; no pagination cap", "research_validity": "preserved producer declarations only; missing or unsupported coverage is unknown"},
+  "write_interface": "scripts/world_control.py RUN-ID-or-M-ID --decisions FILE [--apply]; default dry run",
+  "common_supplied_fields": ["id", "kind", "subject_ids", "basis_ids", "reason"],
+  "operation_fields": {
+    "comparison": ["outcome: equivalent|overlap|distinct|unresolved", "supersedes: current pair operation reference or null"],
+    "reassessment": ["uncertainty: low|medium|high", "predecessors: claim ID to current reassessment reference or null"],
+    "linkage": ["record: complete existing graph-schema dependency/coupling record", "previous_sha256: current relationship digest or null for new"]
+  },
+  "writer_captured_fields": ["read_sha256: record/operation ID to digest", "previous_uncertainty: claim ID to previous grade for reassessments"],
+  "references": {"operation": "BC-ID#local-id, BC-ID/N#local-id for edition N of a schema 1.4 or later contribution, or M-ID#local-id", "supplied_assessment": "RUN-ID#candidate-id or RUN-ID/N#candidate-id for edition N", "group": "Any original canonical member ID remains an address; the display representative is derived"},
+  "hard_rules": [
+    "external_agents_own_atomic_behaviors_semantic_judgment_and_execution",
+    "research_validity_belongs_to_input_producer_no_external_source_fetching",
+    "only_accepted_equivalence_groups_records",
+    "preserve_all_original_ids_anchors_and_provenance",
+    "non_equivalence_within_transitive_groups_is_rejected",
+    "grouped_connector_and_premise_cycles_are_rejected",
+    "comparison_and_linkage_never_change_claim_uncertainty",
+    "exact_claim_reuse_requires_equal_class_temporal_scope_and_uncertainty",
+    "first_reassessment_continues_actual_base_grade_subsequent_reassessment_continues_current_head",
+    "one_reassessment_per_claim_per_delta_no_history_branches",
+    "maintenance_reassessment_covers_workset_claims_and_every_claim_of_a_group_an_equivalent_comparison_of_a_workset_claim_forms_in_the_same_delta",
+    "recent_pass_operations_name_an_added_claim_and_reassess_only_claims_of_a_group_the_pass_merged_whose_grades_differed",
+    "differing_current_or_unreassessed_legacy_supplied_grades_are_disputed",
+    "producer_uncertainty_metadata_is_reported_never_applied_and_proposed_priors_are_destination_ids",
+    "reviewed_claim_merges_across_differing_grades_happen_in_maintenance_and_reassess_every_merged_claim",
+    "merges_never_promote_confidence_beyond_the_most_confident_merged_grade_or_without_independent_evidence",
+    "read_digests_rechecked_against_actual_base_on_delta_validation",
+    "retry_same_receipt_and_decisions_is_no_op",
+    "no_claim_deletion_or_new_claim_retirement",
+    "no_new_record_family_runtime_scheduler_provider_or_hosted_service"
+  ],
+  "details": "docs/OPERATIONS.md#model-tooling-for-external-agents"
+}
