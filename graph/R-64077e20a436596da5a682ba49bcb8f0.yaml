@@ -1,0 +1,11 @@
+id: R-64077e20a436596da5a682ba49bcb8f0
+from: C-fea289095b0656dca4f5e9ddcabeef8f
+to: C-bfa480da635155d4bac0bf041b68791f
+reason: This is the same published family used for the counterexample.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-90e203ba49d353f2b2baa96cbe9cae6f
+state: active

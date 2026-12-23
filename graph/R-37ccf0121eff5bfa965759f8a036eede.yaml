@@ -1,0 +1,12 @@
+id: R-37ccf0121eff5bfa965759f8a036eede
+from: C-e94b18dacc065daab3dd3b11ff4ae95c
+to: C-fea289095b0656dca4f5e9ddcabeef8f
+type: dependency
+spec: structural:strong:outward
+reason: The published k=2 polynomials provide the numerator and denominator whose
+  greatest common divisor is bounded.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-b129e2454d5356dfb91a21e5966ba3c6
+state: active

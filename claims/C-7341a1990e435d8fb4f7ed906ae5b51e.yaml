@@ -1,0 +1,38 @@
+id: C-7341a1990e435d8fb4f7ed906ae5b51e
+class: derived_inference
+statement: For signed integer solutions of x^3+y^3+z^3=3 with z≠0, the positive reduced
+  denominator q of (x−y)/z is coprime to 3, as follows from the local cube-residue
+  condition noted by Booker (2019), Section 2.
+uncertainty: medium
+evidence_ids:
+- E-9f25952bee8156b980b61a9b89de6f8b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C30
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For signed integer solutions of x^3+y^3+z^3=3 with z≠0, the positive reduced
+        denominator q of (x−y)/z is coprime to 3, as follows from the local cube-residue
+        condition noted by Booker (2019), Section 2.
+  provenance:
+    evidence_ids:
+    - E-9f25952bee8156b980b61a9b89de6f8b
+    source_ids:
+    - S-fea4c2fb5ce65b38b6f643c9684ef079
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C30
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

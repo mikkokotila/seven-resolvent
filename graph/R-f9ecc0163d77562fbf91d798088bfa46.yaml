@@ -1,0 +1,11 @@
+id: R-f9ecc0163d77562fbf91d798088bfa46
+from: C-8203c0a2778854c5bf9eaabac1f6e172
+to: C-26b89c9fc7b455c38b35471b38207a5a
+reason: Both describe pair sum conditions.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7580da7f4eb355288badccf1313e1f20
+- E-38e7e145945351d88c18ea31b05345c8
+state: active

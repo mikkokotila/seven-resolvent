@@ -1,0 +1,12 @@
+id: S-1b7f345df4e759f98bf32c076a07ffb9
+kind: model
+title: Canary passage record for On a question of Mordell
+uri: https://arxiv.org/pdf/2007.01209
+date: '2021-03-10'
+locator: '{"bundle_id": "RB-93240eeb0d374c80bb27ae877e2b2103", "end": 42470, "original_file":
+  "papers/W3040005961.pdf", "original_sha256": "693106b93e7350c0b5746d199482133bc3afa2b3c2dba1cdf20a2daa0ad488e5",
+  "page": 9, "paper_metadata_id": "W3040005961", "reference_id": "W3040005961", "start":
+  42280, "text_file": "texts/W3040005961.txt", "text_sha256": "4a04c8d19cb7d8daaf414bbb5bfedb5a710b4af4ccf26d11f74981caf28cf4f9"}'
+excerpt: Recorded passage SHA-256 86526db05b3a9bdc5bb93d0682ff3baa06bf60f1e26ac96444876b7b2b3c4293.
+  For the supporting interpretation see the linked evidence.
+access: inspected

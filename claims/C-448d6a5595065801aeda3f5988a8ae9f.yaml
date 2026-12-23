@@ -1,0 +1,35 @@
+id: C-448d6a5595065801aeda3f5988a8ae9f
+statement: At odd order the normalized approximation form used in the proof is an
+  integer nonzero modulo 3.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1d031fab1c9655688c9f95808bc2ef3c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Requires 3|a, 3∤b and 3∤w in the signed-cube application.
+    observed: {}
+  outcome:
+    name: Arithmetic obstruction for odd orders
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At odd order the normalized approximation form used in the proof is an
+        integer nonzero modulo 3.
+  provenance:
+    evidence_ids:
+    - E-1d031fab1c9655688c9f95808bc2ef3c
+    source_ids:
+    - S-0b515466579957d192de3ec9d21116c0
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - SevenIntegral.lean and Seven.exclusion
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

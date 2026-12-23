@@ -1,0 +1,11 @@
+id: R-25551f2df09850a9a60a2ff17e18aa61
+from: C-5a87a2dea6215998b37e7705e159a7c8
+to: C-8a8c00fdce0b5154b1bb7c676a05bc23
+reason: The error used in each interval comes from the arbitrary-order remainder estimate.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-1b4a8a003d9a5bf48f888ab79c0f7871
+- E-6ac9b4f233ce560a96aa190bddd4f6ce
+state: active

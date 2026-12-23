@@ -1,0 +1,12 @@
+id: R-1f769637f2cc5175b528dd92f05f2706
+from: C-07cb46d62e245bfab12ee61244e9d341
+to: C-6371b88fdf8c528a9d1c077de304064b
+type: dependency
+spec: structural:strong:outward
+reason: The published equation and printed parameterized solution list provide the
+  two inputs to the t=1 counterexample calculation.
+uncertainty: medium
+evidence_ids:
+- E-b308215525d45a339e7ceec3c93e7807
+- E-22b15689c3c95e1cb8e85a0678585a00
+state: active

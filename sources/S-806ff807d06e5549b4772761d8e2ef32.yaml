@@ -1,0 +1,9 @@
+id: S-806ff807d06e5549b4772761d8e2ef32
+kind: web
+title: Arbitrary-order interpolation
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenEstimate.lean
+date: '2026-12-23'
+locator: Seven.interp_bound, Seven.error_identity and Seven.remainder
+excerpt: obtain ⟨il,ih⟩ := interp_bound u v vp h.le (3*n+1) (2*n+1) (nodes n) (node_sub
+  n) (nodecard n)
+access: inspected

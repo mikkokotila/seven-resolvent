@@ -1,0 +1,11 @@
+id: R-b2b205cdd7c75d2c994ca60b9fe59ea2
+from: C-389cd8d434b4521189d5909ce2656d8b
+to: C-448d6a5595065801aeda3f5988a8ae9f
+reason: Nonvanishing of the integer gives the contradiction to the upper bound.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-abd599fd366057758edc3c4e73de75a5
+- E-1d031fab1c9655688c9f95808bc2ef3c
+state: active

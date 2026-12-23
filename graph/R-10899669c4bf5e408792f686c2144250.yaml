@@ -1,0 +1,12 @@
+id: R-10899669c4bf5e408792f686c2144250
+from: C-46b9b9552fb450e1b4e0bae93a8ab433
+to: C-be7b1122f431589f9c580f8e7e652f4c
+type: dependency
+spec: structural:strong:outward
+reason: The equal-residue congruence supplies divisibility of the ratio numerator
+  by nine before reduction.
+uncertainty: medium
+evidence_ids:
+- E-11d10f871f0f5e18ab23a569d7d73960
+- E-44de7e9180ed5e6980d1323ddfe9e3ee
+state: active

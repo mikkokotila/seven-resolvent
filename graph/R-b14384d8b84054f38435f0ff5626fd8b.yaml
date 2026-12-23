@@ -1,0 +1,11 @@
+id: R-b14384d8b84054f38435f0ff5626fd8b
+from: C-4493f9b06f80520b8cec590bbd994479
+to: C-a3bef9fa42e05cb8b45a70cb588d3c78
+reason: Verification establishes the theorem and its scope.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+- E-d9f77b18a1155f3cb15beb655d814da8
+state: active

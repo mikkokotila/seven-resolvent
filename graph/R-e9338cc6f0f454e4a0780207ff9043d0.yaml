@@ -1,0 +1,11 @@
+id: R-e9338cc6f0f454e4a0780207ff9043d0
+from: C-a5b443863f0d5855b4929d1821495ef3
+to: C-26b89c9fc7b455c38b35471b38207a5a
+reason: The audited and direct comparisons share the same search literature.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d19a110c06bb5416887f7a6ecad9833c
+- E-38e7e145945351d88c18ea31b05345c8
+state: active

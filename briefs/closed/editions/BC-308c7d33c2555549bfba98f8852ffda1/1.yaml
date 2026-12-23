@@ -1,0 +1,1708 @@
+schema_version: '1.3'
+id: BC-308c7d33c2555549bfba98f8852ffda1
+submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+input_method: source_material
+submission_sha256: fd6824fc788f3c19f972c74820599e391fec6f594dc88135e0de8b231d7262b1
+completed_at: '2026-12-23T20:08:52.951788Z'
+claim_dispositions:
+- candidate_id: cutoff
+  disposition: created
+  claim_id: C-973f3630491254cb80cbce770efe062e
+  reason: Inspection of theorem and replay results. For signed integer bases, |k|
+    ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative, reduced and has b > 0.
+    No upper bound on the coordinates.
+- candidate_id: squared
+  disposition: created
+  claim_id: C-9aaac59b949d5eeb870c320a1c176be7
+  reason: Inspection of theorem and replay results. For signed integer bases, |k|
+    ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative, reduced and has b > 0.
+    No upper bound on the coordinates.
+- candidate_id: series
+  disposition: created
+  claim_id: C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+  reason: Inspection of theorem and replay results. Nonnegative majorants at the upper
+    endpoints of the height intervals, with order 2j+3.
+- candidate_id: cover
+  disposition: created
+  claim_id: C-5a87a2dea6215998b37e7705e159a7c8
+  reason: Inspection of theorem and replay results. The initial estimate uses a nonzero
+    integer linear form, |s|≥1 and 1≤|w| in the reduced cubic.
+- candidate_id: interpolation
+  disposition: created
+  claim_id: C-8a8c00fdce0b5154b1bb7c676a05bc23
+  reason: Inspection of theorem and replay results. The error estimate uses the positive
+    real roots satisfying uv=a² and u³−v³=4b³.
+- candidate_id: unit
+  disposition: created
+  claim_id: C-448d6a5595065801aeda3f5988a8ae9f
+  reason: Inspection of theorem and replay results. Requires 3|a, 3∤b and 3∤w in the
+    signed-cube application.
+- candidate_id: thue
+  disposition: created
+  claim_id: C-389cd8d434b4521189d5909ce2656d8b
+  reason: Inspection of theorem and replay results. No requirement that s and w are
+    coprime. The arithmetic conditions on a,b,w are essential to this proof.
+- candidate_id: replay
+  disposition: created
+  claim_id: C-a3bef9fa42e05cb8b45a70cb588d3c78
+  reason: Inspection of theorem and replay results. Only propext, Classical.choice
+    and Quot.sound. All replays concern the same proof export.
+- candidate_id: wakaba
+  disposition: created
+  claim_id: C-29f41414580a5f7da74eceb3c71547c1
+  reason: Compared the inspected statement and its parameter domain. Abstract only.
+    This compares a stated sufficient coefficient condition. The right side in the
+    project is at most 4000 with additional residues.
+- candidate_id: kyoto
+  disposition: created
+  claim_id: C-3960ddedb0d85e468fa9c48b6e7b84af
+  reason: Compared the inspected statement and its parameter domain. Earlier Japanese
+    report. Theorem 3 uses positive coefficients in the form s³+A s w²−B w³ and the
+    stated sign and primitivity restrictions.
+- candidate_id: badziahin
+  disposition: created
+  claim_id: C-3f411cdef53756b8b6ed6ef2e073b585
+  reason: Compared the inspected statement and its parameter domain. The estimate
+    concerns large approximation denominators. A coefficient exponent alone does not
+    classify the small denominators or settle the quotient theorem.
+- candidate_id: cube_search
+  disposition: created
+  claim_id: C-26b89c9fc7b455c38b35471b38207a5a
+  reason: Compared the inspected statement and its parameter domain. For their stated
+    class of signed cube sums in Section 3. No claim is made about implications of
+    all prior reciprocity results combined.
+- candidate_id: huisman
+  disposition: created
+  claim_id: C-bfa480da635155d4bac0bf041b68791f
+  reason: Compared the inspected statement and its parameter domain. Counterexample
+    to removing the residue condition while keeping all |k|≤1000.
+- candidate_id: methods
+  disposition: created
+  claim_id: C-e812d46db21a59c9b9a25f4a5c083541
+  reason: Compared the inspected statement and its parameter domain. Background for
+    the method. No claim of identical weights or constants.
+- candidate_id: elkies_search
+  disposition: created
+  claim_id: C-379564f5f17b58acbc7e2b8fd27bafd8
+  reason: Compared the inspected statement and its parameter domain. Supplemental
+    check of the short report on the author website. This is separate from Canary’s
+    unavailable journal record.
+- candidate_id: database
+  disposition: created
+  claim_id: C-074221c93a5d5c62b788559d42b80fd5
+  reason: Compared the inspected statement and its parameter domain. Inspected preprint.
+    Theorem D concerns the database triples. It makes no claim here about coverage
+    of every coefficient pair in the quotient inequality.
+- candidate_id: litc01
+  disposition: created
+  claim_id: C-fea289095b0656dca4f5e9ddcabeef8f
+  reason: Final Canary review C01 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc02
+  disposition: created
+  claim_id: C-e94b18dacc065daab3dd3b11ff4ae95c
+  reason: Final Canary review C02 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc03
+  disposition: created
+  claim_id: C-cfee9e308da056278f1558da3b84b630
+  reason: Final Canary review C03 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc04
+  disposition: created
+  claim_id: C-148a7106fd4354cb96d74f55dd93bacc
+  reason: Final Canary review C04 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc05
+  disposition: created
+  claim_id: C-d4e8c60b14ed520a8cc1dee3192af213
+  reason: Final Canary review C05 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc06
+  disposition: created
+  claim_id: C-72e8b6be3f6854f9ab23831d5f8d9de6
+  reason: Final Canary review C06 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc07
+  disposition: created
+  claim_id: C-ed82ec3f58bc520aaffd682d89cd4374
+  reason: Final Canary review C07 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc08
+  disposition: created
+  claim_id: C-573fad8a936353d5a50b6d4c4f6b3c31
+  reason: Final Canary review C08 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc09
+  disposition: created
+  claim_id: C-08aeb9b7f91f5f0db6c2e1f1465f3da8
+  reason: Final Canary review C09 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc10
+  disposition: created
+  claim_id: C-6b9949c260e459058a338c2111465b96
+  reason: Final Canary review C10 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc11
+  disposition: created
+  claim_id: C-6371b88fdf8c528a9d1c077de304064b
+  reason: Final Canary review C11 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc12
+  disposition: created
+  claim_id: C-2621e0bcf84a56e686c72046fb8d2d8c
+  reason: Final Canary review C12 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc13
+  disposition: created
+  claim_id: C-3fa1245071365d7398aaed17937825a5
+  reason: Final Canary review C13 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc14
+  disposition: created
+  claim_id: C-c2d136e0d78954859d2d2957b1148ad0
+  reason: Final Canary review C14 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc15
+  disposition: created
+  claim_id: C-a286f2eee54f5a55856726bc4626a231
+  reason: Final Canary review C15 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc16
+  disposition: created
+  claim_id: C-028fdbf3618755bb93cf31a2704014c7
+  reason: Final Canary review C16 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc17
+  disposition: created
+  claim_id: C-df9f2bf9fb8757f0a6d63ad2f9666898
+  reason: Final Canary review C17 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc18
+  disposition: created
+  claim_id: C-e40814def3865b0ca40095164a916232
+  reason: Final Canary review C18 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc19
+  disposition: created
+  claim_id: C-9a0f85496ee95e569761cc910d04e4ac
+  reason: Final Canary review C19 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc20
+  disposition: created
+  claim_id: C-22813690b4b7588d8c7e9ed5b8f1a971
+  reason: Final Canary review C20 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc21
+  disposition: created
+  claim_id: C-8203c0a2778854c5bf9eaabac1f6e172
+  reason: Final Canary review C21 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc22
+  disposition: created
+  claim_id: C-67676731138b5eb5b3eb9385577699ab
+  reason: Final Canary review C22 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc23
+  disposition: created
+  claim_id: C-be7b1122f431589f9c580f8e7e652f4c
+  reason: Final Canary review C23 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc24
+  disposition: created
+  claim_id: C-46b9b9552fb450e1b4e0bae93a8ab433
+  reason: Final Canary review C24 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc25
+  disposition: created
+  claim_id: C-257108c9f0ae5f2b8ce2c9c7bd33379a
+  reason: Final Canary review C25 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc27
+  disposition: created
+  claim_id: C-c8b04585dc215332a4a57c3198a1961f
+  reason: Final Canary review C27 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc28
+  disposition: created
+  claim_id: C-d1c5a77885d655878c7a4926b2411dba
+  reason: Final Canary review C28 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc29
+  disposition: created
+  claim_id: C-07cb46d62e245bfab12ee61244e9d341
+  reason: Final Canary review C29 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc30
+  disposition: created
+  claim_id: C-7341a1990e435d8fb4f7ed906ae5b51e
+  reason: Final Canary review C30 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc31
+  disposition: created
+  claim_id: C-94cd19f4e26854ea8ed86e8f784dad8e
+  reason: Final Canary review C31 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: litc32
+  disposition: created
+  claim_id: C-176c2ecba7065b17b5dd335dc0450f9f
+  reason: Final Canary review C32 passed the claim and source checks in this scope.
+    Retain the published or derived status and the accompanying evidence restrictions.
+- candidate_id: review
+  disposition: created
+  claim_id: C-a5b443863f0d5855b4929d1821495ef3
+  reason: Terminal Canary audit and the final supported export matched the saved review.
+    Retain search limitations.
+- candidate_id: originality
+  disposition: created
+  claim_id: C-4493f9b06f80520b8cec590bbd994479
+  reason: A bounded assessment of inspected material, with no universal novelty conclusion.
+created:
+  claims:
+  - claims/C-028fdbf3618755bb93cf31a2704014c7.yaml
+  - claims/C-074221c93a5d5c62b788559d42b80fd5.yaml
+  - claims/C-07cb46d62e245bfab12ee61244e9d341.yaml
+  - claims/C-08aeb9b7f91f5f0db6c2e1f1465f3da8.yaml
+  - claims/C-148a7106fd4354cb96d74f55dd93bacc.yaml
+  - claims/C-176c2ecba7065b17b5dd335dc0450f9f.yaml
+  - claims/C-22813690b4b7588d8c7e9ed5b8f1a971.yaml
+  - claims/C-257108c9f0ae5f2b8ce2c9c7bd33379a.yaml
+  - claims/C-2621e0bcf84a56e686c72046fb8d2d8c.yaml
+  - claims/C-26b89c9fc7b455c38b35471b38207a5a.yaml
+  - claims/C-29f41414580a5f7da74eceb3c71547c1.yaml
+  - claims/C-379564f5f17b58acbc7e2b8fd27bafd8.yaml
+  - claims/C-389cd8d434b4521189d5909ce2656d8b.yaml
+  - claims/C-3960ddedb0d85e468fa9c48b6e7b84af.yaml
+  - claims/C-3f411cdef53756b8b6ed6ef2e073b585.yaml
+  - claims/C-3fa1245071365d7398aaed17937825a5.yaml
+  - claims/C-448d6a5595065801aeda3f5988a8ae9f.yaml
+  - claims/C-4493f9b06f80520b8cec590bbd994479.yaml
+  - claims/C-46b9b9552fb450e1b4e0bae93a8ab433.yaml
+  - claims/C-4f8c2cdd5ed85f3ba32156cf711ffdf8.yaml
+  - claims/C-573fad8a936353d5a50b6d4c4f6b3c31.yaml
+  - claims/C-5a87a2dea6215998b37e7705e159a7c8.yaml
+  - claims/C-6371b88fdf8c528a9d1c077de304064b.yaml
+  - claims/C-67676731138b5eb5b3eb9385577699ab.yaml
+  - claims/C-6b9949c260e459058a338c2111465b96.yaml
+  - claims/C-72e8b6be3f6854f9ab23831d5f8d9de6.yaml
+  - claims/C-7341a1990e435d8fb4f7ed906ae5b51e.yaml
+  - claims/C-8203c0a2778854c5bf9eaabac1f6e172.yaml
+  - claims/C-8a8c00fdce0b5154b1bb7c676a05bc23.yaml
+  - claims/C-94cd19f4e26854ea8ed86e8f784dad8e.yaml
+  - claims/C-973f3630491254cb80cbce770efe062e.yaml
+  - claims/C-9a0f85496ee95e569761cc910d04e4ac.yaml
+  - claims/C-9aaac59b949d5eeb870c320a1c176be7.yaml
+  - claims/C-a286f2eee54f5a55856726bc4626a231.yaml
+  - claims/C-a3bef9fa42e05cb8b45a70cb588d3c78.yaml
+  - claims/C-a5b443863f0d5855b4929d1821495ef3.yaml
+  - claims/C-be7b1122f431589f9c580f8e7e652f4c.yaml
+  - claims/C-bfa480da635155d4bac0bf041b68791f.yaml
+  - claims/C-c2d136e0d78954859d2d2957b1148ad0.yaml
+  - claims/C-c8b04585dc215332a4a57c3198a1961f.yaml
+  - claims/C-cfee9e308da056278f1558da3b84b630.yaml
+  - claims/C-d1c5a77885d655878c7a4926b2411dba.yaml
+  - claims/C-d4e8c60b14ed520a8cc1dee3192af213.yaml
+  - claims/C-df9f2bf9fb8757f0a6d63ad2f9666898.yaml
+  - claims/C-e40814def3865b0ca40095164a916232.yaml
+  - claims/C-e812d46db21a59c9b9a25f4a5c083541.yaml
+  - claims/C-e94b18dacc065daab3dd3b11ff4ae95c.yaml
+  - claims/C-ed82ec3f58bc520aaffd682d89cd4374.yaml
+  - claims/C-fea289095b0656dca4f5e9ddcabeef8f.yaml
+  evidence:
+  - evidence/E-03b4f91ed95c52ed8817f5c5288533da.yaml
+  - evidence/E-043cb29dfa0d5b5ea9e9a4c6a6a9fb2a.yaml
+  - evidence/E-04c26dc825345dc683c3e31bf2c12ab0.yaml
+  - evidence/E-0d44d3ea955c5e3d99b7f1b89814018b.yaml
+  - evidence/E-11d10f871f0f5e18ab23a569d7d73960.yaml
+  - evidence/E-1b4a8a003d9a5bf48f888ab79c0f7871.yaml
+  - evidence/E-1d031fab1c9655688c9f95808bc2ef3c.yaml
+  - evidence/E-216a109fc955553bacaa0e0932baa3e3.yaml
+  - evidence/E-22b15689c3c95e1cb8e85a0678585a00.yaml
+  - evidence/E-29066c5ceba95f1cb95f3c19ff4ee1c1.yaml
+  - evidence/E-2c3049ead88559278eac6eaf5d91d8b8.yaml
+  - evidence/E-31a11edf607c5ef7be0cadd60dc1762a.yaml
+  - evidence/E-33263f068baa53ba8fa238935b6cf773.yaml
+  - evidence/E-37619c4bb076558ba031b9de5e2168f6.yaml
+  - evidence/E-38be6bc97d4350aeb411dfdf91ab9272.yaml
+  - evidence/E-38e7e145945351d88c18ea31b05345c8.yaml
+  - evidence/E-3f4d6e94112757abbb4dc9d50585e908.yaml
+  - evidence/E-44de7e9180ed5e6980d1323ddfe9e3ee.yaml
+  - evidence/E-4af1aad0ee5f57949f7d29f7f01f6718.yaml
+  - evidence/E-5a580ff3669f5fef903ede8f8bfdeb91.yaml
+  - evidence/E-6ac9b4f233ce560a96aa190bddd4f6ce.yaml
+  - evidence/E-6c54bc689f4e57069a7d7a49719d1dbf.yaml
+  - evidence/E-7580da7f4eb355288badccf1313e1f20.yaml
+  - evidence/E-7965ecafabc35a83b183338232ca6be7.yaml
+  - evidence/E-7d1b4d3f8e285631b34aa4f6a8454ab8.yaml
+  - evidence/E-8fd286edb7d6505482ebbc9d9fc71ea7.yaml
+  - evidence/E-90e203ba49d353f2b2baa96cbe9cae6f.yaml
+  - evidence/E-9c68b5027e6a5890b727e44408a07e59.yaml
+  - evidence/E-9e09a0fe414a56e28cd2833ad184350a.yaml
+  - evidence/E-9f25952bee8156b980b61a9b89de6f8b.yaml
+  - evidence/E-a748d9f55a1e5247b85d6d69658bae21.yaml
+  - evidence/E-abd599fd366057758edc3c4e73de75a5.yaml
+  - evidence/E-b129e2454d5356dfb91a21e5966ba3c6.yaml
+  - evidence/E-b2994ad8cb305dbeb8b7aaa7c2744ff4.yaml
+  - evidence/E-b2d61f7fac705ec1ab7e4e694bd3f123.yaml
+  - evidence/E-b308215525d45a339e7ceec3c93e7807.yaml
+  - evidence/E-b5ecf3da1add5de6b20496f952c5c4a2.yaml
+  - evidence/E-b6dd6eeaf4c9533a9da64b430281b23f.yaml
+  - evidence/E-be6cf669dcbd52c19da85939591d73cc.yaml
+  - evidence/E-c2cb4010ffed524e8daf136098c7a30e.yaml
+  - evidence/E-c38136fb8cc45acc84d8d3c58cb7f294.yaml
+  - evidence/E-c7f0111e2ed05013875df9dd9a07b015.yaml
+  - evidence/E-c86ec3a791ce5f3c875b7844d9756cec.yaml
+  - evidence/E-caa2e55d3f055a29a324e5a27198d75b.yaml
+  - evidence/E-d19a110c06bb5416887f7a6ecad9833c.yaml
+  - evidence/E-d9f77b18a1155f3cb15beb655d814da8.yaml
+  - evidence/E-dac0436793d757318ce3929b6af22693.yaml
+  - evidence/E-e9f6480ff9d752699b9330f2f3070e04.yaml
+  - evidence/E-eb3b2dc1e7465c188fa3091d6cc92aa7.yaml
+  - evidence/E-fcd54eb3c64c567382ddb136c3942d9c.yaml
+  - evidence/E-fe5fda5922a951de9365c4374dfb59e0.yaml
+  sources:
+  - sources/S-0627ef66181953b0b4d51c11d547c9a8.yaml
+  - sources/S-097b7afa81a65312a39ebe4de49d707e.yaml
+  - sources/S-09fe36a4f61c552ab3d3bf138e14cea4.yaml
+  - sources/S-0a1c670c097b5be8aac606fc547f600a.yaml
+  - sources/S-0a56170cea03515a9f9c19d7639f4c69.yaml
+  - sources/S-0b515466579957d192de3ec9d21116c0.yaml
+  - sources/S-0fabf62016bd5413b23ea38982920a37.yaml
+  - sources/S-110a8a77c52850cbb97b623f91644824.yaml
+  - sources/S-1822cc28e57056658b2de6c9e59dc38a.yaml
+  - sources/S-1b7f345df4e759f98bf32c076a07ffb9.yaml
+  - sources/S-279430791b8055a7b2ecc181a91194dc.yaml
+  - sources/S-28a28bf5537855acb084e95e82c9e17c.yaml
+  - sources/S-2922123b6dfd5283880df099a2e3b089.yaml
+  - sources/S-29e6b941b35a5538b15f6a2cd01ce146.yaml
+  - sources/S-2c6c4431cbf45912b900186728c01f5c.yaml
+  - sources/S-3126dfd5a465576cb7be393c4b246f27.yaml
+  - sources/S-35a2a4f347f1501eac5f83a9aaddf9b6.yaml
+  - sources/S-3605b9349ce55132970aa7aa6d996c52.yaml
+  - sources/S-3d8dad188c9153d28817007d6741ebda.yaml
+  - sources/S-43c994844ca45c66ac8471c2779a12bd.yaml
+  - sources/S-4591c46d0f525aad87e70041873561fe.yaml
+  - sources/S-4a74f61cf5415d6584d4f4050d32500d.yaml
+  - sources/S-4f2d9b82e2a85466ad7ca8f1982e8d79.yaml
+  - sources/S-58cf4bc32c295861ba59212daa83e736.yaml
+  - sources/S-5cc6e627cf9953ad86935a901924964b.yaml
+  - sources/S-5e3a21f548a85dc3ac3746aec7974382.yaml
+  - sources/S-6382eafbe10b55fdaf33c1919d03965d.yaml
+  - sources/S-68c8c65bcd785c4da63448224612cd09.yaml
+  - sources/S-6d0c48b0ed8c58209c3dd0bd0506d478.yaml
+  - sources/S-6f769b579af55dfaa4ea3b55615663fa.yaml
+  - sources/S-732f12a59149534f9870267c6b79a488.yaml
+  - sources/S-75838cccbbf25cbf8ddd70ef0cdc8297.yaml
+  - sources/S-780def148f135184a2bcf50fe57e01f4.yaml
+  - sources/S-806ff807d06e5549b4772761d8e2ef32.yaml
+  - sources/S-8e4fa9e9bbef5668a1d4e75e10ad2329.yaml
+  - sources/S-9386d0c8a64a5f6fa39e180d18541c34.yaml
+  - sources/S-968cea119c1f5008b936452a40b5415f.yaml
+  - sources/S-96adedaeea6c59e89b0b28451181d936.yaml
+  - sources/S-9a5452a2d9f5591699c5240b9db3aaec.yaml
+  - sources/S-a2f2eebdbade5ec5befc1473401cf6e7.yaml
+  - sources/S-a3c740c697f45206a685ff42a585b3ca.yaml
+  - sources/S-a55805838f475e5d9219d1889c7a8832.yaml
+  - sources/S-a864aacdd86b53c5b85767f12cf8ba0e.yaml
+  - sources/S-ab3a42cc9497591a83b99909602a319f.yaml
+  - sources/S-acb5387d93c65c6fb0e6f8286532135e.yaml
+  - sources/S-b55b206951b9571eb62f186e3355f302.yaml
+  - sources/S-b76aad972dd355d3a513659f0c68237e.yaml
+  - sources/S-b79fd4345f7f5eef84fd235c41424c65.yaml
+  - sources/S-b86ef2219db5563880c3d8ad4d88f594.yaml
+  - sources/S-ba4cc3ee97f0500fae9fdde5c1c00150.yaml
+  - sources/S-bc2be75066d75ec7ab9c2ebab1a7e10e.yaml
+  - sources/S-c6006ea44b775a6eb99c65bf9ef43482.yaml
+  - sources/S-c7c153e60ab350f3874086381adf2a9f.yaml
+  - sources/S-cd8ed9f6bd17532e9ddf5d5bf09ae92d.yaml
+  - sources/S-cf50f626918b51cdbbe9dffa323d986a.yaml
+  - sources/S-d0a4e598e73c5dbd93cd8d7311f44f51.yaml
+  - sources/S-dff8fe32dcf55719bc74a2d070786790.yaml
+  - sources/S-e3891e657440540ba44f8ac42e774160.yaml
+  - sources/S-e5b2ba1f67af5442a5008f21b3f7b382.yaml
+  - sources/S-e83443e508e556f0826b5ba52975cead.yaml
+  - sources/S-ecc1bcb50e625ff18c5245ce5f4c5ae8.yaml
+  - sources/S-ed1da20dbecf5a91b7bd485f081f1d73.yaml
+  - sources/S-f017598fcdeb5c6b913ca528a7baf2ff.yaml
+  - sources/S-f0c9a209c26357adb572e7fc6f1ea24e.yaml
+  - sources/S-f4113987d3c05cada3bb7fe7bfb6adf9.yaml
+  - sources/S-f493d35053ea537682ecdb5875d71328.yaml
+  - sources/S-f9e693dcf5195cb79ee172082c3216f9.yaml
+  - sources/S-fdf66a77755f569d949ab9ef3a073b73.yaml
+  - sources/S-fea4c2fb5ce65b38b6f643c9684ef079.yaml
+  - sources/S-ff97d71a439f51aa9f145bf160e863c1.yaml
+  graph:
+  - graph/R-072c50ecf7c05616a73c4d4177fcd4bd.yaml
+  - graph/R-10899669c4bf5e408792f686c2144250.yaml
+  - graph/R-142896b3523c58568acd6566f84aa86f.yaml
+  - graph/R-1534ef4747dd5932b767666dec10cf57.yaml
+  - graph/R-1860768026625335b22ae9394e857803.yaml
+  - graph/R-1f769637f2cc5175b528dd92f05f2706.yaml
+  - graph/R-23aa2b0b3b6053639ac4ab8a88f5ebcf.yaml
+  - graph/R-25551f2df09850a9a60a2ff17e18aa61.yaml
+  - graph/R-2beb4eff40935a34b4393dd34b2a3699.yaml
+  - graph/R-2f656450fc755eb086a7db0f8e4fbe68.yaml
+  - graph/R-3588931139fb584fbf5e737574de0aac.yaml
+  - graph/R-37ccf0121eff5bfa965759f8a036eede.yaml
+  - graph/R-4775e31b5877503c97c92ce05e2474b0.yaml
+  - graph/R-4835325ffba3519c8888f18455b1fcb6.yaml
+  - graph/R-4a4affc89bb35613b3403e0cdc44f06e.yaml
+  - graph/R-4ec6fea906455608aea05f493da0297a.yaml
+  - graph/R-53cffa364ed2584089356664a19294ec.yaml
+  - graph/R-53f5041860df5ed186c49308068861c3.yaml
+  - graph/R-5df6b53b65bf507299e67b428a9ac8d5.yaml
+  - graph/R-64077e20a436596da5a682ba49bcb8f0.yaml
+  - graph/R-6d2c47f69aa751eaa72559de8e869ff1.yaml
+  - graph/R-6ff8fb4eec4655b1bc2a6dc28f80c599.yaml
+  - graph/R-734fa56919bf59698ce4a0e5a8d3028e.yaml
+  - graph/R-73aaa53484d0514d87d2e48b212f4689.yaml
+  - graph/R-7582cad6f1935366a5ad298fe3ab699f.yaml
+  - graph/R-845e0855c7d45c0cba950cd19edf4830.yaml
+  - graph/R-940bb610e1be5dec9f3996538859b982.yaml
+  - graph/R-97a2cab84694553eb790bd8a027e7dad.yaml
+  - graph/R-9f453f5292c759f8aa352445cf0ce5d9.yaml
+  - graph/R-a59325f35d465901aaee434c7236d3d7.yaml
+  - graph/R-aabcf16e8519595e9f7e6836608776ae.yaml
+  - graph/R-b14384d8b84054f38435f0ff5626fd8b.yaml
+  - graph/R-b2b205cdd7c75d2c994ca60b9fe59ea2.yaml
+  - graph/R-b546665d7ae057c7ba7f323105422b73.yaml
+  - graph/R-b66a1210acab51019fdcc18ae050861e.yaml
+  - graph/R-b9665d8e30b351ceb69a3c2c2d726f5f.yaml
+  - graph/R-bb2528cc52f65c44b4dbd330ffc91cd8.yaml
+  - graph/R-bb752d118c575737880b31620a9a04ac.yaml
+  - graph/R-c28a897d2b615a39be9dba6910d0d2fe.yaml
+  - graph/R-cbb82aec43e45bb182f0c2fd86f338f7.yaml
+  - graph/R-cd0525540172560b963c313c014e8193.yaml
+  - graph/R-cdbf4815661e5ce2909a6f318ffa4b86.yaml
+  - graph/R-ceb543679619522fb8ad91c24d6665b1.yaml
+  - graph/R-d364a6b8a9125c9aaf45b6ab87c777b5.yaml
+  - graph/R-d80f275f18fd536ea4ea749a5e1fbc48.yaml
+  - graph/R-da785aba56e95c6cafd52799d9d13fa5.yaml
+  - graph/R-dc50b2b921ab5626a360cc4c12a053a8.yaml
+  - graph/R-e0fecc6b98c358338654b0137b50256b.yaml
+  - graph/R-e238aafdb76b51a3b84181c15c01ce6a.yaml
+  - graph/R-e86ef08c1d5b523da5ee9ca58d887556.yaml
+  - graph/R-e9338cc6f0f454e4a0780207ff9043d0.yaml
+  - graph/R-e9ba9d2a97f454b0aca9b7cfdf1d86b3.yaml
+  - graph/R-e9d9533b53835acd934097d3a91e8b1d.yaml
+  - graph/R-ec012ec4adc65677835ca5b86e53c566.yaml
+  - graph/R-ed2fe89d3d53515eb9aebd6cd8469e0e.yaml
+  - graph/R-eda180772a1354cda37f6f4fc8b4cc04.yaml
+  - graph/R-f7194d9d6715556fb5762166d30ab1f8.yaml
+  - graph/R-f9ecc0163d77562fbf91d798088bfa46.yaml
+  - graph/R-fe4698f63b045fbfa46a2fbfdfeb1ca6.yaml
+  questions:
+  - questions/Q-520ec4c5972c5d2197e3021e5bbd136a.yaml
+  - questions/Q-5c9a2b60ec885e848309b9536456dc89.yaml
+  - questions/Q-81840caef34f5bcc98f34545922ca187.yaml
+  - questions/Q-b1352c6de970517d95384fbdcd6a2bf9.yaml
+  - questions/Q-e256230805995dfb8de5cfeaa5a4269b.yaml
+  - questions/Q-fe2a80808f435da1bcad139d4a9d5a0e.yaml
+  studies: []
+  briefs: []
+updated:
+  claims: []
+  evidence: []
+  sources: []
+  graph: []
+  questions: []
+  studies: []
+  briefs: []
+touched_files:
+- claims/C-028fdbf3618755bb93cf31a2704014c7.yaml
+- claims/C-074221c93a5d5c62b788559d42b80fd5.yaml
+- claims/C-07cb46d62e245bfab12ee61244e9d341.yaml
+- claims/C-08aeb9b7f91f5f0db6c2e1f1465f3da8.yaml
+- claims/C-148a7106fd4354cb96d74f55dd93bacc.yaml
+- claims/C-176c2ecba7065b17b5dd335dc0450f9f.yaml
+- claims/C-22813690b4b7588d8c7e9ed5b8f1a971.yaml
+- claims/C-257108c9f0ae5f2b8ce2c9c7bd33379a.yaml
+- claims/C-2621e0bcf84a56e686c72046fb8d2d8c.yaml
+- claims/C-26b89c9fc7b455c38b35471b38207a5a.yaml
+- claims/C-29f41414580a5f7da74eceb3c71547c1.yaml
+- claims/C-379564f5f17b58acbc7e2b8fd27bafd8.yaml
+- claims/C-389cd8d434b4521189d5909ce2656d8b.yaml
+- claims/C-3960ddedb0d85e468fa9c48b6e7b84af.yaml
+- claims/C-3f411cdef53756b8b6ed6ef2e073b585.yaml
+- claims/C-3fa1245071365d7398aaed17937825a5.yaml
+- claims/C-448d6a5595065801aeda3f5988a8ae9f.yaml
+- claims/C-4493f9b06f80520b8cec590bbd994479.yaml
+- claims/C-46b9b9552fb450e1b4e0bae93a8ab433.yaml
+- claims/C-4f8c2cdd5ed85f3ba32156cf711ffdf8.yaml
+- claims/C-573fad8a936353d5a50b6d4c4f6b3c31.yaml
+- claims/C-5a87a2dea6215998b37e7705e159a7c8.yaml
+- claims/C-6371b88fdf8c528a9d1c077de304064b.yaml
+- claims/C-67676731138b5eb5b3eb9385577699ab.yaml
+- claims/C-6b9949c260e459058a338c2111465b96.yaml
+- claims/C-72e8b6be3f6854f9ab23831d5f8d9de6.yaml
+- claims/C-7341a1990e435d8fb4f7ed906ae5b51e.yaml
+- claims/C-8203c0a2778854c5bf9eaabac1f6e172.yaml
+- claims/C-8a8c00fdce0b5154b1bb7c676a05bc23.yaml
+- claims/C-94cd19f4e26854ea8ed86e8f784dad8e.yaml
+- claims/C-973f3630491254cb80cbce770efe062e.yaml
+- claims/C-9a0f85496ee95e569761cc910d04e4ac.yaml
+- claims/C-9aaac59b949d5eeb870c320a1c176be7.yaml
+- claims/C-a286f2eee54f5a55856726bc4626a231.yaml
+- claims/C-a3bef9fa42e05cb8b45a70cb588d3c78.yaml
+- claims/C-a5b443863f0d5855b4929d1821495ef3.yaml
+- claims/C-be7b1122f431589f9c580f8e7e652f4c.yaml
+- claims/C-bfa480da635155d4bac0bf041b68791f.yaml
+- claims/C-c2d136e0d78954859d2d2957b1148ad0.yaml
+- claims/C-c8b04585dc215332a4a57c3198a1961f.yaml
+- claims/C-cfee9e308da056278f1558da3b84b630.yaml
+- claims/C-d1c5a77885d655878c7a4926b2411dba.yaml
+- claims/C-d4e8c60b14ed520a8cc1dee3192af213.yaml
+- claims/C-df9f2bf9fb8757f0a6d63ad2f9666898.yaml
+- claims/C-e40814def3865b0ca40095164a916232.yaml
+- claims/C-e812d46db21a59c9b9a25f4a5c083541.yaml
+- claims/C-e94b18dacc065daab3dd3b11ff4ae95c.yaml
+- claims/C-ed82ec3f58bc520aaffd682d89cd4374.yaml
+- claims/C-fea289095b0656dca4f5e9ddcabeef8f.yaml
+- evidence/E-03b4f91ed95c52ed8817f5c5288533da.yaml
+- evidence/E-043cb29dfa0d5b5ea9e9a4c6a6a9fb2a.yaml
+- evidence/E-04c26dc825345dc683c3e31bf2c12ab0.yaml
+- evidence/E-0d44d3ea955c5e3d99b7f1b89814018b.yaml
+- evidence/E-11d10f871f0f5e18ab23a569d7d73960.yaml
+- evidence/E-1b4a8a003d9a5bf48f888ab79c0f7871.yaml
+- evidence/E-1d031fab1c9655688c9f95808bc2ef3c.yaml
+- evidence/E-216a109fc955553bacaa0e0932baa3e3.yaml
+- evidence/E-22b15689c3c95e1cb8e85a0678585a00.yaml
+- evidence/E-29066c5ceba95f1cb95f3c19ff4ee1c1.yaml
+- evidence/E-2c3049ead88559278eac6eaf5d91d8b8.yaml
+- evidence/E-31a11edf607c5ef7be0cadd60dc1762a.yaml
+- evidence/E-33263f068baa53ba8fa238935b6cf773.yaml
+- evidence/E-37619c4bb076558ba031b9de5e2168f6.yaml
+- evidence/E-38be6bc97d4350aeb411dfdf91ab9272.yaml
+- evidence/E-38e7e145945351d88c18ea31b05345c8.yaml
+- evidence/E-3f4d6e94112757abbb4dc9d50585e908.yaml
+- evidence/E-44de7e9180ed5e6980d1323ddfe9e3ee.yaml
+- evidence/E-4af1aad0ee5f57949f7d29f7f01f6718.yaml
+- evidence/E-5a580ff3669f5fef903ede8f8bfdeb91.yaml
+- evidence/E-6ac9b4f233ce560a96aa190bddd4f6ce.yaml
+- evidence/E-6c54bc689f4e57069a7d7a49719d1dbf.yaml
+- evidence/E-7580da7f4eb355288badccf1313e1f20.yaml
+- evidence/E-7965ecafabc35a83b183338232ca6be7.yaml
+- evidence/E-7d1b4d3f8e285631b34aa4f6a8454ab8.yaml
+- evidence/E-8fd286edb7d6505482ebbc9d9fc71ea7.yaml
+- evidence/E-90e203ba49d353f2b2baa96cbe9cae6f.yaml
+- evidence/E-9c68b5027e6a5890b727e44408a07e59.yaml
+- evidence/E-9e09a0fe414a56e28cd2833ad184350a.yaml
+- evidence/E-9f25952bee8156b980b61a9b89de6f8b.yaml
+- evidence/E-a748d9f55a1e5247b85d6d69658bae21.yaml
+- evidence/E-abd599fd366057758edc3c4e73de75a5.yaml
+- evidence/E-b129e2454d5356dfb91a21e5966ba3c6.yaml
+- evidence/E-b2994ad8cb305dbeb8b7aaa7c2744ff4.yaml
+- evidence/E-b2d61f7fac705ec1ab7e4e694bd3f123.yaml
+- evidence/E-b308215525d45a339e7ceec3c93e7807.yaml
+- evidence/E-b5ecf3da1add5de6b20496f952c5c4a2.yaml
+- evidence/E-b6dd6eeaf4c9533a9da64b430281b23f.yaml
+- evidence/E-be6cf669dcbd52c19da85939591d73cc.yaml
+- evidence/E-c2cb4010ffed524e8daf136098c7a30e.yaml
+- evidence/E-c38136fb8cc45acc84d8d3c58cb7f294.yaml
+- evidence/E-c7f0111e2ed05013875df9dd9a07b015.yaml
+- evidence/E-c86ec3a791ce5f3c875b7844d9756cec.yaml
+- evidence/E-caa2e55d3f055a29a324e5a27198d75b.yaml
+- evidence/E-d19a110c06bb5416887f7a6ecad9833c.yaml
+- evidence/E-d9f77b18a1155f3cb15beb655d814da8.yaml
+- evidence/E-dac0436793d757318ce3929b6af22693.yaml
+- evidence/E-e9f6480ff9d752699b9330f2f3070e04.yaml
+- evidence/E-eb3b2dc1e7465c188fa3091d6cc92aa7.yaml
+- evidence/E-fcd54eb3c64c567382ddb136c3942d9c.yaml
+- evidence/E-fe5fda5922a951de9365c4374dfb59e0.yaml
+- graph/R-072c50ecf7c05616a73c4d4177fcd4bd.yaml
+- graph/R-10899669c4bf5e408792f686c2144250.yaml
+- graph/R-142896b3523c58568acd6566f84aa86f.yaml
+- graph/R-1534ef4747dd5932b767666dec10cf57.yaml
+- graph/R-1860768026625335b22ae9394e857803.yaml
+- graph/R-1f769637f2cc5175b528dd92f05f2706.yaml
+- graph/R-23aa2b0b3b6053639ac4ab8a88f5ebcf.yaml
+- graph/R-25551f2df09850a9a60a2ff17e18aa61.yaml
+- graph/R-2beb4eff40935a34b4393dd34b2a3699.yaml
+- graph/R-2f656450fc755eb086a7db0f8e4fbe68.yaml
+- graph/R-3588931139fb584fbf5e737574de0aac.yaml
+- graph/R-37ccf0121eff5bfa965759f8a036eede.yaml
+- graph/R-4775e31b5877503c97c92ce05e2474b0.yaml
+- graph/R-4835325ffba3519c8888f18455b1fcb6.yaml
+- graph/R-4a4affc89bb35613b3403e0cdc44f06e.yaml
+- graph/R-4ec6fea906455608aea05f493da0297a.yaml
+- graph/R-53cffa364ed2584089356664a19294ec.yaml
+- graph/R-53f5041860df5ed186c49308068861c3.yaml
+- graph/R-5df6b53b65bf507299e67b428a9ac8d5.yaml
+- graph/R-64077e20a436596da5a682ba49bcb8f0.yaml
+- graph/R-6d2c47f69aa751eaa72559de8e869ff1.yaml
+- graph/R-6ff8fb4eec4655b1bc2a6dc28f80c599.yaml
+- graph/R-734fa56919bf59698ce4a0e5a8d3028e.yaml
+- graph/R-73aaa53484d0514d87d2e48b212f4689.yaml
+- graph/R-7582cad6f1935366a5ad298fe3ab699f.yaml
+- graph/R-845e0855c7d45c0cba950cd19edf4830.yaml
+- graph/R-940bb610e1be5dec9f3996538859b982.yaml
+- graph/R-97a2cab84694553eb790bd8a027e7dad.yaml
+- graph/R-9f453f5292c759f8aa352445cf0ce5d9.yaml
+- graph/R-a59325f35d465901aaee434c7236d3d7.yaml
+- graph/R-aabcf16e8519595e9f7e6836608776ae.yaml
+- graph/R-b14384d8b84054f38435f0ff5626fd8b.yaml
+- graph/R-b2b205cdd7c75d2c994ca60b9fe59ea2.yaml
+- graph/R-b546665d7ae057c7ba7f323105422b73.yaml
+- graph/R-b66a1210acab51019fdcc18ae050861e.yaml
+- graph/R-b9665d8e30b351ceb69a3c2c2d726f5f.yaml
+- graph/R-bb2528cc52f65c44b4dbd330ffc91cd8.yaml
+- graph/R-bb752d118c575737880b31620a9a04ac.yaml
+- graph/R-c28a897d2b615a39be9dba6910d0d2fe.yaml
+- graph/R-cbb82aec43e45bb182f0c2fd86f338f7.yaml
+- graph/R-cd0525540172560b963c313c014e8193.yaml
+- graph/R-cdbf4815661e5ce2909a6f318ffa4b86.yaml
+- graph/R-ceb543679619522fb8ad91c24d6665b1.yaml
+- graph/R-d364a6b8a9125c9aaf45b6ab87c777b5.yaml
+- graph/R-d80f275f18fd536ea4ea749a5e1fbc48.yaml
+- graph/R-da785aba56e95c6cafd52799d9d13fa5.yaml
+- graph/R-dc50b2b921ab5626a360cc4c12a053a8.yaml
+- graph/R-e0fecc6b98c358338654b0137b50256b.yaml
+- graph/R-e238aafdb76b51a3b84181c15c01ce6a.yaml
+- graph/R-e86ef08c1d5b523da5ee9ca58d887556.yaml
+- graph/R-e9338cc6f0f454e4a0780207ff9043d0.yaml
+- graph/R-e9ba9d2a97f454b0aca9b7cfdf1d86b3.yaml
+- graph/R-e9d9533b53835acd934097d3a91e8b1d.yaml
+- graph/R-ec012ec4adc65677835ca5b86e53c566.yaml
+- graph/R-ed2fe89d3d53515eb9aebd6cd8469e0e.yaml
+- graph/R-eda180772a1354cda37f6f4fc8b4cc04.yaml
+- graph/R-f7194d9d6715556fb5762166d30ab1f8.yaml
+- graph/R-f9ecc0163d77562fbf91d798088bfa46.yaml
+- graph/R-fe4698f63b045fbfa46a2fbfdfeb1ca6.yaml
+- questions/Q-520ec4c5972c5d2197e3021e5bbd136a.yaml
+- questions/Q-5c9a2b60ec885e848309b9536456dc89.yaml
+- questions/Q-81840caef34f5bcc98f34545922ca187.yaml
+- questions/Q-b1352c6de970517d95384fbdcd6a2bf9.yaml
+- questions/Q-e256230805995dfb8de5cfeaa5a4269b.yaml
+- questions/Q-fe2a80808f435da1bcad139d4a9d5a0e.yaml
+- sources/S-0627ef66181953b0b4d51c11d547c9a8.yaml
+- sources/S-097b7afa81a65312a39ebe4de49d707e.yaml
+- sources/S-09fe36a4f61c552ab3d3bf138e14cea4.yaml
+- sources/S-0a1c670c097b5be8aac606fc547f600a.yaml
+- sources/S-0a56170cea03515a9f9c19d7639f4c69.yaml
+- sources/S-0b515466579957d192de3ec9d21116c0.yaml
+- sources/S-0fabf62016bd5413b23ea38982920a37.yaml
+- sources/S-110a8a77c52850cbb97b623f91644824.yaml
+- sources/S-1822cc28e57056658b2de6c9e59dc38a.yaml
+- sources/S-1b7f345df4e759f98bf32c076a07ffb9.yaml
+- sources/S-279430791b8055a7b2ecc181a91194dc.yaml
+- sources/S-28a28bf5537855acb084e95e82c9e17c.yaml
+- sources/S-2922123b6dfd5283880df099a2e3b089.yaml
+- sources/S-29e6b941b35a5538b15f6a2cd01ce146.yaml
+- sources/S-2c6c4431cbf45912b900186728c01f5c.yaml
+- sources/S-3126dfd5a465576cb7be393c4b246f27.yaml
+- sources/S-35a2a4f347f1501eac5f83a9aaddf9b6.yaml
+- sources/S-3605b9349ce55132970aa7aa6d996c52.yaml
+- sources/S-3d8dad188c9153d28817007d6741ebda.yaml
+- sources/S-43c994844ca45c66ac8471c2779a12bd.yaml
+- sources/S-4591c46d0f525aad87e70041873561fe.yaml
+- sources/S-4a74f61cf5415d6584d4f4050d32500d.yaml
+- sources/S-4f2d9b82e2a85466ad7ca8f1982e8d79.yaml
+- sources/S-58cf4bc32c295861ba59212daa83e736.yaml
+- sources/S-5cc6e627cf9953ad86935a901924964b.yaml
+- sources/S-5e3a21f548a85dc3ac3746aec7974382.yaml
+- sources/S-6382eafbe10b55fdaf33c1919d03965d.yaml
+- sources/S-68c8c65bcd785c4da63448224612cd09.yaml
+- sources/S-6d0c48b0ed8c58209c3dd0bd0506d478.yaml
+- sources/S-6f769b579af55dfaa4ea3b55615663fa.yaml
+- sources/S-732f12a59149534f9870267c6b79a488.yaml
+- sources/S-75838cccbbf25cbf8ddd70ef0cdc8297.yaml
+- sources/S-780def148f135184a2bcf50fe57e01f4.yaml
+- sources/S-806ff807d06e5549b4772761d8e2ef32.yaml
+- sources/S-8e4fa9e9bbef5668a1d4e75e10ad2329.yaml
+- sources/S-9386d0c8a64a5f6fa39e180d18541c34.yaml
+- sources/S-968cea119c1f5008b936452a40b5415f.yaml
+- sources/S-96adedaeea6c59e89b0b28451181d936.yaml
+- sources/S-9a5452a2d9f5591699c5240b9db3aaec.yaml
+- sources/S-a2f2eebdbade5ec5befc1473401cf6e7.yaml
+- sources/S-a3c740c697f45206a685ff42a585b3ca.yaml
+- sources/S-a55805838f475e5d9219d1889c7a8832.yaml
+- sources/S-a864aacdd86b53c5b85767f12cf8ba0e.yaml
+- sources/S-ab3a42cc9497591a83b99909602a319f.yaml
+- sources/S-acb5387d93c65c6fb0e6f8286532135e.yaml
+- sources/S-b55b206951b9571eb62f186e3355f302.yaml
+- sources/S-b76aad972dd355d3a513659f0c68237e.yaml
+- sources/S-b79fd4345f7f5eef84fd235c41424c65.yaml
+- sources/S-b86ef2219db5563880c3d8ad4d88f594.yaml
+- sources/S-ba4cc3ee97f0500fae9fdde5c1c00150.yaml
+- sources/S-bc2be75066d75ec7ab9c2ebab1a7e10e.yaml
+- sources/S-c6006ea44b775a6eb99c65bf9ef43482.yaml
+- sources/S-c7c153e60ab350f3874086381adf2a9f.yaml
+- sources/S-cd8ed9f6bd17532e9ddf5d5bf09ae92d.yaml
+- sources/S-cf50f626918b51cdbbe9dffa323d986a.yaml
+- sources/S-d0a4e598e73c5dbd93cd8d7311f44f51.yaml
+- sources/S-dff8fe32dcf55719bc74a2d070786790.yaml
+- sources/S-e3891e657440540ba44f8ac42e774160.yaml
+- sources/S-e5b2ba1f67af5442a5008f21b3f7b382.yaml
+- sources/S-e83443e508e556f0826b5ba52975cead.yaml
+- sources/S-ecc1bcb50e625ff18c5245ce5f4c5ae8.yaml
+- sources/S-ed1da20dbecf5a91b7bd485f081f1d73.yaml
+- sources/S-f017598fcdeb5c6b913ca528a7baf2ff.yaml
+- sources/S-f0c9a209c26357adb572e7fc6f1ea24e.yaml
+- sources/S-f4113987d3c05cada3bb7fe7bfb6adf9.yaml
+- sources/S-f493d35053ea537682ecdb5875d71328.yaml
+- sources/S-f9e693dcf5195cb79ee172082c3216f9.yaml
+- sources/S-fdf66a77755f569d949ab9ef3a073b73.yaml
+- sources/S-fea4c2fb5ce65b38b6f643c9684ef079.yaml
+- sources/S-ff97d71a439f51aa9f145bf160e863c1.yaml
+connection_review:
+- considered_claim_ids:
+  - C-3960ddedb0d85e468fa9c48b6e7b84af
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-4493f9b06f80520b8cec590bbd994479
+  outcome: linked
+  reason: The exponent has a precedent in approximation theory.
+  candidate_id: badziahin
+- considered_claim_ids:
+  - C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+  - C-8a8c00fdce0b5154b1bb7c676a05bc23
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-2c3cfe003f5f55dbb5aa71eee4fd68d2
+  outcome: linked
+  reason: Both arguments cover unbounded sizes. This one uses a geometric series and
+    no exceptional convergents.
+  candidate_id: cover
+- considered_claim_ids:
+  - C-973f3630491254cb80cbce770efe062e
+  - C-379564f5f17b58acbc7e2b8fd27bafd8
+  - C-a5b443863f0d5855b4929d1821495ef3
+  - C-8203c0a2778854c5bf9eaabac1f6e172
+  outcome: linked
+  reason: Both describe pair sum conditions.
+  candidate_id: cube_search
+- considered_claim_ids:
+  - C-9aaac59b949d5eeb870c320a1c176be7
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-a3bef9fa42e05cb8b45a70cb588d3c78
+  - C-2010e087866f5c38822879f2d9728762
+  - C-9b375308f92359bd9973e04f54285fb6
+  - C-26b89c9fc7b455c38b35471b38207a5a
+  - C-bfa480da635155d4bac0bf041b68791f
+  - C-176c2ecba7065b17b5dd335dc0450f9f
+  outcome: linked
+  reason: The local residue statement also constrains the numerator and denominator
+    here.
+  candidate_id: cutoff
+- considered_claim_ids:
+  - C-389cd8d434b4521189d5909ce2656d8b
+  outcome: linked
+  reason: The formal cutoff ranges over unbounded coefficients in a family of fixed
+    shape.
+  candidate_id: database
+- considered_claim_ids:
+  - C-26b89c9fc7b455c38b35471b38207a5a
+  outcome: linked
+  reason: Both describe search methods, distinct from the reduced quotient cutoff.
+  candidate_id: elkies_search
+- considered_claim_ids:
+  - C-973f3630491254cb80cbce770efe062e
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  outcome: linked
+  reason: This is the same published family used for the counterexample.
+  candidate_id: huisman
+- considered_claim_ids:
+  - C-5a87a2dea6215998b37e7705e159a7c8
+  - C-07770d5759a45f35b09ad2ee29e8d9a6
+  outcome: linked
+  reason: The earlier continued fraction is replaced by interpolation at every order.
+  candidate_id: interpolation
+- considered_claim_ids:
+  - C-29f41414580a5f7da74eceb3c71547c1
+  - C-3f411cdef53756b8b6ed6ef2e073b585
+  outcome: linked
+  reason: The same power occurs in estimates of a different strength.
+  candidate_id: kyoto
+- considered_claim_ids:
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  - C-72e8b6be3f6854f9ab23831d5f8d9de6
+  - C-bfa480da635155d4bac0bf041b68791f
+  outcome: linked
+  reason: This is the same published family used for the counterexample.
+  candidate_id: litc01
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-cfee9e308da056278f1558da3b84b630
+  outcome: linked
+  reason: The denominator formula and its divisor-of-seven cancellation bound force
+    unbounded growth.
+  candidate_id: litc02
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  outcome: linked
+  reason: The denominator formula and its divisor-of-seven cancellation bound force
+    unbounded growth.
+  candidate_id: litc03
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  outcome: linked
+  reason: Substituting the published family is the premise of the exact integer quotient.
+  candidate_id: litc04
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-72e8b6be3f6854f9ab23831d5f8d9de6
+  outcome: linked
+  reason: The exact minimum 2t yields unbounded minimum norm at fixed k.
+  candidate_id: litc05
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: linked
+  reason: The exact minimum 2t yields unbounded minimum norm at fixed k.
+  candidate_id: litc06
+- considered_claim_ids:
+  - C-573fad8a936353d5a50b6d4c4f6b3c31
+  outcome: linked
+  reason: The dimension and coefficient-length factors in the theorem are specialized
+    to one primitive rational row in three variables.
+  candidate_id: litc07
+- considered_claim_ids:
+  - C-ed82ec3f58bc520aaffd682d89cd4374
+  outcome: linked
+  reason: The dimension and coefficient-length factors in the theorem are specialized
+    to one primitive rational row in three variables.
+  candidate_id: litc08
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc09
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc10
+- considered_claim_ids:
+  - C-07cb46d62e245bfab12ee61244e9d341
+  - C-2621e0bcf84a56e686c72046fb8d2d8c
+  outcome: linked
+  reason: The displayed polynomial solution has a second coordinate of degree eight
+    in t at right-hand side one; its existence for integer t≥3 suffices without an
+    exhaustive classification.
+  candidate_id: litc11
+- considered_claim_ids:
+  - C-6371b88fdf8c528a9d1c077de304064b
+  outcome: linked
+  reason: The displayed polynomial solution has a second coordinate of degree eight
+    in t at right-hand side one; its existence for integer t≥3 suffices without an
+    exhaustive classification.
+  candidate_id: litc12
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc13
+- considered_claim_ids:
+  - C-257108c9f0ae5f2b8ce2c9c7bd33379a
+  outcome: linked
+  reason: Masser’s proof of the general cubic search bound explicitly uses the Bugeaud–Győry
+    all-solution theorem in the irreducible Thue subcase.
+  candidate_id: litc14
+- considered_claim_ids:
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  outcome: linked
+  reason: The preprint bound retains height, discriminant and prime-factor inputs
+    and thus cannot supply an unqualified denominator bound.
+  candidate_id: litc15
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc16
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc17
+- considered_claim_ids:
+  - C-94cd19f4e26854ea8ed86e8f784dad8e
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  - C-c8b04585dc215332a4a57c3198a1961f
+  - C-389cd8d434b4521189d5909ce2656d8b
+  outcome: linked
+  reason: The two reductions use different coordinates for a fixed rational slope.
+  candidate_id: litc18
+- considered_claim_ids:
+  - C-e40814def3865b0ca40095164a916232
+  - C-257108c9f0ae5f2b8ce2c9c7bd33379a
+  - C-a286f2eee54f5a55856726bc4626a231
+  - C-c8b04585dc215332a4a57c3198a1961f
+  - C-94cd19f4e26854ea8ed86e8f784dad8e
+  - C-4493f9b06f80520b8cec590bbd994479
+  outcome: linked
+  reason: Coefficient dependence affects the scope of comparison to fixed-form results.
+  candidate_id: litc19
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc20
+- considered_claim_ids:
+  - C-26b89c9fc7b455c38b35471b38207a5a
+  outcome: linked
+  reason: Both describe pair sum conditions.
+  candidate_id: litc21
+- considered_claim_ids:
+  - C-fea289095b0656dca4f5e9ddcabeef8f
+  - C-e94b18dacc065daab3dd3b11ff4ae95c
+  - C-cfee9e308da056278f1558da3b84b630
+  - C-148a7106fd4354cb96d74f55dd93bacc
+  - C-d4e8c60b14ed520a8cc1dee3192af213
+  outcome: no_justified_connection
+  reason: The shared question permits comparison but supplies no further logical relation.
+  candidate_id: litc22
+- considered_claim_ids:
+  - C-46b9b9552fb450e1b4e0bae93a8ab433
+  outcome: linked
+  reason: The equal-residue congruence supplies divisibility of the ratio numerator
+    by nine before reduction.
+  candidate_id: litc23
+- considered_claim_ids:
+  - C-176c2ecba7065b17b5dd335dc0450f9f
+  - C-be7b1122f431589f9c580f8e7e652f4c
+  outcome: linked
+  reason: The equal-residue congruence supplies divisibility of the ratio numerator
+    by nine before reduction.
+  candidate_id: litc24
+- considered_claim_ids:
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  - C-c8b04585dc215332a4a57c3198a1961f
+  - C-c2d136e0d78954859d2d2957b1148ad0
+  outcome: linked
+  reason: Masser’s proof of the general cubic search bound explicitly uses the Bugeaud–Győry
+    all-solution theorem in the irreducible Thue subcase.
+  candidate_id: litc25
+- considered_claim_ids:
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  - C-e40814def3865b0ca40095164a916232
+  - C-257108c9f0ae5f2b8ce2c9c7bd33379a
+  - C-94cd19f4e26854ea8ed86e8f784dad8e
+  outcome: linked
+  reason: Evidence E-C18 records C31 as a premise for C27.
+  candidate_id: litc27
+- considered_claim_ids:
+  - C-94cd19f4e26854ea8ed86e8f784dad8e
+  outcome: linked
+  reason: The source-defined three-cube equation supplies the identity after imposing
+    an exact integer relation.
+  candidate_id: litc28
+- considered_claim_ids:
+  - C-6371b88fdf8c528a9d1c077de304064b
+  outcome: linked
+  reason: The published equation and printed parameterized solution list provide the
+    two inputs to the t=1 counterexample calculation.
+  candidate_id: litc29
+- considered_claim_ids:
+  - C-176c2ecba7065b17b5dd335dc0450f9f
+  outcome: linked
+  reason: The local residue statement makes z a unit at 3, and a reduced denominator
+    divides |z|.
+  candidate_id: litc30
+- considered_claim_ids:
+  - C-e40814def3865b0ca40095164a916232
+  - C-d1c5a77885d655878c7a4926b2411dba
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  - C-c8b04585dc215332a4a57c3198a1961f
+  outcome: linked
+  reason: Evidence E-C18 records C31 as a premise for C27.
+  candidate_id: litc31
+- considered_claim_ids:
+  - C-46b9b9552fb450e1b4e0bae93a8ab433
+  - C-7341a1990e435d8fb4f7ed906ae5b51e
+  - C-973f3630491254cb80cbce770efe062e
+  outcome: linked
+  reason: The local residue statement also constrains the numerator and denominator
+    here.
+  candidate_id: litc32
+- considered_claim_ids:
+  - C-448d6a5595065801aeda3f5988a8ae9f
+  outcome: linked
+  reason: The project uses conjugate expressions for a specific integrality argument.
+  candidate_id: methods
+- considered_claim_ids:
+  - C-a3bef9fa42e05cb8b45a70cb588d3c78
+  - C-a5b443863f0d5855b4929d1821495ef3
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-29f41414580a5f7da74eceb3c71547c1
+  - C-3f411cdef53756b8b6ed6ef2e073b585
+  - C-9a0f85496ee95e569761cc910d04e4ac
+  outcome: linked
+  reason: Coefficient dependence affects the scope of comparison to fixed-form results.
+  candidate_id: originality
+- considered_claim_ids:
+  - C-9aaac59b949d5eeb870c320a1c176be7
+  - C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+  - C-973f3630491254cb80cbce770efe062e
+  - C-0c44a569d0955aa2911d065dbaadda20
+  - C-4493f9b06f80520b8cec590bbd994479
+  outcome: linked
+  reason: Verification establishes the theorem and its scope.
+  candidate_id: replay
+- considered_claim_ids:
+  - C-4493f9b06f80520b8cec590bbd994479
+  - C-26b89c9fc7b455c38b35471b38207a5a
+  outcome: linked
+  reason: The audited and direct comparisons share the same search literature.
+  candidate_id: review
+- considered_claim_ids:
+  - C-5a87a2dea6215998b37e7705e159a7c8
+  - C-a3bef9fa42e05cb8b45a70cb588d3c78
+  outcome: linked
+  reason: The series is an exported root used by the bound.
+  candidate_id: series
+- considered_claim_ids:
+  - C-973f3630491254cb80cbce770efe062e
+  - C-a3bef9fa42e05cb8b45a70cb588d3c78
+  - C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+  outcome: linked
+  reason: The new proof establishes the earlier stated inequality and strengthens
+    it for b>1.
+  candidate_id: squared
+- considered_claim_ids:
+  - C-973f3630491254cb80cbce770efe062e
+  - C-5a87a2dea6215998b37e7705e159a7c8
+  - C-448d6a5595065801aeda3f5988a8ae9f
+  - C-29f41414580a5f7da74eceb3c71547c1
+  - C-3f411cdef53756b8b6ed6ef2e073b585
+  - C-074221c93a5d5c62b788559d42b80fd5
+  - C-4493f9b06f80520b8cec590bbd994479
+  - C-e40814def3865b0ca40095164a916232
+  outcome: linked
+  reason: The two reductions use different coordinates for a fixed rational slope.
+  candidate_id: thue
+- considered_claim_ids:
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-e812d46db21a59c9b9a25f4a5c083541
+  outcome: linked
+  reason: The project uses conjugate expressions for a specific integrality argument.
+  candidate_id: unit
+- considered_claim_ids:
+  - C-389cd8d434b4521189d5909ce2656d8b
+  - C-3960ddedb0d85e468fa9c48b6e7b84af
+  - C-4493f9b06f80520b8cec590bbd994479
+  outcome: linked
+  reason: The comparison uses only the displayed sufficient condition.
+  candidate_id: wakaba
+follow_up_gaps: []
+counts:
+  created_claims: 49
+  merged_claims: 0
+  rejected_claims: 0
+  deferred_claims: 0
+  created_connectors: 59
+  updated_claims: 0
+  withdrawn_claims: 0
+  released_claims: 0
+model_operations: []
+model_base_sha256: e0ce43b88957fc49a4a310b8c8de359c2f0072e00c662dc25a614404f203673b
+model_decisions_sha256: 984abe74125715864c7f7567d410123cb2cf7f7da9e1fdbcb9f0c07dc1279d28
+admission_decisions:
+  claims:
+    cutoff:
+      action: accept
+      reason: Inspection of theorem and replay results. For signed integer bases,
+        |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative, reduced and has
+        b > 0. No upper bound on the coordinates.
+    squared:
+      action: accept
+      reason: Inspection of theorem and replay results. For signed integer bases,
+        |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative, reduced and has
+        b > 0. No upper bound on the coordinates.
+    series:
+      action: accept
+      reason: Inspection of theorem and replay results. Nonnegative majorants at the
+        upper endpoints of the height intervals, with order 2j+3.
+    cover:
+      action: accept
+      reason: Inspection of theorem and replay results. The initial estimate uses
+        a nonzero integer linear form, |s|≥1 and 1≤|w| in the reduced cubic.
+    interpolation:
+      action: accept
+      reason: Inspection of theorem and replay results. The error estimate uses the
+        positive real roots satisfying uv=a² and u³−v³=4b³.
+    unit:
+      action: accept
+      reason: Inspection of theorem and replay results. Requires 3|a, 3∤b and 3∤w
+        in the signed-cube application.
+    thue:
+      action: accept
+      reason: Inspection of theorem and replay results. No requirement that s and
+        w are coprime. The arithmetic conditions on a,b,w are essential to this proof.
+    replay:
+      action: accept
+      reason: Inspection of theorem and replay results. Only propext, Classical.choice
+        and Quot.sound. All replays concern the same proof export.
+    wakaba:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Abstract
+        only. This compares a stated sufficient coefficient condition. The right side
+        in the project is at most 4000 with additional residues.
+    kyoto:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Earlier Japanese
+        report. Theorem 3 uses positive coefficients in the form s³+A s w²−B w³ and
+        the stated sign and primitivity restrictions.
+    badziahin:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. The estimate
+        concerns large approximation denominators. A coefficient exponent alone does
+        not classify the small denominators or settle the quotient theorem.
+    cube_search:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. For their
+        stated class of signed cube sums in Section 3. No claim is made about implications
+        of all prior reciprocity results combined.
+    huisman:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Counterexample
+        to removing the residue condition while keeping all |k|≤1000.
+    methods:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Background
+        for the method. No claim of identical weights or constants.
+    elkies_search:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Supplemental
+        check of the short report on the author website. This is separate from Canary’s
+        unavailable journal record.
+    database:
+      action: accept
+      reason: Compared the inspected statement and its parameter domain. Inspected
+        preprint. Theorem D concerns the database triples. It makes no claim here
+        about coverage of every coefficient pair in the quotient inequality.
+    litc01:
+      action: accept
+      reason: Final Canary review C01 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc02:
+      action: accept
+      reason: Final Canary review C02 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc03:
+      action: accept
+      reason: Final Canary review C03 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc04:
+      action: accept
+      reason: Final Canary review C04 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc05:
+      action: accept
+      reason: Final Canary review C05 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc06:
+      action: accept
+      reason: Final Canary review C06 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc07:
+      action: accept
+      reason: Final Canary review C07 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc08:
+      action: accept
+      reason: Final Canary review C08 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc09:
+      action: accept
+      reason: Final Canary review C09 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc10:
+      action: accept
+      reason: Final Canary review C10 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc11:
+      action: accept
+      reason: Final Canary review C11 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc12:
+      action: accept
+      reason: Final Canary review C12 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc13:
+      action: accept
+      reason: Final Canary review C13 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc14:
+      action: accept
+      reason: Final Canary review C14 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc15:
+      action: accept
+      reason: Final Canary review C15 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc16:
+      action: accept
+      reason: Final Canary review C16 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc17:
+      action: accept
+      reason: Final Canary review C17 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc18:
+      action: accept
+      reason: Final Canary review C18 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc19:
+      action: accept
+      reason: Final Canary review C19 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc20:
+      action: accept
+      reason: Final Canary review C20 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc21:
+      action: accept
+      reason: Final Canary review C21 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc22:
+      action: accept
+      reason: Final Canary review C22 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc23:
+      action: accept
+      reason: Final Canary review C23 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc24:
+      action: accept
+      reason: Final Canary review C24 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc25:
+      action: accept
+      reason: Final Canary review C25 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc27:
+      action: accept
+      reason: Final Canary review C27 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc28:
+      action: accept
+      reason: Final Canary review C28 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc29:
+      action: accept
+      reason: Final Canary review C29 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc30:
+      action: accept
+      reason: Final Canary review C30 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc31:
+      action: accept
+      reason: Final Canary review C31 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    litc32:
+      action: accept
+      reason: Final Canary review C32 passed the claim and source checks in this scope.
+        Retain the published or derived status and the accompanying evidence restrictions.
+    review:
+      action: accept
+      reason: Terminal Canary audit and the final supported export matched the saved
+        review. Retain search limitations.
+    originality:
+      action: accept
+      reason: A bounded assessment of inspected material, with no universal novelty
+        conclusion.
+  connection_review:
+    cutoff:
+      considered_claim_ids:
+      - squared
+      - thue
+      - replay
+      - C-2010e087866f5c38822879f2d9728762
+      - C-9b375308f92359bd9973e04f54285fb6
+      - cube_search
+      - huisman
+      - litc32
+      outcome: linked
+      reason: The local residue statement also constrains the numerator and denominator
+        here.
+    squared:
+      considered_claim_ids:
+      - cutoff
+      - replay
+      - C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+      outcome: linked
+      reason: The new proof establishes the earlier stated inequality and strengthens
+        it for b>1.
+    series:
+      considered_claim_ids:
+      - cover
+      - replay
+      outcome: linked
+      reason: The series is an exported root used by the bound.
+    cover:
+      considered_claim_ids:
+      - series
+      - interpolation
+      - thue
+      - C-2c3cfe003f5f55dbb5aa71eee4fd68d2
+      outcome: linked
+      reason: Both arguments cover unbounded sizes. This one uses a geometric series
+        and no exceptional convergents.
+    interpolation:
+      considered_claim_ids:
+      - cover
+      - C-07770d5759a45f35b09ad2ee29e8d9a6
+      outcome: linked
+      reason: The earlier continued fraction is replaced by interpolation at every
+        order.
+    unit:
+      considered_claim_ids:
+      - thue
+      - methods
+      outcome: linked
+      reason: The project uses conjugate expressions for a specific integrality argument.
+    thue:
+      considered_claim_ids:
+      - cutoff
+      - cover
+      - unit
+      - wakaba
+      - badziahin
+      - database
+      - originality
+      - litc18
+      outcome: linked
+      reason: The two reductions use different coordinates for a fixed rational slope.
+    replay:
+      considered_claim_ids:
+      - squared
+      - series
+      - cutoff
+      - C-0c44a569d0955aa2911d065dbaadda20
+      - originality
+      outcome: linked
+      reason: Verification establishes the theorem and its scope.
+    wakaba:
+      considered_claim_ids:
+      - thue
+      - kyoto
+      - originality
+      outcome: linked
+      reason: The comparison uses only the displayed sufficient condition.
+    kyoto:
+      considered_claim_ids:
+      - wakaba
+      - badziahin
+      outcome: linked
+      reason: The same power occurs in estimates of a different strength.
+    badziahin:
+      considered_claim_ids:
+      - kyoto
+      - thue
+      - originality
+      outcome: linked
+      reason: The exponent has a precedent in approximation theory.
+    cube_search:
+      considered_claim_ids:
+      - cutoff
+      - elkies_search
+      - review
+      - litc21
+      outcome: linked
+      reason: Both describe pair sum conditions.
+    huisman:
+      considered_claim_ids:
+      - cutoff
+      - litc01
+      outcome: linked
+      reason: This is the same published family used for the counterexample.
+    methods:
+      considered_claim_ids:
+      - unit
+      outcome: linked
+      reason: The project uses conjugate expressions for a specific integrality argument.
+    elkies_search:
+      considered_claim_ids:
+      - cube_search
+      outcome: linked
+      reason: Both describe search methods, distinct from the reduced quotient cutoff.
+    database:
+      considered_claim_ids:
+      - thue
+      outcome: linked
+      reason: The formal cutoff ranges over unbounded coefficients in a family of
+        fixed shape.
+    litc01:
+      considered_claim_ids:
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      - litc06
+      - huisman
+      outcome: linked
+      reason: This is the same published family used for the counterexample.
+    litc02:
+      considered_claim_ids:
+      - litc01
+      - litc03
+      outcome: linked
+      reason: The denominator formula and its divisor-of-seven cancellation bound
+        force unbounded growth.
+    litc03:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      outcome: linked
+      reason: The denominator formula and its divisor-of-seven cancellation bound
+        force unbounded growth.
+    litc04:
+      considered_claim_ids:
+      - litc01
+      outcome: linked
+      reason: Substituting the published family is the premise of the exact integer
+        quotient.
+    litc05:
+      considered_claim_ids:
+      - litc01
+      - litc06
+      outcome: linked
+      reason: The exact minimum 2t yields unbounded minimum norm at fixed k.
+    litc06:
+      considered_claim_ids:
+      - litc01
+      - litc05
+      outcome: linked
+      reason: The exact minimum 2t yields unbounded minimum norm at fixed k.
+    litc07:
+      considered_claim_ids:
+      - litc08
+      outcome: linked
+      reason: The dimension and coefficient-length factors in the theorem are specialized
+        to one primitive rational row in three variables.
+    litc08:
+      considered_claim_ids:
+      - litc07
+      outcome: linked
+      reason: The dimension and coefficient-length factors in the theorem are specialized
+        to one primitive rational row in three variables.
+    litc09:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc10:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc11:
+      considered_claim_ids:
+      - litc29
+      - litc12
+      outcome: linked
+      reason: The displayed polynomial solution has a second coordinate of degree
+        eight in t at right-hand side one; its existence for integer t≥3 suffices
+        without an exhaustive classification.
+    litc12:
+      considered_claim_ids:
+      - litc11
+      outcome: linked
+      reason: The displayed polynomial solution has a second coordinate of degree
+        eight in t at right-hand side one; its existence for integer t≥3 suffices
+        without an exhaustive classification.
+    litc13:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc14:
+      considered_claim_ids:
+      - litc25
+      outcome: linked
+      reason: Masser’s proof of the general cubic search bound explicitly uses the
+        Bugeaud–Győry all-solution theorem in the irreducible Thue subcase.
+    litc15:
+      considered_claim_ids:
+      - litc19
+      outcome: linked
+      reason: The preprint bound retains height, discriminant and prime-factor inputs
+        and thus cannot supply an unqualified denominator bound.
+    litc16:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc17:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc18:
+      considered_claim_ids:
+      - litc31
+      - litc19
+      - litc27
+      - thue
+      outcome: linked
+      reason: The two reductions use different coordinates for a fixed rational slope.
+    litc19:
+      considered_claim_ids:
+      - litc18
+      - litc25
+      - litc15
+      - litc27
+      - litc31
+      - originality
+      outcome: linked
+      reason: Coefficient dependence affects the scope of comparison to fixed-form
+        results.
+    litc20:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc21:
+      considered_claim_ids:
+      - cube_search
+      outcome: linked
+      reason: Both describe pair sum conditions.
+    litc22:
+      considered_claim_ids:
+      - litc01
+      - litc02
+      - litc03
+      - litc04
+      - litc05
+      outcome: no_justified_connection
+      reason: The shared question permits comparison but supplies no further logical
+        relation.
+    litc23:
+      considered_claim_ids:
+      - litc24
+      outcome: linked
+      reason: The equal-residue congruence supplies divisibility of the ratio numerator
+        by nine before reduction.
+    litc24:
+      considered_claim_ids:
+      - litc32
+      - litc23
+      outcome: linked
+      reason: The equal-residue congruence supplies divisibility of the ratio numerator
+        by nine before reduction.
+    litc25:
+      considered_claim_ids:
+      - litc19
+      - litc27
+      - litc14
+      outcome: linked
+      reason: Masser’s proof of the general cubic search bound explicitly uses the
+        Bugeaud–Győry all-solution theorem in the irreducible Thue subcase.
+    litc27:
+      considered_claim_ids:
+      - litc19
+      - litc18
+      - litc25
+      - litc31
+      outcome: linked
+      reason: Evidence E-C18 records C31 as a premise for C27.
+    litc28:
+      considered_claim_ids:
+      - litc31
+      outcome: linked
+      reason: The source-defined three-cube equation supplies the identity after imposing
+        an exact integer relation.
+    litc29:
+      considered_claim_ids:
+      - litc11
+      outcome: linked
+      reason: The published equation and printed parameterized solution list provide
+        the two inputs to the t=1 counterexample calculation.
+    litc30:
+      considered_claim_ids:
+      - litc32
+      outcome: linked
+      reason: The local residue statement makes z a unit at 3, and a reduced denominator
+        divides |z|.
+    litc31:
+      considered_claim_ids:
+      - litc18
+      - litc28
+      - litc19
+      - litc27
+      outcome: linked
+      reason: Evidence E-C18 records C31 as a premise for C27.
+    litc32:
+      considered_claim_ids:
+      - litc24
+      - litc30
+      - cutoff
+      outcome: linked
+      reason: The local residue statement also constrains the numerator and denominator
+        here.
+    review:
+      considered_claim_ids:
+      - originality
+      - cube_search
+      outcome: linked
+      reason: The audited and direct comparisons share the same search literature.
+    originality:
+      considered_claim_ids:
+      - replay
+      - review
+      - thue
+      - wakaba
+      - badziahin
+      - litc19
+      outcome: linked
+      reason: Coefficient dependence affects the scope of comparison to fixed-form
+        results.
+  follow_up_gaps: []
+edition: 1

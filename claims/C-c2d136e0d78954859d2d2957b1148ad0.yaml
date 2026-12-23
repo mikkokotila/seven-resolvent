@@ -1,0 +1,39 @@
+id: C-c2d136e0d78954859d2d2957b1148ad0
+class: derived_inference
+statement: Masser (2024), main theorem, proves that an integer polynomial F(U,V) of
+  total degree at most three and coefficient height at most H≥1 has an integer zero
+  with max(|u|,|v|)≤exp((20H)^600000) whenever it has any integer zero.
+uncertainty: medium
+evidence_ids:
+- E-c2cb4010ffed524e8daf136098c7a30e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Masser (2024), main theorem, proves that an integer polynomial F(U,V)
+        of total degree at most three and coefficient height at most H≥1 has an integer
+        zero with max(|u|,|v|)≤exp((20H)^600000) whenever it has any integer zero.
+  provenance:
+    evidence_ids:
+    - E-c2cb4010ffed524e8daf136098c7a30e
+    source_ids:
+    - S-f9e693dcf5195cb79ee172082c3216f9
+    - S-f4113987d3c05cada3bb7fe7bfb6adf9
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

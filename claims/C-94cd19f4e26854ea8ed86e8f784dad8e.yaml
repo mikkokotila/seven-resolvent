@@ -1,0 +1,37 @@
+id: C-94cd19f4e26854ea8ed86e8f784dad8e
+class: derived_inference
+statement: Huisman (2016), introduction, formulates the three-cube equation x^3+y^3+z^3=k
+  over integer bases.
+uncertainty: medium
+evidence_ids:
+- E-37619c4bb076558ba031b9de5e2168f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C31
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Huisman (2016), introduction, formulates the three-cube equation x^3+y^3+z^3=k
+        over integer bases.
+  provenance:
+    evidence_ids:
+    - E-37619c4bb076558ba031b9de5e2168f6
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    - S-c6006ea44b775a6eb99c65bf9ef43482
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C31
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

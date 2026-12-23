@@ -1,0 +1,22 @@
+id: E-b2d61f7fac705ec1ab7e4e694bd3f123
+kind: external
+summary: For integer t≥3 the displayed F_3,t has integer coefficients and is irreducible
+  over Q as stated for |t|>2. C11 supplies the solution (1−t^3,t^8−3t^5+3t^2), whose
+  second coordinate tends to infinity while F_3,t(u,v)=1. Only existence of that displayed
+  pair is used; the disputed exhaustive classification is not a premise of this height
+  conclusion.
+source_ids:
+- S-bc2be75066d75ec7ab9c2ebab1a7e10e
+- S-110a8a77c52850cbb97b623f91644824
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-6371b88fdf8c528a9d1c077de304064b
+claim_ids:
+- C-2621e0bcf84a56e686c72046fb8d2d8c

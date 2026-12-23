@@ -1,0 +1,21 @@
+id: E-33263f068baa53ba8fa238935b6cf773
+kind: external
+summary: C02 gives denominator at least (6t^3−1)/7 as t tends to infinity. The two
+  odd family bases sum to 2, so their greatest common divisor is 1; the triples are
+  primitive, and the permuted z is nonzero for t≥1. Thus a bound depending only on
+  the right-hand side cannot hold over the full question scope.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-fea289095b0656dca4f5e9ddcabeef8f
+- C-e94b18dacc065daab3dd3b11ff4ae95c
+claim_ids:
+- C-cfee9e308da056278f1558da3b84b630

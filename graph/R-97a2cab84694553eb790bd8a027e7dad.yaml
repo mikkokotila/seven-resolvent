@@ -1,0 +1,11 @@
+id: R-97a2cab84694553eb790bd8a027e7dad
+from: C-a3bef9fa42e05cb8b45a70cb588d3c78
+to: C-9aaac59b949d5eeb870c320a1c176be7
+reason: Both squared statements occur among the exported roots.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d9f77b18a1155f3cb15beb655d814da8
+- E-c86ec3a791ce5f3c875b7844d9756cec
+state: active

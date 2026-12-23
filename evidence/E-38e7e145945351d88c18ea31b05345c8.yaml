@@ -1,0 +1,12 @@
+id: E-38e7e145945351d88c18ea31b05345c8
+kind: external
+summary: A pair sum is the search variable in the admissibility criterion.
+source_ids:
+- S-fdf66a77755f569d949ab9ef3a073b73
+independent: false
+limitations:
+- For their stated class of signed cube sums in Section 3. No claim is made about
+  implications of all prior reciprocity results combined.
+premise_claim_ids: []
+claim_ids:
+- C-26b89c9fc7b455c38b35471b38207a5a

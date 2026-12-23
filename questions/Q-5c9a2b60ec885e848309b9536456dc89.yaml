@@ -1,0 +1,13 @@
+id: Q-5c9a2b60ec885e848309b9536456dc89
+question: Which parts of the all-height quotient result are distinguished from earlier
+  coefficient and approximation bounds?
+claim_ids:
+- C-29f41414580a5f7da74eceb3c71547c1
+- C-3960ddedb0d85e468fa9c48b6e7b84af
+- C-3f411cdef53756b8b6ed6ef2e073b585
+- C-26b89c9fc7b455c38b35471b38207a5a
+- C-bfa480da635155d4bac0bf041b68791f
+- C-e812d46db21a59c9b9a25f4a5c083541
+- C-389cd8d434b4521189d5909ce2656d8b
+- C-973f3630491254cb80cbce770efe062e
+state: open

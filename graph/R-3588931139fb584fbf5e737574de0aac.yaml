@@ -1,0 +1,11 @@
+id: R-3588931139fb584fbf5e737574de0aac
+from: C-973f3630491254cb80cbce770efe062e
+to: C-2010e087866f5c38822879f2d9728762
+reason: At b=1 the bound leaves the same 23 nonnegative multiples of three below 69.
+  The fixed-form calculations are separate.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

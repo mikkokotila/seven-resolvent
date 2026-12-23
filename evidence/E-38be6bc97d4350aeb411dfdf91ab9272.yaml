@@ -1,0 +1,32 @@
+id: E-38be6bc97d4350aeb411dfdf91ab9272
+kind: external
+summary: The number-field setup uses coefficients a_ij∈K, [K:Q]=D and all D embeddings,
+  counting both members of each complex pair. The displayed T definition has the real
+  factor 1 and complex factor 2/π inside the square root. The product defining δ_i
+  is the source’s denominator, not an assumed ordinary positive integer denominator.
+  The original PDF page was visually rechecked because its extracted formula is incomplete.
+source_ids:
+- S-780def148f135184a2bcf50fe57e01f4
+- S-e83443e508e556f0826b5ba52975cead
+- S-279430791b8055a7b2ecc181a91194dc
+- S-e5b2ba1f67af5442a5008f21b3f7b382
+- S-f017598fcdeb5c6b913ca528a7baf2ff
+- S-4f2d9b82e2a85466ad7ca8f1982e8d79
+- S-68c8c65bcd785c4da63448224612cd09
+- S-28a28bf5537855acb084e95e82c9e17c
+- S-b55b206951b9571eb62f186e3355f302
+- S-5cc6e627cf9953ad86935a901924964b
+- S-9a5452a2d9f5591699c5240b9db3aaec
+- S-5e3a21f548a85dc3ac3746aec7974382
+- S-cf50f626918b51cdbbe9dffa323d986a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-ed82ec3f58bc520aaffd682d89cd4374

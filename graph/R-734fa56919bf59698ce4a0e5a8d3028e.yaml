@@ -1,0 +1,12 @@
+id: R-734fa56919bf59698ce4a0e5a8d3028e
+from: C-c8b04585dc215332a4a57c3198a1961f
+to: C-257108c9f0ae5f2b8ce2c9c7bd33379a
+type: dependency
+spec: structural:strong:outward
+reason: The degree-three specialization of the theorem supplies the constant and height
+  exponents in the application.
+uncertainty: medium
+evidence_ids:
+- E-2c3049ead88559278eac6eaf5d91d8b8
+- E-c38136fb8cc45acc84d8d3c58cb7f294
+state: active

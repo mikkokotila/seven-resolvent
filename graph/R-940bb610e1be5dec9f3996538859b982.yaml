@@ -1,0 +1,11 @@
+id: R-940bb610e1be5dec9f3996538859b982
+from: C-3f411cdef53756b8b6ed6ef2e073b585
+to: C-3960ddedb0d85e468fa9c48b6e7b84af
+reason: The same power occurs in estimates of a different strength.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6c54bc689f4e57069a7d7a49719d1dbf
+- E-3f4d6e94112757abbb4dc9d50585e908
+state: active

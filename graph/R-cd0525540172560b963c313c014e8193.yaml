@@ -1,0 +1,12 @@
+id: R-cd0525540172560b963c313c014e8193
+from: C-573fad8a936353d5a50b6d4c4f6b3c31
+to: C-ed82ec3f58bc520aaffd682d89cd4374
+type: dependency
+spec: structural:strong:outward
+reason: The dimension and coefficient-length factors in the theorem are specialized
+  to one primitive rational row in three variables.
+uncertainty: medium
+evidence_ids:
+- E-38be6bc97d4350aeb411dfdf91ab9272
+- E-caa2e55d3f055a29a324e5a27198d75b
+state: active

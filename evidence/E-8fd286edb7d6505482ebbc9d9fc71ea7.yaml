@@ -1,0 +1,18 @@
+id: E-8fd286edb7d6505482ebbc9d9fc71ea7
+kind: external
+summary: 'The argument uses only that an integer cube is 0 or ±1 modulo 9: a sum congruent
+  to 3ε requires all three cubes to be ε. This local statement does not need the stronger
+  Cassels congruence modulo 9.'
+source_ids:
+- S-fea4c2fb5ce65b38b6f643c9684ef079
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-176c2ecba7065b17b5dd335dc0450f9f

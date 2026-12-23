@@ -1,0 +1,12 @@
+id: R-b546665d7ae057c7ba7f323105422b73
+from: C-72e8b6be3f6854f9ab23831d5f8d9de6
+to: C-fea289095b0656dca4f5e9ddcabeef8f
+type: dependency
+spec: structural:strong:outward
+reason: The family fixes k=2 while the relation norm varies, and its displayed odd
+  bases certify primitivity.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-5a580ff3669f5fef903ede8f8bfdeb91
+state: active

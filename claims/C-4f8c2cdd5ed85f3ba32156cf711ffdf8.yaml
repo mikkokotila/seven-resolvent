@@ -1,0 +1,36 @@
+id: C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+statement: For real b≥1 and a≥69b⁴, the sum over j≥0 of 450(36a³)^(j+2) · 2·32^(2j+3)
+  b^(12j+21) / a^(6j+12) converges and is at most 3/7.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0d44d3ea955c5e3d99b7f1b89814018b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nonnegative majorants at the upper endpoints of the height intervals, with
+        order 2j+3.
+    observed: {}
+  outcome:
+    name: Uniform bound on the infinite error series
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For real b≥1 and a≥69b⁴, the sum over j≥0 of 450(36a³)^(j+2) · 2·32^(2j+3)
+        b^(12j+21) / a^(6j+12) converges and is at most 3/7.
+  provenance:
+    evidence_ids:
+    - E-0d44d3ea955c5e3d99b7f1b89814018b
+    source_ids:
+    - S-ecc1bcb50e625ff18c5245ce5f4c5ae8
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.weighted and Seven.analytic
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

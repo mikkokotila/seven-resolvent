@@ -1,0 +1,9 @@
+id: S-ecc1bcb50e625ff18c5245ce5f4c5ae8
+kind: web
+title: Uniform bound on the infinite error series
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenSeries.lean
+date: '2026-12-23'
+locator: Seven.weighted and Seven.analytic
+excerpt: '∀ (a b : ℝ), 1 ≤ b → 69*b^4 ≤ a → Summable (Seven.weighted a b) ∧ (∑'' j,
+  Seven.weighted a b j) ≤ 3/7'
+access: inspected

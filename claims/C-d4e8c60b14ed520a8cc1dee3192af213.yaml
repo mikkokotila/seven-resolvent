@@ -1,0 +1,38 @@
+id: C-d4e8c60b14ed520a8cc1dee3192af213
+class: derived_inference
+statement: For (x,y,z)=(1+6t^3,1−6t^3,−6t^2) from Huisman (2016), t≥1 integer, the
+  minimum of max(|a|,|b|,|c|) over nonzero integer relations ax+by+cz=0 is exactly
+  2t.
+uncertainty: medium
+evidence_ids:
+- E-fe5fda5922a951de9365c4374dfb59e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For (x,y,z)=(1+6t^3,1−6t^3,−6t^2) from Huisman (2016), t≥1 integer, the
+        minimum of max(|a|,|b|,|c|) over nonzero integer relations ax+by+cz=0 is exactly
+        2t.
+  provenance:
+    evidence_ids:
+    - E-fe5fda5922a951de9365c4374dfb59e0
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C05
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

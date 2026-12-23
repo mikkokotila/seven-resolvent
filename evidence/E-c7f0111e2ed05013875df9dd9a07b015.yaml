@@ -1,0 +1,27 @@
+id: E-c7f0111e2ed05013875df9dd9a07b015
+kind: external
+summary: The acquired edition is arXiv:0907.3288v1 dated 19 July 2009. The introduction
+  supplies the irreducible integer-coefficient binary-form setting. The theorem and
+  final proof give the discriminant threshold and count; F=1 selects one representative
+  of each simultaneous-sign pair in the source’s |F|=1 notation. No coordinate-size
+  bound is inferred.
+source_ids:
+- S-ed1da20dbecf5a91b7bd485f081f1d73
+- S-0a56170cea03515a9f9c19d7639f4c69
+- S-35a2a4f347f1501eac5f83a9aaddf9b6
+- S-9386d0c8a64a5f6fa39e180d18541c34
+- S-b86ef2219db5563880c3d8ad4d88f594
+- S-d0a4e598e73c5dbd93cd8d7311f44f51
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: independent. The addressable original Akhtari
+  theorem/proof supports C13 directly. No other retained evidence row supports C13
+  as a second study. Its count-threshold argument is distinct from the BG existence
+  family and the size bounds; no multi-family corroboration or proof certification
+  is inferred.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-3fa1245071365d7398aaed17937825a5

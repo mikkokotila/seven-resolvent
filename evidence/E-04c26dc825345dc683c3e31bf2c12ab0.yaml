@@ -1,0 +1,18 @@
+id: E-04c26dc825345dc683c3e31bf2c12ab0
+kind: external
+summary: The printed line was visually confirmed. Substitution of n=1650 and the printed
+  c1 expression violates the claimed numerical upper bound. No replacement formula
+  is supplied, and this approximation constant is not used in another conclusion.
+source_ids:
+- S-b79fd4345f7f5eef84fd235c41424c65
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-22813690b4b7588d8c7e9ed5b8f1a971

@@ -1,0 +1,10 @@
+id: R-e86ef08c1d5b523da5ee9ca58d887556
+from: C-c8b04585dc215332a4a57c3198a1961f
+to: C-94cd19f4e26854ea8ed86e8f784dad8e
+type: dependency
+spec: structural:weak:outward
+reason: Evidence E-C18 records C31 as a premise for C27.
+uncertainty: high
+evidence_ids:
+- E-31a11edf607c5ef7be0cadd60dc1762a
+state: active

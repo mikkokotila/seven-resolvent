@@ -1,0 +1,13 @@
+id: E-c86ec3a791ce5f3c875b7844d9756cec
+kind: statement
+summary: Squaring the strict numerator inequality is valid for nonnegative a. The
+  denominator is a positive integer so b⁸≤b¹¹.
+source_ids:
+- S-3d8dad188c9153d28817007d6741ebda
+independent: false
+limitations:
+- For signed integer bases, |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative,
+  reduced and has b > 0. No upper bound on the coordinates.
+premise_claim_ids: []
+claim_ids:
+- C-9aaac59b949d5eeb870c320a1c176be7

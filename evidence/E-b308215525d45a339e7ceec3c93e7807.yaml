@@ -1,0 +1,19 @@
+id: E-b308215525d45a339e7ceec3c93e7807
+kind: external
+summary: The displayed polynomial solutions and the extra t=−1 pair are preserved.
+  The source presents the list as complete, but completeness at small parameters is
+  examined separately; the unboundedness deduction uses only the displayed solution,
+  whose polynomial identity was verified.
+source_ids:
+- S-bc2be75066d75ec7ab9c2ebab1a7e10e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-6371b88fdf8c528a9d1c077de304064b

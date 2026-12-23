@@ -1,0 +1,34 @@
+id: E-be6cf669dcbd52c19da85939591d73cc
+kind: external
+summary: 'C18 supplies the integer reduction of x^3+y^3+z^3=k, z≠0, with (x−y)/z=p/q
+  in lowest terms, q>0: q divides z, s=z/q is an integer, and F_p,q(y,s)=k. C25 and
+  the conditional application in C27 require an irreducible integer binary cubic and
+  a nonzero integer right-hand side. C15 also requires coprime solution coordinates,
+  here gcd(y,s)=1. Those are conditions for applying the bounds, not asserted properties
+  of every three-cube solution. The coefficient-height input depends on p,q; Pastén’s
+  bound also retains a form-discriminant input. For fixed k the prime-factor input
+  of the form value is governed by k, but these estimates still do not eliminate the
+  free form parameters to provide a bound on q in terms of k alone.'
+source_ids:
+- S-f0c9a209c26357adb572e7fc6f1ea24e
+- S-2922123b6dfd5283880df099a2e3b089
+- S-6f769b579af55dfaa4ea3b55615663fa
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+- S-0fabf62016bd5413b23ea38982920a37
+- S-ab3a42cc9497591a83b99909602a319f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is one derived synthesis/application
+  using the same source inputs as its recorded premise claims. The listed family IDs
+  identify provenance, not a count of mutually independent confirmations of the synthesized
+  proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-e40814def3865b0ca40095164a916232
+- C-257108c9f0ae5f2b8ce2c9c7bd33379a
+- C-a286f2eee54f5a55856726bc4626a231
+- C-c8b04585dc215332a4a57c3198a1961f
+claim_ids:
+- C-9a0f85496ee95e569761cc910d04e4ac

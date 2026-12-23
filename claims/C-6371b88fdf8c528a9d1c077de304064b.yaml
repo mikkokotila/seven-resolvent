@@ -1,0 +1,38 @@
+id: C-6371b88fdf8c528a9d1c077de304064b
+class: derived_inference
+statement: Bennett and Ghadermarzi (2015), Theorem 1.2, display the solution pairs
+  for u^3−(t^4−t)u^2v+(t^5−2t^2)uv^2+v^3=1 as {(1,0),(0,1),(t,1),(t^4−2t,1),(1−t^3,t^8−3t^5+3t^2)}
+  for integer t, with the additional solution (6,−5) when t=−1.
+uncertainty: medium
+evidence_ids:
+- E-b308215525d45a339e7ceec3c93e7807
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C11
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Bennett and Ghadermarzi (2015), Theorem 1.2, display the solution pairs
+        for u^3−(t^4−t)u^2v+(t^5−2t^2)uv^2+v^3=1 as {(1,0),(0,1),(t,1),(t^4−2t,1),(1−t^3,t^8−3t^5+3t^2)}
+        for integer t, with the additional solution (6,−5) when t=−1.
+  provenance:
+    evidence_ids:
+    - E-b308215525d45a339e7ceec3c93e7807
+    source_ids:
+    - S-bc2be75066d75ec7ab9c2ebab1a7e10e
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C11
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

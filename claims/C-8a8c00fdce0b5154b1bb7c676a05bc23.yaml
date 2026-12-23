@@ -1,0 +1,35 @@
+id: C-8a8c00fdce0b5154b1bb7c676a05bc23
+statement: The proof estimates the approximation error at arbitrary order by divided
+  differences on the nodes 3i and 3i+1, 0≤i≤n, with integral weights after scaling.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6ac9b4f233ce560a96aa190bddd4f6ce
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The error estimate uses the positive real roots satisfying uv=a² and u³−v³=4b³.
+    observed: {}
+  outcome:
+    name: Arbitrary-order interpolation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The proof estimates the approximation error at arbitrary order by divided
+        differences on the nodes 3i and 3i+1, 0≤i≤n, with integral weights after scaling.
+  provenance:
+    evidence_ids:
+    - E-6ac9b4f233ce560a96aa190bddd4f6ce
+    source_ids:
+    - S-806ff807d06e5549b4772761d8e2ef32
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.interp_bound, Seven.error_identity and Seven.remainder
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

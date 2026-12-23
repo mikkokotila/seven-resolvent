@@ -1,0 +1,45 @@
+id: C-a286f2eee54f5a55856726bc4626a231
+class: derived_inference
+statement: For every ε>0, Pastén (2026), Corollary 1.9 in the acquired arXiv:2608.23559v2,
+  gives log max(|u|,|v|)≪_ε log H+exp((6+ε)Q)D^(1/2)(log(2D))^4 for homogeneous cubic
+  F∈Z[U,V] irreducible over Q with coefficient magnitudes at most H and absolute discriminant
+  D, and coprime u,v∈Z with F(u,v)≠0, where Q is the largest prime factor of |F(u,v)|
+  (Q=2 for F(u,v)=±1) and the implicit constant is effective and depends only on ε.
+uncertainty: medium
+evidence_ids:
+- E-9e09a0fe414a56e28cd2833ad184350a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every ε>0, Pastén (2026), Corollary 1.9 in the acquired arXiv:2608.23559v2,
+        gives log max(|u|,|v|)≪_ε log H+exp((6+ε)Q)D^(1/2)(log(2D))^4 for homogeneous
+        cubic F∈Z[U,V] irreducible over Q with coefficient magnitudes at most H and
+        absolute discriminant D, and coprime u,v∈Z with F(u,v)≠0, where Q is the largest
+        prime factor of |F(u,v)| (Q=2 for F(u,v)=±1) and the implicit constant is
+        effective and depends only on ε.
+  provenance:
+    evidence_ids:
+    - E-9e09a0fe414a56e28cd2833ad184350a
+    source_ids:
+    - S-0fabf62016bd5413b23ea38982920a37
+    - S-6f769b579af55dfaa4ea3b55615663fa
+    - S-ab3a42cc9497591a83b99909602a319f
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C15
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

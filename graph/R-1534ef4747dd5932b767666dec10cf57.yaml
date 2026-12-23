@@ -1,0 +1,12 @@
+id: R-1534ef4747dd5932b767666dec10cf57
+from: C-cfee9e308da056278f1558da3b84b630
+to: C-e94b18dacc065daab3dd3b11ff4ae95c
+type: dependency
+spec: structural:strong:outward
+reason: The denominator formula and its divisor-of-seven cancellation bound force
+  unbounded growth.
+uncertainty: medium
+evidence_ids:
+- E-b129e2454d5356dfb91a21e5966ba3c6
+- E-33263f068baa53ba8fa238935b6cf773
+state: active

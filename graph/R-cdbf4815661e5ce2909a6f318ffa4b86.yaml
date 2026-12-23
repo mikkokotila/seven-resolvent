@@ -1,0 +1,11 @@
+id: R-cdbf4815661e5ce2909a6f318ffa4b86
+from: C-9aaac59b949d5eeb870c320a1c176be7
+to: C-973f3630491254cb80cbce770efe062e
+reason: Squaring and monotonicity on positive integer denominators give the two bounds.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-c86ec3a791ce5f3c875b7844d9756cec
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

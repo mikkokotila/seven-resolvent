@@ -1,0 +1,29 @@
+id: E-caa2e55d3f055a29a324e5a27198d75b
+kind: external
+summary: For a nonzero integer triple, divide the row by g to obtain primitive integer
+  coefficients. Its source-defined non-Archimedean denominator is 1. Applying C07
+  with K=Q, D=m=1 and n=3 gives T=(1+(x^2+y^2+z^2)/g^2)^(1/2) and then T^(1/2). The
+  produced kernel vector has integer coefficients a,b,c and is not the zero vector.
+source_ids:
+- S-780def148f135184a2bcf50fe57e01f4
+- S-e83443e508e556f0826b5ba52975cead
+- S-279430791b8055a7b2ecc181a91194dc
+- S-e5b2ba1f67af5442a5008f21b3f7b382
+- S-f017598fcdeb5c6b913ca528a7baf2ff
+- S-68c8c65bcd785c4da63448224612cd09
+- S-28a28bf5537855acb084e95e82c9e17c
+- S-b55b206951b9571eb62f186e3355f302
+- S-dff8fe32dcf55719bc74a2d070786790
+- S-3605b9349ce55132970aa7aa6d996c52
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-ed82ec3f58bc520aaffd682d89cd4374
+claim_ids:
+- C-573fad8a936353d5a50b6d4c4f6b3c31

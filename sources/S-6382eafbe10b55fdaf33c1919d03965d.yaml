@@ -1,0 +1,9 @@
+id: S-6382eafbe10b55fdaf33c1919d03965d
+kind: web
+title: Reduced quotient at every height
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenBound.lean
+date: '2026-12-23'
+locator: Seven.numerator_lt and Seven.residues
+excerpt: '∀ (x y z k : ℤ) (a b : ℕ), x^3+y^3+z^3=k → |k| ≤ 1000 → (k%9=3 ∨ k%9=6)
+  → 0 < b → a.Coprime b → a*z.natAbs=b*(x-y).natAbs → a < 69*b^4'
+access: inspected

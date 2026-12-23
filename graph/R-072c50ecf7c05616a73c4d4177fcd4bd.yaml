@@ -1,0 +1,11 @@
+id: R-072c50ecf7c05616a73c4d4177fcd4bd
+from: C-973f3630491254cb80cbce770efe062e
+to: C-9b375308f92359bd9973e04f54285fb6
+reason: This necessary condition is compatible with the earlier unresolved results
+  for all seven inputs.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

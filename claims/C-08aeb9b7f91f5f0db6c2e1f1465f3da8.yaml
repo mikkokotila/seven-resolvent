@@ -1,0 +1,40 @@
+id: C-08aeb9b7f91f5f0db6c2e1f1465f3da8
+class: derived_inference
+statement: For integers u,v,n,m with n≥1650, m≥1, v≠0 and |u^3−(n−1)u^2v−(n+2)uv^2−v^3|=m,
+  Mignotte, Pethő and Lemmermeyer (1996), Theorem 1, prove log|v|<c1(n)(log(n+2))^2+c2(n)log(n)log(m),
+  where c1(n)=700+476.4(1−1432.1/n)^(-1)(1.501−1902/n)<1956.4 and c2(n)=29.82+(1−1432.1/n)^(-1)1432/(n
+  log(n))<30.71.
+uncertainty: medium
+evidence_ids:
+- E-043cb29dfa0d5b5ea9e9a4c6a6a9fb2a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers u,v,n,m with n≥1650, m≥1, v≠0 and |u^3−(n−1)u^2v−(n+2)uv^2−v^3|=m,
+        Mignotte, Pethő and Lemmermeyer (1996), Theorem 1, prove log|v|<c1(n)(log(n+2))^2+c2(n)log(n)log(m),
+        where c1(n)=700+476.4(1−1432.1/n)^(-1)(1.501−1902/n)<1956.4 and c2(n)=29.82+(1−1432.1/n)^(-1)1432/(n
+        log(n))<30.71.
+  provenance:
+    evidence_ids:
+    - E-043cb29dfa0d5b5ea9e9a4c6a6a9fb2a
+    source_ids:
+    - S-b79fd4345f7f5eef84fd235c41424c65
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

@@ -1,0 +1,12 @@
+id: R-dc50b2b921ab5626a360cc4c12a053a8
+from: C-176c2ecba7065b17b5dd335dc0450f9f
+to: C-973f3630491254cb80cbce770efe062e
+reason: The local residue statement also constrains the numerator and denominator
+  here.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8fd286edb7d6505482ebbc9d9fc71ea7
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

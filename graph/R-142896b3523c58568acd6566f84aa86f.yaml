@@ -1,0 +1,12 @@
+id: R-142896b3523c58568acd6566f84aa86f
+from: C-e40814def3865b0ca40095164a916232
+to: C-94cd19f4e26854ea8ed86e8f784dad8e
+type: dependency
+spec: structural:strong:outward
+reason: The source-defined three-cube equation is the equation being algebraically
+  rewritten.
+uncertainty: medium
+evidence_ids:
+- E-37619c4bb076558ba031b9de5e2168f6
+- E-31a11edf607c5ef7be0cadd60dc1762a
+state: active

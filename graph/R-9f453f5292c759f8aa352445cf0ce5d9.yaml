@@ -1,0 +1,11 @@
+id: R-9f453f5292c759f8aa352445cf0ce5d9
+from: C-148a7106fd4354cb96d74f55dd93bacc
+to: C-fea289095b0656dca4f5e9ddcabeef8f
+type: dependency
+spec: structural:strong:outward
+reason: Substituting the published family is the premise of the exact integer quotient.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-e9f6480ff9d752699b9330f2f3070e04
+state: active

@@ -1,0 +1,12 @@
+id: R-53cffa364ed2584089356664a19294ec
+from: C-d4e8c60b14ed520a8cc1dee3192af213
+to: C-fea289095b0656dca4f5e9ddcabeef8f
+type: dependency
+spec: structural:strong:outward
+reason: The exact polynomial bases are the inputs to both the explicit relation and
+  the lower-bound argument.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-fe5fda5922a951de9365c4374dfb59e0
+state: active

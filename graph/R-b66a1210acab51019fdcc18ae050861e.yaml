@@ -1,0 +1,12 @@
+id: R-b66a1210acab51019fdcc18ae050861e
+from: C-c8b04585dc215332a4a57c3198a1961f
+to: C-e40814def3865b0ca40095164a916232
+type: dependency
+spec: structural:strong:outward
+reason: The exact ratio reduction supplies the binary cubic and right-hand side to
+  which the height theorem is applied.
+uncertainty: medium
+evidence_ids:
+- E-31a11edf607c5ef7be0cadd60dc1762a
+- E-c38136fb8cc45acc84d8d3c58cb7f294
+state: active

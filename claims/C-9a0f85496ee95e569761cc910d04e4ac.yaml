@@ -1,0 +1,50 @@
+id: C-9a0f85496ee95e569761cc910d04e4ac
+class: derived_inference
+statement: For integers x,y,z,k satisfying x^3+y^3+z^3=k≠0 with z≠0, write (x−y)/z=p/q
+  with p,q∈Z, q>0 and gcd(p,q)=1, set s=z/q∈Z, and define F_p,q∈Z[Y,S] by F_p,q(Y,S)=2Y^3+3pY^2S+3p^2YS^2+(p^3+q^3)S^3,
+  so F_p,q(y,s)=k; the bounds on solution coordinates of Bugeaud and Győry (1996)
+  and Pastén (2026), applicable when F_p,q is irreducible over Q and additionally
+  gcd(y,s)=1 for Pastén, retain p,q in their form-dependent inputs and do not alone
+  yield an upper bound on the reduced denominator q depending only on k.
+uncertainty: medium
+evidence_ids:
+- E-be6cf669dcbd52c19da85939591d73cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers x,y,z,k satisfying x^3+y^3+z^3=k≠0 with z≠0, write (x−y)/z=p/q
+        with p,q∈Z, q>0 and gcd(p,q)=1, set s=z/q∈Z, and define F_p,q∈Z[Y,S] by F_p,q(Y,S)=2Y^3+3pY^2S+3p^2YS^2+(p^3+q^3)S^3,
+        so F_p,q(y,s)=k; the bounds on solution coordinates of Bugeaud and Győry (1996)
+        and Pastén (2026), applicable when F_p,q is irreducible over Q and additionally
+        gcd(y,s)=1 for Pastén, retain p,q in their form-dependent inputs and do not
+        alone yield an upper bound on the reduced denominator q depending only on
+        k.
+  provenance:
+    evidence_ids:
+    - E-be6cf669dcbd52c19da85939591d73cc
+    source_ids:
+    - S-f0c9a209c26357adb572e7fc6f1ea24e
+    - S-2922123b6dfd5283880df099a2e3b089
+    - S-6f769b579af55dfaa4ea3b55615663fa
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    - S-0fabf62016bd5413b23ea38982920a37
+    - S-ab3a42cc9497591a83b99909602a319f
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C19
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

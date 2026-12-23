@@ -1,0 +1,11 @@
+id: R-da785aba56e95c6cafd52799d9d13fa5
+from: C-a3bef9fa42e05cb8b45a70cb588d3c78
+to: C-973f3630491254cb80cbce770efe062e
+reason: The strict numerator inequality is exported directly.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d9f77b18a1155f3cb15beb655d814da8
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

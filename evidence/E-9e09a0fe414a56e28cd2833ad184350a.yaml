@@ -1,0 +1,24 @@
+id: E-9e09a0fe414a56e28cd2833ad184350a
+kind: external
+summary: The last inequality of Corollary 1.9 uses the ordinary absolute discriminant.
+  It is stated for every ε>0, with an effective implicit constant depending only on
+  ε, uniformly in the remaining displayed parameters. Irreducibility over Q, integer
+  coefficients, coprime integer coordinates, and the largest-prime-factor convention
+  are retained. The recent preprint’s full proof is not certified by this source recheck.
+source_ids:
+- S-0fabf62016bd5413b23ea38982920a37
+- S-6f769b579af55dfaa4ea3b55615663fa
+- S-ab3a42cc9497591a83b99909602a319f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: independent. The addressable original preprint
+  states and derives the corollary through its own regulator-bound argument. The older
+  Bugeaud–Győry theorem is a comparator, not another report of this corollary. C15
+  has no other directly supporting retained row; this classification does not establish
+  truth or lower its methodological uncertainty.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-a286f2eee54f5a55856726bc4626a231

@@ -1,0 +1,57 @@
+id: C-ed82ec3f58bc520aaffd682d89cd4374
+class: derived_inference
+statement: For positive integers m,n and a number field K/Q of degree D with n>mD,
+  Vaaler and van der Poorten (1982), Theorem 1′, guarantee u∈Z^n\{0} satisfying L_i(u)=0
+  for all m nontrivial forms L_i(U)=Σ_{j=1}^n a_ij U_j, a_ij∈K, and max_j|u_j|≤(∏_{i=1}^m∏_{σ:K→C}T_iσ)^(1/(n−mD)),
+  where the product uses all D embeddings, δ_i=∏_{v finite}max_j|a_ij|_v uses the
+  source’s normalized non-Archimedean absolute values, T_iσ=(1+δ_i^(2/D)w_σΣ_{j=1}^n|σ(a_ij)|^2)^(1/2),
+  and w_σ=1 when σ(K)⊆R and w_σ=2/π otherwise.
+uncertainty: medium
+evidence_ids:
+- E-38be6bc97d4350aeb411dfdf91ab9272
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For positive integers m,n and a number field K/Q of degree D with n>mD,
+        Vaaler and van der Poorten (1982), Theorem 1′, guarantee u∈Z^n\{0} satisfying
+        L_i(u)=0 for all m nontrivial forms L_i(U)=Σ_{j=1}^n a_ij U_j, a_ij∈K, and
+        max_j|u_j|≤(∏_{i=1}^m∏_{σ:K→C}T_iσ)^(1/(n−mD)), where the product uses all
+        D embeddings, δ_i=∏_{v finite}max_j|a_ij|_v uses the source’s normalized non-Archimedean
+        absolute values, T_iσ=(1+δ_i^(2/D)w_σΣ_{j=1}^n|σ(a_ij)|^2)^(1/2), and w_σ=1
+        when σ(K)⊆R and w_σ=2/π otherwise.
+  provenance:
+    evidence_ids:
+    - E-38be6bc97d4350aeb411dfdf91ab9272
+    source_ids:
+    - S-780def148f135184a2bcf50fe57e01f4
+    - S-e83443e508e556f0826b5ba52975cead
+    - S-279430791b8055a7b2ecc181a91194dc
+    - S-e5b2ba1f67af5442a5008f21b3f7b382
+    - S-f017598fcdeb5c6b913ca528a7baf2ff
+    - S-4f2d9b82e2a85466ad7ca8f1982e8d79
+    - S-68c8c65bcd785c4da63448224612cd09
+    - S-28a28bf5537855acb084e95e82c9e17c
+    - S-b55b206951b9571eb62f186e3355f302
+    - S-5cc6e627cf9953ad86935a901924964b
+    - S-9a5452a2d9f5591699c5240b9db3aaec
+    - S-5e3a21f548a85dc3ac3746aec7974382
+    - S-cf50f626918b51cdbbe9dffa323d986a
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

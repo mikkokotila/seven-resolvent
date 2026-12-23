@@ -1,0 +1,12 @@
+id: R-d364a6b8a9125c9aaf45b6ab87c777b5
+from: C-389cd8d434b4521189d5909ce2656d8b
+to: C-5a87a2dea6215998b37e7705e159a7c8
+reason: Every candidate beyond the cutoff has a height in the excluded range after
+  the initial estimate.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-abd599fd366057758edc3c4e73de75a5
+- E-1b4a8a003d9a5bf48f888ab79c0f7871
+state: active

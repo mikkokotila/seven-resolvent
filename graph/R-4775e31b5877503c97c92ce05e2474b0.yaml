@@ -1,0 +1,11 @@
+id: R-4775e31b5877503c97c92ce05e2474b0
+from: C-4493f9b06f80520b8cec590bbd994479
+to: C-29f41414580a5f7da74eceb3c71547c1
+reason: The comparison uses only the displayed sufficient condition.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+- E-4af1aad0ee5f57949f7d29f7f01f6718
+state: active

@@ -1,0 +1,36 @@
+id: C-d1c5a77885d655878c7a4926b2411dba
+class: derived_inference
+statement: For integers x,y,z,k,a,b,c with x^3+y^3+z^3=k, the equation studied by
+  Huisman (2016), an exact relation ax+by+cz=0 with a≠0 forces (a^3−b^3)y^3−3b^2cy^2z−3bc^2yz^2+(a^3−c^3)z^3=a^3k.
+uncertainty: medium
+evidence_ids:
+- E-29066c5ceba95f1cb95f3c19ff4ee1c1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C28
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers x,y,z,k,a,b,c with x^3+y^3+z^3=k, the equation studied by
+        Huisman (2016), an exact relation ax+by+cz=0 with a≠0 forces (a^3−b^3)y^3−3b^2cy^2z−3bc^2yz^2+(a^3−c^3)z^3=a^3k.
+  provenance:
+    evidence_ids:
+    - E-29066c5ceba95f1cb95f3c19ff4ee1c1
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C28
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

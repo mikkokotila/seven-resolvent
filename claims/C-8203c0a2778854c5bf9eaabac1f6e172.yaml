@@ -1,0 +1,37 @@
+id: C-8203c0a2778854c5bf9eaabac1f6e172
+class: derived_inference
+statement: Booker (2019), introduction, shows that d=|x+y| divides |k−z^3| for every
+  signed integer solution of x^3+y^3+z^3=k with k≠z^3.
+uncertainty: medium
+evidence_ids:
+- E-7580da7f4eb355288badccf1313e1f20
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Booker (2019), introduction, shows that d=|x+y| divides |k−z^3| for every
+        signed integer solution of x^3+y^3+z^3=k with k≠z^3.
+  provenance:
+    evidence_ids:
+    - E-7580da7f4eb355288badccf1313e1f20
+    source_ids:
+    - S-4a74f61cf5415d6584d4f4050d32500d
+    - S-ff97d71a439f51aa9f145bf160e863c1
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C21
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

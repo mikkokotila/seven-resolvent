@@ -1,0 +1,12 @@
+id: R-ec012ec4adc65677835ca5b86e53c566
+from: C-9a0f85496ee95e569761cc910d04e4ac
+to: C-e40814def3865b0ca40095164a916232
+type: dependency
+spec: structural:strong:outward
+reason: The ratio parameters explicitly become coefficients, so a theorem conditional
+  on those coefficients cannot eliminate their dependence.
+uncertainty: medium
+evidence_ids:
+- E-31a11edf607c5ef7be0cadd60dc1762a
+- E-be6cf669dcbd52c19da85939591d73cc
+state: active

@@ -1,0 +1,11 @@
+id: R-2f656450fc755eb086a7db0f8e4fbe68
+from: C-5a87a2dea6215998b37e7705e159a7c8
+to: C-2c3cfe003f5f55dbb5aa71eee4fd68d2
+reason: Both arguments cover unbounded sizes. This one uses a geometric series and
+  no exceptional convergents.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-1b4a8a003d9a5bf48f888ab79c0f7871
+state: active

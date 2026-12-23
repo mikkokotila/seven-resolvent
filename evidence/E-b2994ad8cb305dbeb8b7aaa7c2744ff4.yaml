@@ -1,0 +1,13 @@
+id: E-b2994ad8cb305dbeb8b7aaa7c2744ff4
+kind: external
+summary: The search partitions a region near a curve and enumerates lattice points
+  inside a finite range.
+source_ids:
+- S-0627ef66181953b0b4d51c11d547c9a8
+independent: false
+limitations:
+- Supplemental check of the short report on the author website. This is separate from
+  Canary’s unavailable journal record.
+premise_claim_ids: []
+claim_ids:
+- C-379564f5f17b58acbc7e2b8fd27bafd8

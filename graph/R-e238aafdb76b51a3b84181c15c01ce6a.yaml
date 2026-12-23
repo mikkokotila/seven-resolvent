@@ -1,0 +1,11 @@
+id: R-e238aafdb76b51a3b84181c15c01ce6a
+from: C-5a87a2dea6215998b37e7705e159a7c8
+to: C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+reason: The interval proof bounds one error by the convergent sum.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-1b4a8a003d9a5bf48f888ab79c0f7871
+- E-0d44d3ea955c5e3d99b7f1b89814018b
+state: active

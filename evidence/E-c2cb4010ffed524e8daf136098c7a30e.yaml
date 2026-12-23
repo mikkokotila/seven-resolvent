@@ -1,0 +1,20 @@
+id: E-c2cb4010ffed524e8daf136098c7a30e
+kind: external
+summary: The quantifier is existence of at least one bounded zero. The surrounding
+  discussion expressly includes cases with infinitely many zeros, so this cannot be
+  rewritten as a size bound for every solution.
+source_ids:
+- S-f9e693dcf5195cb79ee172082c3216f9
+- S-f4113987d3c05cada3bb7fe7bfb6adf9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Masser explicitly uses the
+  same Bugeaud–Győry theorem in the irreducible Thue subcase. The general Masser theorem
+  remains a broader result, but these records cannot be counted as independent confirmations
+  of the reused all-solution height theorem.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-c2d136e0d78954859d2d2957b1148ad0

@@ -1,0 +1,12 @@
+id: R-2beb4eff40935a34b4393dd34b2a3699
+from: C-9a0f85496ee95e569761cc910d04e4ac
+to: C-257108c9f0ae5f2b8ce2c9c7bd33379a
+type: dependency
+spec: structural:strong:outward
+reason: The all-solution theorem explicitly requires the coefficient-height input
+  that remains uncontrolled in the ratio family.
+uncertainty: medium
+evidence_ids:
+- E-2c3049ead88559278eac6eaf5d91d8b8
+- E-be6cf669dcbd52c19da85939591d73cc
+state: active
