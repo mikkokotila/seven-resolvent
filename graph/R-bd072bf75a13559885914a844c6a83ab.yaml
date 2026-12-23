@@ -1,0 +1,12 @@
+id: R-bd072bf75a13559885914a844c6a83ab
+from: C-5c4ccb351b6b5daaae6a8fc675053fdc
+to: C-09c7581296295fbfb78e2f7141fc7fa7
+reason: The previous orbit count is scoped to the shorter prefix and the earlier orbit
+  construction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e3db6dc740985a9488d819cf0e47cb2b
+- E-045163435d6b5c9fb0f35f97c9970835
+state: active

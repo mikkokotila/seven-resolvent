@@ -1,0 +1,36 @@
+id: C-b4a537569a555e7f9a63034173cc6f1c
+statement: The archive conditionally argues that the stronger trace restriction is
+  conditional on the cited preprint. The finite exclusions are separate.
+class: hypothesis
+uncertainty: high
+evidence_ids:
+- E-b3add94b1f8a5ffd83518f32e4c42f69
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional on the external preprint identified in the report. That input
+        was not independently verified. The finite certificates do not require it.
+    observed: {}
+  outcome:
+    name: Global units on the planes for 114 · lines 245–278
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive conditionally argues that the stronger trace restriction is
+        conditional on the cited preprint. The finite exclusions are separate.
+  provenance:
+    evidence_ids:
+    - E-b3add94b1f8a5ffd83518f32e4c42f69
+    source_ids:
+    - S-e5b03e602c475e548e7f24c716129ced
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Global-units-114.md / lines 245–278 / aff2e9b4186e640ce15362868f55317d89beef983d91d3f5e2aca1078a016f4c
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

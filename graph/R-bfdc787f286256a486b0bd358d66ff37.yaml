@@ -1,0 +1,11 @@
+id: R-bfdc787f286256a486b0bd358d66ff37
+from: C-8f22271f2b5b5c9bb7876113ca87cf48
+to: C-a4ec532a86555fe1bd58db24dc2d838c
+reason: The two-point bound relies on the rank-one unit structure.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9d108ecdab915735938f63e99ff7c29a
+- E-6d4223f9f5e155c8ba57c383124e1c2a
+state: active

@@ -1,0 +1,39 @@
+id: C-9231dcd07bdf5028b3c0020b449e2080
+statement: The archive reports that Nietslov left all unrestricted inputs unknown
+  and certified finite counts. FAQE supplied witnesses for 42 of 60 mod-seven cases.
+  Counting determined the 18 empty cases. The Adynatos projection export has 3,704
+  declarations.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f59f1377e8255e4f9c70d5eac911c076
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Seven sums of three signed cubes · lines 38–42
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that Nietslov left all unrestricted inputs unknown
+        and certified finite counts. FAQE supplied witnesses for 42 of 60 mod-seven
+        cases. Counting determined the 18 empty cases. The Adynatos projection export
+        has 3,704 declarations.
+  provenance:
+    evidence_ids:
+    - E-f59f1377e8255e4f9c70d5eac911c076
+    source_ids:
+    - S-f11323ca36a05c7396ed60897624f305
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes.md / lines 38–42 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

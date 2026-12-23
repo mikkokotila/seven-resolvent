@@ -1,0 +1,15 @@
+id: E-18a7df850e4d5e7ebaa01f6aca0b599e
+kind: derivation
+summary: the first zero counts for the 78 bounded reconstruction problems occur from
+  110 to 129 base-3 digits. The final three thresholds are respectively 124, 126 and
+  129.
+source_ids:
+- S-ec3f7b172c715d23afac5ba9243089c9
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-2bb37e1ee83f54079cbc36f902a9ddb7

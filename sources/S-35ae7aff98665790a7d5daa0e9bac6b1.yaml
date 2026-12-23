@@ -1,0 +1,9 @@
+id: S-35ae7aff98665790a7d5daa0e9bac6b1
+kind: reasoning
+title: Verification record for restrictions on rational quotients · lines 74–83
+uri: null
+date: null
+locator: outputs/Three-cubes-verification.md / lines 74–83 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+excerpt: Short.distinct_114 was checked with 5,970 declarations and UnitPlane.verify_all_exponents
+  with 2,495. Neither result certifies all seven analytic arguments.
+access: inspected

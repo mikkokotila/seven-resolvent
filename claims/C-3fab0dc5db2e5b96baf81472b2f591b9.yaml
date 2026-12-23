@@ -1,0 +1,35 @@
+id: C-3fab0dc5db2e5b96baf81472b2f591b9
+statement: The saved Problema response for minor records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7de37579936656de9df41e1ae820d845
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · minor
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for minor records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-7de37579936656de9df41e1ae820d845
+    source_ids:
+    - S-629902add9c75416bdbcbc254bd87964
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/extraction.1Q6W/minor.proof.json / problem, answer and validity
+        / 897fab7aaea90cea9ba1beb91b5a385c608a82e06fcd2e8b0900b46b67796f7c
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

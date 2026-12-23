@@ -1,0 +1,12 @@
+id: E-38dc5f65e7a15d06a2d08e5ee3d59f46
+kind: statement
+summary: The 1989 per-normal rows are in the input metadata. D is the absolute pair
+  sum. Interval and offset domains overlap and their totals must stay separate.
+source_ids:
+- S-113919f3b3c45fbfb4f3435e313355e5
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-9f60161baee552a096fb8bbc1e9a7fe0

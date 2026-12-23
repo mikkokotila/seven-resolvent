@@ -1,0 +1,11 @@
+id: R-fb05268c59c85521a4d08d814f2ae687
+from: C-980a0d117dca5723adf2bb7796dafd82
+to: C-38f3f0783c9c53719557736b74b6a67c
+reason: The bounded quotient and signed divisors determine the finite sum test.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b359e9281bc752ea88e42edc59a86526
+- E-e083f3753cf855988da35491023a7544
+state: active

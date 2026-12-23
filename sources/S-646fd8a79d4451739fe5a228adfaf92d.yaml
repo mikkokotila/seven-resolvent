@@ -1,0 +1,9 @@
+id: S-646fd8a79d4451739fe5a228adfaf92d
+kind: reasoning
+title: Problema · plane
+uri: null
+date: null
+locator: work/roots114/finalcheck/plane.proof.json / problem, answer and validity
+  / 399280a15c238df624ffe063a0112ad62c488d10528e4342383341f1218376fd
+excerpt: '{"problem":{"where":["polynomial",5,["add",["mul",["sub",["monomial",0,1,0,0,0],["monomial",0,0,1,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",1,0,0,0,0]]]],["add",["mul",["sub",["monomial",0,0,1,0,0],["monomial",1,0,0,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",0,1,0,0,0]]]],["mul",["sub",["monomial",1,0,0,0,0],["monomial",0,1,0,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",0,0,1,0,0]]]]]],["identity",0]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

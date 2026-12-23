@@ -1,0 +1,13 @@
+id: E-f6414eac82e5578f9d86c98cf8c212dc
+kind: derivation
+summary: if 0 < |k| ≤ 1000 and k ≡ ±3 (mod 9), every signed three-cube representation
+  with |x−y|/|z| = a/b in lowest terms, b positive, satisfies a² < 4761 b¹¹.
+source_ids:
+- S-c73f4c712b205400a2ccf2273a68c64f
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0

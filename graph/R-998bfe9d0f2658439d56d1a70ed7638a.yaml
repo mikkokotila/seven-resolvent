@@ -1,0 +1,11 @@
+id: R-998bfe9d0f2658439d56d1a70ed7638a
+from: C-479ce00131d3537dbdcf78f23daece96
+to: C-4cf785b1732c56818cea5d843c7f26a4
+reason: The prefix concerns one selected progression of nonintegral ratios. It does
+  not close the prior unrestricted goal for 114.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-dcb837c586f050cbbd726ae9766e479b
+state: active

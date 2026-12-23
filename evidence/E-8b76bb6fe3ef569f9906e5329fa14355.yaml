@@ -1,0 +1,13 @@
+id: E-8b76bb6fe3ef569f9906e5329fa14355
+kind: derivation
+summary: 69 new certificates exclude j = 140 through 208 with no bound on |t|.
+source_ids:
+- S-610de417784d5dd5917906858a9d61ed
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-904bd7d238f45e56b9357b92ded80d7e

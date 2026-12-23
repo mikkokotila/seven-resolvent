@@ -1,0 +1,8 @@
+id: S-eadd35218dd55f74a89167002f3387ac
+kind: reasoning
+title: Problema · offset
+uri: null
+date: null
+locator: work/offset.proof.json / problem, answer and validity / cd87838b3bc677c9c22ddc14e4f7578b935694d3578985008c7a75422acb167a
+excerpt: '{"problem":{"where":["polynomial",5,["sub",["mul",4,["add",["sub",["pow",["add",["mul",["monomial",0,0,1,0,0],["monomial",1,0,0,0,0]],["monomial",0,1,0,0,0]],3],["pow",["monomial",0,1,0,0,0],3]],["mul",["monomial",0,0,0,1,0],["monomial",1,0,0,0,0]]]],["mul",["monomial",1,0,0,0,0],["add",["pow",["monomial",1,0,0,0,0],2],["mul",3,["pow",["monomial",0,0,0,0,1],2]]]]],["identity",["mul",["monomial",1,0,0,0,0],["sub",["add",["mul",["sub",["mul",4,["pow",["monomial",0,0,1,0,0],3]],1],["pow",["monomial",1,0,0,0,0],2]],["add",["mul",12,["mul",["pow",["monomial",0,0,1,0,0],2],["mul",["monomial",1,0,0,0,0],["monomial",0,1,0,0,0]]]],["add",["mul",12,["mul",["monomial",0,0,1,0,0],["pow",["monomial",0,1,0,0,0],2]]],["mul",4,["monomial",0,0,0,1,0]]]]],["mul",3,["pow",["monomial",0,0,0,0,1],2]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

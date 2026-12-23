@@ -1,0 +1,15 @@
+id: E-9b37ef767c9d5657a73946a3a8692cb7
+kind: derivation
+summary: for each selected b there is an integral adelic point orthogonal to the Brauer
+  group of the surface with b variable. This limitation concerns that surface group
+  and does not settle individual planes.
+source_ids:
+- S-c6f1c067a74150cb867b5eaf9fb9f16e
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-fa5a96b2e3ec56d9a4ea123741e29119

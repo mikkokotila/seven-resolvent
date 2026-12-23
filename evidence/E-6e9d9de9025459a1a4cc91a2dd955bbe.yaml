@@ -1,0 +1,19 @@
+id: E-6e9d9de9025459a1a4cc91a2dd955bbe
+kind: derivation
+summary: For 975, the companion argument requires z ∤ (x−y) and z ∤ (x+y) in every
+  ordering. Any reduced difference quotient a/b has b ≥ 2 and a² < 4761 b¹¹. The shortest
+  integral relations have pairwise distinct coefficients.
+source_ids:
+- S-d457cbd90563591aad8397efa22f8b3c
+independent: false
+limitations:
+- For each of 114, 390, 627, 633, 732, 921 and 975, over signed integers and in every
+  ordering. These restrictions alone do not exhaust the possible solutions.
+premise_claim_ids:
+- C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+- C-462afe3ac0d65f809168977a2a76bb3d
+- C-2010e087866f5c38822879f2d9728762
+- C-38f3f0783c9c53719557736b74b6a67c
+- C-b5ea2b7d399d557fbece30e761a854f9
+claim_ids:
+- C-ed2a7c59abbe51d7b1ae16e7c789ac7e

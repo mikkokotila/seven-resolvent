@@ -1,0 +1,36 @@
+id: C-433cc75041635cbe98f1f62311bbd646
+statement: For 921, the report excludes x = 1y + (90 + 38682j)z at every integral
+  j and every ordering, despite solubility modulo every positive integer.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-f4e967a473cd597fb18c7fec1d3f932e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Attributed written argument in the project notes. Its analytic and field-theoretic
+        steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Reciprocity progression · 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 921, the report excludes x = 1y + (90 + 38682j)z at every integral
+        j and every ordering, despite solubility modulo every positive integer.
+  provenance:
+    evidence_ids:
+    - E-f4e967a473cd597fb18c7fec1d3f932e
+    source_ids:
+    - S-40bcf9d04821569f9e928670b5cddf1a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Shortest-relations.md / section 3 / 921 / 5d9f88dbcce086507df66ca1fe3afa7bb2e45272df791648986f6858fa14093b
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

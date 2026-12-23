@@ -1,0 +1,15 @@
+id: E-92072fc13fff583885846194e39431b3
+kind: derivation
+summary: of 78 supplied boxes, 46 have determinant witnesses at the first zero count,
+  all are within five additional digits and the largest precision used by the formal
+  check is 130 digits.
+source_ids:
+- S-6c4e67a129d55d2483003d209baf68ff
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-652d72b4bc3f5e7dabd0576ef3f78dd3

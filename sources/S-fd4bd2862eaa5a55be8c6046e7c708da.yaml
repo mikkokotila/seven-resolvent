@@ -1,0 +1,9 @@
+id: S-fd4bd2862eaa5a55be8c6046e7c708da
+kind: reasoning
+title: Supplementary finite check · 30
+uri: null
+date: null
+locator: work/family/crosscheck.json / 30 / b0176b55f2d134ac13d9e9efab21a7ccc82f07d9df41c0a2771f285d1c803660
+excerpt: '{"first":{"assignment":0,"branches":[[1.0,0.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (2+2094*x-2094*x*(x-1)-2)^2+(2+0*x+0*x*(x-1)-3104)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

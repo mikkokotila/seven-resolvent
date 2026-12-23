@@ -1,0 +1,12 @@
+id: R-5e55bc6b8b6f5b84913ab3b557c8350b
+from: C-a45e79a57a505685a9143daf334b4c10
+to: C-514309511bd250cbad87ab41e634dfd3
+reason: This odd control uses the logged ceiling shift. Its target differs from the
+  one the prose formula would produce.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9f2af9f5f57d5cbc8b3b3e84f18ce4a1
+- E-d4a191311aa85d28bbe334bf25ffd405
+state: active

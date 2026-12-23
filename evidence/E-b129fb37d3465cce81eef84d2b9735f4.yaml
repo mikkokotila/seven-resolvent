@@ -1,0 +1,12 @@
+id: E-b129fb37d3465cce81eef84d2b9735f4
+kind: statement
+summary: All 193 files in Rational-planes-114-replay.zip have matching byte digests
+  in the supplied tree.
+source_ids:
+- S-76e92434d3c75c5594f5af7088ba43ba
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-7371f149252f51dd9f321c529b6402a5

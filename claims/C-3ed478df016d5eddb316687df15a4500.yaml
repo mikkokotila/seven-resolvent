@@ -1,0 +1,35 @@
+id: C-3ed478df016d5eddb316687df15a4500
+statement: The saved Problema response for surface records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-590d52edcb805728b081d155802a0dd6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · surface
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for surface records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-590d52edcb805728b081d155802a0dd6
+    source_ids:
+    - S-94bb546266345bd79a35cfb1d3aaa1ba
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/tail114/independent/surface.proof.json / problem, answer and validity
+        / 04ca0efcbf6759b572f1a1be69a4b4c70257cbcc0818af02d1bab5ea37819840
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

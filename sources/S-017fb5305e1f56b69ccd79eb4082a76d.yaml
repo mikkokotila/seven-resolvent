@@ -1,0 +1,10 @@
+id: S-017fb5305e1f56b69ccd79eb4082a76d
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_22
+uri: null
+date: null
+locator: work/family/samples/audit.json / 22 / FiniteOrbit.checked_22 / acce50e525e336b3111a659c3b5a7330e8b4cacbcd3f8301fbbc7dc7e0a1b338
+excerpt: Lean PASS, Nanoda PASS, 338 declarations. The root is listed for 22. Exact
+  statement · FiniteOrbit.split 22 6089 ⟨929,1672,3488⟩ ⟨5185,3487,6020⟩ ⟨327,3409,227⟩
+  = true
+access: inspected

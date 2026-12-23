@@ -1,0 +1,13 @@
+id: E-e1ff1e9c5fb05596a02a82e4f42c0c1c
+kind: derivation
+summary: integer lattice and residue checks exclude j = 70 through 139 at all heights.
+source_ids:
+- S-6addfb5d53a45df6906ab7318093eda7
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-675b3b13cd325f78ada8fb29e34bada9

@@ -1,0 +1,12 @@
+id: R-73226629691752b5b2b8ebeae0d6e655
+from: C-652d72b4bc3f5e7dabd0576ef3f78dd3
+to: C-2bb37e1ee83f54079cbc36f902a9ddb7
+reason: The first zero precision and the precision needed for determinant witnesses
+  can differ.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-92072fc13fff583885846194e39431b3
+- E-18a7df850e4d5e7ebaa01f6aca0b599e
+state: active

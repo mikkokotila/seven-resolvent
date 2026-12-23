@@ -1,0 +1,11 @@
+id: R-61d9533ab3a752ebbfa5be1073d34c6b
+from: C-33c4a7b6a4685e8ca8bb8626521a971c
+to: C-7d9fee919a6d55119fd897face660f00
+reason: The witness shows the restricted-plane procedure can recover an actual point.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+- E-6732a0daee2f584db00fc69f7cbac1bd
+state: active

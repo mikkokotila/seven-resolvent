@@ -1,0 +1,11 @@
+id: R-2a79f16202265fc58a41e4f08c9d4b70
+from: C-023baf8757c0599896266934fffad4a2
+to: C-4b80d633c98c50b5a042cdf14371dbc1
+reason: The stopped run limits the publication status of the proposed paper.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6a1ef69d492c5b65a58e3abe5ed5411c
+- E-a1d5c4b7bd5c5fe3985d98bfb547d818
+state: active

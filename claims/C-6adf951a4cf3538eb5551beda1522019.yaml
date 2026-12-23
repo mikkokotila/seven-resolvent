@@ -1,0 +1,35 @@
+id: C-6adf951a4cf3538eb5551beda1522019
+statement: The saved Problema response for translate records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fea95acd02cd5521937b54fb097092b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · translate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for translate records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-fea95acd02cd5521937b54fb097092b8
+    source_ids:
+    - S-e8afdac8a528550899158a1711ebb326
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/translate.proof.json / problem, answer and validity / de863fcb8b9e5c11c5bd2f7948d6dea85421678f0693dd09da784830da6791eb
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

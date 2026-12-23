@@ -1,0 +1,13 @@
+id: E-ae79ff7a409955099e1bba306ca09521
+kind: derivation
+summary: symmetry reduces 74,882 primitive coefficient vectors to 6,541 representatives.
+  The residue test removes 4,552. Of the 1,989 remaining planes, the seven-target
+  total requires 8,299 Thue computations.
+source_ids:
+- S-d91ae9ccd5345b569e9b4ba8a96d4ba0
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-8bb8b7d880bd5e009b46da083ea5a567

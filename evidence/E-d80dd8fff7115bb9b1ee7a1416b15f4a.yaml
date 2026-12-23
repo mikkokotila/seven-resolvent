@@ -1,0 +1,14 @@
+id: E-d80dd8fff7115bb9b1ee7a1416b15f4a
+kind: derivation
+summary: exact continued fractions exclude 70 ≤ j ≤ 10⁶ for |t| ≤ 10^500. This size
+  restriction remains essential beyond the proved all-height range.
+source_ids:
+- S-f00e20e891425283b22060f388d14cd0
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-0ed1bad186c253ed8d23b4f37cc524f4

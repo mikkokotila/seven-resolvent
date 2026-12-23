@@ -1,0 +1,15 @@
+id: E-2797cb0108835fc5a7d54e1333f8d0a5
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 2495 declarations. The root is listed for directions.
+  Exact statement · ∀ {R : Type} [CommRing R] (x e : R), x^3=9*e → ∀ L : R →+ ℤ, L
+  1=0 → (L x % 3≠0 ∨ L (x^2) % 3≠0) → ∀ n m : ℕ, 0<n → 0<m → n%3≠m%3 → L ((1+x)^n)=0
+  → L ((1+x)^m)=0 → False'
+source_ids:
+- S-93bfaa7995dc5082bdc86f7859a365d4
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-7b94b688935851e797bbfe945ed5ee81

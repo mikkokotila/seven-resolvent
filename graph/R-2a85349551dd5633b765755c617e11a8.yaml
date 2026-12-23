@@ -1,0 +1,11 @@
+id: R-2a85349551dd5633b765755c617e11a8
+from: C-92514ec7b02a5f029107ee4e3ea71f65
+to: C-38f3f0783c9c53719557736b74b6a67c
+reason: The all-order statement for 627 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-94df2a146a325546a59b5ca45bd40a0a
+- E-e083f3753cf855988da35491023a7544
+state: active

@@ -1,0 +1,36 @@
+id: C-78d8c18ca54a5ab6a38f5d73dacbc04a
+statement: An intermediate log in work/exc114/lg.log contains the following diagnostic
+  categories — Lean diagnostic.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-89276c0eed795717b00d09ae7bd1aee3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · lg.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/exc114/lg.log contains the following diagnostic
+        categories — Lean diagnostic.
+  provenance:
+    evidence_ids:
+    - E-89276c0eed795717b00d09ae7bd1aee3
+    source_ids:
+    - S-129f4ba2652758168957d170cf3fddb4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/lg.log / 4c265dd6f96a89ba1313e498a744a267b98b060876bf0853c3551f1d9a425838
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

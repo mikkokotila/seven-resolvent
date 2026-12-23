@@ -1,0 +1,12 @@
+id: R-6c0e30c5d2135007a4dea93d05b1f370
+from: C-19db82a11b165d31b6e528dc5135ec76
+to: C-f28f91eb58815f798dfed5a4f1955b6c
+reason: The control distinguishes representability from success of earlier necessary-condition
+  screens.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-16956d75e779592fb5d776f4d72dc1cc
+- E-20c3f44ace0157fab1e9f3937b0b6e92
+state: active

@@ -1,0 +1,36 @@
+id: C-bb982b7ea347506fb65deab47310871c
+statement: All 569 files in Isolated-114-replay.zip have matching byte digests in
+  the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a5d3d349cfb45075b43f27ac0b8b9776
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Isolated-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 569 files in Isolated-114-replay.zip have matching byte digests in
+        the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-a5d3d349cfb45075b43f27ac0b8b9776
+    source_ids:
+    - S-811b8341b0155aa098067c89b6cd7c1a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Isolated-114-replay.zip / ZIP directory and extracted member digests
+        / 3d5cf60846ae89ac76f95a8562bd051889829024b99a87f92f4cac8b088a11c8
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

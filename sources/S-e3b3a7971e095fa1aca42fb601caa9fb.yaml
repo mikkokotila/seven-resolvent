@@ -1,0 +1,10 @@
+id: S-e3b3a7971e095fa1aca42fb601caa9fb
+kind: reasoning
+title: Lean export · FiniteCubeTests.test_19
+uri: null
+date: null
+locator: work/next/tables/audit.json / pair / FiniteCubeTests.test_19 / 10817b28ddfb2aa5b67366feb9304989177e334b9a912f84df1a2fbe6dbf0daf
+excerpt: 'Lean PASS, Nanoda PASS, 600 declarations. The root is listed for pair. Exact
+  statement · ∀ u v : Nat, u<19 → v<19 → (u^3+v^3+1)%19=0 → (7*u+11*v)%19≠0 ∧ (11*u+7*v)%19≠0
+  ∧ (FiniteCubeTests.unit19 u v ↔ u=0 ∨ v=0)'
+access: inspected

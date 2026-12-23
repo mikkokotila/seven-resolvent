@@ -1,0 +1,14 @@
+id: E-c752b5f7df325aec95758e9a66f7989e
+kind: derivation
+summary: the unit direction at 3 vanishes if 9 does not divide the field class number.
+  A further congruence applies when 27 does not divide it.
+source_ids:
+- S-531578fc432352b5b69a02c2f7ed3fc4
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-8df180831edc592e88b22056cd316bf0

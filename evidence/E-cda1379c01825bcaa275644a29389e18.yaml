@@ -1,0 +1,13 @@
+id: E-cda1379c01825bcaa275644a29389e18
+kind: statement
+summary: Lean PASS, Nanoda PASS, 297 declarations. The root is listed for counts.
+  Exact statement · Pencils.allGood = true
+source_ids:
+- S-af2a0c1187a85cbdb244010a1138034a
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-2e4a943d21fe50228427363e7e8a56cb

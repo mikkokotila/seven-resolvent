@@ -1,0 +1,13 @@
+id: E-a1cb046e58e154f5b97b6dccafe82522
+kind: statement
+summary: The supplied collection identifies b2fce44b4d8f265a41e2634b4b8e016e7257c7e5
+  as the source revision of faqe.
+source_ids:
+- S-e9252e7de06e5e3899d9c69c6c4529f8
+independent: false
+limitations:
+- This is snapshot attribution. It does not show that every experiment ran at this
+  revision.
+premise_claim_ids: []
+claim_ids:
+- C-059b5c1deefb5c859aaf78fedaef960d

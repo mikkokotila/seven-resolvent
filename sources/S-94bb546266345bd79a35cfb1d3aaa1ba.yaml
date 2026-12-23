@@ -1,0 +1,9 @@
+id: S-94bb546266345bd79a35cfb1d3aaa1ba
+kind: reasoning
+title: Problema · surface
+uri: null
+date: null
+locator: work/tail114/independent/surface.proof.json / problem, answer and validity
+  / 04ca0efcbf6759b572f1a1be69a4b4c70257cbcc0818af02d1bab5ea37819840
+excerpt: '{"problem":{"where":["polynomial",4,["sub",["add",["add",["pow",["add",["monomial",1,0,0,0],["monomial",0,0,1,0]],3],["pow",["sub",["monomial",1,0,0,0],["monomial",0,0,1,0]],3]],["pow",["mul",2,["monomial",0,1,0,0]],3]],["mul",114,["pow",["monomial",0,0,0,1],3]]],["identity",["mul",2,["sub",["add",["add",["pow",["monomial",1,0,0,0],3],["mul",3,["mul",["monomial",1,0,0,0],["mul",["monomial",0,0,1,0],["monomial",0,0,1,0]]]]],["mul",4,["pow",["monomial",0,1,0,0],3]]],["mul",57,["pow",["monomial",0,0,0,1],3]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

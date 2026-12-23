@@ -1,0 +1,11 @@
+id: R-6152228a70f7509f986de9b4bbaacddd
+from: C-1df392cec84e5f7695d26c2612928cf5
+to: C-bfb92760f91058c19683132239999d7d
+reason: The necessary conditions restrict any putative solution of the matching original
+  equation. They leave nonintegral quotients outside the finite reduction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4d26ea5ee1855ccba4078f4df1baa201
+state: active

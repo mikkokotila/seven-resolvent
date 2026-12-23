@@ -1,0 +1,9 @@
+id: S-6044fe46b489553396f07cce1ede9e24
+kind: reasoning
+title: Plane certificate · 160
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/160.json / certs/160.json and all335.log row
+  160 / 32ad840491186820ffd5e2194f5b84946e8a5a7420e0ca669bbaaf24ae94c812
+excerpt: '{"replay":"160 383041 3 1002 1008 nonprincipal","m":3,"basis":[10585888819200,-7078,2],"test":{"type":"ideal","M":3,"rows":[[1429,318,842,232,664,764],[1453,657,875,274,1,759]]}}'
+access: inspected

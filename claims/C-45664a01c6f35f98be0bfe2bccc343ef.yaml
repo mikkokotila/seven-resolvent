@@ -1,0 +1,36 @@
+id: C-45664a01c6f35f98be0bfe2bccc343ef
+statement: All 202 files in Exceptions-114-replay.zip have matching byte digests in
+  the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-453657825f055b94989bc1d963443ce8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Exceptions-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 202 files in Exceptions-114-replay.zip have matching byte digests
+        in the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-453657825f055b94989bc1d963443ce8
+    source_ids:
+    - S-107c0481d29551c7b93a70df02146397
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Exceptions-114-replay.zip / ZIP directory and extracted member digests
+        / 5bd030df62f0b7004818c5c327cde29a0854eb55e8ad31a94c4a52e9080cc08e
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,36 @@
+id: C-8b66e0ff555c5e87a414f99d68535c33
+statement: All 225 files in Tail-114-replay.zip have matching byte digests in the
+  supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cf0eb51a6da75071b4186a7b908fe62e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Tail-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 225 files in Tail-114-replay.zip have matching byte digests in the
+        supplied tree.
+  provenance:
+    evidence_ids:
+    - E-cf0eb51a6da75071b4186a7b908fe62e
+    source_ids:
+    - S-be08b1ea9a2e5c1a9c535eb0fb105218
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Tail-114-replay.zip / ZIP directory and extracted member digests /
+        62ad6009c402de0f7606cb77a37331ffabd6ec52ed4c26e2adeb901d52aad509
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

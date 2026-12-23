@@ -1,0 +1,9 @@
+id: S-6185b04cd87b5ac08bffcd38b9418e9c
+kind: reasoning
+title: Problema · indexform
+uri: null
+date: null
+locator: work/roots114/finalcheck/indexform.proof.json / problem, answer and validity
+  / 716a3ceb7bc9f93205e3fc81a698cd0f29ed6c64c63b60e768d9fd661ff69c04
+excerpt: '{"problem":{"where":["polynomial",4,["mul",["sub",["monomial",0,0,1,0],["mul",["monomial",0,0,0,1],["monomial",1,0,0,0]]],["mul",["sub",["monomial",0,0,1,0],["mul",["monomial",0,0,0,1],["monomial",0,1,0,0]]],["sub",["monomial",0,0,1,0],["mul",["monomial",0,0,0,1],["sub",0,["add",["monomial",1,0,0,0],["monomial",0,1,0,0]]]]]]],["identity",["add",["add",["pow",["monomial",0,0,1,0],3],["mul",["add",["mul",["monomial",1,0,0,0],["monomial",0,1,0,0]],["mul",["sub",0,["add",["monomial",1,0,0,0],["monomial",0,1,0,0]]],["add",["monomial",1,0,0,0],["monomial",0,1,0,0]]]],["mul",["monomial",0,0,1,0],["mul",["monomial",0,0,0,1],["monomial",0,0,0,1]]]]],["mul",["sub",0,["mul",["sub",0,["add",["monomial",1,0,0,0],["monomial",0,1,0,0]]],["mul",["monomial",1,0,0,0],["monomial",0,1,0,0]]]],["pow",["monomial",0,0,0,1],3]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

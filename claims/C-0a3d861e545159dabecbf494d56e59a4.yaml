@@ -1,0 +1,34 @@
+id: C-0a3d861e545159dabecbf494d56e59a4
+statement: The saved Problema response for critical records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6d1a5f8ecf4f588f83c0f3606b25d9fe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · critical
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for critical records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-6d1a5f8ecf4f588f83c0f3606b25d9fe
+    source_ids:
+    - S-dbc150be53095c3880d6ae6c8dfcd650
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/critical.proof.json / problem, answer and validity / a66cc2b75c25c61f124e4f00d110584dce88fef7e944787c56655d43aeb211df
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

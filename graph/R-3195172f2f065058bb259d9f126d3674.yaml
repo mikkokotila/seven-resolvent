@@ -1,0 +1,11 @@
+id: R-3195172f2f065058bb259d9f126d3674
+from: C-462afe3ac0d65f809168977a2a76bb3d
+to: C-2010e087866f5c38822879f2d9728762
+reason: The change of variables fixes the 23 polynomials in the finite calculation.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-747ec1c176b85cee9e6530801c368c7b
+- E-8b374f101eaa5ebbabe31ff0314800ca
+state: active

@@ -1,0 +1,11 @@
+id: R-26349beecac25adbbe0f65f9d591eb76
+from: C-e2e6354aa7d852a6b0eb66139c661f15
+to: C-f4496c410d5d552fb78e861d8e0f868f
+reason: The kernel description fixes the ideal tested for each plane.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-047378c84741588fa3883d42388868e0
+- E-3ba1dadd9fee5ea7be9fe3efc46b2b94
+state: active

@@ -1,0 +1,13 @@
+id: E-0cc87e33762a542088012cfa8e61aea8
+kind: derivation
+summary: the interval scan covers 185185185185185186 ≤ D ≤ 185185185195185185 with
+  |z| < 64D, D = |x+y|. It counts 32,497,865 cube roots and 30,183 square tests across
+  the seven.
+source_ids:
+- S-5299b84c470e503191fd17a90b30eeec
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-ada1774a06075672bf599b227bb939cc

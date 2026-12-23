@@ -1,0 +1,10 @@
+id: S-c73929228c305b4e81d3d4f9a21d3fbf
+kind: reasoning
+title: PARI control erratum
+uri: null
+date: null
+locator: work/galley/Shortest-relations/quotient/control_gap.py / control loop and
+  control.log / dc95d1c0f991ce46e3416b1a756c5b60e0b3cc81023ff3765fc1829a4b37c616
+excerpt: Compare control_gap.py with Three-cubes-verification.md section B, small.py
+  and work/galley/control.log. All recorded controls use x = y + T and z = 1.
+access: inspected

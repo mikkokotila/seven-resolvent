@@ -1,0 +1,35 @@
+id: C-e9c3a05471d35013957520dd49f9d923
+statement: Modulo 7 the cube sum 2 with plane normal (0, 1, 1) has 0 ordered residue
+  triples. FAQE returned unknown. Direct counting establishes emptiness.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a135f6f541495ba782e4c324648dc680
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite residue problem only. The import recounted all 343 triples.
+    observed: {}
+  outcome:
+    name: Modulo-seven cross-check · 5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Modulo 7 the cube sum 2 with plane normal (0, 1, 1) has 0 ordered residue
+        triples. FAQE returned unknown. Direct counting establishes emptiness.
+  provenance:
+    evidence_ids:
+    - E-a135f6f541495ba782e4c324648dc680
+    source_ids:
+    - S-9bab25d3244b56099ca42568db90b89c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/localcheck.json / residues/4 / 2a47f227570b8d5697e1e6ff9db6be33884fd76675b5b92bbd2113351afcbd82
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

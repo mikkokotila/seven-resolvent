@@ -1,0 +1,13 @@
+id: E-89276c0eed795717b00d09ae7bd1aee3
+kind: statement
+summary: An intermediate log in work/exc114/lg.log contains the following diagnostic
+  categories — Lean diagnostic.
+source_ids:
+- S-129f4ba2652758168957d170cf3fddb4
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-78d8c18ca54a5ab6a38f5d73dacbc04a

@@ -1,0 +1,13 @@
+id: E-e71541ce70e157b8a7f75d4eda2b679a
+kind: derivation
+summary: for 114 with x,y odd and z even, 19 divides xyz exactly when x ≡ y modulo
+  18, using the cited cubic reciprocity argument.
+source_ids:
+- S-a3180bc705bd5ea485dbbe19feb7719f
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-17595410b4e75e5c872f2a18bf871602

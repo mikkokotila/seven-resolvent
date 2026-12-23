@@ -1,0 +1,13 @@
+id: E-7186cc13c2bd5cdc94ecd394be5a0d48
+kind: statement
+summary: An intermediate log in work/exc114/scan162.log contains the following diagnostic
+  categories — stack overflow.
+source_ids:
+- S-0f7df223b3ce50609f1a912cd2223b70
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-018dc2605f80599aa2e6e734d3d16b38

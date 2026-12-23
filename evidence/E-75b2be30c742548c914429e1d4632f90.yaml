@@ -1,0 +1,12 @@
+id: E-75b2be30c742548c914429e1d4632f90
+kind: statement
+summary: '{"problem":{"where":["polynomial",5,["add",["mul",["sub",["monomial",0,1,0,0,0],["monomial",0,0,1,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",1,0,0,0,0]]]],["add",["mul",["sub",["monomial",0,0,1,0,0],["monomial",1,0,0,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",0,1,0,0,0]]]],["mul",["sub",["monomial",1,0,0,0,0],["monomial",0,1,0,0,0]],["sub",["monomial",0,0,0,1,0],["mul",["monomial",0,0,0,0,1],["monomial",0,0,1,0,0]]]]]],["identity",0]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+source_ids:
+- S-646fd8a79d4451739fe5a228adfaf92d
+independent: false
+limitations:
+- Archived symbolic check within the recorded polynomial input. It cannot certify
+  the surrounding argument.
+premise_claim_ids: []
+claim_ids:
+- C-2e6e2d6ae9235226b4e038af92bba74b

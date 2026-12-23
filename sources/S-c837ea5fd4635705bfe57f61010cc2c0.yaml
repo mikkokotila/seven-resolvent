@@ -1,0 +1,8 @@
+id: S-c837ea5fd4635705bfe57f61010cc2c0
+kind: reasoning
+title: Problema · twist
+uri: null
+date: null
+locator: work/actual114/twist.proof.json / problem, answer and validity / 64a48367d43f102ed8f90da2da3f4eac7c22525aebe91672c19174ad264fe8e8
+excerpt: '{"problem":{"where":["polynomial",6,["sub",["add",["mul",["monomial",0,0,0,1,0,0],["monomial",1,0,0,0,0,0]],["add",["mul",["monomial",0,0,0,0,1,0],["monomial",0,1,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1],["monomial",0,0,1,0,0,0]]]],["mul",["monomial",0,0,0,0,0,1],["add",["monomial",1,0,0,0,0,0],["add",["monomial",0,1,0,0,0,0],["monomial",0,0,1,0,0,0]]]]],["identity",["add",["mul",["sub",["monomial",0,0,0,1,0,0],["monomial",0,0,0,0,0,1]],["monomial",1,0,0,0,0,0]],["mul",["sub",["monomial",0,0,0,0,1,0],["monomial",0,0,0,0,0,1]],["monomial",0,1,0,0,0,0]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

@@ -1,0 +1,11 @@
+id: R-711654895c555a4492f6ad2b8f1a5dad
+from: C-33c4a7b6a4685e8ca8bb8626521a971c
+to: C-19db82a11b165d31b6e528dc5135ec76
+reason: The known represented target 870 meets the finite exclusion as well.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+- E-16956d75e779592fb5d776f4d72dc1cc
+state: active

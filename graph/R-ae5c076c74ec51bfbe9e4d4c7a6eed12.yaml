@@ -1,0 +1,12 @@
+id: R-ae5c076c74ec51bfbe9e4d4c7a6eed12
+from: C-9c8628c840425063992feaff2a25d96e
+to: C-96be205748ea563db028a1e8f36b2e60
+reason: Saturating the direction enlarges the tested orbits, explaining why the counts
+  differ from earlier smaller lists.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b868212d43ac5960891eb62a497b6bf0
+- E-f048929da7d65d578d9ed3a8a59f75aa
+state: active

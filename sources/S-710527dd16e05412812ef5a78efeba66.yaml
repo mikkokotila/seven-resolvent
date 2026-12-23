@@ -1,0 +1,9 @@
+id: S-710527dd16e05412812ef5a78efeba66
+kind: reasoning
+title: Lean export · GapCheck.verified
+uri: null
+date: null
+locator: work/next/gap/finite/audit.json / gap / GapCheck.verified / 5a799769e879008348e4983868727c0397b522e836e11b47a33acc7deed22b62
+excerpt: Lean PASS, Nanoda PASS, 620 declarations. The root is listed for gap. Exact
+  statement · GapCheck.check GapCheck.d = true
+access: inspected

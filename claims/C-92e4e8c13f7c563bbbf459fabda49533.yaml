@@ -1,0 +1,36 @@
+id: C-92e4e8c13f7c563bbbf459fabda49533
+statement: An intermediate log in work/tail114/slice-5.log contains the following
+  diagnostic categories — runtime exception.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7df38faaebb85930bcf5850f9467f203
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · slice-5.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/tail114/slice-5.log contains the following
+        diagnostic categories — runtime exception.
+  provenance:
+    evidence_ids:
+    - E-7df38faaebb85930bcf5850f9467f203
+    source_ids:
+    - S-890fefda8a4b5abb8cc65e3214a2d005
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/tail114/slice-5.log / 1bb8e82e34d7a4c511a7804a5e39d144976897bc7fff4629418378416b005aef
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,10 @@
+id: S-06486a7861115c45ad02c06baa63cabf
+kind: reasoning
+title: Supplementary finite check · 282
+uri: null
+date: null
+locator: work/global114/crosscheck.json / 282 / 27e4c39f8d947ffbfd76aea62688a2564926fc6dca45399f94b703ed86538198
+excerpt: '{"first":{"assignment":2,"branches":[[0.5001804467469904,0.0007217869879612812],[0.0,1.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+3170*(x-0)-3101*(x-0)*(x-1)-140)^2+(2+0*(x-0)+0*(x-0)*(x-1)-2518)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

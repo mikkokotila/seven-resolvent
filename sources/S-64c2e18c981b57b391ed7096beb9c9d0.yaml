@@ -1,0 +1,9 @@
+id: S-64c2e18c981b57b391ed7096beb9c9d0
+kind: reasoning
+title: Supplementary finite check · 203
+uri: null
+date: null
+locator: work/exc114/crosscheck.json / 203 / e56bf26c5357518397bd634ff011da2f05d9e10b459ae67138017878a2de7c87
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+575*(x-0)-576)^2+(1+1719*(x-0)-1)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

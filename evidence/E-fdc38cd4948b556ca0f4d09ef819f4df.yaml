@@ -1,0 +1,14 @@
+id: E-fdc38cd4948b556ca0f4d09ef819f4df
+kind: derivation
+summary: the rational exponent criterion under its field hypotheses recovers a point
+  even from a higher principal power divisible by 3. There are at most two local candidates.
+source_ids:
+- S-c16e11db38ee5f74813d14a4628ef3dc
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-e1412001eeac5bd69f88d5fd8202b49a

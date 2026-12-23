@@ -1,0 +1,10 @@
+id: S-54a54755f6d75957ac6016c1b4d56208
+kind: reasoning
+title: Supplementary finite check · 165
+uri: null
+date: null
+locator: work/exc114/crosscheck.json / 165 / e56bf26c5357518397bd634ff011da2f05d9e10b459ae67138017878a2de7c87
+excerpt: '{"first":{"assignment":0,"branches":[[0.5001804467469904,0.0007217869879612812],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+238*(x-0)+757*(x-0)*(x-1)-2)^2+(2+0*(x-0)+0*(x-0)*(x-1)-364)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

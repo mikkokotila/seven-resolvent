@@ -1,0 +1,11 @@
+id: R-a29114e030485c03a03b7714b168a8fc
+from: C-9231dcd07bdf5028b3c0020b449e2080
+to: C-8c333617e36e520692149c5f82212df7
+reason: The supplied projection export matches the exact named projection statement
+  in the prior admission. The recheck adds no new unrestricted theorem.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f59f1377e8255e4f9c70d5eac911c076
+state: active

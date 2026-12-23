@@ -1,0 +1,13 @@
+id: E-747ec1c176b85cee9e6530801c368c7b
+kind: derivation
+summary: after swapping x and y, an integral difference quotient for the seven has
+  T in {0,3,…,66}. Translating by floor(T/2) gives 23 binary cubic forms.
+source_ids:
+- S-e1f037c45bc55c2fac7859d00bf55da2
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-462afe3ac0d65f809168977a2a76bb3d

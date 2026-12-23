@@ -1,0 +1,12 @@
+id: R-1bc8fc09068a54d698f29c2e7648ed7c
+from: C-686b1634aee75d54a18ce2f128042370
+to: C-160234a3e8d75b538959aaa6bc7f8734
+reason: The orbit test is a distinct check on the same j = 173 input. It shares the
+  global data and is not an independent replication of the field argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-49459ccf94eb5ea5a360fb24d13bfc8d
+- E-c01ef64efc945801a2b99d3f9ce7caa3
+state: active

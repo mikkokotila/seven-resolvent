@@ -1,0 +1,10 @@
+id: S-92ce9ff50d445ecbbaf128762b339bf1
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_304
+uri: null
+date: null
+locator: work/actual114/orbits/audit.json / 304 / FiniteOrbit.checked_304 / 9cb5e9f8782b89a9e8748f9e982e29db3995e2828a48a3e6ce741bc5eeb8a79a
+excerpt: Lean PASS, Nanoda PASS, 388 declarations. The root is listed for 304. Exact
+  statement · FiniteOrbit.split 304 7703 ⟨20,50,7633⟩ ⟨6308,5837,2931⟩ ⟨1285,4117,3780⟩
+  = true
+access: inspected

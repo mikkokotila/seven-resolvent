@@ -1,0 +1,37 @@
+id: C-33c4a7b6a4685e8ca8bb8626521a971c
+statement: The archive reports that all seven exclude a nonzero relation ax+by+cz
+  = 0 with max(|a|,|b|,|c|) ≤ 22. Equivalently, all 12,167 sums ix+jy+ℓz for 0 ≤ i,j,ℓ
+  ≤ 22 must be distinct.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Seven sums of three signed cubes · lines 5–19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that all seven exclude a nonzero relation ax+by+cz
+        = 0 with max(|a|,|b|,|c|) ≤ 22. Equivalently, all 12,167 sums ix+jy+ℓz for
+        0 ≤ i,j,ℓ ≤ 22 must be distinct.
+  provenance:
+    evidence_ids:
+    - E-cd49ea609c2c56bd9f306bd8ab9d6b39
+    source_ids:
+    - S-6979e2ee848e5d95aa41b14f0c788786
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes.md / lines 5–19 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

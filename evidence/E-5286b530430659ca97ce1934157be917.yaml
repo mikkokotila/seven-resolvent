@@ -1,0 +1,12 @@
+id: E-5286b530430659ca97ce1934157be917
+kind: statement
+summary: All 424 files in Actual-generators-114-replay.zip have matching byte digests
+  in the supplied tree.
+source_ids:
+- S-53f31ebccaca5e90bf03212914c235af
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-1d0c2ffbb3b25a36983052c65f364d15

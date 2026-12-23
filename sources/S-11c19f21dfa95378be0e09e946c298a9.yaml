@@ -1,0 +1,9 @@
+id: S-11c19f21dfa95378be0e09e946c298a9
+kind: reasoning
+title: Lean export · Tandem.checked_close126
+uri: null
+date: null
+locator: work/iso114/group1/audit.json / close126 / Tandem.checked_close126 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+excerpt: Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for close126.
+  Exact statement · ∀ e, Tandem.common 2 [1] [0] e → False
+access: inspected

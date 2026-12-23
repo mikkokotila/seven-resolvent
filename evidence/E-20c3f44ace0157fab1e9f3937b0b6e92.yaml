@@ -1,0 +1,13 @@
+id: E-20c3f44ace0157fab1e9f3937b0b6e92
+kind: derivation
+summary: each target has an infinite progression x = Ly + (T₀+Mj)z which is locally
+  soluble modulo every positive integer while excluded globally by a reciprocity condition.
+source_ids:
+- S-da862ba74d6e5bcdb71adb5ffedbde7a
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-f28f91eb58815f798dfed5a4f1955b6c

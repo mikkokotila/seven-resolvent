@@ -1,0 +1,36 @@
+id: C-e9bbcb6d7b2c5c04861fa5cd5f393581
+statement: Export 653829c8d9 records FiniteOrbit.checked_271 as checked for FiniteOrbit.obstruction
+  271 6 2 ⟨1609,650,243,860,1,1608⟩ ⟨1733,826,554,1336,1732,1732⟩ = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2d634815d2b351f8abfa969103a5323f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · FiniteOrbit.checked_271
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export 653829c8d9 records FiniteOrbit.checked_271 as checked for FiniteOrbit.obstruction
+        271 6 2 ⟨1609,650,243,860,1,1608⟩ ⟨1733,826,554,1336,1732,1732⟩ = true
+  provenance:
+    evidence_ids:
+    - E-2d634815d2b351f8abfa969103a5323f
+    source_ids:
+    - S-559b9144d1f55d288316b419cda1c211
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/last/audit.json / 271 / FiniteOrbit.checked_271 / 653829c8d96e9855e07f59b6c885c24791f8cefc6d33ad9ff097afd88e0b7f28
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

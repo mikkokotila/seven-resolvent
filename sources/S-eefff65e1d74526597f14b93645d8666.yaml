@@ -1,0 +1,9 @@
+id: S-eefff65e1d74526597f14b93645d8666
+kind: reasoning
+title: Isolated arithmetic exceptions for 114 · lines 29–113
+uri: null
+date: null
+locator: outputs/Isolated-114.md / lines 29–113 / 7325572e4b510581e18a96d9d2db311a4fcc2f8019410edd4545a691e9396018
+excerpt: the fixed-prime test uses intersections of constraints on the same exponent.
+  Nonempty lists taken separately need not intersect. No period in j follows.
+access: inspected

@@ -1,0 +1,12 @@
+id: R-764770025edf538b85738bd04b381aef
+from: C-b5ea2b7d399d557fbece30e761a854f9
+to: C-b692d9b1a63c58639d2a444bcae2c707
+reason: The collision inequality is the first step in removing the coefficient cutoff
+  for repeated coefficients.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-16683db8281659b789193ca09803b6ea
+- E-037d682a3ea05a56893c7e7b990a890a
+state: active

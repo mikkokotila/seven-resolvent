@@ -1,0 +1,15 @@
+id: E-ac656e16d8ec53b8baeeda8d5b0d951a
+kind: derivation
+summary: Lean and Nanoda establish the finite rectangle exclusions under their supplied
+  inputs. The underlying real bounds, global lattices and lifted roots are outside
+  that certificate.
+source_ids:
+- S-d8f54a0f3e0c56818534cfe28b6f3b60
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-4b09d3fd8a2953f68e30ab155ba44c52

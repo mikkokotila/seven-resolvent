@@ -1,0 +1,37 @@
+id: C-e19f7b1f42cb5dde9bcafc69b02769bf
+statement: The archive reports that writing z = bw, x−y = aw and u = −(x+y) after
+  ordering gives 4k = 4b³w³ − 3a²uw² − u³. Congruences force 3 ∣ a and 3 ∤ b.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-343d257498f458b78c0a3b3f2fa1a6ac
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Attributed written argument in the project notes. Its analytic and field-theoretic
+        steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Restrictions on rational quotients in sums of three integer cubes · lines
+      9–23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that writing z = bw, x−y = aw and u = −(x+y) after
+        ordering gives 4k = 4b³w³ − 3a²uw² − u³. Congruences force 3 ∣ a and 3 ∤ b.
+  provenance:
+    evidence_ids:
+    - E-343d257498f458b78c0a3b3f2fa1a6ac
+    source_ids:
+    - S-6a026eb63b4956eb8fc6ebd975d5d15a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-proof-notes.md / lines 9–23 / 5d47168dc8cc1b2016942765a91bef306ebaf93ef95ea9dbc96ef39a93dd7039
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

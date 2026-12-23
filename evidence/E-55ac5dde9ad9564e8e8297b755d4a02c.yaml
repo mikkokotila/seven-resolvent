@@ -1,0 +1,12 @@
+id: E-55ac5dde9ad9564e8e8297b755d4a02c
+kind: statement
+summary: All 53 files in Three-cubes-replay.zip have matching byte digests in the
+  supplied tree.
+source_ids:
+- S-f072dc6c75bc5adf9023a228fd740013
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-921a0374139851b3b0db012c8b93dcfc

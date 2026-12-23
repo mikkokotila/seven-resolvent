@@ -1,0 +1,9 @@
+id: S-96ed9778080b559ba032f6abee96b48a
+kind: reasoning
+title: Supplementary finite check · 21
+uri: null
+date: null
+locator: work/family/crosscheck.json / 21 / b0176b55f2d134ac13d9e9efab21a7ccc82f07d9df41c0a2771f285d1c803660
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+718*x-311*x*(x-1)-720)^2+(2+812*x-434*x*(x-1)-2)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

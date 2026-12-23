@@ -1,0 +1,12 @@
+id: S-93bfaa7995dc5082bdc86f7859a365d4
+kind: reasoning
+title: Lean export · UnitPlane.verify_all_exponents
+uri: null
+date: null
+locator: work/family/formal/audit.json / directions / UnitPlane.verify_all_exponents
+  / e902f27e64bdfaf0c45119a76195551e319cb8b643178220c6a9b84befba3790
+excerpt: 'Lean PASS, Nanoda PASS, 2495 declarations. The root is listed for directions.
+  Exact statement · ∀ {R : Type} [CommRing R] (x e : R), x^3=9*e → ∀ L : R →+ ℤ, L
+  1=0 → (L x % 3≠0 ∨ L (x^2) % 3≠0) → ∀ n m : ℕ, 0<n → 0<m → n%3≠m%3 → L ((1+x)^n)=0
+  → L ((1+x)^m)=0 → False'
+access: inspected

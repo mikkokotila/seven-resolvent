@@ -1,0 +1,12 @@
+id: R-0d696f82afa058178503d33c4d36f4f6
+from: C-479ce00131d3537dbdcf78f23daece96
+to: C-7d86a94836e35ef5bb6815230e63a36a
+reason: The prefix uses the disjoint interval 1–69 from the successive certificate
+  ranges.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-dcb837c586f050cbbd726ae9766e479b
+- E-68d43c414f335812acf58dce1871f75a
+state: active

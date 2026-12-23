@@ -1,0 +1,12 @@
+id: R-89d25f66598b55c0a8f72963a9ccaee0
+from: C-5275213712d151f08ae59f5729a6560c
+to: C-22eb52b44f2350b9aa376432faf1dc63
+reason: A quotient of two coordinates of an integral triple and a common denominator
+  of a rational point are different parameters. The rational-point escape does not
+  settle the quotient restriction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-20b2b56ff20f5e2da10bbdf577fded0a
+state: active

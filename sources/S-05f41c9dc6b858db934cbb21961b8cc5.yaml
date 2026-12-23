@@ -1,0 +1,9 @@
+id: S-05f41c9dc6b858db934cbb21961b8cc5
+kind: reasoning
+title: Supplementary finite check · 328
+uri: null
+date: null
+locator: work/roots114/crosscheck.json / 328 / 10f2fdc71cca56601974f9d9525282621cbf48da3ebc7173d5500e709fa273fe
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"chunks":[{"offset":0,"length":2,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+1379*(x-0)-1380)^2+(1+0*(x-0)-1480)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

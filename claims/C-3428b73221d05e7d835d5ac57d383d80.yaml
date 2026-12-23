@@ -1,0 +1,35 @@
+id: C-3428b73221d05e7d835d5ac57d383d80
+statement: The saved Problema response for wedge records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e1936634fb71555f9313e6731d0c649c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · wedge
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for wedge records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-e1936634fb71555f9313e6731d0c649c
+    source_ids:
+    - S-762229e741da5f57a479a7c717ac58e6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/wedge.proof.json / problem, answer and validity /
+        805a4009266a28aea982a145d2b004d6af2e588b29b30378f2708a6fa4c465f9
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,14 @@
+id: E-047378c84741588fa3883d42388868e0
+kind: derivation
+summary: for the selected plane the reduction gives v ≡ 2t modulo 57. The ideal of
+  v−tθ is the kernel of evaluation at 2 modulo 57, with θ³ + 12n²θ + 4b³ = 0.
+source_ids:
+- S-c46a078ed77a5b9e8146c26157ed8ab7
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-e2e6354aa7d852a6b0eb66139c661f15

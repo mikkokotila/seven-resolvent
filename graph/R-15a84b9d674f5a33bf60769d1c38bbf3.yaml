@@ -1,0 +1,11 @@
+id: R-15a84b9d674f5a33bf60769d1c38bbf3
+from: C-e32255724cce59b3819e5a1cc39e09b7
+to: C-b5ea2b7d399d557fbece30e761a854f9
+reason: The all-order statement for 114 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-5b9598deec0e5ce99dfb55cbf7604de3
+- E-16683db8281659b789193ca09803b6ea
+state: active

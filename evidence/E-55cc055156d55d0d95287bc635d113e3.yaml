@@ -1,0 +1,13 @@
+id: E-55cc055156d55d0d95287bc635d113e3
+kind: statement
+summary: An intermediate log in work/exc114/logs/156.log contains the following diagnostic
+  categories — runtime exception.
+source_ids:
+- S-f70856a815875282993ad8851f3b80bc
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-bba3d1287fb253499bbc490c88b7e972

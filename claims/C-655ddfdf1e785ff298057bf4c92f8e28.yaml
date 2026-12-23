@@ -1,0 +1,35 @@
+id: C-655ddfdf1e785ff298057bf4c92f8e28
+statement: The saved Problema response for quotient records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-da565c428e025414be7e6e7609ae65a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · quotient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for quotient records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-da565c428e025414be7e6e7609ae65a8
+    source_ids:
+    - S-6d545f5f4b1157fea5342dfcaa8d6371
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/extraction.soKz/quotient.proof.json / problem, answer and validity
+        / 3d239ee2f5e2aa4fd9c0f9dcb590938d13fd3916b17d2d0899b4e5c2286076ed
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

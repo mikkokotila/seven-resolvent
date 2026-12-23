@@ -1,0 +1,36 @@
+id: C-abb42e567cc6544b8ddb9923b5a5406c
+statement: The supplied collection identifies e32467b058a0b0f907c8ba42e69bfc337a4df713
+  as the source revision of nietslov.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fe31ec3dbb1e584a83d0ffcf14c37584
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This is snapshot attribution. It does not show that every experiment ran at
+        this revision.
+    observed: {}
+  outcome:
+    name: Archived implementation · nietslov
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The supplied collection identifies e32467b058a0b0f907c8ba42e69bfc337a4df713
+        as the source revision of nietslov.
+  provenance:
+    evidence_ids:
+    - E-fe31ec3dbb1e584a83d0ffcf14c37584
+    source_ids:
+    - S-3a47b1f0be7953fd9135949f49180198
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - README.md / Working files / 74a1522ef2ba71f40fab2e4bad4896375992ee1b07648cc602015f28bde7109d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

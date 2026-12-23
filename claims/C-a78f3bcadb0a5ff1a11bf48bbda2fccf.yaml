@@ -1,0 +1,37 @@
+id: C-a78f3bcadb0a5ff1a11bf48bbda2fccf
+statement: The archive reports that of 335 plane certificates, 301 exclude a principal
+  ideal in the specified order and 34 exclude a linear generator of a principal ideal.
+  They encode 306,523 signed factor relations.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ddddf00e0ea15a85a2013e96bf47533b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Verification record for restrictions on rational quotients · lines 78–89
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that of 335 plane certificates, 301 exclude a principal
+        ideal in the specified order and 34 exclude a linear generator of a principal
+        ideal. They encode 306,523 signed factor relations.
+  provenance:
+    evidence_ids:
+    - E-ddddf00e0ea15a85a2013e96bf47533b
+    source_ids:
+    - S-32b259b70dfe5fae91acc48206c4c819
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-verification.md / lines 78–89 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

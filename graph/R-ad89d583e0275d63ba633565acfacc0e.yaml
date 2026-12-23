@@ -1,0 +1,11 @@
+id: R-ad89d583e0275d63ba633565acfacc0e
+from: C-ed2a7c59abbe51d7b1ae16e7c789ac7e
+to: C-47aa226ba54a5cc1994f56597b77f0a5
+reason: The all-order statement for 975 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-6e9d9de9025459a1a4cc91a2dd955bbe
+- E-62bcc65c754653d2ba80f71c307e2d8c
+state: active

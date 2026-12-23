@@ -1,0 +1,39 @@
+id: C-42f0bd3d8c3b569bb1f2c8b706e794ac
+statement: The archive reports that in the remaining principal cases the digit criterion
+  characterizes the two-point possibility using the fundamental unit. It supplies
+  no uniform cutoff across the unbounded family.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-2716f11d372d5fb3815d8e5e704480a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. Attributed written argument in the project notes. Its analytic and
+        field-theoretic steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Irrationality of the 3-adic exponents for 114 · lines 299–347
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that in the remaining principal cases the digit criterion
+        characterizes the two-point possibility using the fundamental unit. It supplies
+        no uniform cutoff across the unbounded family.
+  provenance:
+    evidence_ids:
+    - E-2716f11d372d5fb3815d8e5e704480a7
+    source_ids:
+    - S-c14ca98df40c5b61af3083a3f822edb3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Roots-114.md / lines 299–347 / 421a8ddaaecea90d3f8fc9eafed627006d6beb1bb24954b7c6d78df8fd45aa1b
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

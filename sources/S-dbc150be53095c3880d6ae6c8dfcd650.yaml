@@ -1,0 +1,8 @@
+id: S-dbc150be53095c3880d6ae6c8dfcd650
+kind: reasoning
+title: Problema · critical
+uri: null
+date: null
+locator: work/family/critical.proof.json / problem, answer and validity / a66cc2b75c25c61f124e4f00d110584dce88fef7e944787c56655d43aeb211df
+excerpt: '{"problem":{"where":["polynomial",1,["sub",["pow",["add",5,["mul",2,["monomial",1]]],3],["mul",144,["add",1,["monomial",1]]]],["identity",["mul",["sub",["mul",2,["monomial",1]],1],["add",["add",["mul",4,["mul",["monomial",1],["monomial",1]]],["mul",32,["monomial",1]]],19]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

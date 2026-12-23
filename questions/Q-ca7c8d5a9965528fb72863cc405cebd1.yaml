@@ -1,0 +1,13 @@
+id: Q-ca7c8d5a9965528fb72863cc405cebd1
+question: Which exact claims are checked by work/next/tables/audit.json?
+claim_ids:
+- C-fe891dc9e24d5338820731adeef8eba6
+- C-69c62e36ba5d5fba97760f54630042a2
+- C-306d76151c735fe69e8dbfad0ae91539
+- C-c2988ba29dcb58c0a48aeefb3946a3f0
+- C-c9fd1f01949e505a83783b3a6fb82ca2
+- C-1a9e070023725f6190243d0d405cf833
+- C-2bf2004d0a215625b371425cf432f3b9
+- C-ff1731806c385525994a3789255afc6d
+- C-f28f91eb58815f798dfed5a4f1955b6c
+state: open

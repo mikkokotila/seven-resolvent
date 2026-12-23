@@ -1,0 +1,12 @@
+id: R-437ceb12da5b58de8ca6acc184853e99
+from: C-0c44a569d0955aa2911d065dbaadda20
+to: C-4f088a86bc8a58f1a724597910debb50
+reason: The named export supplies the formal component only. The source distinguishes
+  this checked scope from the rest of the written argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9530acc908d25fb5be502eb1cceb60c3
+- E-105db34644825ab18bbd82869e2b0923
+state: active

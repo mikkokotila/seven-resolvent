@@ -1,0 +1,11 @@
+id: R-83d7895a85b85819adc260dac3549469
+from: C-45888847bf9c54edb455537528d9b040
+to: C-71e176edd67a5a66b33aea3563446a14
+reason: Both engines tested the unrestricted signed equation for 633. Agreement between
+  search failures does not imply nonexistence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-c1718a65bedf5e53a4172ce2db3993b7
+state: active

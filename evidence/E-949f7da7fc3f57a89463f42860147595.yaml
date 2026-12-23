@@ -1,0 +1,14 @@
+id: E-949f7da7fc3f57a89463f42860147595
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 2596 declarations. The root is listed for line.
+  Exact statement · ∀ {K : Type} [Field K] (b c x y v w : K), (b ≠ 0 ∨ c ≠ 0) → b*y+c*x=0
+  → b*w+c*v=0 → x*w-v*y=0'
+source_ids:
+- S-302479ee6a885eef86755b367eb18403
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-a390aa7f305c5339837b8d5da1e7b166

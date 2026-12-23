@@ -1,0 +1,13 @@
+id: E-39514d0bd5305f7584a48d4a25b52c4a
+kind: derivation
+summary: a second set of auxiliary primes gives a separate check on the supplied data.
+source_ids:
+- S-0c7587073adf5d24b30fde2870caddff
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-d3881e040a3055f1af90a725f4a01fa8

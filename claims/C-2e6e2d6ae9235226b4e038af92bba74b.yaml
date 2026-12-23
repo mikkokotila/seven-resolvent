@@ -1,0 +1,35 @@
+id: C-2e6e2d6ae9235226b4e038af92bba74b
+statement: The saved Problema response for plane records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-75b2be30c742548c914429e1d4632f90
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · plane
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for plane records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-75b2be30c742548c914429e1d4632f90
+    source_ids:
+    - S-646fd8a79d4451739fe5a228adfaf92d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/plane.proof.json / problem, answer and validity /
+        399280a15c238df624ffe063a0112ad62c488d10528e4342383341f1218376fd
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,14 @@
+id: E-09456449490c564d8f2093b5130e708b
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 3126 declarations. The root is listed for quadratic.
+  Exact statement · ∀ (a b c x d : ℤ), |a| ≤ 2640 → |b| ≤ 2640 → |c| ≤ 2640 → (a ≠
+  0 ∨ b ≠ 0 ∨ c ≠ 0) → 0 < x → 0 < d → 62500*d ≤ 22*x → d^2 ≤ |a*(27*x+d)^2+b*(27*x+d)*x+c*x^2|'
+source_ids:
+- S-2cf5a70194d759f4ac7a203904ea6569
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-1944e9bab10b57b5bf2c2caafd79d092

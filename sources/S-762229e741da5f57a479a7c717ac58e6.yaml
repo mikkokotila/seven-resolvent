@@ -1,0 +1,9 @@
+id: S-762229e741da5f57a479a7c717ac58e6
+kind: reasoning
+title: Problema · wedge
+uri: null
+date: null
+locator: work/roots114/finalcheck/wedge.proof.json / problem, answer and validity
+  / 805a4009266a28aea982a145d2b004d6af2e588b29b30378f2708a6fa4c465f9
+excerpt: '{"problem":{"where":["polynomial",5,["sub",["mul",["monomial",0,1,0,0,0],["sub",["mul",["monomial",0,0,1,0,0],["monomial",0,0,0,0,1]],["monomial",0,0,0,1,0]]],["mul",["monomial",0,0,1,0,0],["sub",["mul",["monomial",0,1,0,0,0],["monomial",0,0,0,0,1]],["monomial",1,0,0,0,0]]]],["identity",["sub",["mul",["monomial",0,0,1,0,0],["monomial",1,0,0,0,0]],["mul",["monomial",0,0,0,1,0],["monomial",0,1,0,0,0]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

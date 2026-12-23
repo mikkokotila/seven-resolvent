@@ -1,0 +1,39 @@
+id: C-462afe3ac0d65f809168977a2a76bb3d
+statement: The archive reports that after swapping x and y, an integral difference
+  quotient for the seven has T in {0,3,…,66}. Translating by floor(T/2) gives 23 binary
+  cubic forms.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-747ec1c176b85cee9e6530801c368c7b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Attributed written argument in the project notes. Its analytic and field-theoretic
+        steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Restrictions on rational quotients in sums of three integer cubes · lines
+      156–165
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that after swapping x and y, an integral difference
+        quotient for the seven has T in {0,3,…,66}. Translating by floor(T/2) gives
+        23 binary cubic forms.
+  provenance:
+    evidence_ids:
+    - E-747ec1c176b85cee9e6530801c368c7b
+    source_ids:
+    - S-e1f037c45bc55c2fac7859d00bf55da2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-proof-notes.md / lines 156–165 / 5d47168dc8cc1b2016942765a91bef306ebaf93ef95ea9dbc96ef39a93dd7039
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

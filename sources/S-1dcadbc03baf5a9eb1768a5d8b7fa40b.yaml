@@ -1,0 +1,9 @@
+id: S-1dcadbc03baf5a9eb1768a5d8b7fa40b
+kind: reasoning
+title: Plane certificate · 96
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/96.json / certs/96.json and all335.log row
+  96 / 0f0385b6664a4690610285363a150757f03efbaf2e12cbe0df61174bc52e3132
+excerpt: '{"replay":"96 229825 1 825 828 principal, no linear generator","m":1,"basis":[3816222492672,-4242,2],"test":{"type":"split","row":{"q":3461,"roots":[789,3010,3123],"R":[2431,1821,3416],"U":[1049,232,829],"good":[]}}}'
+access: inspected

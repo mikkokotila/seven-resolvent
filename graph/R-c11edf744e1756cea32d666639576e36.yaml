@@ -1,0 +1,12 @@
+id: R-c11edf744e1756cea32d666639576e36
+from: C-e1412001eeac5bd69f88d5fd8202b49a
+to: C-717dcae76ff451afb8f48615ae2c6f07
+reason: Descent from a rational exponent needs extra conditions because powers can
+  discard first-power information.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-fdc38cd4948b556ca0f4d09ef819f4df
+- E-98248949011454f39b3353cc21f25bca
+state: active

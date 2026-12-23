@@ -1,0 +1,13 @@
+id: E-18f5b878340751f0857c46dd3630063a
+kind: derivation
+summary: At p = 61 the displayed coordinate ratios are (17,19). The supplied row gives
+  w = 13, R = 56 and R^((p−1)/3) = 47 modulo p.
+source_ids:
+- S-869b45f4ee0d57ce9e714706fd0ab5b0
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-8a8859f2cb3550f78d57800dd5f660ae

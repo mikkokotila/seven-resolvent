@@ -1,0 +1,10 @@
+id: S-c6454dc0cbab553488060bfcb4a556a9
+kind: reasoning
+title: Lean export · Corner114.checked_strip
+uri: null
+date: null
+locator: work/exc114/formal/audit.json / strip / Corner114.checked_strip / 60a4f09a1c914659d359990f263384dee2c003abc8f4604177aa82a741808b60
+excerpt: 'Lean PASS, Nanoda PASS, 3126 declarations. The root is listed for strip.
+  Exact statement · ∀ (A L D H p q j l u w : ℤ), 0 < q → p*u+q*w=1 → |A*j+D-L*l| ≤
+  H → ∃ h : ℤ, |(A*q-L*p)*j+q*D+L*h| ≤ q*H ∧ q ∣ j-h*u ∧ q*l=p*j-h'
+access: inspected

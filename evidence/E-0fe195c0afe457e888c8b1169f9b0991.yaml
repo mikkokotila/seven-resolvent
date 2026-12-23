@@ -1,0 +1,17 @@
+id: E-0fe195c0afe457e888c8b1169f9b0991
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 1880 declarations. The root is listed for rows1000.
+  Exact statement · ∀ t ∈ ([(9,3,[(3, 0), (6, 0), (3, 0), (3, 3)]),(16,1,[(12, 1),
+  (8, 0), (14, 2)]),(16,1,[(12, 1), (8, 0), (2, 2)]),(16,1,[(12, 1), (0, 0), (14,
+  2)]),(16,1,[(12, 1), (0, 0), (2, 2)]),(16,1,[(0, 1), (8, 0), (14, 2)]),(16,1,[(0,
+  1), (8, 0), (2, 2)]),(16,1,[(0, 1), (0, 0), (14, 2)]),(16,1,[(0, 1), (0, 0), (2,
+  2)])] : List Direction.Case), ∀ e : ℤ, ¬ Direction.works t.1 t.2.2 e'
+source_ids:
+- S-3b32bf20cf155505b6140365cc01a8ab
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-663e78aafefd5278b558566930787577

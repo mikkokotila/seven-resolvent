@@ -1,0 +1,12 @@
+id: R-a2ed59561777518cb8ad580b52e7a154
+from: C-2bb37e1ee83f54079cbc36f902a9ddb7
+to: C-f7bd44ba6ff958c48ed36bb12f97e33f
+reason: A digit cutoff excludes rational candidates only under the supplied numerator
+  and denominator bounds.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-18a7df850e4d5e7ebaa01f6aca0b599e
+- E-30e208a6f7ca52929d78d958ff4e3ab3
+state: active

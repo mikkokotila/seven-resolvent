@@ -1,0 +1,10 @@
+id: S-c3b8b576286c55f5a2fdfc8645803972
+kind: reasoning
+title: Supplementary finite check · 156
+uri: null
+date: null
+locator: work/exc114/crosscheck.json / 156 / e56bf26c5357518397bd634ff011da2f05d9e10b459ae67138017878a2de7c87
+excerpt: '{"first":{"assignment":2,"branches":[[0.5001804467469904,0.0007217869879612812],[0.0,1.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+672*(x-0)-128*(x-0)*(x-1)-1090)^2+(2+1440*(x-0)+214*(x-0)*(x-1)-1442)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

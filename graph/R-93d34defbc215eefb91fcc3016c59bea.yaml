@@ -1,0 +1,11 @@
+id: R-93d34defbc215eefb91fcc3016c59bea
+from: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+to: C-772c6ef928125dfdb14406a217fe3664
+reason: The initial size argument closes the interval below the approximation regime.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f6414eac82e5578f9d86c98cf8c212dc
+- E-15383844cf29573390aac5ced8fac0e8
+state: active

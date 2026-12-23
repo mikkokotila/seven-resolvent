@@ -1,0 +1,13 @@
+id: E-15383844cf29573390aac5ced8fac0e8
+kind: derivation
+summary: under a ≥ 69 b^(11/2), the range |w| ≤ 530a³ forces the integer 3a²u−4b³w
+  to vanish, contradicting the 3-adic valuation of k.
+source_ids:
+- S-0c3ff4e82c05573ea9467ea10277d7d6
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-772c6ef928125dfdb14406a217fe3664

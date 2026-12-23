@@ -1,0 +1,37 @@
+id: C-d8b3438b9f7c51e2ab8704bb2737daee
+statement: For the selected 114 plane j = 171, the archived 3-adic cross-check reports
+  no series zero.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ca225a19079d5afabe3c9ffb97d9beae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. This is an archived computation. The independent integer replay did
+        not recompute the 3-adic lifts.
+    observed: {}
+  outcome:
+    name: Enlarged orbit · 171
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the selected 114 plane j = 171, the archived 3-adic cross-check reports
+        no series zero.
+  provenance:
+    evidence_ids:
+    - E-ca225a19079d5afabe3c9ffb97d9beae
+    source_ids:
+    - S-646238fd82535b00be706e1385805a38
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/primitive-1-319.json / index 171 / 5fa5d9775b30acd15a207342966f974f35e12fd9e5e2422d708f3aad71afb4d2
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

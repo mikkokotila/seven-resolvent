@@ -1,0 +1,15 @@
+id: E-0cfd05a5597d53d2bcdb2871e8769811
+kind: derivation
+summary: under the stated reconstruction conditions a polynomial identity tests the
+  remaining candidate. If the plane is empty then every sufficiently large prime rejects
+  the finite list by this test.
+source_ids:
+- S-39f37d08169853ca976c69fc778977ff
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-1cb51cc4415b590bb01a0d411168b9e9

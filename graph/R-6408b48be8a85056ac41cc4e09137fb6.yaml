@@ -1,0 +1,12 @@
+id: R-6408b48be8a85056ac41cc4e09137fb6
+from: C-675b3b13cd325f78ada8fb29e34bada9
+to: C-1daee96cff5c51549471a5d0f58f32c2
+reason: This certificate excludes j = 98 within the declared consecutive interval.
+  The test applies only on that indexed plane.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-e1ff1e9c5fb05596a02a82e4f42c0c1c
+- E-1f0e8da3af155181bc425383c2fd3ad8
+state: active

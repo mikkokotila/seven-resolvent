@@ -1,0 +1,13 @@
+id: E-fe31ec3dbb1e584a83d0ffcf14c37584
+kind: statement
+summary: The supplied collection identifies e32467b058a0b0f907c8ba42e69bfc337a4df713
+  as the source revision of nietslov.
+source_ids:
+- S-3a47b1f0be7953fd9135949f49180198
+independent: false
+limitations:
+- This is snapshot attribution. It does not show that every experiment ran at this
+  revision.
+premise_claim_ids: []
+claim_ids:
+- C-abb42e567cc6544b8ddb9923b5a5406c

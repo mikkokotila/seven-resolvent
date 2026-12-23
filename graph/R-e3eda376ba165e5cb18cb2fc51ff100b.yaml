@@ -1,0 +1,12 @@
+id: R-e3eda376ba165e5cb18cb2fc51ff100b
+from: C-4b09d3fd8a2953f68e30ab155ba44c52
+to: C-da22829b828e5d399602bbe351cc35d1
+reason: This batch certifies a subset of the supplied rectangles, without verifying
+  the surrounding logarithm and lifting algorithms.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-ac656e16d8ec53b8baeeda8d5b0d951a
+- E-d6f4792039765723beb672f00f0f022b
+state: active

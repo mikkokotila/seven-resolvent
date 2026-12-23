@@ -1,0 +1,11 @@
+id: R-d270d7d008455e71baafeb670520caaa
+from: C-7a6359eb19c85016b3ac281cf21e70c4
+to: C-ac932fab7558518f965c568666fdd5ef
+reason: The group-specific bounds refine the maximum over possible formal directions.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e5a53f5e5359590e838495b3bd40321c
+- E-667ef062895e5660b6f77346d49950d0
+state: active

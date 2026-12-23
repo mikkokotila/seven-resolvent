@@ -1,0 +1,11 @@
+id: R-07a2143071b45a1cb42bf08222c56ff4
+from: C-a30c386dc32a5506b5455e58f8b023be
+to: C-8f22271f2b5b5c9bb7876113ca87cf48
+reason: The criterion describes when the upper bound of two is attained.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f791993f14235a38bf3337929dc3e613
+- E-9d108ecdab915735938f63e99ff7c29a
+state: active

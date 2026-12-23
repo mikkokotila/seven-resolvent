@@ -1,0 +1,9 @@
+id: S-113919f3b3c45fbfb4f3435e313355e5
+kind: reasoning
+title: Height and pair-sum screen · 732
+uri: null
+date: null
+locator: outputs/Three-cubes.md / Large pair sums / 732 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+excerpt: The 1989 per-normal rows are in the input metadata. D is the absolute pair
+  sum. Interval and offset domains overlap and their totals must stay separate.
+access: inspected

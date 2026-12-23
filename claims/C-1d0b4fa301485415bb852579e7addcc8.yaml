@@ -1,0 +1,33 @@
+id: C-1d0b4fa301485415bb852579e7addcc8
+statement: The moving identity output is empty. It supplies no certificate.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c21bca5e84b65ac0ae5acdcef507bf5b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Missing proof output. Other variants require their own checks.
+    observed: {}
+  outcome:
+    name: Empty output · moving
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The moving identity output is empty. It supplies no certificate.
+  provenance:
+    evidence_ids:
+    - E-c21bca5e84b65ac0ae5acdcef507bf5b
+    source_ids:
+    - S-6480cd7db667568abda29f752ba8372d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/moving.proof.json / e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

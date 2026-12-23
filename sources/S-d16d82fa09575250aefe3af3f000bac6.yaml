@@ -1,0 +1,10 @@
+id: S-d16d82fa09575250aefe3af3f000bac6
+kind: reasoning
+title: Supplementary finite check · 315
+uri: null
+date: null
+locator: work/actual114/crosscheck.json / 315 / b0a8a8e73e7f87662d3473446fe4af237375bcf6b9efd8f2ef9cc28bef265de0
+excerpt: '{"first":{"assignment":2,"branches":[[0.5001804467469904,0.0007217869879612812],[0.0,1.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+188*(x-0)+1018*(x-0)*(x-1)-2414)^2+(2+0*(x-0)+0*(x-0)*(x-1)-1950)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

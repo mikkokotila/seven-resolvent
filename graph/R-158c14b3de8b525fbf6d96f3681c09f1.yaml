@@ -1,0 +1,11 @@
+id: R-158c14b3de8b525fbf6d96f3681c09f1
+from: C-6603e61c2fcc512abfd7e2dd23a2cfb4
+to: C-bb04cdba48ea5566af526d0387b821af
+reason: The offset condition fixes the allowed bands for this row.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6973eccb526b5cebaea99ee90a2e830e
+- E-430c3aa463bc51058b2c3a57ae480116
+state: active

@@ -1,0 +1,11 @@
+id: R-76874f9324255aa3b8431cafa2c8aaaa
+from: C-479ce00131d3537dbdcf78f23daece96
+to: C-5275213712d151f08ae59f5729a6560c
+reason: A finite prefix cannot exhaust rational slopes with unbounded denominators.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-dcb837c586f050cbbd726ae9766e479b
+- E-20b2b56ff20f5e2da10bbdf577fded0a
+state: active

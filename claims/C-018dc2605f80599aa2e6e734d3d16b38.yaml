@@ -1,0 +1,36 @@
+id: C-018dc2605f80599aa2e6e734d3d16b38
+statement: An intermediate log in work/exc114/scan162.log contains the following diagnostic
+  categories — stack overflow.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7186cc13c2bd5cdc94ecd394be5a0d48
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · scan162.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/exc114/scan162.log contains the following
+        diagnostic categories — stack overflow.
+  provenance:
+    evidence_ids:
+    - E-7186cc13c2bd5cdc94ecd394be5a0d48
+    source_ids:
+    - S-0f7df223b3ce50609f1a912cd2223b70
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/scan162.log / 8e4891a7c12e873044c8311650686d8eff426dbc4f5cc621f8335cad2a388d2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

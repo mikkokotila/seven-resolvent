@@ -1,0 +1,12 @@
+id: E-5402923c4a775443915656e7ce472bbe
+kind: statement
+summary: All 114 files in Shortest-relations-replay.zip have matching byte digests
+  in the supplied tree.
+source_ids:
+- S-7349e3266cb251fa804ee56e3a1b3c22
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-72792d6adb9253f5907c9644f52e0aa9

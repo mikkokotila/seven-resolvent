@@ -1,0 +1,10 @@
+id: S-6f586ead82665c72be8101062a70de07
+kind: reasoning
+title: Supplementary finite check · 138
+uri: null
+date: null
+locator: work/tail114/crosscheck.json / 138 / 098b6c38524f9f131cce7b3730c36efa18092ffec0722a570aeb4c87517ad609
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+366*(x-0)+1069*(x-0)*(x-1)-368)^2+(2+0*(x-0)+0*(x-0)*(x-1)-3172)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

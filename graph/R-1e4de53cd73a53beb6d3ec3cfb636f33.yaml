@@ -1,0 +1,12 @@
+id: R-1e4de53cd73a53beb6d3ec3cfb636f33
+from: C-1d3c86df29cd5c76831f8763b6dc9017
+to: C-c45b60e3068056b28f79d8f068892b10
+reason: The polynomial certificate format scopes what the implementation can verify
+  about an identity. An absent output supplies no support.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f3cdd43f6d6e5169a2070df894ba28b3
+- E-ff9a6031275755d69078e0fec57482ba
+state: active

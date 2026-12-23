@@ -1,0 +1,36 @@
+id: C-b650004ba68b54748d0ff40ec46e2016
+statement: An intermediate log in work/next/minimal.log contains the following diagnostic
+  categories — Lean diagnostic.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e1d5d0bbae7f50a68d9fc22274c995ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · minimal.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/next/minimal.log contains the following diagnostic
+        categories — Lean diagnostic.
+  provenance:
+    evidence_ids:
+    - E-e1d5d0bbae7f50a68d9fc22274c995ff
+    source_ids:
+    - S-4933f20067c250baa25de7a17ffefb8c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/minimal.log / beccb59854a186fb2ad7a20bc3a17cdaa9a58a8bb70c0cd8c7d07b25f03401d6
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

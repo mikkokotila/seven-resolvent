@@ -1,0 +1,12 @@
+id: R-0042bdb29cfd5ed7b7f4518f6c8bb703
+from: C-a30095ea06f950b8a01d4222d8a05905
+to: C-5275213712d151f08ae59f5729a6560c
+reason: The unbounded denominators in the selected family evade the integral-quotient
+  reduction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3e8a6ca7db3f5862a2db3ecb36196597
+- E-20b2b56ff20f5e2da10bbdf577fded0a
+state: active

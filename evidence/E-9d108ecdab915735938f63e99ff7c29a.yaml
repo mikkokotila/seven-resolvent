@@ -1,0 +1,13 @@
+id: E-9d108ecdab915735938f63e99ff7c29a
+kind: derivation
+summary: each selected plane for 114 has at most two ordered integral solutions. The
+  field argument supplies hypotheses beyond the checked exponent lemma.
+source_ids:
+- S-aefb20ff061a57f58ec3e2fbde06ad3e
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-8f22271f2b5b5c9bb7876113ca87cf48

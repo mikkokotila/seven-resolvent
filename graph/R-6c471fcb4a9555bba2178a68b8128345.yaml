@@ -1,0 +1,12 @@
+id: R-6c471fcb4a9555bba2178a68b8128345
+from: C-2bb37e1ee83f54079cbc36f902a9ddb7
+to: C-2505c003f24958bf811731a371be0237
+reason: The bounded reconstruction check also covers the nine cases where power tests
+  automatically pass.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-18a7df850e4d5e7ebaa01f6aca0b599e
+- E-a9938c2b7c825f7d92a7892ff741c0e4
+state: active

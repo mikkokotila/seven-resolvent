@@ -1,0 +1,12 @@
+id: E-92ef6df3c9455ef8ba82da40fb5a81fa
+kind: statement
+summary: '{"problem":{"where":["polynomial",8,["mul",["sub",["monomial",1,0,0,0,0,0,0,0],["mul",["monomial",0,1,0,0,0,0,0,0],["monomial",0,0,1,0,0,0,0,0]]],["add",["monomial",0,0,0,1,0,0,0,0],["add",["mul",["monomial",0,0,0,0,1,0,0,0],["monomial",0,0,1,0,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1,0,0],["mul",["monomial",0,0,1,0,0,0,0,0],["monomial",0,0,1,0,0,0,0,0]]]]]],["identity",["sub",["add",["add",["mul",["monomial",1,0,0,0,0,0,0,0],["monomial",0,0,0,1,0,0,0,0]],["mul",["monomial",0,1,0,0,0,0,0,0],["mul",["monomial",0,0,0,0,0,1,0,0],["monomial",0,0,0,0,0,0,0,1]]]],["add",["mul",["add",["sub",["mul",["monomial",1,0,0,0,0,0,0,0],["monomial",0,0,0,0,1,0,0,0]],["mul",["monomial",0,1,0,0,0,0,0,0],["monomial",0,0,0,1,0,0,0,0]]],["mul",["monomial",0,1,0,0,0,0,0,0],["mul",["monomial",0,0,0,0,0,1,0,0],["monomial",0,0,0,0,0,0,1,0]]]],["monomial",0,0,1,0,0,0,0,0]],["mul",["sub",["mul",["monomial",1,0,0,0,0,0,0,0],["monomial",0,0,0,0,0,1,0,0]],["mul",["monomial",0,1,0,0,0,0,0,0],["monomial",0,0,0,0,1,0,0,0]]],["mul",["monomial",0,0,1,0,0,0,0,0],["monomial",0,0,1,0,0,0,0,0]]]]],["mul",["mul",["monomial",0,1,0,0,0,0,0,0],["monomial",0,0,0,0,0,1,0,0]],["add",["add",["pow",["monomial",0,0,1,0,0,0,0,0],3],["mul",["monomial",0,0,0,0,0,0,1,0],["monomial",0,0,1,0,0,0,0,0]]],["monomial",0,0,0,0,0,0,0,1]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+source_ids:
+- S-6b5cb157a73c5df9bc6c485dcbe3e646
+independent: false
+limitations:
+- Archived symbolic check within the recorded polynomial input. It cannot certify
+  the surrounding argument.
+premise_claim_ids: []
+claim_ids:
+- C-679f5c42dd045361829dd5ec6b5d2758

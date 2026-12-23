@@ -1,0 +1,14 @@
+id: E-a296a38ba5e154c694c155a250732461
+kind: derivation
+summary: only the specified exceptional local direction permits two roots. The derivative
+  restricts the slope at a multiple root and also constrains pairs of simple roots.
+source_ids:
+- S-7074e2eb975b5ab2981ce7d9940feb9a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-3e2b6a0ebc085b40b3cc5d262889b021

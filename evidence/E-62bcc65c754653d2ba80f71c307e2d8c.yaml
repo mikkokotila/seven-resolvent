@@ -1,0 +1,14 @@
+id: E-62bcc65c754653d2ba80f71c307e2d8c
+kind: derivation
+summary: z cannot divide x−y in any ordering for any of the seven. The large-quotient
+  proof and the finite Thue calculations are both needed.
+source_ids:
+- S-530b9b3a8a9a5722b1edf53b2a0d4990
+independent: false
+limitations:
+- For each of 114, 390, 627, 633, 732, 921 and 975, over signed integers and in every
+  ordering. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-47aa226ba54a5cc1994f56597b77f0a5

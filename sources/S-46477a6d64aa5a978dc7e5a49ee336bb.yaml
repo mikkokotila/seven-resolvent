@@ -1,0 +1,10 @@
+id: S-46477a6d64aa5a978dc7e5a49ee336bb
+kind: reasoning
+title: Supplementary finite check · 334
+uri: null
+date: null
+locator: work/roots114/crosscheck.json / 334 / 10f2fdc71cca56601974f9d9525282621cbf48da3ebc7173d5500e709fa273fe
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+1720*(x-0)-1040*(x-0)*(x-1)-1722)^2+(2+384*(x-0)+1204*(x-0)*(x-1)-3178)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

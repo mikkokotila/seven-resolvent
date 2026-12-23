@@ -1,0 +1,10 @@
+id: S-937431884c5b563f94ee0911627d54a2
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_195
+uri: null
+date: null
+locator: work/exc114/last/audit.json / 195 / FiniteOrbit.checked_195 / b2b5b721033470be8cf133d9c6cbec1546f8433ac0c294ec172b015dc87ccd74
+excerpt: Lean PASS, Nanoda PASS, 370 declarations. The root is listed for 195. Exact
+  statement · FiniteOrbit.obstruction 195 3 3 ⟨1951,1162,1759,1327,76,76⟩ ⟨1987,433,1779,426,1339,647⟩
+  = true
+access: inspected

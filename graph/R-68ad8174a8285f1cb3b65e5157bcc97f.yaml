@@ -1,0 +1,11 @@
+id: R-68ad8174a8285f1cb3b65e5157bcc97f
+from: C-589622f88a525818b622dae4d29aa5ca
+to: C-47aa226ba54a5cc1994f56597b77f0a5
+reason: The all-order statement for 633 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-f2e3c5f8593e5c48a1bd795b400edaea
+- E-62bcc65c754653d2ba80f71c307e2d8c
+state: active

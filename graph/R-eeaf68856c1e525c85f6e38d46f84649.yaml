@@ -1,0 +1,12 @@
+id: R-eeaf68856c1e525c85f6e38d46f84649
+from: C-0ed1bad186c253ed8d23b4f37cc524f4
+to: C-479ce00131d3537dbdcf78f23daece96
+reason: The first plane beyond the prefix still has a finite size exclusion. An all-height
+  exclusion would require more.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d80dd8fff7115bb9b1ee7a1416b15f4a
+- E-dcb837c586f050cbbd726ae9766e479b
+state: active

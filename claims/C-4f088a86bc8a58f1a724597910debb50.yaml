@@ -1,0 +1,36 @@
+id: C-4f088a86bc8a58f1a724597910debb50
+statement: Export 5a799769e8 records GapCheck.verified as checked for GapCheck.check
+  GapCheck.d = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-105db34644825ab18bbd82869e2b0923
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · GapCheck.verified
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export 5a799769e8 records GapCheck.verified as checked for GapCheck.check
+        GapCheck.d = true
+  provenance:
+    evidence_ids:
+    - E-105db34644825ab18bbd82869e2b0923
+    source_ids:
+    - S-710527dd16e05412812ef5a78efeba66
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/gap/finite/audit.json / gap / GapCheck.verified / 5a799769e879008348e4983868727c0397b522e836e11b47a33acc7deed22b62
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

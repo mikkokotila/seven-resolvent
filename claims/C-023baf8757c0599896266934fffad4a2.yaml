@@ -1,0 +1,37 @@
+id: C-023baf8757c0599896266934fffad4a2
+statement: The proposed paper focuses on the quotient bound and treats shortest relations
+  and the selected planes as extensions. It records a need to separate formal checks,
+  computation and written mathematics.
+class: decision
+uncertainty: medium
+evidence_ids:
+- E-6a1ef69d492c5b65a58e3abe5ed5411c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The Galley run stopped. Its seed and drafts are evidence of preparation only.
+    observed: {}
+  outcome:
+    name: Editorial scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The proposed paper focuses on the quotient bound and treats shortest relations
+        and the selected planes as extensions. It records a need to separate formal
+        checks, computation and written mathematics.
+  provenance:
+    evidence_ids:
+    - E-6a1ef69d492c5b65a58e3abe5ed5411c
+    source_ids:
+    - S-573eb106d3e85027b903cf075ec8db64
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-Galley-seed.md / 7de07e9d847fb335518b3523457158ea629539f3316822b182aa229ac5744673
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

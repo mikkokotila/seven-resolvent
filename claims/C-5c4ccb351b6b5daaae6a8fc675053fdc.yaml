@@ -1,0 +1,38 @@
+id: C-5c4ccb351b6b5daaae6a8fc675053fdc
+statement: The archive reports that the first 279 indices used 247900 signed relations.
+  There were 28 principal cases. The former 3-adic calculation alone left six simple
+  roots among those cases.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e3db6dc740985a9488d819cf0e47cb2b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. Earlier orbit and prefix only.
+    observed: {}
+  outcome:
+    name: Isolated arithmetic exceptions for 114 · lines 11–26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that the first 279 indices used 247900 signed relations.
+        There were 28 principal cases. The former 3-adic calculation alone left six
+        simple roots among those cases.
+  provenance:
+    evidence_ids:
+    - E-e3db6dc740985a9488d819cf0e47cb2b
+    source_ids:
+    - S-55b2a0e2e1a85b6ba20114fdfcc428f0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Isolated-114.md / lines 11–26 / 7325572e4b510581e18a96d9d2db311a4fcc2f8019410edd4545a691e9396018
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

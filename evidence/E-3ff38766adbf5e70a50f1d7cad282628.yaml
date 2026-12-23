@@ -1,0 +1,13 @@
+id: E-3ff38766adbf5e70a50f1d7cad282628
+kind: derivation
+summary: the divisors in the two exceptional ratios are bounded by 128 and 11264 respectively,
+  making the resulting lower bounds on |k| exceed 1000.
+source_ids:
+- S-b484e08e94535fc98a3451a889075ef6
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-8b736b3d91525ee5a2c65c4e4477cf51

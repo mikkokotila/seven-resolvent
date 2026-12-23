@@ -1,0 +1,9 @@
+id: S-a8af2a6d35c8566cbf52a02edc357e39
+kind: reasoning
+title: Problema · factor390
+uri: null
+date: null
+locator: work/galley/Shortest-relations/factor390.proof.json / problem, answer and
+  validity / 5313ac584685ca1b89b707859eee25d2333889e0d063dc7f49fcdbcee7fb6427
+excerpt: '{"problem":{"where":["polynomial",1,["sub",["add",["add",["pow",["add",["mul",1,["monomial",1]],90],3],["pow",["monomial",1],3]],1],["add",["add",["pow",["add",["mul",1,0],90],3],["pow",0,3]],1]],["identity",["mul",["sub",["monomial",1],0],["add",["mul",2,["add",["add",["pow",["monomial",1],2],["mul",0,["monomial",1]]],0]],["add",["mul",270,["add",["monomial",1],0]],24300]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

@@ -1,0 +1,15 @@
+id: E-fbddd8cd11535bc8a195f546990af5d5
+kind: derivation
+summary: for balanced data the stated sufficient precision using 3 alone is O(b¹²(1
+  + log b)¹¹) digits per index in the worst case. This gives no upper bound on the
+  indices themselves.
+source_ids:
+- S-7dea193579c550d1bf705d24c3523d69
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-867384445a4b55c4bce0b27bffa56b18

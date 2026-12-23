@@ -1,0 +1,9 @@
+id: S-9537c79f387b532c94f0b7ad2be96f40
+kind: reasoning
+title: A restriction on the difference of two bases · lines 169–171
+uri: null
+date: null
+locator: outputs/Quotients.md / lines 169–171 / 6a68075f930d9a518a23a99aeb94f703741d253b66d1962536474357a351966a
+excerpt: if z divides x+y then z divides k. For the seven, |(x+y)/z| ≤ 15, which reduces
+  the sum case to signed divisors of k and a fixed finite quotient set.
+access: inspected

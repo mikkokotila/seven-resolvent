@@ -1,0 +1,14 @@
+id: E-f201ec2f4eff531591930dc44ed94d90
+kind: derivation
+summary: the rank bounds exclude t = 1 at every index, a restriction the cited local
+  tests alone do not achieve.
+source_ids:
+- S-d1d20ff5417d59c3a89f24c4b85a6d09
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-480db23e7c4d55c58234ccc14dcc3b54

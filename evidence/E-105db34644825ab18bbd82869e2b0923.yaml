@@ -1,0 +1,13 @@
+id: E-105db34644825ab18bbd82869e2b0923
+kind: statement
+summary: Lean PASS, Nanoda PASS, 620 declarations. The root is listed for gap. Exact
+  statement · GapCheck.check GapCheck.d = true
+source_ids:
+- S-710527dd16e05412812ef5a78efeba66
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-4f088a86bc8a58f1a724597910debb50

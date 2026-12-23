@@ -1,0 +1,11 @@
+id: S-826ac71fcff3530591a7e70b463e381d
+kind: reasoning
+title: Lean export · Tandem.checked_rows191
+uri: null
+date: null
+locator: work/iso114/group1/audit.json / rows191 / Tandem.checked_rows191 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+excerpt: Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for rows191.
+  Exact statement · Tandem.covers 191 227 2 ⟨36,58,133⟩ ⟨166,15,73⟩ ⟨189,61,52⟩ [1]
+  = true ∧ Tandem.covers 191 557 2 ⟨101,218,238⟩ ⟨488,54,283⟩ ⟨366,351,230⟩ [0] =
+  true
+access: inspected

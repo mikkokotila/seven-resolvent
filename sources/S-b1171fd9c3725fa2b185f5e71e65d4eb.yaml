@@ -1,0 +1,8 @@
+id: S-b1171fd9c3725fa2b185f5e71e65d4eb
+kind: reasoning
+title: Problema · branch
+uri: null
+date: null
+locator: work/global114/branch.proof.json / problem, answer and validity / 49bb688935a250d782070b5abc86b3dd4c9ed4543f65493727df815a1ab01fd3
+excerpt: '{"problem":{"where":["polynomial",1,["sub",["mul",["mul",["monomial",1],["add",["monomial",1],399]],["mul",6,["add",["pow",["monomial",1],5],["mul",11664,["pow",["add",["monomial",1],399],5]]]]],["mul",["mul",6,["add",["monomial",1],399]],["add",["pow",["monomial",1],6],["mul",11664,["pow",["add",["monomial",1],399],6]]]]],["identity",["mul",-27923616,["pow",["add",["monomial",1],399],6]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

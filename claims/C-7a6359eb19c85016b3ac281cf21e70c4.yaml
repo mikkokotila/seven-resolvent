@@ -1,0 +1,38 @@
+id: C-7a6359eb19c85016b3ac281cf21e70c4
+statement: The archive reports that the formal fraction bounds depend on the group
+  at 17 and the direction at 3. The 1/48 maximum occurs for C272 and C307 with active
+  direction at 3. The corresponding zero-direction bound is 1/144.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-e5a53f5e5359590e838495b3bd40321c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. The denominators count ambient group elements, not probabilities.
+    observed: {}
+  outcome:
+    name: Actual generators on the rational planes for 114 · lines 110–129
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that the formal fraction bounds depend on the group
+        at 17 and the direction at 3. The 1/48 maximum occurs for C272 and C307 with
+        active direction at 3. The corresponding zero-direction bound is 1/144.
+  provenance:
+    evidence_ids:
+    - E-e5a53f5e5359590e838495b3bd40321c
+    source_ids:
+    - S-68fb6a1bcc2250ad8881b6e1c71af007
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Actual-generators-114.md / lines 110–129 / bfa5be5518469348473757da44090bbf22fc7ad6fb9f362dc863ccd6cc5dd23b
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

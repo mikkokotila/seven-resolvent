@@ -1,0 +1,10 @@
+id: S-5299b84c470e503191fd17a90b30eeec
+kind: reasoning
+title: Seven sums of three signed cubes · lines 20–37
+uri: null
+date: null
+locator: outputs/Three-cubes.md / lines 20–37 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+excerpt: the interval scan covers 185185185185185186 ≤ D ≤ 185185185195185185 with
+  |z| < 64D, D = |x+y|. It counts 32,497,865 cube roots and 30,183 square tests across
+  the seven.
+access: inspected

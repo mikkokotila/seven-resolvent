@@ -1,0 +1,12 @@
+id: R-e3a45cd41ab450fb83f80f04206cafe3
+from: C-e6b2ffc080ee5bd5ad838c8247097197
+to: C-c67d9ddbb702587bb1e7921903628c66
+reason: The boundary count is an input to the conditional argument about exceptional
+  curves.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-818f0af1f00854f2bf22b8061623cbb1
+- E-667c8a137f2151cbbb9e602b670408cc
+state: active

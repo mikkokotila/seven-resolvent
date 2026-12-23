@@ -1,0 +1,13 @@
+id: E-f70b46400e225e6e8cd8fd4e21a562a0
+kind: statement
+summary: Lean PASS, Nanoda PASS, 472 declarations. The root is listed for local. Exact
+  statement · FiniteOrbit.residues = true
+source_ids:
+- S-9a66d7a11337587badc27aa60ab72f93
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-e3fdb68d43ee590c8a7fff115fe82c41

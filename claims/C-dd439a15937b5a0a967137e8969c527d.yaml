@@ -1,0 +1,36 @@
+id: C-dd439a15937b5a0a967137e8969c527d
+statement: An intermediate log in work/exc114/logs/198.log contains the following
+  diagnostic categories — runtime exception, stack overflow.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-53fe0878812c526ab82068add5d1af34
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · 198.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/exc114/logs/198.log contains the following
+        diagnostic categories — runtime exception, stack overflow.
+  provenance:
+    evidence_ids:
+    - E-53fe0878812c526ab82068add5d1af34
+    source_ids:
+    - S-8176d508bd3655bd9febef79a415c0eb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/logs/198.log / 38d97caad9e8f5a4edf1b0683b405482dad4123bc77a5e70847e6bbd15a5ea2e
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

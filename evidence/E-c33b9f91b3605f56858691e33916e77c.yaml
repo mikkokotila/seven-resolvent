@@ -1,0 +1,13 @@
+id: E-c33b9f91b3605f56858691e33916e77c
+kind: statement
+summary: An intermediate log in work/family/cross-smoke.log contains the following
+  diagnostic categories — runtime exception.
+source_ids:
+- S-34c5a9e6cea55d15815c468cb3acbf17
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-69a0a7440d6156e988c23157f0a7c859

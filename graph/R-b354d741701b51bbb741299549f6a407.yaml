@@ -1,0 +1,12 @@
+id: R-b354d741701b51bbb741299549f6a407
+from: C-355451bf47955998a61b8dcf71675550
+to: C-e2a1f8c19cbb5910a3dad6798422110e
+reason: These are the certificate counts for the historical stage before the last
+  16 planes.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e37d1de58e6d54f68fa14f4e1ac3243b
+- E-eaa714a9757d576d80fd166c5ab84b45
+state: active

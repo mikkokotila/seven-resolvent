@@ -1,0 +1,37 @@
+id: C-7be748c7993d59e1883277ee0200c39e
+statement: For the selected 114 plane j = 9, the archived 3-adic cross-check reports
+  failed cube extraction.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3ae5127942bb5518a6d53efd8fca1492
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. This is an archived computation. The independent integer replay did
+        not recompute the 3-adic lifts.
+    observed: {}
+  outcome:
+    name: Enlarged orbit · 9
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the selected 114 plane j = 9, the archived 3-adic cross-check reports
+        failed cube extraction.
+  provenance:
+    evidence_ids:
+    - E-3ae5127942bb5518a6d53efd8fca1492
+    source_ids:
+    - S-5c198ea060635cf395eaa291c2b448b4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/primitive-1-319.json / index 9 / 5fa5d9775b30acd15a207342966f974f35e12fd9e5e2422d708f3aad71afb4d2
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,15 @@
+id: E-8961022044a459a28fd6c3516c4b6a8f
+kind: derivation
+summary: given the least principal power in the maximal order, a balanced generator
+  and a fundamental unit, O(log b) base-3 digits leave at most one integer candidate
+  per root. This is a candidate bound for one plane.
+source_ids:
+- S-139d7edbbe2a59f68880d83b394f6f45
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-de0b50f346415da9a8068377a66ef9bb

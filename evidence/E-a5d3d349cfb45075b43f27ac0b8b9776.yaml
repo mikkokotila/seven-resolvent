@@ -1,0 +1,12 @@
+id: E-a5d3d349cfb45075b43f27ac0b8b9776
+kind: statement
+summary: All 569 files in Isolated-114-replay.zip have matching byte digests in the
+  supplied tree.
+source_ids:
+- S-811b8341b0155aa098067c89b6cd7c1a
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-bb982b7ea347506fb65deab47310871c

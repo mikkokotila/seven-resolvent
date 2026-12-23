@@ -1,0 +1,39 @@
+id: C-1944e9bab10b57b5bf2c2caafd79d092
+statement: 'Export 60a4f09a1c records Corner114.checked_quadratic as checked for ∀
+  (a b c x d : ℤ), |a| ≤ 2640 → |b| ≤ 2640 → |c| ≤ 2640 → (a ≠ 0 ∨ b ≠ 0 ∨ c ≠ 0)
+  → 0 < x → 0 < d → 62500*d ≤ 22*x → d^2 ≤ |a*(27*x+d)^2+b*(27*x+d)*x+c*x^2|'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-09456449490c564d8f2093b5130e708b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Corner114.checked_quadratic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export 60a4f09a1c records Corner114.checked_quadratic as checked for
+        ∀ (a b c x d : ℤ), |a| ≤ 2640 → |b| ≤ 2640 → |c| ≤ 2640 → (a ≠ 0 ∨ b ≠ 0 ∨
+        c ≠ 0) → 0 < x → 0 < d → 62500*d ≤ 22*x → d^2 ≤ |a*(27*x+d)^2+b*(27*x+d)*x+c*x^2|'
+  provenance:
+    evidence_ids:
+    - E-09456449490c564d8f2093b5130e708b
+    source_ids:
+    - S-2cf5a70194d759f4ac7a203904ea6569
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/formal/audit.json / quadratic / Corner114.checked_quadratic /
+        60a4f09a1c914659d359990f263384dee2c003abc8f4604177aa82a741808b60
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

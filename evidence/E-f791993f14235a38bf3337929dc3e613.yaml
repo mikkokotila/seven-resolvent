@@ -1,0 +1,16 @@
+id: E-f791993f14235a38bf3337929dc3e613
+kind: derivation
+summary: with P = 12n², Q = 4b³, the two-point criterion asks for an integral expansion
+  ε^h = A+Bθ+Cθ², 1 ≤ h < K*, of a fundamental unit power in the stated order, with
+  g = gcd(|B|,|C|) > 0 and |B³+PBC²+QC³| = 57g³. K* is the index-dependent bound from
+  section 4.
+source_ids:
+- S-f8d8ab059fff5058a1e8f3d66bac2e13
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-a30c386dc32a5506b5455e58f8b023be

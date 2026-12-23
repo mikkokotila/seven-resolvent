@@ -1,0 +1,9 @@
+id: S-2a7b6df05be158178c1029589a9125c0
+kind: reasoning
+title: Supplementary finite check · 322
+uri: null
+date: null
+locator: work/roots114/crosscheck.json / 322 / 10f2fdc71cca56601974f9d9525282621cbf48da3ebc7173d5500e709fa273fe
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"chunks":[{"offset":0,"length":2,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+1991*(x-0)-1992)^2+(1+0*(x-0)-2272)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

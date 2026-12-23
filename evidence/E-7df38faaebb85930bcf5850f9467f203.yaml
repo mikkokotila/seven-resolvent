@@ -1,0 +1,13 @@
+id: E-7df38faaebb85930bcf5850f9467f203
+kind: statement
+summary: An intermediate log in work/tail114/slice-5.log contains the following diagnostic
+  categories — runtime exception.
+source_ids:
+- S-890fefda8a4b5abb8cc65e3214a2d005
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-92e4e8c13f7c563bbbf459fabda49533

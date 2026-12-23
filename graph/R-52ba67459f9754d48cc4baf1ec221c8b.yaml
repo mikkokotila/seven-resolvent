@@ -1,0 +1,12 @@
+id: R-52ba67459f9754d48cc4baf1ec221c8b
+from: C-b5ea2b7d399d557fbece30e761a854f9
+to: C-19db82a11b165d31b6e528dc5135ec76
+reason: The exhibited shortest normal for 870 has distinct coefficients. The necessary
+  restriction can hold in a represented case.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-16683db8281659b789193ca09803b6ea
+- E-16956d75e779592fb5d776f4d72dc1cc
+state: active

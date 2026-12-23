@@ -1,0 +1,10 @@
+id: S-f11323ca36a05c7396ed60897624f305
+kind: reasoning
+title: Seven sums of three signed cubes · lines 38–42
+uri: null
+date: null
+locator: outputs/Three-cubes.md / lines 38–42 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+excerpt: Nietslov left all unrestricted inputs unknown and certified finite counts.
+  FAQE supplied witnesses for 42 of 60 mod-seven cases. Counting determined the 18
+  empty cases. The Adynatos projection export has 3,704 declarations.
+access: inspected

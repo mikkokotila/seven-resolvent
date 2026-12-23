@@ -1,0 +1,36 @@
+id: C-69a0a7440d6156e988c23157f0a7c859
+statement: An intermediate log in work/family/cross-smoke.log contains the following
+  diagnostic categories — runtime exception.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c33b9f91b3605f56858691e33916e77c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · cross-smoke.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/family/cross-smoke.log contains the following
+        diagnostic categories — runtime exception.
+  provenance:
+    evidence_ids:
+    - E-c33b9f91b3605f56858691e33916e77c
+    source_ids:
+    - S-34c5a9e6cea55d15815c468cb3acbf17
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/cross-smoke.log / 79ca46e1a606477a960e8845845abe177372039ad5a3d80737a917c19ca76538
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

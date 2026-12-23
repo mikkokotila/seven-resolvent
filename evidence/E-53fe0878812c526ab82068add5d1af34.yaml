@@ -1,0 +1,13 @@
+id: E-53fe0878812c526ab82068add5d1af34
+kind: statement
+summary: An intermediate log in work/exc114/logs/198.log contains the following diagnostic
+  categories — runtime exception, stack overflow.
+source_ids:
+- S-8176d508bd3655bd9febef79a415c0eb
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-dd439a15937b5a0a967137e8969c527d

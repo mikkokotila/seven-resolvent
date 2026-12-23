@@ -1,0 +1,14 @@
+id: E-6d4223f9f5e155c8ba57c383124e1c2a
+kind: derivation
+summary: a rank-one unit orbit bounds the number of ordered points by two at each
+  index, without proving that the orbit contains a point.
+source_ids:
+- S-cb0a3dd91b5f5f60abff9601b8dff672
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-a4ec532a86555fe1bd58db24dc2d838c

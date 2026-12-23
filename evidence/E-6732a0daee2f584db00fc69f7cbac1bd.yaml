@@ -1,0 +1,11 @@
+id: E-6732a0daee2f584db00fc69f7cbac1bd
+kind: derivation
+summary: the plane test recovers (−134,−77,142) for 651 with 3x+4y+5z = 0.
+source_ids:
+- S-fc5943351a76542f9719f738be10bef8
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-7d9fee919a6d55119fd897face660f00

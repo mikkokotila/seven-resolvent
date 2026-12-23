@@ -1,0 +1,12 @@
+id: R-57826c878cd051bab39da3d7ef41e72e
+from: C-023baf8757c0599896266934fffad4a2
+to: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+reason: The stopped project selected the large-quotient result as its central proposed
+  argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6a1ef69d492c5b65a58e3abe5ed5411c
+- E-f6414eac82e5578f9d86c98cf8c212dc
+state: active

@@ -1,0 +1,36 @@
+id: C-2add439d7cd65dafaf5e4262bb41914a
+statement: An intermediate log in work/family/discover-53.log contains the following
+  diagnostic categories — stack overflow.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9cd3785ed51f59ff9fce2f5f6ff53fa6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · discover-53.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/family/discover-53.log contains the following
+        diagnostic categories — stack overflow.
+  provenance:
+    evidence_ids:
+    - E-9cd3785ed51f59ff9fce2f5f6ff53fa6
+    source_ids:
+    - S-fc3b36ab3d0652bc8785d1e616b5ee11
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/discover-53.log / ba8874b0a590c642def6aa6924e8d7779543b860941bbc29e0936a1126788f70
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

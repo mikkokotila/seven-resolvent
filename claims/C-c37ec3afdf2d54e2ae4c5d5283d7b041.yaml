@@ -1,0 +1,36 @@
+id: C-c37ec3afdf2d54e2ae4c5d5283d7b041
+statement: The saved Problema response for factor390 records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1bb423f10df95294ac9cda9d1fc1bae4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · factor390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for factor390 records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-1bb423f10df95294ac9cda9d1fc1bae4
+    source_ids:
+    - S-a8af2a6d35c8566cbf52a02edc357e39
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/Shortest-relations/factor390.proof.json / problem, answer and
+        validity / 5313ac584685ca1b89b707859eee25d2333889e0d063dc7f49fcdbcee7fb6427
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

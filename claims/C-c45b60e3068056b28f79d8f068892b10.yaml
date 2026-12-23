@@ -1,0 +1,36 @@
+id: C-c45b60e3068056b28f79d8f068892b10
+statement: The supplied collection identifies 652ce69c8d83720d1fc515d5e4fcf06de184697b
+  as the source revision of problema.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ff9a6031275755d69078e0fec57482ba
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This is snapshot attribution. It does not show that every experiment ran at
+        this revision.
+    observed: {}
+  outcome:
+    name: Archived implementation · problema
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The supplied collection identifies 652ce69c8d83720d1fc515d5e4fcf06de184697b
+        as the source revision of problema.
+  provenance:
+    evidence_ids:
+    - E-ff9a6031275755d69078e0fec57482ba
+    source_ids:
+    - S-e36c08a2e5c45f1b86c086e6f9c64fca
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - README.md / Working files / 74a1522ef2ba71f40fab2e4bad4896375992ee1b07648cc602015f28bde7109d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

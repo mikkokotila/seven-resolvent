@@ -1,0 +1,9 @@
+id: S-bd48e22a6a895b97a1e4bed170de4770
+kind: reasoning
+title: Problema · interpolate
+uri: null
+date: null
+locator: work/iso114/extraction.soKz/interpolate.proof.json / problem, answer and
+  validity / 5126b0b22cd4b4aff460c7d40f895eb71c2058368715918f9cf2c83f66e023ec
+excerpt: '{"problem":{"where":["polynomial",6,["add",["mul",["add",["monomial",0,0,0,1,0,0],["add",["mul",["monomial",0,0,0,0,1,0],["monomial",1,0,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1],["mul",["monomial",1,0,0,0,0,0],["monomial",1,0,0,0,0,0]]]]],["sub",["monomial",0,1,0,0,0,0],["monomial",0,0,1,0,0,0]]],["add",["mul",["add",["monomial",0,0,0,1,0,0],["add",["mul",["monomial",0,0,0,0,1,0],["monomial",0,1,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1],["mul",["monomial",0,1,0,0,0,0],["monomial",0,1,0,0,0,0]]]]],["sub",["monomial",0,0,1,0,0,0],["monomial",1,0,0,0,0,0]]],["mul",["add",["monomial",0,0,0,1,0,0],["add",["mul",["monomial",0,0,0,0,1,0],["monomial",0,0,1,0,0,0]],["mul",["monomial",0,0,0,0,0,1],["mul",["monomial",0,0,1,0,0,0],["monomial",0,0,1,0,0,0]]]]],["sub",["monomial",1,0,0,0,0,0],["monomial",0,1,0,0,0,0]]]]],["identity",["mul",["monomial",0,0,0,0,0,1],["mul",["sub",["monomial",1,0,0,0,0,0],["monomial",0,1,0,0,0,0]],["mul",["sub",["monomial",1,0,0,0,0,0],["monomial",0,0,1,0,0,0]],["sub",["monomial",0,1,0,0,0,0],["monomial",0,0,1,0,0,0]]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

@@ -1,0 +1,36 @@
+id: C-a4edb51ea48851cd914b996a3feaf4be
+statement: The saved Problema response for precision records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-684160ea224e53b2ba75b02590cedf40
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · precision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for precision records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-684160ea224e53b2ba75b02590cedf40
+    source_ids:
+    - S-5e7bd3b7661e5b349ea0f6e4f07db820
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/extraction.1Q6W/precision.proof.json / problem, answer and
+        validity / 307b913cf28d86b8b79f213fb8a6814178432e6b0aa07d88ce3ea4e14931b545
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

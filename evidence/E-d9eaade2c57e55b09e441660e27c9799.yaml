@@ -1,0 +1,13 @@
+id: E-d9eaade2c57e55b09e441660e27c9799
+kind: statement
+summary: '{"orbit":{"m":9,"s":2,"scale":3,"V":[2728,13853,4502],"steps":[],"roots":[],"reason":"cube","failed":1},"threshold":null,"character":null}'
+source_ids:
+- S-0c0f1a77c146595fb88c03a71bbea735
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. This is an archived computation. The independent integer replay did not recompute
+  the 3-adic lifts.
+premise_claim_ids: []
+claim_ids:
+- C-a450ca3808fe59adbac0dc18fbdfef38

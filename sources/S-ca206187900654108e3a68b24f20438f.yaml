@@ -1,0 +1,9 @@
+id: S-ca206187900654108e3a68b24f20438f
+kind: reasoning
+title: Supplementary finite check · 312
+uri: null
+date: null
+locator: work/actual114/crosscheck.json / 312 / b0a8a8e73e7f87662d3473446fe4af237375bcf6b9efd8f2ef9cc28bef265de0
+excerpt: '{"first":{"assignment":0,"branches":[[1.0,0.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"chunks":[{"offset":0,"length":2,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+1775*(x-0)-1)^2+(1+3635*(x-0)-3636)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

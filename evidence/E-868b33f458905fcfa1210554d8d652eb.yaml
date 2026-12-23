@@ -1,0 +1,12 @@
+id: E-868b33f458905fcfa1210554d8d652eb
+kind: statement
+summary: The archived PARI and control logs include T = 36. The coefficient expansion
+  and the control substitution were checked during import.
+source_ids:
+- S-e45ce9466e1752c185110ac9c51c20eb
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-79a933e1c9175ebc8b00da84e97dc719

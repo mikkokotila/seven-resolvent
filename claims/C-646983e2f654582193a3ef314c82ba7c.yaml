@@ -1,0 +1,34 @@
+id: C-646983e2f654582193a3ef314c82ba7c
+statement: The saved Problema response for offset records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-34586ad499a85ab8b560d31435fa34e5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · offset
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for offset records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-34586ad499a85ab8b560d31435fa34e5
+    source_ids:
+    - S-eadd35218dd55f74a89167002f3387ac
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/offset.proof.json / problem, answer and validity / cd87838b3bc677c9c22ddc14e4f7578b935694d3578985008c7a75422acb167a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

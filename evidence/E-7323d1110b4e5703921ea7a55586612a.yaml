@@ -1,0 +1,13 @@
+id: E-7323d1110b4e5703921ea7a55586612a
+kind: statement
+summary: An intermediate log in work/planes20.log contains the following diagnostic
+  categories — runtime exception, stack overflow.
+source_ids:
+- S-f1504f7f09635342bf752a94a4897939
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-f1e53f956c5657b1a14d6f8cf2ec44f2

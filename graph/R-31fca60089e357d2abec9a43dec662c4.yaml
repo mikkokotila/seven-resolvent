@@ -1,0 +1,11 @@
+id: R-31fca60089e357d2abec9a43dec662c4
+from: C-cdd286a211d5532d8e92d587794239c0
+to: C-38f3f0783c9c53719557736b74b6a67c
+reason: The all-order statement for 390 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-0f1e79b3d05454fe9a81d4e85f9c8b0f
+- E-e083f3753cf855988da35491023a7544
+state: active

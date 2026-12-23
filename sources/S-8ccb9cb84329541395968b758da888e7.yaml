@@ -1,0 +1,10 @@
+id: S-8ccb9cb84329541395968b758da888e7
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_15
+uri: null
+date: null
+locator: work/family/orbits/audit.json / 15 / FiniteOrbit.checked_15 / ae0ac57d42a24c79a1b4f733cf4881b834fc85dc75252f9729ccba4613bfdffa
+excerpt: Lean PASS, Nanoda PASS, 470 declarations. The root is listed for 15. Exact
+  statement · FiniteOrbit.obstruction 15 1332 2 ⟨757,352,708,365,1,756⟩ ⟨761,228,155,603,760,1⟩
+  = true
+access: inspected

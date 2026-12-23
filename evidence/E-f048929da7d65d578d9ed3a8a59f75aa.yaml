@@ -1,0 +1,15 @@
+id: E-f048929da7d65d578d9ed3a8a59f75aa
+kind: derivation
+summary: among 335 enlarged orbits, cube extraction fails in 82 and the series has
+  no zero in 175. Each of the remaining 78 has one simple root. All 12 series in the
+  exceptional direction have no zero.
+source_ids:
+- S-3a6e4b0690205d5483cd3365dd387b7a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-96be205748ea563db028a1e8f36b2e60

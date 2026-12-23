@@ -1,0 +1,34 @@
+id: C-a5b525ff79655c14a172053e5b251d08
+statement: The saved Problema response for norm records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c2dd2584adbb5af185d188378ffd4c80
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · norm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for norm records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-c2dd2584adbb5af185d188378ffd4c80
+    source_ids:
+    - S-7301eb1cd3f45ffda085be1eeec1d3be
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/norm.proof.json / problem, answer and validity / 42317f0082fcc741e2a897f9cbacd71c31e39bbe87f9a7b5eee2cef29ddf0764
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,13 @@
+id: E-2f02bb565b7f511880c79dc0e8712d8c
+kind: derivation
+summary: the denominator construction uses 27^n lcm(1,…,4n+1) for the tail. The geometric
+  comparison uses a different bound, 3·1800^n, for n ≥ 19.
+source_ids:
+- S-14f8a079d7725505a1809941596f443e
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-31cbb2629e205532b57002cd0a3cc36d

@@ -1,0 +1,9 @@
+id: S-b062a2046568515491d00a036f237efe
+kind: reasoning
+title: Problema · substitution
+uri: null
+date: null
+locator: work/family/release/substitution.proof.json / problem, answer and validity
+  / e8b5e526e7b8d289863d956ca75a563dd7d769c27ac1cb7889157cf091fa268d
+excerpt: '{"problem":{"where":["polynomial",4,["add",["add",["pow",["add",["monomial",1,0,0,0],["mul",2,["mul",["monomial",0,1,0,0],["monomial",0,0,0,1]]]],3],["pow",["sub",["monomial",1,0,0,0],["mul",2,["mul",["monomial",0,1,0,0],["monomial",0,0,0,1]]]],3]],["pow",["mul",2,["mul",["monomial",0,0,1,0],["monomial",0,0,0,1]]],3]],["identity",["mul",2,["add",["add",["pow",["monomial",1,0,0,0],3],["mul",["mul",12,["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]]],["mul",["monomial",1,0,0,0],["mul",["monomial",0,0,0,1],["monomial",0,0,0,1]]]]],["mul",["mul",4,["pow",["monomial",0,0,1,0],3]],["pow",["monomial",0,0,0,1],3]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

@@ -1,0 +1,14 @@
+id: E-3ba1dadd9fee5ea7be9fe3efc46b2b94
+kind: derivation
+summary: an ideal of index 57 in the specified cubic order is a necessary starting
+  point for the linear generator problem.
+source_ids:
+- S-bdba631e661f5d359971250305f7e2b4
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-f4496c410d5d552fb78e861d8e0f868f

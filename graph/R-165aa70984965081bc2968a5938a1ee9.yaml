@@ -1,0 +1,12 @@
+id: R-165aa70984965081bc2968a5938a1ee9
+from: C-33c4a7b6a4685e8ca8bb8626521a971c
+to: C-c2ca87e4737250b28da0c270c71719d0
+reason: The height-22 computation excludes planes left undecided by the listed local
+  tests.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+- E-85a4439e0e4c56bf9125f9303fb9f092
+state: active

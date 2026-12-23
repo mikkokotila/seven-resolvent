@@ -1,0 +1,12 @@
+id: R-216c7acb2caf53b2acbf56185a6e2a7a
+from: C-462afe3ac0d65f809168977a2a76bb3d
+to: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+reason: For b = 1 the strict bound forces a < 69. Divisibility by three leaves exactly
+  the stated list.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-747ec1c176b85cee9e6530801c368c7b
+- E-f6414eac82e5578f9d86c98cf8c212dc
+state: active

@@ -1,0 +1,15 @@
+id: E-b6b4e2e4a4ea56bdaa6e0a9e657c51ee
+kind: derivation
+summary: in the principal case the rows at 2, 3 and 7 give eight targets in a group
+  of order 4608. Every direction admits starting residues, at most 1/12 of the group
+  for fixed direction. These are counts, not probabilities.
+source_ids:
+- S-43a20562fe1455189719e0940127a42a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-0fe25b01f3be5e7b8574303b797c4e20

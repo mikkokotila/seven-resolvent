@@ -1,0 +1,10 @@
+id: S-b46b5fa8414556d09b915867c00093da
+kind: reasoning
+title: Beyond the coefficient-22 search · lines 106–120
+uri: null
+date: null
+locator: outputs/Shortest-relations.md / lines 106–120 / 5d9f88dbcce086507df66ca1fe3afa7bb2e45272df791648986f6858fa14093b
+excerpt: for 114, of 965 tested distinct-coefficient planes, 602 pass local tests
+  and 388 still pass the three pairwise reciprocity conditions. Height-22 Thue checks
+  remove them.
+access: inspected

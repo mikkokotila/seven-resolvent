@@ -1,0 +1,10 @@
+id: S-47a2db71e7805c3ea17d0689b354304c
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_301
+uri: null
+date: null
+locator: work/actual114/orbits/audit.json / 301 / FiniteOrbit.checked_301 / 9cb5e9f8782b89a9e8748f9e982e29db3995e2828a48a3e6ce741bc5eeb8a79a
+excerpt: Lean PASS, Nanoda PASS, 388 declarations. The root is listed for 301. Exact
+  statement · FiniteOrbit.obstruction 301 3 3 ⟨1009,543,383,864,634,634⟩ ⟨1693,548,1061,1548,1259,433⟩
+  = true
+access: inspected

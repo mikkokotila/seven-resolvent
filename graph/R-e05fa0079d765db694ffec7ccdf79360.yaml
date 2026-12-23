@@ -1,0 +1,12 @@
+id: R-e05fa0079d765db694ffec7ccdf79360
+from: C-812f924a75cf5fc889352db5561b0fd1
+to: C-306d76151c735fe69e8dbfad0ae91539
+reason: The verified prime table checks the finite row used for this target. Reciprocity
+  and lifting require further arguments.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4cd3e0ac93d25c9085ce3c2755c9d90f
+- E-decf8350b23a5a208adce72c4de1c16f
+state: active

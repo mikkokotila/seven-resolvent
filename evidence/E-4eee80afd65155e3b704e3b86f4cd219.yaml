@@ -1,0 +1,14 @@
+id: E-4eee80afd65155e3b704e3b86f4cd219
+kind: derivation
+summary: the restricted series has degree at most two after reduction modulo 3 and
+  the double root cannot represent an arithmetic point under the stated conditions.
+source_ids:
+- S-6bbfd51c54945fd595115c17da1c4991
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-2494a49e8f2656e3bea42e845404d337

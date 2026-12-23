@@ -1,0 +1,10 @@
+id: S-33eb7f595bc759f099d43f9634168e38
+kind: reasoning
+title: Verification record for restrictions on rational quotients · lines 5–31
+uri: null
+date: null
+locator: outputs/Three-cubes-verification.md / lines 5–31 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+excerpt: GapCheck.verified covers the finite arithmetic for the coefficients and overlap
+  inequalities. Two 620-declaration exports were checked. The general denominator
+  lemma and analytic argument lie outside this verification.
+access: inspected

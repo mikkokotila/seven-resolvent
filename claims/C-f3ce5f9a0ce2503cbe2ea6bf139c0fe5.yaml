@@ -1,0 +1,36 @@
+id: C-f3ce5f9a0ce2503cbe2ea6bf139c0fe5
+statement: The saved Problema response for indexform records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-10d811faa5615a149a1d3b2765d7e95f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · indexform
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for indexform records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-10d811faa5615a149a1d3b2765d7e95f
+    source_ids:
+    - S-6185b04cd87b5ac08bffcd38b9418e9c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/indexform.proof.json / problem, answer and validity
+        / 716a3ceb7bc9f93205e3fc81a698cd0f29ed6c64c63b60e768d9fd661ff69c04
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

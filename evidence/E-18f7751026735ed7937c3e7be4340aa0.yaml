@@ -1,0 +1,12 @@
+id: E-18f7751026735ed7937c3e7be4340aa0
+kind: statement
+summary: '{"manifest":{"version":1,"unknowns":{"x":"integer","y":"integer","z":"integer"},"constraints":["x^3+y^3+z^3=921"],"goal":{"impossible":true}},"status":"unknown","mod9":{"schema":"nietslov/goal/v1","problem":"Space
+  x,y,z in -1..1; h in -1..1; where x^3+y^3+z^3=3+9*h; count","depth":0,"answer":{"kind":"count","count":"1"}}}'
+source_ids:
+- S-0b90840da21d5dd9ab24fe78c954c780
+independent: false
+limitations:
+- Search output and a bounded residue count. Neither settles the unrestricted equation.
+premise_claim_ids: []
+claim_ids:
+- C-99eed66562fc54b9b69a12559767a8ec

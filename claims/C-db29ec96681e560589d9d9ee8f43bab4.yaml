@@ -1,0 +1,38 @@
+id: C-db29ec96681e560589d9d9ee8f43bab4
+statement: 'Export 60a4f09a1c records Corner114.checked_strip as checked for ∀ (A
+  L D H p q j l u w : ℤ), 0 < q → p*u+q*w=1 → |A*j+D-L*l| ≤ H → ∃ h : ℤ, |(A*q-L*p)*j+q*D+L*h|
+  ≤ q*H ∧ q ∣ j-h*u ∧ q*l=p*j-h'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-71255d6c26c154fba53e9cb6dd701fb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Corner114.checked_strip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export 60a4f09a1c records Corner114.checked_strip as checked for ∀ (A
+        L D H p q j l u w : ℤ), 0 < q → p*u+q*w=1 → |A*j+D-L*l| ≤ H → ∃ h : ℤ, |(A*q-L*p)*j+q*D+L*h|
+        ≤ q*H ∧ q ∣ j-h*u ∧ q*l=p*j-h'
+  provenance:
+    evidence_ids:
+    - E-71255d6c26c154fba53e9cb6dd701fb1
+    source_ids:
+    - S-c6454dc0cbab553488060bfcb4a556a9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/formal/audit.json / strip / Corner114.checked_strip / 60a4f09a1c914659d359990f263384dee2c003abc8f4604177aa82a741808b60
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

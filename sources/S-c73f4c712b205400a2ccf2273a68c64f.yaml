@@ -1,0 +1,9 @@
+id: S-c73f4c712b205400a2ccf2273a68c64f
+kind: reasoning
+title: Restrictions on rational quotients in sums of three integer cubes · lines 1–7
+uri: null
+date: null
+locator: outputs/Three-cubes-proof-notes.md / lines 1–7 / 5d47168dc8cc1b2016942765a91bef306ebaf93ef95ea9dbc96ef39a93dd7039
+excerpt: if 0 < |k| ≤ 1000 and k ≡ ±3 (mod 9), every signed three-cube representation
+  with |x−y|/|z| = a/b in lowest terms, b positive, satisfies a² < 4761 b¹¹.
+access: inspected

@@ -1,0 +1,8 @@
+id: S-14cc8b55e9b85e5c97136c2f44aa7e1b
+kind: reasoning
+title: Problema · quadratic
+uri: null
+date: null
+locator: work/actual114/quadratic.proof.json / problem, answer and validity / 302692896fd9363398feee75673fc100fc24523747b916ddabbd13ae67c16b33
+excerpt: '{"problem":{"where":["polynomial",4,["sub",["add",["pow",["monomial",1,0,0,0],3],["add",["mul",["monomial",0,0,1,0],["monomial",1,0,0,0]],["monomial",0,0,0,1]]],["add",["pow",["monomial",0,1,0,0],3],["add",["mul",["monomial",0,0,1,0],["monomial",0,1,0,0]],["monomial",0,0,0,1]]]],["identity",["mul",["sub",["monomial",1,0,0,0],["monomial",0,1,0,0]],["add",["mul",["monomial",1,0,0,0],["monomial",1,0,0,0]],["add",["mul",["monomial",0,1,0,0],["monomial",1,0,0,0]],["add",["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]],["monomial",0,0,1,0]]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

@@ -1,0 +1,36 @@
+id: C-a390aa7f305c5339837b8d5da1e7b166
+statement: 'Export 1c5b05ce6e records Link.determinant as checked for ∀ {K : Type}
+  [Field K] (b c x y v w : K), (b ≠ 0 ∨ c ≠ 0) → b*y+c*x=0 → b*w+c*v=0 → x*w-v*y=0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-949f7da7fc3f57a89463f42860147595
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Link.determinant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export 1c5b05ce6e records Link.determinant as checked for ∀ {K : Type}
+        [Field K] (b c x y v w : K), (b ≠ 0 ∨ c ≠ 0) → b*y+c*x=0 → b*w+c*v=0 → x*w-v*y=0'
+  provenance:
+    evidence_ids:
+    - E-949f7da7fc3f57a89463f42860147595
+    source_ids:
+    - S-302479ee6a885eef86755b367eb18403
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/links/audit.json / line / Link.determinant / 1c5b05ce6e5b7f506ed29450e5a0360a98a639a8458b4745ded258ce64b25ba7
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

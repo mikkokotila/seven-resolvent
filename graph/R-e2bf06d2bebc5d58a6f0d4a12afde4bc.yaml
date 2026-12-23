@@ -1,0 +1,11 @@
+id: R-e2bf06d2bebc5d58a6f0d4a12afde4bc
+from: C-33c4a7b6a4685e8ca8bb8626521a971c
+to: C-837f24ea978a548abc1ad328340404bc
+reason: Both tests eliminate specified subfamilies. The cutoff on relation height
+  is a different parameter from the earlier quadratic-family list.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+state: active

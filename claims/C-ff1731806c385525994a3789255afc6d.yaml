@@ -1,0 +1,38 @@
+id: C-ff1731806c385525994a3789255afc6d
+statement: 'Export 10817b28dd records FiniteCubeTests.test_19 as checked for ∀ u v
+  : Nat, u<19 → v<19 → (u^3+v^3+1)%19=0 → (7*u+11*v)%19≠0 ∧ (11*u+7*v)%19≠0 ∧ (FiniteCubeTests.unit19
+  u v ↔ u=0 ∨ v=0)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0ae17b61cae257d88aa7d0d1b98c52fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · FiniteCubeTests.test_19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export 10817b28dd records FiniteCubeTests.test_19 as checked for ∀ u
+        v : Nat, u<19 → v<19 → (u^3+v^3+1)%19=0 → (7*u+11*v)%19≠0 ∧ (11*u+7*v)%19≠0
+        ∧ (FiniteCubeTests.unit19 u v ↔ u=0 ∨ v=0)'
+  provenance:
+    evidence_ids:
+    - E-0ae17b61cae257d88aa7d0d1b98c52fc
+    source_ids:
+    - S-e3b3a7971e095fa1aca42fb601caa9fb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/tables/audit.json / pair / FiniteCubeTests.test_19 / 10817b28ddfb2aa5b67366feb9304989177e334b9a912f84df1a2fbe6dbf0daf
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,12 @@
+id: E-47479a5df1f15ca8bd122b017df59f14
+kind: statement
+summary: All 406 files in Global-units-114-replay.zip have matching byte digests in
+  the supplied tree.
+source_ids:
+- S-e09ae074cf6751078a2f0996651a1b54
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-ffc7a2070de152cf9da5942ff3f7415a

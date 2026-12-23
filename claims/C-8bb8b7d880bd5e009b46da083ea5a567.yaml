@@ -1,0 +1,37 @@
+id: C-8bb8b7d880bd5e009b46da083ea5a567
+statement: The archive reports that symmetry reduces 74,882 primitive coefficient
+  vectors to 6,541 representatives. The residue test removes 4,552. Of the 1,989 remaining
+  planes, the seven-target total requires 8,299 Thue computations.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-ae79ff7a409955099e1bba306ca09521
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Seven sums of three signed cubes · lines 12–18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that symmetry reduces 74,882 primitive coefficient
+        vectors to 6,541 representatives. The residue test removes 4,552. Of the 1,989
+        remaining planes, the seven-target total requires 8,299 Thue computations.
+  provenance:
+    evidence_ids:
+    - E-ae79ff7a409955099e1bba306ca09521
+    source_ids:
+    - S-d91ae9ccd5345b569e9b4ba8a96d4ba0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes.md / lines 12–18 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

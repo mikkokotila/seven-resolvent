@@ -1,0 +1,11 @@
+id: E-c21bca5e84b65ac0ae5acdcef507bf5b
+kind: statement
+summary: The moving identity output is empty. It supplies no certificate.
+source_ids:
+- S-6480cd7db667568abda29f752ba8372d
+independent: false
+limitations:
+- Missing proof output. Other variants require their own checks.
+premise_claim_ids: []
+claim_ids:
+- C-1d0b4fa301485415bb852579e7addcc8

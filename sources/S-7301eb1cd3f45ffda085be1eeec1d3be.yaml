@@ -1,0 +1,8 @@
+id: S-7301eb1cd3f45ffda085be1eeec1d3be
+kind: reasoning
+title: Problema · norm
+uri: null
+date: null
+locator: work/family/norm.proof.json / problem, answer and validity / 42317f0082fcc741e2a897f9cbacd71c31e39bbe87f9a7b5eee2cef29ddf0764
+excerpt: '{"problem":{"where":["polynomial",4,["add",["mul",["monomial",1,0,0,0],["sub",["mul",["monomial",1,0,0,0],["monomial",1,0,0,0]],["mul",["mul",["monomial",0,0,0,1],["mul",12,["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]]]],["neg",["monomial",0,0,0,1]]]]],["mul",["mul",["monomial",0,0,0,1],["mul",4,["pow",["monomial",0,0,1,0],3]]],["mul",["neg",["monomial",0,0,0,1]],["neg",["monomial",0,0,0,1]]]]],["identity",["add",["add",["pow",["monomial",1,0,0,0],3],["mul",["mul",12,["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]]],["mul",["monomial",1,0,0,0],["mul",["monomial",0,0,0,1],["monomial",0,0,0,1]]]]],["mul",["mul",4,["pow",["monomial",0,0,1,0],3]],["pow",["monomial",0,0,0,1],3]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

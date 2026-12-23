@@ -1,0 +1,36 @@
+id: C-67a955138cd25d8b828698215b6fd29c
+statement: Export ad612ee111 records Short.distinct_114 as checked for Short.Distinct
+  114
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f142ca8135055ab5bbc76a8d77f24e43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Short.distinct_114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export ad612ee111 records Short.distinct_114 as checked for Short.Distinct
+        114
+  provenance:
+    evidence_ids:
+    - E-f142ca8135055ab5bbc76a8d77f24e43
+    source_ids:
+    - S-eaea3f7f36545c2e8dd95316ccc082aa
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/verification/audit.json / 114 / Short.distinct_114 / ad612ee1119a6af29e4165a8a1ff36ce1dee29c675a2adcd280fffaadabd116e
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

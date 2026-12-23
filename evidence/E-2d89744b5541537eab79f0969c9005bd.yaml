@@ -1,0 +1,15 @@
+id: E-2d89744b5541537eab79f0969c9005bd
+kind: statement
+summary: The retrospective replay of all 335 certificates reproduced the archive byte
+  for byte. It counted 301 nonprincipal ideals, 34 principal cases without a linear
+  generator, and 306523 signed relations.
+source_ids:
+- S-ee0b605ab5bc5735a2bc303f584989f8
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Identical checker and inputs. This establishes reproducibility of the integer
+  calculation.
+premise_claim_ids: []
+claim_ids:
+- C-54f1841c469f56dc91d434c836e381ac

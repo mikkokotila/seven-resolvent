@@ -1,0 +1,12 @@
+id: R-18ebe393f9e758dd85bc88dc0958ff02
+from: C-33c4a7b6a4685e8ca8bb8626521a971c
+to: C-8bb8b7d880bd5e009b46da083ea5a567
+reason: The count of representatives and reductions specifies the extent of the finite
+  plane search.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+- E-ae79ff7a409955099e1bba306ca09521
+state: active

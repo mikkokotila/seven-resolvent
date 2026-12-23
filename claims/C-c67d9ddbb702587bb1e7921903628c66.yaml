@@ -1,0 +1,38 @@
+id: C-c67d9ddbb702587bb1e7921903628c66
+statement: The archive conditionally argues that the cited preprint would strengthen
+  the finiteness argument through the geometry of the exceptional set. This supplies
+  no explicit cutoff.
+class: hypothesis
+uncertainty: high
+evidence_ids:
+- E-667c8a137f2151cbbb9e602b670408cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional on the external preprint identified in the report. That input
+        was not independently verified. The finite certificates do not require it.
+    observed: {}
+  outcome:
+    name: Exceptional points on the rational planes for 114 · lines 78–109
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive conditionally argues that the cited preprint would strengthen
+        the finiteness argument through the geometry of the exceptional set. This
+        supplies no explicit cutoff.
+  provenance:
+    evidence_ids:
+    - E-667c8a137f2151cbbb9e602b670408cc
+    source_ids:
+    - S-ad293919d84350e9acb67780e047655e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Exceptions-114.md / lines 78–109 / 230c13597108471f3a82fe9d7d759c1aff48018fb132f2a4b38d461b3afc8e54
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

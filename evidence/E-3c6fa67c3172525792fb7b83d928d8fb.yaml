@@ -1,0 +1,15 @@
+id: E-3c6fa67c3172525792fb7b83d928d8fb
+kind: derivation
+summary: in the projection (v,U) with U = bt, a polynomial vanishing at a point must
+  exceed coefficient height 2640 for v-degree ≤ 2 or 26 for v-degree ≤ 9. There is
+  no bound on its U-degree.
+source_ids:
+- S-48ceceb20a0a56b9861b1b26b5f0399a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-1803605f210e546a9bfbd04a7f231ff3

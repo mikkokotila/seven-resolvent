@@ -1,0 +1,10 @@
+id: S-8b3687c34d595be9bf1cba3930f70ff9
+kind: reasoning
+title: Supplementary finite check · 180
+uri: null
+date: null
+locator: work/exc114/crosscheck.json / 180 / e56bf26c5357518397bd634ff011da2f05d9e10b459ae67138017878a2de7c87
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+1002*(x-0)-353*(x-0)*(x-1)-1004)^2+(2+964*(x-0)+40*(x-0)*(x-1)-2)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

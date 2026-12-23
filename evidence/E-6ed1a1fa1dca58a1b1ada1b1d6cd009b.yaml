@@ -1,0 +1,13 @@
+id: E-6ed1a1fa1dca58a1b1ada1b1d6cd009b
+kind: statement
+summary: Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for close145.
+  Exact statement · ∀ e, Tandem.common 2 [1] [0] e → False
+source_ids:
+- S-420ab89915f55f87a545691a3b669f9a
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-97121afff7b95ddabef34e515f829eb7

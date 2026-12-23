@@ -1,0 +1,14 @@
+id: E-13f819026ad155f5b5f0279b327be24b
+kind: derivation
+summary: at 220 the actual direction attains the refined bound in its group at 17
+  while its starting residue fails. A direction-only criterion misses this distinction.
+source_ids:
+- S-31c314d36765508c9be047ae99c13142
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-bcbbb02fbfd35519b4328eeaa9e95c08

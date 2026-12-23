@@ -1,0 +1,40 @@
+id: C-a45e79a57a505685a9143daf334b4c10
+statement: For the 11 odd values of T in {0,3,…,66}, the control script uses y = 2
+  − ceil(T/2) while the verification note says y = 2 − floor(T/2). At T = 3 the logged
+  control is (3,0,1) at 28. All 23 logged triples check by substitution.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9f2af9f5f57d5cbc8b3b3e84f18ce4a1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The discrepancy is confined to the construction of the controls. The coefficient
+        polynomial in small.py uses floor(T/2). The 161 reported PARI outcomes were
+        not rerun here.
+    observed: {}
+  outcome:
+    name: PARI control erratum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the 11 odd values of T in {0,3,…,66}, the control script uses y =
+        2 − ceil(T/2) while the verification note says y = 2 − floor(T/2). At T =
+        3 the logged control is (3,0,1) at 28. All 23 logged triples check by substitution.
+  provenance:
+    evidence_ids:
+    - E-9f2af9f5f57d5cbc8b3b3e84f18ce4a1
+    source_ids:
+    - S-c73929228c305b4e81d3d4f9a21d3fbf
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/Shortest-relations/quotient/control_gap.py / control loop and
+        control.log / dc95d1c0f991ce46e3416b1a756c5b60e0b3cc81023ff3765fc1829a4b37c616
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1
