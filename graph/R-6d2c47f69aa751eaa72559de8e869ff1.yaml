@@ -1,0 +1,11 @@
+id: R-6d2c47f69aa751eaa72559de8e869ff1
+from: C-9a0f85496ee95e569761cc910d04e4ac
+to: C-4493f9b06f80520b8cec590bbd994479
+reason: Coefficient dependence affects the scope of comparison to fixed-form results.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-be6cf669dcbd52c19da85939591d73cc
+- E-9c68b5027e6a5890b727e44408a07e59
+state: active

@@ -1,0 +1,24 @@
+id: E-44de7e9180ed5e6980d1323ddfe9e3ee
+kind: external
+summary: Modulo 9, three cubes sum to 3 only when each cube is 1, so every base is
+  1 modulo 3 and z is a unit at 3. C23 gives 9|(x−y). Reducing the fraction divides
+  numerator and denominator by a number prime to 3, preserving divisibility of the
+  numerator by 9 and exclusion of 3 from the denominator. The conclusion is a numerator
+  congruence restriction.
+source_ids:
+- S-6d0c48b0ed8c58209c3dd0bd0506d478
+- S-fea4c2fb5ce65b38b6f643c9684ef079
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is one derived synthesis/application
+  using the same source inputs as its recorded premise claims. The listed family IDs
+  identify provenance, not a count of mutually independent confirmations of the synthesized
+  proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-be7b1122f431589f9c580f8e7e652f4c
+- C-176c2ecba7065b17b5dd335dc0450f9f
+claim_ids:
+- C-46b9b9552fb450e1b4e0bae93a8ab433

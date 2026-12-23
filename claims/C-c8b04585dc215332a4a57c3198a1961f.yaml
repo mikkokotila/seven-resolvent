@@ -1,0 +1,42 @@
+id: C-c8b04585dc215332a4a57c3198a1961f
+class: derived_inference
+statement: For integer parameters p,q,k with q>0, gcd(p,q)=1 and k≠0, if F_p,q(Y,S)=2Y^3+3pY^2S+3p^2YS^2+(p^3+q^3)S^3
+  is irreducible over Q, applying Bugeaud and Győry (1996), Theorem 3, bounds every
+  (y,s)∈Z^2 satisfying F_p,q(y,s)=k by max(|y|,|s|)<exp(3^108 H_p,q^4(log H_p,q)^5
+  log B), where H_p,q=max(3,3|p|,3p^2,|p^3+q^3|) and B=max(e,|k|).
+uncertainty: medium
+evidence_ids:
+- E-c38136fb8cc45acc84d8d3c58cb7f294
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C27
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integer parameters p,q,k with q>0, gcd(p,q)=1 and k≠0, if F_p,q(Y,S)=2Y^3+3pY^2S+3p^2YS^2+(p^3+q^3)S^3
+        is irreducible over Q, applying Bugeaud and Győry (1996), Theorem 3, bounds
+        every (y,s)∈Z^2 satisfying F_p,q(y,s)=k by max(|y|,|s|)<exp(3^108 H_p,q^4(log
+        H_p,q)^5 log B), where H_p,q=max(3,3|p|,3p^2,|p^3+q^3|) and B=max(e,|k|).
+  provenance:
+    evidence_ids:
+    - E-c38136fb8cc45acc84d8d3c58cb7f294
+    source_ids:
+    - S-f0c9a209c26357adb572e7fc6f1ea24e
+    - S-2922123b6dfd5283880df099a2e3b089
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C27
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

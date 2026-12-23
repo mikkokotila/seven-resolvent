@@ -1,0 +1,20 @@
+id: E-043cb29dfa0d5b5ea9e9a4c6a6a9fb2a
+kind: external
+summary: Theorem 1 explicitly restricts n and the solution coordinates to integers.
+  The right-hand side is renamed m to keep it distinct from the three-cube right-hand
+  side. Requiring m≥1 and v≠0 keeps the logarithms defined. The n-dependent c1 and
+  c2 formulas and their stated upper bounds are retained; this remains a bound for
+  one specified varying-coefficient family.
+source_ids:
+- S-b79fd4345f7f5eef84fd235c41424c65
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-08aeb9b7f91f5f0db6c2e1f1465f3da8

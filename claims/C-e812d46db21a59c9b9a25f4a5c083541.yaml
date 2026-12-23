@@ -1,0 +1,37 @@
+id: C-e812d46db21a59c9b9a25f4a5c083541
+statement: Approximation by algebraic conjugates already appears in work on effective
+  irrationality measures.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-dac0436793d757318ce3929b6af22693
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Background for the method. No claim of identical weights or constants.
+    observed: {}
+  outcome:
+    name: Voutier, Effective Irrationality Measures and Approximation by Algebraic
+      Conjugates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Approximation by algebraic conjugates already appears in work on effective
+        irrationality measures.
+  provenance:
+    evidence_ids:
+    - E-dac0436793d757318ce3929b6af22693
+    source_ids:
+    - S-58cf4bc32c295861ba59212daa83e736
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - Abstract
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

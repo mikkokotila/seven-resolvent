@@ -1,0 +1,20 @@
+id: E-31a11edf607c5ef7be0cadd60dc1762a
+kind: external
+summary: Starting from integer x,y,z,k with x^3+y^3+z^3=k, reduction of (x−y)/z=p/q
+  gives q(x−y)=pz. Since gcd(p,q)=1, q divides z; writing z=qs and x=y+ps gives the
+  displayed cubic by expansion. C31 remains the recorded equation premise. This is
+  the review’s conditional algebraic deduction, without an irreducibility assertion.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-94cd19f4e26854ea8ed86e8f784dad8e
+claim_ids:
+- C-e40814def3865b0ca40095164a916232

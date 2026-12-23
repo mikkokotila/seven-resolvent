@@ -1,0 +1,11 @@
+id: R-bb752d118c575737880b31620a9a04ac
+from: C-e40814def3865b0ca40095164a916232
+to: C-389cd8d434b4521189d5909ce2656d8b
+reason: The two reductions use different coordinates for a fixed rational slope.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-31a11edf607c5ef7be0cadd60dc1762a
+- E-abd599fd366057758edc3c4e73de75a5
+state: active

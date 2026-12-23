@@ -1,0 +1,18 @@
+id: E-e9f6480ff9d752699b9330f2f3070e04
+kind: external
+summary: Direct substitution gives x−y=12t^3=(−2t)z. This is an elementary consequence
+  of the published family, not a separately reported divisibility theorem.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-fea289095b0656dca4f5e9ddcabeef8f
+claim_ids:
+- C-148a7106fd4354cb96d74f55dd93bacc

@@ -1,0 +1,26 @@
+id: E-c38136fb8cc45acc84d8d3c58cb7f294
+kind: external
+summary: C18 supplies the ratio family with integer parameters p,q,k and integer solution
+  coordinates y,s. C25 applies when the homogeneous cubic F_p,q is irreducible over
+  Q and F_p,q(y,s)=k≠0. The proposed H_p,q bounds its coefficients 2,3p,3p^2,p^3+q^3,
+  and B=max(e,|k|) meets the theorem’s right-hand-side condition. At n=3, c(3)=3^(36+72)
+  =3^108. Reducible cases remain outside this application; q=1 is the fixed integer-quotient
+  regime.
+source_ids:
+- S-f0c9a209c26357adb572e7fc6f1ea24e
+- S-2922123b6dfd5283880df099a2e3b089
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is one derived synthesis/application
+  using the same source inputs as its recorded premise claims. The listed family IDs
+  identify provenance, not a count of mutually independent confirmations of the synthesized
+  proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-e40814def3865b0ca40095164a916232
+- C-257108c9f0ae5f2b8ce2c9c7bd33379a
+claim_ids:
+- C-c8b04585dc215332a4a57c3198a1961f

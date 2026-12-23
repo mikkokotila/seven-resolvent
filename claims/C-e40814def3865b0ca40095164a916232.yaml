@@ -1,0 +1,38 @@
+id: C-e40814def3865b0ca40095164a916232
+class: derived_inference
+statement: For integers x,y,z,k satisfying x^3+y^3+z^3=k, the equation studied by
+  Huisman (2016), if z≠0 and (x−y)/z=p/q with integers p,q, q>0 and gcd(p,q)=1, then
+  an integer s satisfies z=qs, x=y+ps and 2y^3+3py^2s+3p^2ys^2+(p^3+q^3)s^3=k.
+uncertainty: medium
+evidence_ids:
+- E-31a11edf607c5ef7be0cadd60dc1762a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers x,y,z,k satisfying x^3+y^3+z^3=k, the equation studied by
+        Huisman (2016), if z≠0 and (x−y)/z=p/q with integers p,q, q>0 and gcd(p,q)=1,
+        then an integer s satisfies z=qs, x=y+ps and 2y^3+3py^2s+3p^2ys^2+(p^3+q^3)s^3=k.
+  provenance:
+    evidence_ids:
+    - E-31a11edf607c5ef7be0cadd60dc1762a
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

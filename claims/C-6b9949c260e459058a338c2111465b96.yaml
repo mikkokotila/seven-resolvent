@@ -1,0 +1,41 @@
+id: C-6b9949c260e459058a338c2111465b96
+class: derived_inference
+statement: For integers n≥0 and m with 1<|m|<2n+1 and m not an integer cube, Mignotte,
+  Pethő and Lemmermeyer (1996), Theorem 3, exclude every (u,v)∈Z^2 satisfying F_n(u,v)=m,
+  where F_n(U,V)=U^3−(n−1)U^2V−(n+2)UV^2−V^3.
+uncertainty: medium
+evidence_ids:
+- E-fcd54eb3c64c567382ddb136c3942d9c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers n≥0 and m with 1<|m|<2n+1 and m not an integer cube, Mignotte,
+        Pethő and Lemmermeyer (1996), Theorem 3, exclude every (u,v)∈Z^2 satisfying
+        F_n(u,v)=m, where F_n(U,V)=U^3−(n−1)U^2V−(n+2)UV^2−V^3.
+  provenance:
+    evidence_ids:
+    - E-fcd54eb3c64c567382ddb136c3942d9c
+    source_ids:
+    - S-29e6b941b35a5538b15f6a2cd01ce146
+    - S-8e4fa9e9bbef5668a1d4e75e10ad2329
+    - S-a55805838f475e5d9219d1889c7a8832
+    - S-a864aacdd86b53c5b85767f12cf8ba0e
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

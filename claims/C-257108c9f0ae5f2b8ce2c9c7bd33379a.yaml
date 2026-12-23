@@ -1,0 +1,43 @@
+id: C-257108c9f0ae5f2b8ce2c9c7bd33379a
+class: derived_inference
+statement: For a homogeneous binary form F∈Z[U,V] of integer degree n≥3 irreducible
+  over Q, H≥3 bounding every coefficient magnitude, and b∈Z with 0<|b|≤B and B≥e,
+  Bugeaud and Győry (1996), Theorem 3, bound every (u,v)∈Z^2 satisfying F(u,v)=b by
+  max(|u|,|v|)<exp(c(n)H^(2n−2)(log H)^(2n−1)log B), where c(n)=3^(3(n+9))n^(18(n+1)).
+uncertainty: medium
+evidence_ids:
+- E-2c3049ead88559278eac6eaf5d91d8b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C25
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a homogeneous binary form F∈Z[U,V] of integer degree n≥3 irreducible
+        over Q, H≥3 bounding every coefficient magnitude, and b∈Z with 0<|b|≤B and
+        B≥e, Bugeaud and Győry (1996), Theorem 3, bound every (u,v)∈Z^2 satisfying
+        F(u,v)=b by max(|u|,|v|)<exp(c(n)H^(2n−2)(log H)^(2n−1)log B), where c(n)=3^(3(n+9))n^(18(n+1)).
+  provenance:
+    evidence_ids:
+    - E-2c3049ead88559278eac6eaf5d91d8b8
+    source_ids:
+    - S-f0c9a209c26357adb572e7fc6f1ea24e
+    - S-2922123b6dfd5283880df099a2e3b089
+    - S-acb5387d93c65c6fb0e6f8286532135e
+    - S-cd8ed9f6bd17532e9ddf5d5bf09ae92d
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C25
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

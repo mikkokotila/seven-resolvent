@@ -1,0 +1,20 @@
+id: E-fe5fda5922a951de9365c4374dfb59e0
+kind: external
+summary: The vector (1,−1,2t) gives the upper bound. Any relation satisfies a+b+6t^3(a−b)−6t^2c=0,
+  hence 6t^2 divides a+b. If its maximum coefficient were smaller than 2t, then |a+b|<4t≤6t^2,
+  forcing a+b=0 and c=2ta; every nonzero such relation has maximum coefficient at
+  least 2t. This proof is a derived result of this review.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-fea289095b0656dca4f5e9ddcabeef8f
+claim_ids:
+- C-d4e8c60b14ed520a8cc1dee3192af213

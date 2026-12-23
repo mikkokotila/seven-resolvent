@@ -1,0 +1,22 @@
+id: E-fcd54eb3c64c567382ddb136c3942d9c
+kind: external
+summary: The introduction states the strict non-cube exclusion, and Theorem 3 classifies
+  integer pairs u,v in |F_n(u,v)|≤2n+1 for non-negative integer n. The exceptional
+  points at n=2 have boundary values and do not change the strict interval. The conclusion
+  excludes only integer pairs, with integer right-hand side m.
+source_ids:
+- S-29e6b941b35a5538b15f6a2cd01ce146
+- S-8e4fa9e9bbef5668a1d4e75e10ad2329
+- S-a55805838f475e5d9219d1889c7a8832
+- S-a864aacdd86b53c5b85767f12cf8ba0e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-6b9949c260e459058a338c2111465b96

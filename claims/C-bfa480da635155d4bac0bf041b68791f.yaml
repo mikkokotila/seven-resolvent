@@ -1,0 +1,38 @@
+id: C-bfa480da635155d4bac0bf041b68791f
+statement: The k=2 family displayed by Huisman has |x−y|/|z|=2t for integers t≥1.
+  Thus the quotient bound would be false if the restriction k≡±3 modulo 9 were simply
+  dropped.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-90e203ba49d353f2b2baa96cbe9cae6f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counterexample to removing the residue condition while keeping all |k|≤1000.
+    observed: {}
+  outcome:
+    name: Huisman, Newer sums of three cubes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The k=2 family displayed by Huisman has |x−y|/|z|=2t for integers t≥1.
+        Thus the quotient bound would be false if the restriction k≡±3 modulo 9 were
+        simply dropped.
+  provenance:
+    evidence_ids:
+    - E-90e203ba49d353f2b2baa96cbe9cae6f
+    source_ids:
+    - S-097b7afa81a65312a39ebe4de49d707e
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - Introduction, displayed k=2 parametric identity
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

@@ -1,0 +1,42 @@
+id: C-4493f9b06f80520b8cec590bbd994479
+statement: Within the reviewed material and the supplemental comparisons, no equivalent
+  exclusion at every height was identified for the exact family, residue conditions
+  and constants of Seven.exclusion. The precise inequality and its formal proof are
+  the candidate contribution. The b⁸ scale already occurs in effective approximation.
+  Historical priority and optimality are unestablished.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As of the comparison date. The 2002 statement was inspected in abstract form.
+        No comprehensive priority determination is possible from this sample.
+    observed: {}
+  outcome:
+    name: Scope of the originality claim
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Within the reviewed material and the supplemental comparisons, no equivalent
+        exclusion at every height was identified for the exact family, residue conditions
+        and constants of Seven.exclusion. The precise inequality and its formal proof
+        are the candidate contribution. The b⁸ scale already occurs in effective approximation.
+        Historical priority and optimality are unestablished.
+  provenance:
+    evidence_ids:
+    - E-9c68b5027e6a5890b727e44408a07e59
+    source_ids:
+    - S-e3891e657440540ba44f8ac42e774160
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - Audited review and direct source comparison for Seven.exclusion
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

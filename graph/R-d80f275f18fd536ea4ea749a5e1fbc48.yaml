@@ -1,0 +1,12 @@
+id: R-d80f275f18fd536ea4ea749a5e1fbc48
+from: C-46b9b9552fb450e1b4e0bae93a8ab433
+to: C-176c2ecba7065b17b5dd335dc0450f9f
+type: dependency
+spec: structural:strong:outward
+reason: The local residue statement ensures the common factor removed in reducing
+  (x−y)/z is prime to 3, preserving the numerator’s factor of nine.
+uncertainty: medium
+evidence_ids:
+- E-8fd286edb7d6505482ebbc9d9fc71ea7
+- E-44de7e9180ed5e6980d1323ddfe9e3ee
+state: active

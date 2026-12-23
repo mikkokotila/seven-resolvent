@@ -1,0 +1,11 @@
+id: R-a59325f35d465901aaee434c7236d3d7
+from: C-4493f9b06f80520b8cec590bbd994479
+to: C-3f411cdef53756b8b6ed6ef2e073b585
+reason: The exponent has a precedent in approximation theory.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+- E-6c54bc689f4e57069a7d7a49719d1dbf
+state: active

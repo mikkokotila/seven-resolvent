@@ -1,0 +1,36 @@
+id: C-973f3630491254cb80cbce770efe062e
+statement: If x³+y³+z³=k, |k|≤1000 and k≡±3 modulo 9, then |x−y|/|z|=a/b in lowest
+  terms with b>0 satisfies a<69b⁴.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7965ecafabc35a83b183338232ca6be7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For signed integer bases, |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is
+        nonnegative, reduced and has b > 0. No upper bound on the coordinates.
+    observed: {}
+  outcome:
+    name: Reduced quotient at every height
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If x³+y³+z³=k, |k|≤1000 and k≡±3 modulo 9, then |x−y|/|z|=a/b in lowest
+        terms with b>0 satisfies a<69b⁴.
+  provenance:
+    evidence_ids:
+    - E-7965ecafabc35a83b183338232ca6be7
+    source_ids:
+    - S-6382eafbe10b55fdaf33c1919d03965d
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.numerator_lt and Seven.residues
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

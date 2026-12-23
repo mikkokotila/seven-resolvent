@@ -1,0 +1,13 @@
+id: E-3f4d6e94112757abbb4dc9d50585e908
+kind: external
+summary: Theorem 2 bounds |w| under the condition of Theorem 1. Theorem 3 addresses
+  the classification at a different threshold.
+source_ids:
+- S-43c994844ca45c66ac8471c2779a12bd
+independent: false
+limitations:
+- Earlier Japanese report. Theorem 3 uses positive coefficients in the form s³+A s
+  w²−B w³ and the stated sign and primitivity restrictions.
+premise_claim_ids: []
+claim_ids:
+- C-3960ddedb0d85e468fa9c48b6e7b84af

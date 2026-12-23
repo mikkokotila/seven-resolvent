@@ -1,0 +1,37 @@
+id: C-379564f5f17b58acbc7e2b8fd27bafd8
+statement: The short report by Elsenhans and Jahnel presents a geometric search for
+  sums of three cubes up to a specified height.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b2994ad8cb305dbeb8b7aaa7c2744ff4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Supplemental check of the short report on the author website. This is separate
+        from Canary’s unavailable journal record.
+    observed: {}
+  outcome:
+    name: Elsenhans and Jahnel, New sums of three cubes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The short report by Elsenhans and Jahnel presents a geometric search for
+        sums of three cubes up to a specified height.
+  provenance:
+    evidence_ids:
+    - E-b2994ad8cb305dbeb8b7aaa7c2744ff4
+    source_ids:
+    - S-0627ef66181953b0b4d51c11d547c9a8
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - Pages 1–2, Elkies method
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

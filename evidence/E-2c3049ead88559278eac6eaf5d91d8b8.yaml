@@ -1,0 +1,23 @@
+id: E-2c3049ead88559278eac6eaf5d91d8b8
+kind: external
+summary: Theorem 3 begins with F∈Z[U,V] irreducible over Q, integer degree n≥3, nonzero
+  integer b, and integer solution coordinates u,v. H≥3 bounds coefficient magnitude
+  and B≥e bounds |b|. Equation (3.3) gives the all-solution coordinate bound and its
+  explicit c(n); the proof reduces regulator and discriminant quantities to coefficient
+  height. No primitive-only restriction is introduced.
+source_ids:
+- S-f0c9a209c26357adb572e7fc6f1ea24e
+- S-2922123b6dfd5283880df099a2e3b089
+- S-acb5387d93c65c6fb0e6f8286532135e
+- S-cd8ed9f6bd17532e9ddf5d5bf09ae92d
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-257108c9f0ae5f2b8ce2c9c7bd33379a

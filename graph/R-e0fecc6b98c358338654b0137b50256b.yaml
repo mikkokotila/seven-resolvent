@@ -1,0 +1,12 @@
+id: R-e0fecc6b98c358338654b0137b50256b
+from: C-9a0f85496ee95e569761cc910d04e4ac
+to: C-a286f2eee54f5a55856726bc4626a231
+type: dependency
+spec: structural:strong:outward
+reason: The preprint bound retains height, discriminant and prime-factor inputs and
+  thus cannot supply an unqualified denominator bound.
+uncertainty: medium
+evidence_ids:
+- E-9e09a0fe414a56e28cd2833ad184350a
+- E-be6cf669dcbd52c19da85939591d73cc
+state: active

@@ -1,0 +1,13 @@
+id: E-0d44d3ea955c5e3d99b7f1b89814018b
+kind: statement
+summary: The exact geometric expression has initial term ≤3/8 and ratio ≤1/8. Comparison
+  to the summable series (3/8)(1/8)^j gives 3/7.
+source_ids:
+- S-ecc1bcb50e625ff18c5245ce5f4c5ae8
+independent: false
+limitations:
+- Nonnegative majorants at the upper endpoints of the height intervals, with order
+  2j+3.
+premise_claim_ids: []
+claim_ids:
+- C-4f8c2cdd5ed85f3ba32156cf711ffdf8

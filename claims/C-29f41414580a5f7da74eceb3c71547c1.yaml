@@ -1,0 +1,39 @@
+id: C-29f41414580a5f7da74eceb3c71547c1
+statement: Wakabayashi gives a sufficient condition A≥360B⁴ for only trivial solutions
+  of |s³+A s w²+B w³|≤A+|B|+1. With A=3a² and B=−4b³ its coefficient condition reads
+  a²≥30720 b¹².
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4af1aad0ee5f57949f7d29f7f01f6718
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Abstract only. This compares a stated sufficient coefficient condition. The
+        right side in the project is at most 4000 with additional residues.
+    observed: {}
+  outcome:
+    name: Wakabayashi, Cubic Thue inequalities with negative discriminant (2002)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Wakabayashi gives a sufficient condition A≥360B⁴ for only trivial solutions
+        of |s³+A s w²+B w³|≤A+|B|+1. With A=3a² and B=−4b³ its coefficient condition
+        reads a²≥30720 b¹².
+  provenance:
+    evidence_ids:
+    - E-4af1aad0ee5f57949f7d29f7f01f6718
+    source_ids:
+    - S-75838cccbbf25cbf8ddd70ef0cdc8297
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - Journal of Number Theory 97, pp. 222–251, abstract
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

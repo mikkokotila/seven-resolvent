@@ -1,0 +1,38 @@
+id: C-9aaac59b949d5eeb870c320a1c176be7
+statement: For every signed three-cube representation with |k|≤1000 and k≡±3 modulo
+  9 the reduced quotient |x−y|/|z|=a/b satisfies a²<4761b⁸. Consequently a²<4761b¹¹,
+  including b=1.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c86ec3a791ce5f3c875b7844d9756cec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For signed integer bases, |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is
+        nonnegative, reduced and has b > 0. No upper bound on the coordinates.
+    observed: {}
+  outcome:
+    name: Both squared quotient bounds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every signed three-cube representation with |k|≤1000 and k≡±3 modulo
+        9 the reduced quotient |x−y|/|z|=a/b satisfies a²<4761b⁸. Consequently a²<4761b¹¹,
+        including b=1.
+  provenance:
+    evidence_ids:
+    - E-c86ec3a791ce5f3c875b7844d9756cec
+    source_ids:
+    - S-3d8dad188c9153d28817007d6741ebda
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.bound_eight and Seven.bound_eleven
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

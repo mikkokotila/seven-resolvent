@@ -1,0 +1,18 @@
+id: E-9c68b5027e6a5890b727e44408a07e59
+kind: derivation
+summary: The stated thresholds, right-hand sides and coefficient restrictions differ.
+  The exact theorem and its checked proof can be stated. The power and general methods
+  have prior uses.
+source_ids:
+- S-e3891e657440540ba44f8ac42e774160
+independent: false
+limitations:
+- As of the comparison date. The 2002 statement was inspected in abstract form. No
+  comprehensive priority determination is possible from this sample.
+premise_claim_ids:
+- C-389cd8d434b4521189d5909ce2656d8b
+- C-29f41414580a5f7da74eceb3c71547c1
+- C-3f411cdef53756b8b6ed6ef2e073b585
+- C-a5b443863f0d5855b4929d1821495ef3
+claim_ids:
+- C-4493f9b06f80520b8cec590bbd994479

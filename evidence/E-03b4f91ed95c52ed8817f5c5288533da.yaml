@@ -1,0 +1,18 @@
+id: E-03b4f91ed95c52ed8817f5c5288533da
+kind: external
+summary: Masser explicitly invokes Bugeaud–Győry Theorem 3, equation (3.3), for the
+  irreducible Thue case in the proof. This is a proof dependency for that case, not
+  an independent replication of the coefficient-height theorem.
+source_ids:
+- S-96adedaeea6c59e89b0b28451181d936
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. Masser explicitly uses the
+  same Bugeaud–Győry theorem in the irreducible Thue subcase. The general Masser theorem
+  remains a broader result, but these records cannot be counted as independent confirmations
+  of the reused all-solution height theorem.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids: []

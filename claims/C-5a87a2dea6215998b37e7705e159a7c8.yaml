@@ -1,0 +1,38 @@
+id: C-5a87a2dea6215998b37e7705e159a7c8
+statement: For b≥1 and a≥69b⁴, the intervals [450(36a³)^(j+1),450(36a³)^(j+2)) for
+  j≥0 cover every W≥16200a³. Each chosen order gives two contributions strictly below
+  1/2.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1b4a8a003d9a5bf48f888ab79c0f7871
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The initial estimate uses a nonzero integer linear form, |s|≥1 and 1≤|w| in
+        the reduced cubic.
+    observed: {}
+  outcome:
+    name: Coverage of the unbounded height range
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For b≥1 and a≥69b⁴, the intervals [450(36a³)^(j+1),450(36a³)^(j+2)) for
+        j≥0 cover every W≥16200a³. Each chosen order gives two contributions strictly
+        below 1/2.
+  provenance:
+    evidence_ids:
+    - E-1b4a8a003d9a5bf48f888ab79c0f7871
+    source_ids:
+    - S-1822cc28e57056658b2de6c9e59dc38a
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.initial, Seven.cover and Seven.strict_upper
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

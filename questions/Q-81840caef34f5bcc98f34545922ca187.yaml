@@ -1,0 +1,13 @@
+id: Q-81840caef34f5bcc98f34545922ca187
+question: What part of the signed three-cube quotient bound has been checked at every
+  height, including the infinite analytic step?
+claim_ids:
+- C-973f3630491254cb80cbce770efe062e
+- C-9aaac59b949d5eeb870c320a1c176be7
+- C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+- C-5a87a2dea6215998b37e7705e159a7c8
+- C-8a8c00fdce0b5154b1bb7c676a05bc23
+- C-448d6a5595065801aeda3f5988a8ae9f
+- C-389cd8d434b4521189d5909ce2656d8b
+- C-a3bef9fa42e05cb8b45a70cb588d3c78
+state: open

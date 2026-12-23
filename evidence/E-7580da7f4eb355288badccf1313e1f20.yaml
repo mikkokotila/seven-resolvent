@@ -1,0 +1,18 @@
+id: E-7580da7f4eb355288badccf1313e1f20
+kind: external
+summary: The factorization uses x^3+y^3=(x+y)(x^2−xy+y^2). The excluded case k=z^3
+  gives the cancelling line x=−y.
+source_ids:
+- S-4a74f61cf5415d6584d4f4050d32500d
+- S-ff97d71a439f51aa9f145bf160e863c1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-8203c0a2778854c5bf9eaabac1f6e172

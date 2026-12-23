@@ -1,0 +1,8 @@
+id: S-0b515466579957d192de3ec9d21116c0
+kind: web
+title: Arithmetic obstruction for odd orders
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenIntegral.lean
+date: '2026-12-23'
+locator: SevenIntegral.lean and Seven.exclusion
+excerpt: 'theorem integral_gap (k : Quad X Y s t) (ns : (s:ZMod 3) ≠ 0)'
+access: inspected

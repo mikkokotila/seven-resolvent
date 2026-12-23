@@ -1,0 +1,11 @@
+id: R-5df6b53b65bf507299e67b428a9ac8d5
+from: C-9aaac59b949d5eeb870c320a1c176be7
+to: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+reason: The new proof establishes the earlier stated inequality and strengthens it
+  for b>1.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-c86ec3a791ce5f3c875b7844d9756cec
+state: active

@@ -1,0 +1,36 @@
+id: C-176c2ecba7065b17b5dd335dc0450f9f
+class: derived_inference
+statement: For positive k≡3ε modulo 9 with ε∈{−1,1}, Booker (2019), Section 2, notes
+  that every signed integer solution of x^3+y^3+z^3=k has x≡y≡z≡ε modulo 3.
+uncertainty: medium
+evidence_ids:
+- E-8fd286edb7d6505482ebbc9d9fc71ea7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C32
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For positive k≡3ε modulo 9 with ε∈{−1,1}, Booker (2019), Section 2, notes
+        that every signed integer solution of x^3+y^3+z^3=k has x≡y≡z≡ε modulo 3.
+  provenance:
+    evidence_ids:
+    - E-8fd286edb7d6505482ebbc9d9fc71ea7
+    source_ids:
+    - S-fea4c2fb5ce65b38b6f643c9684ef079
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C32
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

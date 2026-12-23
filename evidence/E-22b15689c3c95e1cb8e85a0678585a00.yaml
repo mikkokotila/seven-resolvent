@@ -1,0 +1,22 @@
+id: E-22b15689c3c95e1cb8e85a0678585a00
+kind: external
+summary: Setting t=1 in the source polynomial gives F_3,1(u,v)=u^3−uv^2+v^3. At (4,−3),
+  direct calculation gives 64−36−27=1. The source’s printed list at t=1 contains only
+  (1,0),(0,1),(1,1),(−1,1). This retains the narrow counterexample to the printed
+  completeness assertion, with C11 as its premise, without supplying a replacement
+  global classification.
+source_ids:
+- S-bc2be75066d75ec7ab9c2ebab1a7e10e
+- S-110a8a77c52850cbb97b623f91644824
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-6371b88fdf8c528a9d1c077de304064b
+claim_ids:
+- C-07cb46d62e245bfab12ee61244e9d341

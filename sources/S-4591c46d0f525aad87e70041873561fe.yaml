@@ -1,0 +1,8 @@
+id: S-4591c46d0f525aad87e70041873561fe
+kind: web
+title: Kernel verification and replay
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/verify.py
+date: '2026-12-23'
+locator: verify.py, proof-v2/audit.json, lean.log and nanoda.log. Digests in method_metadata.
+excerpt: Checked 20357 declarations with no errors
+access: inspected

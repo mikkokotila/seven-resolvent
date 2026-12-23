@@ -1,0 +1,12 @@
+id: R-aabcf16e8519595e9f7e6836608776ae
+from: C-d1c5a77885d655878c7a4926b2411dba
+to: C-94cd19f4e26854ea8ed86e8f784dad8e
+type: dependency
+spec: structural:strong:outward
+reason: The source-defined three-cube equation supplies the identity after imposing
+  an exact integer relation.
+uncertainty: medium
+evidence_ids:
+- E-37619c4bb076558ba031b9de5e2168f6
+- E-29066c5ceba95f1cb95f3c19ff4ee1c1
+state: active

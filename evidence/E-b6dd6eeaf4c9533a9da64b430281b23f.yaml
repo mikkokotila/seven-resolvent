@@ -1,0 +1,17 @@
+id: E-b6dd6eeaf4c9533a9da64b430281b23f
+kind: external
+summary: The printed family was checked against the acquired PDF page, including its
+  signs and powers.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-fea289095b0656dca4f5e9ddcabeef8f

@@ -1,0 +1,40 @@
+id: C-67676731138b5eb5b3eb9385577699ab
+class: derived_inference
+statement: For integers x,y,z,k satisfying x^3+y^3+z^3=k with k>0, k≡±3 modulo 9,
+  |x|≥|y|≥|z|>sqrt(k) and y≠z, Booker (2019), Section 2 of the acquired arXiv:1903.04284v2
+  dated 18 March 2019, proves 0<|x+y|<(cuberoot(2)−1)|z|.
+uncertainty: medium
+evidence_ids:
+- E-a748d9f55a1e5247b85d6d69658bae21
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers x,y,z,k satisfying x^3+y^3+z^3=k with k>0, k≡±3 modulo 9,
+        |x|≥|y|≥|z|>sqrt(k) and y≠z, Booker (2019), Section 2 of the acquired arXiv:1903.04284v2
+        dated 18 March 2019, proves 0<|x+y|<(cuberoot(2)−1)|z|.
+  provenance:
+    evidence_ids:
+    - E-a748d9f55a1e5247b85d6d69658bae21
+    source_ids:
+    - S-4a74f61cf5415d6584d4f4050d32500d
+    - S-fea4c2fb5ce65b38b6f643c9684ef079
+    - S-09fe36a4f61c552ab3d3bf138e14cea4
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

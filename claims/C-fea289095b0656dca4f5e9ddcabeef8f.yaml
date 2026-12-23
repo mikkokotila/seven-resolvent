@@ -1,0 +1,36 @@
+id: C-fea289095b0656dca4f5e9ddcabeef8f
+class: derived_inference
+statement: Huisman (2016), introduction, displays the integer identity (1+6t^3)^3+(1−6t^3)^3+(−6t^2)^3=2
+  for every integer t.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Huisman (2016), introduction, displays the integer identity (1+6t^3)^3+(1−6t^3)^3+(−6t^2)^3=2
+        for every integer t.
+  provenance:
+    evidence_ids:
+    - E-b6dd6eeaf4c9533a9da64b430281b23f
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

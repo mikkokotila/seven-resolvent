@@ -1,0 +1,20 @@
+id: E-b129e2454d5356dfb91a21e5966ba3c6
+kind: external
+summary: Let g_t=gcd(1+6t^3+6t^2,1−6t^3). It is odd. Modulo g_t, 3t^2≡−1 and 2t≡−1,
+  so 4(3t^2+1)≡7≡0; hence g_t divides 7. The denominator formula follows by reducing
+  the ratio. This algebraic consequence is not asserted as a theorem published by
+  Huisman.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids:
+- C-fea289095b0656dca4f5e9ddcabeef8f
+claim_ids:
+- C-e94b18dacc065daab3dd3b11ff4ae95c

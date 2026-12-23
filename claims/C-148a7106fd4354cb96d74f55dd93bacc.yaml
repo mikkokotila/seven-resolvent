@@ -1,0 +1,36 @@
+id: C-148a7106fd4354cb96d74f55dd93bacc
+class: derived_inference
+statement: For the Huisman (2016) family (x,y,z)=(1+6t^3,1−6t^3,−6t^2), t≥1 integer,
+  z divides x−y.
+uncertainty: medium
+evidence_ids:
+- E-e9f6480ff9d752699b9330f2f3070e04
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Huisman (2016) family (x,y,z)=(1+6t^3,1−6t^3,−6t^2), t≥1 integer,
+        z divides x−y.
+  provenance:
+    evidence_ids:
+    - E-e9f6480ff9d752699b9330f2f3070e04
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

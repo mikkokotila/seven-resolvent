@@ -1,0 +1,34 @@
+id: C-389cd8d434b4521189d5909ce2656d8b
+statement: For integers a,b,s,w with b≥1, s≠0, 3|a, 3∤bw and a≥69b⁴ one has |s³+3a²sw²−4b³w³|>4000.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-abd599fd366057758edc3c4e73de75a5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - No requirement that s and w are coprime. The arithmetic conditions on a,b,w
+        are essential to this proof.
+    observed: {}
+  outcome:
+    name: A restricted binary cubic inequality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integers a,b,s,w with b≥1, s≠0, 3|a, 3∤bw and a≥69b⁴ one has |s³+3a²sw²−4b³w³|>4000.
+  provenance:
+    evidence_ids:
+    - E-abd599fd366057758edc3c4e73de75a5
+    source_ids:
+    - S-3126dfd5a465576cb7be393c4b246f27
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - Seven.exclusion
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

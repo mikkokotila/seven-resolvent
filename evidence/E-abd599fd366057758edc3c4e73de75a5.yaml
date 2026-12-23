@@ -1,0 +1,13 @@
+id: E-abd599fd366057758edc3c4e73de75a5
+kind: statement
+summary: The proof exhibits a lower bound via a nonzero integer and a strictly smaller
+  upper bound via coverage. This statement is a dependency of Seven.numerator.
+source_ids:
+- S-3126dfd5a465576cb7be393c4b246f27
+independent: false
+limitations:
+- No requirement that s and w are coprime. The arithmetic conditions on a,b,w are
+  essential to this proof.
+premise_claim_ids: []
+claim_ids:
+- C-389cd8d434b4521189d5909ce2656d8b

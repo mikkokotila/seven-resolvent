@@ -1,0 +1,10 @@
+id: R-fe4698f63b045fbfa46a2fbfdfeb1ca6
+from: C-8a8c00fdce0b5154b1bb7c676a05bc23
+to: C-07770d5759a45f35b09ad2ee29e8d9a6
+reason: The earlier continued fraction is replaced by interpolation at every order.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-6ac9b4f233ce560a96aa190bddd4f6ce
+state: active

@@ -1,0 +1,11 @@
+id: S-3d8dad188c9153d28817007d6741ebda
+kind: web
+title: Both squared quotient bounds
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenBound.lean
+date: '2026-12-23'
+locator: Seven.bound_eight and Seven.bound_eleven
+excerpt: '∀ (x y z k : ℤ) (a b : ℕ), x^3+y^3+z^3=k → |k| ≤ 1000 → (k%9=3 ∨ k%9=6)
+  → 0 < b → a.Coprime b → a*z.natAbs=b*(x-y).natAbs → a^2 < 4761*b^8 / ∀ (x y z k
+  : ℤ) (a b : ℕ), x^3+y^3+z^3=k → |k| ≤ 1000 → (k%9=3 ∨ k%9=6) → 0 < b → a.Coprime
+  b → a*z.natAbs=b*(x-y).natAbs → a^2 < 4761*b^11'
+access: inspected

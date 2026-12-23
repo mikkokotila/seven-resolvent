@@ -1,0 +1,11 @@
+id: R-f7194d9d6715556fb5762166d30ab1f8
+from: C-c2d136e0d78954859d2d2957b1148ad0
+to: C-257108c9f0ae5f2b8ce2c9c7bd33379a
+type: dependency
+spec: structural:strong:outward
+reason: Masser’s proof of the general cubic search bound explicitly uses the Bugeaud–Győry
+  all-solution theorem in the irreducible Thue subcase.
+uncertainty: medium
+evidence_ids:
+- E-03b4f91ed95c52ed8817f5c5288533da
+state: active

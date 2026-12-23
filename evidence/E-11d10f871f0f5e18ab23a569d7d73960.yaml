@@ -1,0 +1,18 @@
+id: E-11d10f871f0f5e18ab23a569d7d73960
+kind: external
+summary: This is explicitly attributed to Cassels in the acquired full source. The
+  original Cassels report is not represented as read unless separately acquired and
+  reviewed.
+source_ids:
+- S-6d0c48b0ed8c58209c3dd0bd0506d478
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-be7b1122f431589f9c580f8e7e652f4c

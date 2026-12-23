@@ -1,0 +1,8 @@
+id: S-3126dfd5a465576cb7be393c4b246f27
+kind: web
+title: A restricted binary cubic inequality
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenBound.lean
+date: '2026-12-23'
+locator: Seven.exclusion
+excerpt: '(small : |s^3+3*a^2*s*w^2-4*b^3*w^3| ≤ 4000) : a < 69*b^4'
+access: inspected

@@ -1,0 +1,11 @@
+id: R-1860768026625335b22ae9394e857803
+from: C-379564f5f17b58acbc7e2b8fd27bafd8
+to: C-26b89c9fc7b455c38b35471b38207a5a
+reason: Both describe search methods, distinct from the reduced quotient cutoff.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b2994ad8cb305dbeb8b7aaa7c2744ff4
+- E-38e7e145945351d88c18ea31b05345c8
+state: active

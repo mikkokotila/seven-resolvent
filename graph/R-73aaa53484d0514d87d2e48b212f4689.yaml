@@ -1,0 +1,13 @@
+id: R-73aaa53484d0514d87d2e48b212f4689
+from: C-2621e0bcf84a56e686c72046fb8d2d8c
+to: C-6371b88fdf8c528a9d1c077de304064b
+type: dependency
+spec: structural:strong:outward
+reason: The displayed polynomial solution has a second coordinate of degree eight
+  in t at right-hand side one; its existence for integer t≥3 suffices without an exhaustive
+  classification.
+uncertainty: medium
+evidence_ids:
+- E-b308215525d45a339e7ceec3c93e7807
+- E-b2d61f7fac705ec1ab7e4e694bd3f123
+state: active

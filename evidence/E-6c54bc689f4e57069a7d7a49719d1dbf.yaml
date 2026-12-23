@@ -1,0 +1,13 @@
+id: E-6c54bc689f4e57069a7d7a49719d1dbf
+kind: external
+summary: The paper explicitly distinguishes the lower cutoff on approximation denominators.
+  The symbol q for a cubic coefficient is distinct from an approximation denominator.
+source_ids:
+- S-c7c153e60ab350f3874086381adf2a9f
+independent: false
+limitations:
+- The estimate concerns large approximation denominators. A coefficient exponent alone
+  does not classify the small denominators or settle the quotient theorem.
+premise_claim_ids: []
+claim_ids:
+- C-3f411cdef53756b8b6ed6ef2e073b585

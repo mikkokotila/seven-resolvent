@@ -1,0 +1,12 @@
+id: R-6ff8fb4eec4655b1bc2a6dc28f80c599
+from: C-9a0f85496ee95e569761cc910d04e4ac
+to: C-c8b04585dc215332a4a57c3198a1961f
+type: dependency
+spec: structural:strong:outward
+reason: The explicit valid application retains H_p,q on the right-hand side and makes
+  the unresolved parameter dependence visible.
+uncertainty: medium
+evidence_ids:
+- E-c38136fb8cc45acc84d8d3c58cb7f294
+- E-be6cf669dcbd52c19da85939591d73cc
+state: active

@@ -1,0 +1,39 @@
+id: C-07cb46d62e245bfab12ee61244e9d341
+class: derived_inference
+statement: The integer pair (u,v)=(4,−3) is an unlisted solution of F_3,1(u,v)=u^3−uv^2+v^3=1
+  in the t=1 specialization of the complete list printed in Bennett and Ghadermarzi
+  (2015), Theorem 1.2.
+uncertainty: medium
+evidence_ids:
+- E-22b15689c3c95e1cb8e85a0678585a00
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C29
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The integer pair (u,v)=(4,−3) is an unlisted solution of F_3,1(u,v)=u^3−uv^2+v^3=1
+        in the t=1 specialization of the complete list printed in Bennett and Ghadermarzi
+        (2015), Theorem 1.2.
+  provenance:
+    evidence_ids:
+    - E-22b15689c3c95e1cb8e85a0678585a00
+    source_ids:
+    - S-bc2be75066d75ec7ab9c2ebab1a7e10e
+    - S-110a8a77c52850cbb97b623f91644824
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C29
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

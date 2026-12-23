@@ -1,0 +1,12 @@
+id: R-b9665d8e30b351ceb69a3c2c2d726f5f
+from: C-7341a1990e435d8fb4f7ed906ae5b51e
+to: C-176c2ecba7065b17b5dd335dc0450f9f
+type: dependency
+spec: structural:strong:outward
+reason: The local residue statement makes z a unit at 3, and a reduced denominator
+  divides |z|.
+uncertainty: medium
+evidence_ids:
+- E-8fd286edb7d6505482ebbc9d9fc71ea7
+- E-9f25952bee8156b980b61a9b89de6f8b
+state: active

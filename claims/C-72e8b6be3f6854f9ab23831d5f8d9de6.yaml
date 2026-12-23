@@ -1,0 +1,39 @@
+id: C-72e8b6be3f6854f9ab23831d5f8d9de6
+class: derived_inference
+statement: No upper bound depending only on k controls the shortest maximum-norm integer
+  relation among all primitive signed bases solving x^3+y^3+z^3=k, because the k=2
+  family displayed by Huisman (2016) has unbounded shortest-relation norm.
+uncertainty: medium
+evidence_ids:
+- E-5a580ff3669f5fef903ede8f8bfdeb91
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No upper bound depending only on k controls the shortest maximum-norm
+        integer relation among all primitive signed bases solving x^3+y^3+z^3=k, because
+        the k=2 family displayed by Huisman (2016) has unbounded shortest-relation
+        norm.
+  provenance:
+    evidence_ids:
+    - E-5a580ff3669f5fef903ede8f8bfdeb91
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

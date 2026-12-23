@@ -1,0 +1,41 @@
+id: C-028fdbf3618755bb93cf31a2704014c7
+class: derived_inference
+statement: For integer solutions X,Y,Z of X^3−Y^3=Z^3+k with positive non-cube integer
+  k, Grantham and Walsh (2022), Section 2, search Z=z1+st with s∈Z, where α=k^(1/3),
+  K=Q(α) has class number one, t=X−Y=N_{K/Q}(a+bα+cα^2)≥2 for integers a,b,c, gcd(t,a^2−kbc)=1,
+  and z1≡−(kb^2−kac)(a^2−kbc)^(-1) modulo t.
+uncertainty: medium
+evidence_ids:
+- E-eb3b2dc1e7465c188fa3091d6cc92aa7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integer solutions X,Y,Z of X^3−Y^3=Z^3+k with positive non-cube integer
+        k, Grantham and Walsh (2022), Section 2, search Z=z1+st with s∈Z, where α=k^(1/3),
+        K=Q(α) has class number one, t=X−Y=N_{K/Q}(a+bα+cα^2)≥2 for integers a,b,c,
+        gcd(t,a^2−kbc)=1, and z1≡−(kb^2−kac)(a^2−kbc)^(-1) modulo t.
+  provenance:
+    evidence_ids:
+    - E-eb3b2dc1e7465c188fa3091d6cc92aa7
+    source_ids:
+    - S-2c6c4431cbf45912b900186728c01f5c
+    - S-0a1c670c097b5be8aac606fc547f600a
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C16
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

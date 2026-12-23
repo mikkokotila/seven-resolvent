@@ -1,0 +1,36 @@
+id: C-22813690b4b7588d8c7e9ed5b8f1a971
+class: derived_inference
+statement: Mignotte, Pethő and Lemmermeyer (1996), Theorem 2, print c3=c1 log(n+2)/log(n)+1<64.72
+  using the c1 defined in Theorem 1.
+uncertainty: medium
+evidence_ids:
+- E-04c26dc825345dc683c3e31bf2c12ab0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Mignotte, Pethő and Lemmermeyer (1996), Theorem 2, print c3=c1 log(n+2)/log(n)+1<64.72
+        using the c1 defined in Theorem 1.
+  provenance:
+    evidence_ids:
+    - E-04c26dc825345dc683c3e31bf2c12ab0
+    source_ids:
+    - S-b79fd4345f7f5eef84fd235c41424c65
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

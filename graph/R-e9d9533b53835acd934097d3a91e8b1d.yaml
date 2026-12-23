@@ -1,0 +1,11 @@
+id: R-e9d9533b53835acd934097d3a91e8b1d
+from: C-973f3630491254cb80cbce770efe062e
+to: C-389cd8d434b4521189d5909ce2656d8b
+reason: The signed cube identity has right hand side −4k and |4k|≤4000.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7965ecafabc35a83b183338232ca6be7
+- E-abd599fd366057758edc3c4e73de75a5
+state: active

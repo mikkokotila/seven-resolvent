@@ -1,0 +1,39 @@
+id: C-46b9b9552fb450e1b4e0bae93a8ab433
+class: derived_inference
+statement: For signed integer solutions of x^3+y^3+z^3=3 with z≠0, the congruence
+  reported by Booker and Sutherland (2021; acquired 2026 revision) implies that the
+  numerator p of the reduced ratio (x−y)/z=p/q, q>0, is divisible by 9.
+uncertainty: medium
+evidence_ids:
+- E-44de7e9180ed5e6980d1323ddfe9e3ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C24
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For signed integer solutions of x^3+y^3+z^3=3 with z≠0, the congruence
+        reported by Booker and Sutherland (2021; acquired 2026 revision) implies that
+        the numerator p of the reduced ratio (x−y)/z=p/q, q>0, is divisible by 9.
+  provenance:
+    evidence_ids:
+    - E-44de7e9180ed5e6980d1323ddfe9e3ee
+    source_ids:
+    - S-6d0c48b0ed8c58209c3dd0bd0506d478
+    - S-fea4c2fb5ce65b38b6f643c9684ef079
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C24
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

@@ -1,0 +1,37 @@
+id: C-26b89c9fc7b455c38b35471b38207a5a
+statement: Booker and Sutherland use an admissibility condition for d=|x+y| and z.
+  This differs from a cutoff on the numerator of |x−y|/|z| in lowest terms.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-38e7e145945351d88c18ea31b05345c8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For their stated class of signed cube sums in Section 3. No claim is made
+        about implications of all prior reciprocity results combined.
+    observed: {}
+  outcome:
+    name: Booker and Sutherland, On a question of Mordell
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Booker and Sutherland use an admissibility condition for d=|x+y| and z.
+        This differs from a cutoff on the numerator of |x−y|/|z| in lowest terms.
+  provenance:
+    evidence_ids:
+    - E-38e7e145945351d88c18ea31b05345c8
+    source_ids:
+    - S-fdf66a77755f569d949ab9ef3a073b73
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - Section 3, Lemma 3.2
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

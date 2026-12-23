@@ -1,0 +1,38 @@
+id: C-a3bef9fa42e05cb8b45a70cb588d3c78
+statement: Lean 4.37.0 and Nanoda 0.4.31 verified the four roots Seven.series_bound,
+  Seven.numerator, Seven.strong and Seven.original. Nanoda checked 20,357 declarations.
+  Both the manifest replay and the extracted archive replay succeeded.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d9f77b18a1155f3cb15beb655d814da8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only propext, Classical.choice and Quot.sound. All replays concern the same
+        proof export.
+    observed: {}
+  outcome:
+    name: Kernel verification and replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean 4.37.0 and Nanoda 0.4.31 verified the four roots Seven.series_bound,
+        Seven.numerator, Seven.strong and Seven.original. Nanoda checked 20,357 declarations.
+        Both the manifest replay and the extracted archive replay succeeded.
+  provenance:
+    evidence_ids:
+    - E-d9f77b18a1155f3cb15beb655d814da8
+    source_ids:
+    - S-4591c46d0f525aad87e70041873561fe
+    derivation:
+      kind: reported
+      method: Inspection of theorem and replay results
+      inputs:
+      - verify.py, proof-v2/audit.json, lean.log and nanoda.log. Digests in method_metadata.
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

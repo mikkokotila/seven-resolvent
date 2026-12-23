@@ -1,0 +1,18 @@
+id: E-37619c4bb076558ba031b9de5e2168f6
+kind: external
+summary: This records the equation and integer domain used in the algebraic reductions;
+  no computational search limit is attached to the definition.
+source_ids:
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+- S-c6006ea44b775a6eb99c65bf9ef43482
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-94cd19f4e26854ea8ed86e8f784dad8e

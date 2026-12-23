@@ -1,0 +1,21 @@
+id: E-a748d9f55a1e5247b85d6d69658bae21
+kind: external
+summary: The inspected edition is arXiv:1903.04284v2 dated 18 March 2019. Its introduction
+  defines the integer equation and ordering; Section 2 proves the strict inequality
+  under positive k≡±3 modulo 9, |x|≥|y|≥|z|>sqrt(k) and y≠z. The bounded quantity
+  is the signed sum |x+y|, equal to |x|−|y| in the proof.
+source_ids:
+- S-4a74f61cf5415d6584d4f4050d32500d
+- S-fea4c2fb5ce65b38b6f643c9684ef079
+- S-09fe36a4f61c552ab3d3bf138e14cea4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-67676731138b5eb5b3eb9385577699ab

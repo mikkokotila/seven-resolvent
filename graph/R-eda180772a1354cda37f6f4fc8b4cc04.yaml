@@ -1,0 +1,11 @@
+id: R-eda180772a1354cda37f6f4fc8b4cc04
+from: C-e812d46db21a59c9b9a25f4a5c083541
+to: C-448d6a5595065801aeda3f5988a8ae9f
+reason: The project uses conjugate expressions for a specific integrality argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-dac0436793d757318ce3929b6af22693
+- E-1d031fab1c9655688c9f95808bc2ef3c
+state: active

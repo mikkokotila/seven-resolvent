@@ -1,0 +1,12 @@
+id: E-1d031fab1c9655688c9f95808bc2ef3c
+kind: statement
+summary: The conjugate quadratic relation is evaluated modulo 3 at 4b³ and 0, with
+  a nonzero endpoint weight. This gives a lower bound of one for the absolute value.
+source_ids:
+- S-0b515466579957d192de3ec9d21116c0
+independent: false
+limitations:
+- Requires 3|a, 3∤b and 3∤w in the signed-cube application.
+premise_claim_ids: []
+claim_ids:
+- C-448d6a5595065801aeda3f5988a8ae9f

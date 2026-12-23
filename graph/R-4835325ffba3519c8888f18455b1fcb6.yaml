@@ -1,0 +1,11 @@
+id: R-4835325ffba3519c8888f18455b1fcb6
+from: C-4493f9b06f80520b8cec590bbd994479
+to: C-a5b443863f0d5855b4929d1821495ef3
+reason: The sample and access limits constrain any inference about novelty.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+- E-d19a110c06bb5416887f7a6ecad9833c
+state: active

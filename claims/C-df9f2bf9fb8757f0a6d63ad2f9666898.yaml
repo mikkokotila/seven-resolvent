@@ -1,0 +1,43 @@
+id: C-df9f2bf9fb8757f0a6d63ad2f9666898
+class: derived_inference
+statement: Huisman (2016), introduction and methodology, reports using lattice enumeration
+  near a cubic curve to search (x,y,z)∈Z^3 satisfying x^3+y^3+z^3=k for the reported
+  natural-number right-hand sides k<1000, with coordinate search limits up to 10^15.
+uncertainty: medium
+evidence_ids:
+- E-b5ecf3da1add5de6b20496f952c5c4a2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Huisman (2016), introduction and methodology, reports using lattice enumeration
+        near a cubic curve to search (x,y,z)∈Z^3 satisfying x^3+y^3+z^3=k for the
+        reported natural-number right-hand sides k<1000, with coordinate search limits
+        up to 10^15.
+  provenance:
+    evidence_ids:
+    - E-b5ecf3da1add5de6b20496f952c5c4a2
+    source_ids:
+    - S-a3c740c697f45206a685ff42a585b3ca
+    - S-c6006ea44b775a6eb99c65bf9ef43482
+    - S-968cea119c1f5008b936452a40b5415f
+    - S-b76aad972dd355d3a513659f0c68237e
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C17
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

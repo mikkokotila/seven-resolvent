@@ -1,0 +1,12 @@
+id: R-845e0855c7d45c0cba950cd19edf4830
+from: C-074221c93a5d5c62b788559d42b80fd5
+to: C-389cd8d434b4521189d5909ce2656d8b
+reason: The formal cutoff ranges over unbounded coefficients in a family of fixed
+  shape.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-216a109fc955553bacaa0e0932baa3e3
+- E-abd599fd366057758edc3c4e73de75a5
+state: active

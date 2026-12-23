@@ -1,0 +1,18 @@
+id: E-7d1b4d3f8e285631b34aa4f6a8454ab8
+kind: external
+summary: The q introduced for cubic-reciprocity admissibility is a divisor of 27k
+  and is a source-specific modulus, not the denominator defined in this review.
+source_ids:
+- S-6d0c48b0ed8c58209c3dd0bd0506d478
+- S-a2f2eebdbade5ec5befc1473401cf6e7
+- S-1b7f345df4e759f98bf32c076a07ffb9
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. This row reuses the inspected
+  theorem, construction or source analysis identified below; it does not provide an
+  additional independent confirmation of its linked proposition.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids: []

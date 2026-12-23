@@ -1,0 +1,23 @@
+id: E-b5ecf3da1add5de6b20496f952c5c4a2
+kind: external
+summary: The source writes natural-number right-hand sides k<1000 and a coordinate
+  search scale up to 10^15. Its methodology uses rational points near a cubic curve
+  and lattice enumeration. This records the reported finite search design, not an
+  all-height upper bound or an extension to unrestricted right-hand sides.
+source_ids:
+- S-a3c740c697f45206a685ff42a585b3ca
+- S-c6006ea44b775a6eb99c65bf9ef43482
+- S-968cea119c1f5008b936452a40b5415f
+- S-b76aad972dd355d3a513659f0c68237e
+- S-ba4cc3ee97f0500fae9fdde5c1c00150
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The row reports Huisman’s own
+  finite enumeration design. Booker–Sutherland explicitly reuse that dataset for heuristic
+  comparisons; those later comparisons are not an independent rerun of the enumeration.'
+- Imported from a single audited review. The underlying studies can overlap with the
+  direct comparisons.
+premise_claim_ids: []
+claim_ids:
+- C-df9f2bf9fb8757f0a6d63ad2f9666898

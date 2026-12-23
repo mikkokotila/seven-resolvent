@@ -1,0 +1,11 @@
+id: R-ed2fe89d3d53515eb9aebd6cd8469e0e
+from: C-3960ddedb0d85e468fa9c48b6e7b84af
+to: C-29f41414580a5f7da74eceb3c71547c1
+reason: These are different statements from two dates with different constants.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3f4d6e94112757abbb4dc9d50585e908
+- E-4af1aad0ee5f57949f7d29f7f01f6718
+state: active

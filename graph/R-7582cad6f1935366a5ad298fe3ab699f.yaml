@@ -1,0 +1,11 @@
+id: R-7582cad6f1935366a5ad298fe3ab699f
+from: C-bfa480da635155d4bac0bf041b68791f
+to: C-973f3630491254cb80cbce770efe062e
+reason: Removing the residue condition allows the explicit k=2 counterexamples.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-90e203ba49d353f2b2baa96cbe9cae6f
+- E-7965ecafabc35a83b183338232ca6be7
+state: active

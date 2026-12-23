@@ -1,0 +1,13 @@
+id: E-4af1aad0ee5f57949f7d29f7f01f6718
+kind: external
+summary: The comparison uses 360·4⁴/3=30720. The published problem has a different
+  right side.
+source_ids:
+- S-75838cccbbf25cbf8ddd70ef0cdc8297
+independent: false
+limitations:
+- Abstract only. This compares a stated sufficient coefficient condition. The right
+  side in the project is at most 4000 with additional residues.
+premise_claim_ids: []
+claim_ids:
+- C-29f41414580a5f7da74eceb3c71547c1

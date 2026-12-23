@@ -1,0 +1,11 @@
+id: R-e9ba9d2a97f454b0aca9b7cfdf1d86b3
+from: C-a3bef9fa42e05cb8b45a70cb588d3c78
+to: C-4f8c2cdd5ed85f3ba32156cf711ffdf8
+reason: The series is an exported root used by the bound.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d9f77b18a1155f3cb15beb655d814da8
+- E-0d44d3ea955c5e3d99b7f1b89814018b
+state: active

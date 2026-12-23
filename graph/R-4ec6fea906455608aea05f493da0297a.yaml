@@ -1,0 +1,11 @@
+id: R-4ec6fea906455608aea05f493da0297a
+from: C-4493f9b06f80520b8cec590bbd994479
+to: C-389cd8d434b4521189d5909ce2656d8b
+reason: The binary cubic inequality is the precise comparison target.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9c68b5027e6a5890b727e44408a07e59
+- E-abd599fd366057758edc3c4e73de75a5
+state: active

@@ -1,0 +1,12 @@
+id: E-6ac9b4f233ce560a96aa190bddd4f6ce
+kind: statement
+summary: The proof inserts missing exponents and bounds the scale by 14^n times (2n+1)!.
+  It controls the error at every n without an asymptotic assumption.
+source_ids:
+- S-806ff807d06e5549b4772761d8e2ef32
+independent: false
+limitations:
+- The error estimate uses the positive real roots satisfying uv=a² and u³−v³=4b³.
+premise_claim_ids: []
+claim_ids:
+- C-8a8c00fdce0b5154b1bb7c676a05bc23

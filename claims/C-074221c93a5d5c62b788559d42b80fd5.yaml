@@ -1,0 +1,38 @@
+id: C-074221c93a5d5c62b788559d42b80fd5
+statement: Theorem D of von Känel and Matschke states completeness of the solutions
+  for the specified triples in the cubic Thue database D3.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-216a109fc955553bacaa0e0932baa3e3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Inspected preprint. Theorem D concerns the database triples. It makes no claim
+        here about coverage of every coefficient pair in the quotient inequality.
+    observed: {}
+  outcome:
+    name: von Känel and Matschke, Solving S-unit, Mordell, Thue, Thue–Mahler and generalized
+      Ramanujan–Nagell equations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Theorem D of von Känel and Matschke states completeness of the solutions
+        for the specified triples in the cubic Thue database D3.
+  provenance:
+    evidence_ids:
+    - E-216a109fc955553bacaa0e0932baa3e3
+    source_ids:
+    - S-f493d35053ea537682ecdb5875d71328
+    derivation:
+      kind: reported
+      method: Inspection of published statement, followed by parameter substitution
+        where specified.
+      inputs:
+      - arXiv 1605.06079, Theorem D, p. 11
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

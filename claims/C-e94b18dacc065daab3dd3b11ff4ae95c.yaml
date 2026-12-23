@@ -1,0 +1,36 @@
+id: C-e94b18dacc065daab3dd3b11ff4ae95c
+class: derived_inference
+statement: For the permuted Huisman (2016) family (x,y,z)=(1+6t^3,−6t^2,1−6t^3), t≥1
+  integer, the reduced denominator of (x−y)/z is (6t^3−1)/g_t with g_t∈{1,7}.
+uncertainty: medium
+evidence_ids:
+- E-b129e2454d5356dfb91a21e5966ba3c6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the permuted Huisman (2016) family (x,y,z)=(1+6t^3,−6t^2,1−6t^3),
+        t≥1 integer, the reduced denominator of (x−y)/z is (6t^3−1)/g_t with g_t∈{1,7}.
+  provenance:
+    evidence_ids:
+    - E-b129e2454d5356dfb91a21e5966ba3c6
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

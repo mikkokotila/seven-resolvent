@@ -1,0 +1,8 @@
+id: S-1822cc28e57056658b2de6c9e59dc38a
+kind: web
+title: Coverage of the unbounded height range
+uri: https://github.com/Arithmology/Adynatos/blob/dbb424447d9b292f91950d8a053f6db63053f260/research/quotient_bound/SevenCover.lean
+date: '2026-12-23'
+locator: Seven.initial, Seven.cover and Seven.strict_upper
+excerpt: obtain ⟨conv,total⟩ := analytic hb ab
+access: inspected

@@ -1,0 +1,13 @@
+id: E-1b4a8a003d9a5bf48f888ab79c0f7871
+kind: statement
+summary: Powers of 36a³ bracket W/450. The lower endpoint bounds the first contribution.
+  Nonnegativity bounds each second contribution by the entire series.
+source_ids:
+- S-1822cc28e57056658b2de6c9e59dc38a
+independent: false
+limitations:
+- The initial estimate uses a nonzero integer linear form, |s|≥1 and 1≤|w| in the
+  reduced cubic.
+premise_claim_ids: []
+claim_ids:
+- C-5a87a2dea6215998b37e7705e159a7c8

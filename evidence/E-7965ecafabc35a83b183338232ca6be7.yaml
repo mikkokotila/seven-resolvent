@@ -1,0 +1,13 @@
+id: E-7965ecafabc35a83b183338232ca6be7
+kind: statement
+summary: The residue argument forces z nonzero. Coprimality yields z=bw and |x−y|=a|w|.
+  The exact cubic and nonzero residues allow the exclusion theorem to apply.
+source_ids:
+- S-6382eafbe10b55fdaf33c1919d03965d
+independent: false
+limitations:
+- For signed integer bases, |k| ≤ 1000 and k ≡ ±3 modulo 9. The quotient is nonnegative,
+  reduced and has b > 0. No upper bound on the coordinates.
+premise_claim_ids: []
+claim_ids:
+- C-973f3630491254cb80cbce770efe062e

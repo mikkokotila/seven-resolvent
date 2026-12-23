@@ -1,0 +1,41 @@
+id: C-2621e0bcf84a56e686c72046fb8d2d8c
+class: derived_inference
+statement: No finite bound independent of F controls max(|u|,|v|) for all (u,v)∈Z^2
+  satisfying F(u,v)=1 as F varies over homogeneous cubic forms F∈Z[U,V] irreducible
+  over Q, as witnessed by the solution coordinate v=t^8−3t^5+3t^2 in Bennett and Ghadermarzi’s
+  (2015) displayed family for integers t≥3.
+uncertainty: medium
+evidence_ids:
+- E-b2d61f7fac705ec1ab7e4e694bd3f123
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No finite bound independent of F controls max(|u|,|v|) for all (u,v)∈Z^2
+        satisfying F(u,v)=1 as F varies over homogeneous cubic forms F∈Z[U,V] irreducible
+        over Q, as witnessed by the solution coordinate v=t^8−3t^5+3t^2 in Bennett
+        and Ghadermarzi’s (2015) displayed family for integers t≥3.
+  provenance:
+    evidence_ids:
+    - E-b2d61f7fac705ec1ab7e4e694bd3f123
+    source_ids:
+    - S-bc2be75066d75ec7ab9c2ebab1a7e10e
+    - S-110a8a77c52850cbb97b623f91644824
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

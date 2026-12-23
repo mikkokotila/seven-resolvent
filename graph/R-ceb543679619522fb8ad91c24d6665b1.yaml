@@ -1,0 +1,12 @@
+id: R-ceb543679619522fb8ad91c24d6665b1
+from: C-cfee9e308da056278f1558da3b84b630
+to: C-fea289095b0656dca4f5e9ddcabeef8f
+type: dependency
+spec: structural:strong:outward
+reason: The published family supplies primitive solutions at the fixed right-hand
+  side used in the impossibility conclusion.
+uncertainty: medium
+evidence_ids:
+- E-b6dd6eeaf4c9533a9da64b430281b23f
+- E-33263f068baa53ba8fa238935b6cf773
+state: active

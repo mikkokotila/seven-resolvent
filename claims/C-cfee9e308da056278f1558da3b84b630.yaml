@@ -1,0 +1,38 @@
+id: C-cfee9e308da056278f1558da3b84b630
+class: derived_inference
+statement: Primitive signed integer solutions of x^3+y^3+z^3=2 have unbounded reduced
+  denominators of (x−y)/z, as follows from the family displayed by Huisman (2016)
+  after permuting its bases.
+uncertainty: medium
+evidence_ids:
+- E-33263f068baa53ba8fa238935b6cf773
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Primitive signed integer solutions of x^3+y^3+z^3=2 have unbounded reduced
+        denominators of (x−y)/z, as follows from the family displayed by Huisman (2016)
+        after permuting its bases.
+  provenance:
+    evidence_ids:
+    - E-33263f068baa53ba8fa238935b6cf773
+    source_ids:
+    - S-ba4cc3ee97f0500fae9fdde5c1c00150
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

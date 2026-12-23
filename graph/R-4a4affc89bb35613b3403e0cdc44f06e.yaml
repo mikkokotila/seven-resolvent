@@ -1,0 +1,11 @@
+id: R-4a4affc89bb35613b3403e0cdc44f06e
+from: C-a3bef9fa42e05cb8b45a70cb588d3c78
+to: C-0c44a569d0955aa2911d065dbaadda20
+reason: The earlier finite replay is a separate historical verification of a different
+  proof step.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d9f77b18a1155f3cb15beb655d814da8
+state: active

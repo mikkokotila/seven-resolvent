@@ -1,0 +1,12 @@
+id: R-23aa2b0b3b6053639ac4ab8a88f5ebcf
+from: C-29f41414580a5f7da74eceb3c71547c1
+to: C-389cd8d434b4521189d5909ce2656d8b
+reason: The substitution compares sufficient coefficient thresholds for the same shape
+  of cubic.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-4af1aad0ee5f57949f7d29f7f01f6718
+- E-abd599fd366057758edc3c4e73de75a5
+state: active

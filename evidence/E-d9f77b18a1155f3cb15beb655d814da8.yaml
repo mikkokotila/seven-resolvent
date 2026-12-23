@@ -1,0 +1,13 @@
+id: E-d9f77b18a1155f3cb15beb655d814da8
+kind: statement
+summary: The hash-checked export and the printed roots agree with the source. Four
+  concrete specializations used (1,1,1), (1,4,7), (−1,−4,−7) and (−1,2,−1).
+source_ids:
+- S-4591c46d0f525aad87e70041873561fe
+independent: false
+limitations:
+- Only propext, Classical.choice and Quot.sound. All replays concern the same proof
+  export.
+premise_claim_ids: []
+claim_ids:
+- C-a3bef9fa42e05cb8b45a70cb588d3c78

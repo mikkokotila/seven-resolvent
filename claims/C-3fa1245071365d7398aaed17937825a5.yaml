@@ -1,0 +1,44 @@
+id: C-3fa1245071365d7398aaed17937825a5
+class: derived_inference
+statement: For homogeneous cubic F∈Z[U,V] irreducible over Q with positive discriminant
+  D>1.4×10^57, Akhtari (2009), Theorem 1.1 in the acquired arXiv:0907.3288v1 dated
+  19 July 2009, bounds the number of (u,v)∈Z^2 satisfying F(u,v)=1 by seven.
+uncertainty: medium
+evidence_ids:
+- E-c7f0111e2ed05013875df9dd9a07b015
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C13
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For homogeneous cubic F∈Z[U,V] irreducible over Q with positive discriminant
+        D>1.4×10^57, Akhtari (2009), Theorem 1.1 in the acquired arXiv:0907.3288v1
+        dated 19 July 2009, bounds the number of (u,v)∈Z^2 satisfying F(u,v)=1 by
+        seven.
+  provenance:
+    evidence_ids:
+    - E-c7f0111e2ed05013875df9dd9a07b015
+    source_ids:
+    - S-ed1da20dbecf5a91b7bd485f081f1d73
+    - S-0a56170cea03515a9f9c19d7639f4c69
+    - S-35a2a4f347f1501eac5f83a9aaddf9b6
+    - S-9386d0c8a64a5f6fa39e180d18541c34
+    - S-b86ef2219db5563880c3d8ad4d88f594
+    - S-d0a4e598e73c5dbd93cd8d7311f44f51
+    derivation:
+      kind: reported
+      method: Audited Canary source record from the final export
+      inputs:
+      - C13
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

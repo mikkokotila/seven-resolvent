@@ -1,0 +1,40 @@
+id: C-a5b443863f0d5855b4929d1821495ef3
+statement: The final Canary review of reduced quotient denominators, shortest integer
+  relations and parameterized cubic equations supported 31 of 31 claims. The audit
+  covered 33 evidence records and 11 publications. After two correction rounds there
+  were no withheld claims or open claim-audit findings.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d19a110c06bb5416887f7a6ecad9833c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The search was access-limited. Literature audit and formal proof checking
+        are distinct.
+    observed: {}
+  outcome:
+    name: Canary review of quotients and related cubic bounds
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The final Canary review of reduced quotient denominators, shortest integer
+        relations and parameterized cubic equations supported 31 of 31 claims. The
+        audit covered 33 evidence records and 11 publications. After two correction
+        rounds there were no withheld claims or open claim-audit findings.
+  provenance:
+    evidence_ids:
+    - E-d19a110c06bb5416887f7a6ecad9833c
+    source_ids:
+    - S-732f12a59149534f9870267c6b79a488
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RB-93240eeb0d374c80bb27ae877e2b2103 / f8a6b1e8f57306040d065cc7b676355e2dc58f5b591117f9634365ac4e2e091e
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1

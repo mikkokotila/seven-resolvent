@@ -1,0 +1,12 @@
+id: E-216a109fc955553bacaa0e0932baa3e3
+kind: external
+summary: The completeness quantifier is over the triples considered in D3.
+source_ids:
+- S-f493d35053ea537682ecdb5875d71328
+independent: false
+limitations:
+- Inspected preprint. Theorem D concerns the database triples. It makes no claim here
+  about coverage of every coefficient pair in the quotient inequality.
+premise_claim_ids: []
+claim_ids:
+- C-074221c93a5d5c62b788559d42b80fd5

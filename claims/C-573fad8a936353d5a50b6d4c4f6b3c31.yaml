@@ -1,0 +1,47 @@
+id: C-573fad8a936353d5a50b6d4c4f6b3c31
+class: derived_inference
+statement: For (x,y,z)∈Z^3\{(0,0,0)} and g=gcd(x,y,z)>0, specializing Vaaler and van
+  der Poorten (1982), Theorem 1′, gives (a,b,c)∈Z^3\{(0,0,0)} with ax+by+cz=0 and
+  max(|a|,|b|,|c|)≤(1+(x^2+y^2+z^2)/g^2)^(1/4).
+uncertainty: medium
+evidence_ids:
+- E-caa2e55d3f055a29a324e5a27198d75b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - As stated in the reviewed record, with source edition and dependency restrictions
+        in the evidence. No inference of historical priority.
+    observed: {}
+  outcome:
+    name: Canary review C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For (x,y,z)∈Z^3\{(0,0,0)} and g=gcd(x,y,z)>0, specializing Vaaler and
+        van der Poorten (1982), Theorem 1′, gives (a,b,c)∈Z^3\{(0,0,0)} with ax+by+cz=0
+        and max(|a|,|b|,|c|)≤(1+(x^2+y^2+z^2)/g^2)^(1/4).
+  provenance:
+    evidence_ids:
+    - E-caa2e55d3f055a29a324e5a27198d75b
+    source_ids:
+    - S-780def148f135184a2bcf50fe57e01f4
+    - S-e83443e508e556f0826b5ba52975cead
+    - S-279430791b8055a7b2ecc181a91194dc
+    - S-e5b2ba1f67af5442a5008f21b3f7b382
+    - S-f017598fcdeb5c6b913ca528a7baf2ff
+    - S-68c8c65bcd785c4da63448224612cd09
+    - S-28a28bf5537855acb084e95e82c9e17c
+    - S-b55b206951b9571eb62f186e3355f302
+    - S-dff8fe32dcf55719bc74a2d070786790
+    - S-3605b9349ce55132970aa7aa6d996c52
+    derivation:
+      kind: reported
+      method: Audited Canary derived comparison from the final export
+      inputs:
+      - C08
+edition:
+  submission_id: RUN-308c7d33c2555549bfba98f8852ffda1
+  number: 1
