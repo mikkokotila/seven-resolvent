@@ -1,0 +1,13 @@
+id: E-e3db6dc740985a9488d819cf0e47cb2b
+kind: derivation
+summary: the first 279 indices used 247900 signed relations. There were 28 principal
+  cases. The former 3-adic calculation alone left six simple roots among those cases.
+source_ids:
+- S-55b2a0e2e1a85b6ba20114fdfcc428f0
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Earlier orbit and prefix only.
+premise_claim_ids: []
+claim_ids:
+- C-5c4ccb351b6b5daaae6a8fc675053fdc

@@ -1,0 +1,12 @@
+id: R-0c1aebd85bc955779f445912c98d2434
+from: C-5d61f152f552503cb973a01d6274a045
+to: C-a390aa7f305c5339837b8d5da1e7b166
+reason: The printed assertion appears in both trial and later exports. Its definition
+  environment and audit digest stay attached to each occurrence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-fe23d49f68e354b8917248c2577200d1
+- E-949f7da7fc3f57a89463f42860147595
+state: active

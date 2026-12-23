@@ -1,0 +1,36 @@
+id: C-767c3f451b5253daa1c5ef9a72bb3b16
+statement: The supplied collection identifies e9b51d448f5186fa89c468f1128411a0f82896a8
+  as the source revision of adynatos.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c18b340ef8805c7cb6020781920dc69b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This is snapshot attribution. It does not show that every experiment ran at
+        this revision.
+    observed: {}
+  outcome:
+    name: Archived implementation · adynatos
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The supplied collection identifies e9b51d448f5186fa89c468f1128411a0f82896a8
+        as the source revision of adynatos.
+  provenance:
+    evidence_ids:
+    - E-c18b340ef8805c7cb6020781920dc69b
+    source_ids:
+    - S-5c719efa7861543e8f4fc8f930f843eb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - README.md / Working files / 74a1522ef2ba71f40fab2e4bad4896375992ee1b07648cc602015f28bde7109d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

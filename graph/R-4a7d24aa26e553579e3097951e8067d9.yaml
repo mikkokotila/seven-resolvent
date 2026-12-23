@@ -1,0 +1,12 @@
+id: R-4a7d24aa26e553579e3097951e8067d9
+from: C-a45e79a57a505685a9143daf334b4c10
+to: C-2010e087866f5c38822879f2d9728762
+reason: The correction changes how to reproduce 11 positive controls. It does not
+  change the fixed cubic coefficient rows.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9f2af9f5f57d5cbc8b3b3e84f18ce4a1
+- E-8b374f101eaa5ebbabe31ff0314800ca
+state: active

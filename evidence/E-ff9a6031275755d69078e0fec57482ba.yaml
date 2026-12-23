@@ -1,0 +1,13 @@
+id: E-ff9a6031275755d69078e0fec57482ba
+kind: statement
+summary: The supplied collection identifies 652ce69c8d83720d1fc515d5e4fcf06de184697b
+  as the source revision of problema.
+source_ids:
+- S-e36c08a2e5c45f1b86c086e6f9c64fca
+independent: false
+limitations:
+- This is snapshot attribution. It does not show that every experiment ran at this
+  revision.
+premise_claim_ids: []
+claim_ids:
+- C-c45b60e3068056b28f79d8f068892b10

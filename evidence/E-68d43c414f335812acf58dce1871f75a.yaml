@@ -1,0 +1,13 @@
+id: E-68d43c414f335812acf58dce1871f75a
+kind: derivation
+summary: the first 69 selected planes are excluded at every coordinate height.
+source_ids:
+- S-a7c6a62b49a2505db442d69bb3e99f3a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-7d86a94836e35ef5bb6815230e63a36a

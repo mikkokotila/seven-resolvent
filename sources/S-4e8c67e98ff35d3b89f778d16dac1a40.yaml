@@ -1,0 +1,11 @@
+id: S-4e8c67e98ff35d3b89f778d16dac1a40
+kind: reasoning
+title: Lean export · Approx114.checked_exclusion
+uri: null
+date: null
+locator: work/tail114/formal/audit.json / gap / Approx114.checked_exclusion / 4d5dcd88f8a11820d7348cc25b0020e476b58851d00e37f03f8788c196d560db
+excerpt: 'Lean PASS, Nanoda PASS, 3123 declarations. The root is listed for gap. Exact
+  statement · ∀ (B C P Q d q p a r : ℤ), 0 < B → 0 < C → 0 < P → 0 < d → Approx114.F
+  P Q r B ≤ 0 → 0 ≤ Approx114.F P Q (r+1) B → 8*C*(57*B+P*d^2) ≤ P*B → 2*d < q → q
+  ≤ 2*C*d → (∃ u v : ℤ, p*u+q*v=1) → q*|p*B-q*r| ≤ B → 57 < |Approx114.F P Q a d|'
+access: inspected

@@ -1,0 +1,9 @@
+id: S-858d159281505dc9833dc6d1065e1d82
+kind: reasoning
+title: Nietslov · 627
+uri: null
+date: null
+locator: work/localcheck.json / targets/627 / 2a47f227570b8d5697e1e6ff9db6be33884fd76675b5b92bbd2113351afcbd82
+excerpt: '{"manifest":{"version":1,"unknowns":{"x":"integer","y":"integer","z":"integer"},"constraints":["x^3+y^3+z^3=627"],"goal":{"impossible":true}},"status":"unknown","mod9":{"schema":"nietslov/goal/v1","problem":"Space
+  x,y,z in -1..1; h in -1..1; where x^3+y^3+z^3=-3+9*h; count","depth":0,"answer":{"kind":"count","count":"1"}}}'
+access: inspected

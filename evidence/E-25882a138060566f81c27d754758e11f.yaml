@@ -1,0 +1,14 @@
+id: E-25882a138060566f81c27d754758e11f
+kind: derivation
+summary: the progression x = y + (6+2394j)z for 114 survives the cited local and reciprocity
+  tests even after imposing a shortest-plane requirement at finite precision. The
+  integral quotient exclusion rules it out globally.
+source_ids:
+- S-282a84cfd3b656a692649bfb8b52873b
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-cf86c3d7aad4534f9d3ad21f0a4df1e0

@@ -1,0 +1,11 @@
+id: R-6473e7b968eb59b1af3b866ad2049d01
+from: C-fa5a96b2e3ec56d9a4ea123741e29119
+to: C-408233c9e2595fd59ae8e6bc69cf2cec
+reason: The group-specific obstruction claim concerns a restricted method on the surface,
+  and offers no conclusion of axiomatic independence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9b37ef767c9d5657a73946a3a8692cb7
+state: active

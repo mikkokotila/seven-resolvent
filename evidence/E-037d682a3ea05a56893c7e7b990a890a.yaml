@@ -1,0 +1,13 @@
+id: E-037d682a3ea05a56893c7e7b990a890a
+kind: derivation
+summary: for the least relation height λ and L = |x|+|y|+|z| the collision argument
+  gives λ² ≤ L. A putative relation (r,r,s) can then be reduced to the finite checks.
+source_ids:
+- S-784e7ab3c35e549eb73fd2780d0264c5
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-b692d9b1a63c58639d2a444bcae2c707

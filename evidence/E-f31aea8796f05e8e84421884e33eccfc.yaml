@@ -1,0 +1,14 @@
+id: E-f31aea8796f05e8e84421884e33eccfc
+kind: derivation
+summary: the combined scan excludes j ≤ 10^100 for |t| ≤ 100000. At t = 4 or −5 it
+  extends through 10^1000.
+source_ids:
+- S-c5afee4c591c5e2aa00fe4b85f021044
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-05d46965708651289bcd15fafb21a2b0

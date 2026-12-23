@@ -1,0 +1,41 @@
+id: C-7b94b688935851e797bbfe945ed5ee81
+statement: 'Export e902f27e64 records UnitPlane.verify_all_exponents as checked for
+  ∀ {R : Type} [CommRing R] (x e : R), x^3=9*e → ∀ L : R →+ ℤ, L 1=0 → (L x % 3≠0
+  ∨ L (x^2) % 3≠0) → ∀ n m : ℕ, 0<n → 0<m → n%3≠m%3 → L ((1+x)^n)=0 → L ((1+x)^m)=0
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2797cb0108835fc5a7d54e1333f8d0a5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · UnitPlane.verify_all_exponents
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export e902f27e64 records UnitPlane.verify_all_exponents as checked for
+        ∀ {R : Type} [CommRing R] (x e : R), x^3=9*e → ∀ L : R →+ ℤ, L 1=0 → (L x
+        % 3≠0 ∨ L (x^2) % 3≠0) → ∀ n m : ℕ, 0<n → 0<m → n%3≠m%3 → L ((1+x)^n)=0 →
+        L ((1+x)^m)=0 → False'
+  provenance:
+    evidence_ids:
+    - E-2797cb0108835fc5a7d54e1333f8d0a5
+    source_ids:
+    - S-93bfaa7995dc5082bdc86f7859a365d4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/formal/audit.json / directions / UnitPlane.verify_all_exponents
+        / e902f27e64bdfaf0c45119a76195551e319cb8b643178220c6a9b84befba3790
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

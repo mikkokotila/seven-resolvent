@@ -1,0 +1,53 @@
+id: C-fd7859594991550da4c6745eade1c0b5
+statement: 'Export 1c5b05ce6e records Link.proved as checked for ∀ t ∈ ([(4, 27, 3,
+  3, [0]), (1, 27, 3, 3, [2]), (0, 3, 642, 3, [143]), (0, 3, 3, 3, [1]), (25, 27,
+  9, 9, [8]), (7, 27, 3, 3, [0]), (0, 3, 144, 3, [118]), (0, 3, 2124, 3, [493]), (0,
+  3, 486, 3, [71, 203]), (8, 27, 3, 3, [0]), (17, 27, 3, 3, [1]), (5, 27, 3, 3, [0]),
+  (25, 27, 3, 3, [0]), (1, 3, 1170, 3, [1142]), (4, 27, 3, 3, [0]), (3, 9, 3, 3, [2]),
+  (3, 27, 9, 9, [5]), (2, 3, 792, 3, [525]), (1, 3, 474, 3, [458]), (22, 27, 3, 3,
+  [2]), (1, 3, 384, 3, [134]), (6, 27, 3, 3, [2]), (18, 27, 3, 3, [1]), (11, 27, 3,
+  3, [0]), (1, 3, 66, 3, [3, 23]), (19, 27, 3, 3, [0]), (12, 27, 3, 3, [1]), (16,
+  27, 9, 9, [6]), (0, 9, 3, 3, [2]), (26, 27, 3, 3, [0]), (4, 9, 3, 3, [0]), (6, 27,
+  3, 3, [2])] : List Link.Test), ∀ e : ℤ, ¬ Link.works t e'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9afae7e53975511481bcd953bddf060c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Link.proved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export 1c5b05ce6e records Link.proved as checked for ∀ t ∈ ([(4, 27,
+        3, 3, [0]), (1, 27, 3, 3, [2]), (0, 3, 642, 3, [143]), (0, 3, 3, 3, [1]),
+        (25, 27, 9, 9, [8]), (7, 27, 3, 3, [0]), (0, 3, 144, 3, [118]), (0, 3, 2124,
+        3, [493]), (0, 3, 486, 3, [71, 203]), (8, 27, 3, 3, [0]), (17, 27, 3, 3, [1]),
+        (5, 27, 3, 3, [0]), (25, 27, 3, 3, [0]), (1, 3, 1170, 3, [1142]), (4, 27,
+        3, 3, [0]), (3, 9, 3, 3, [2]), (3, 27, 9, 9, [5]), (2, 3, 792, 3, [525]),
+        (1, 3, 474, 3, [458]), (22, 27, 3, 3, [2]), (1, 3, 384, 3, [134]), (6, 27,
+        3, 3, [2]), (18, 27, 3, 3, [1]), (11, 27, 3, 3, [0]), (1, 3, 66, 3, [3, 23]),
+        (19, 27, 3, 3, [0]), (12, 27, 3, 3, [1]), (16, 27, 9, 9, [6]), (0, 9, 3, 3,
+        [2]), (26, 27, 3, 3, [0]), (4, 9, 3, 3, [0]), (6, 27, 3, 3, [2])] : List Link.Test),
+        ∀ e : ℤ, ¬ Link.works t e'
+  provenance:
+    evidence_ids:
+    - E-9afae7e53975511481bcd953bddf060c
+    source_ids:
+    - S-280b706f115a50a8990655d8c94cc233
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/links/audit.json / roots / Link.proved / 1c5b05ce6e5b7f506ed29450e5a0360a98a639a8458b4745ded258ce64b25ba7
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,13 @@
+id: E-98e963694c9958c2b2e7f7b54f559b59
+kind: derivation
+summary: At p = 13 the displayed coordinate ratios are (12,0). The supplied row gives
+  w = 3, R = 9 and R^((p−1)/3) = 9 modulo p.
+source_ids:
+- S-0224895c5cc85f5e96f461bd1e8a1ce5
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-57b87942b468573e9321b291d4640287

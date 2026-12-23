@@ -1,0 +1,18 @@
+id: E-11d02366d1c8529aa5fa5a1d03175e0a
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for batch229.
+  Exact statement · ∀ D ∈ ([[(48, [20, 38]), (16, [2, 4]), (1, [])], [(48, [10, 26,
+  42]), (8, [])], [(48, [27, 39]), (8, [])], [(24, [19, 22]), (16, [2, 4])], [(24,
+  [2, 5]), (16, [2, 12]), (1, [])], [(24, [2, 20]), (4, [3])], [(8, [])], [(48, [5,
+  9, 21, 25, 37, 41]), (16, [6, 10])], [(48, [3, 15, 19, 31, 35, 47]), (8, [])], [(24,
+  [5, 8]), (8, [1, 2])], [(12, [2]), (4, [0, 1, 2, 3]), (3, [])], [(24, [])]] : List
+  Tandem.Data), ∀ n : Nat, ∃ r ∈ D, n % r.1 ∉ r.2'
+source_ids:
+- S-8c626f66181e5d6da711d2c62c2cc09d
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-a67e57f5f8de551f9b066ce6a5864fee

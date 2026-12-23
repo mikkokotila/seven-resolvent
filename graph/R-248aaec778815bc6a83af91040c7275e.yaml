@@ -1,0 +1,11 @@
+id: R-248aaec778815bc6a83af91040c7275e
+from: C-c67d9ddbb702587bb1e7921903628c66
+to: C-563e38ff0f2d5c3fab11ca58f7a4c9a5
+reason: Both rely on the same external preprint and cannot provide independent corroboration.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-667c8a137f2151cbbb9e602b670408cc
+- E-4ddfdfa25bf05322a80b663636afdd26
+state: active

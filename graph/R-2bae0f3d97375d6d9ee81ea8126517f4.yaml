@@ -1,0 +1,12 @@
+id: R-2bae0f3d97375d6d9ee81ea8126517f4
+from: C-0c7f43941f3753cd92d0f1c8f85a3e89
+to: C-f4496c410d5d552fb78e861d8e0f868f
+reason: Both finite tests require the ideal of a hypothetical point in the specified
+  order.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7349fc2d31f954aeb4e11a66c7efa421
+- E-3ba1dadd9fee5ea7be9fe3efc46b2b94
+state: active

@@ -1,0 +1,13 @@
+id: E-f4e967a473cd597fb18c7fec1d3f932e
+kind: derivation
+summary: At p = 307 the displayed coordinate ratios are (112,22). The supplied row
+  gives w = 17, R = 247 and R^((p−1)/3) = 289 modulo p.
+source_ids:
+- S-40bcf9d04821569f9e928670b5cddf1a
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-433cc75041635cbe98f1f62311bbd646

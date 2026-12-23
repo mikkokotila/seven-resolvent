@@ -1,0 +1,12 @@
+id: R-c19933e2ad7c53cc90232f6a5eb4e729
+from: C-96be205748ea563db028a1e8f36b2e60
+to: C-54f1841c469f56dc91d434c836e381ac
+reason: The 3-adic cross-check and the finite-field proof use the same plane inputs
+  and distinct rejection mechanisms.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f048929da7d65d578d9ed3a8a59f75aa
+- E-2d89744b5541537eab79f0969c9005bd
+state: active

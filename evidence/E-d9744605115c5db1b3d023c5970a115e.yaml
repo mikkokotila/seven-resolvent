@@ -1,0 +1,13 @@
+id: E-d9744605115c5db1b3d023c5970a115e
+kind: statement
+summary: Lean PASS, Nanoda PASS, 2254 declarations. The root is listed for local.
+  Exact statement · Tandem.localChecks = true
+source_ids:
+- S-33ca4c14eb7b5caa8b5152856d4a44d3
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-ba31fac2e33c53f79323d824d43df2e0

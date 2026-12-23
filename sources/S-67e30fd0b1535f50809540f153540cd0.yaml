@@ -1,0 +1,8 @@
+id: S-67e30fd0b1535f50809540f153540cd0
+kind: reasoning
+title: Problema · cubeLift
+uri: null
+date: null
+locator: work/actual114/cubeLift.proof.json / problem, answer and validity / 4373a7eec8e159b9d0c35504478015e82daa68fcd764b1be476a9b0e17f7b6f2
+excerpt: '{"problem":{"where":["polynomial",3,["sub",["pow",["add",["monomial",1,0,0],["mul",["monomial",0,1,0],["monomial",0,0,1]]],3],["pow",["monomial",1,0,0],3]],["identity",["mul",["mul",["monomial",0,1,0],["monomial",0,0,1]],["add",["mul",3,["mul",["monomial",1,0,0],["monomial",1,0,0]]],["add",["mul",3,["mul",["monomial",1,0,0],["mul",["monomial",0,1,0],["monomial",0,0,1]]]],["mul",["mul",["monomial",0,1,0],["monomial",0,0,1]],["mul",["monomial",0,1,0],["monomial",0,0,1]]]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

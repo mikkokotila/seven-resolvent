@@ -1,0 +1,8 @@
+id: S-dd19c84e8d675728bfff1ca1439877c8
+kind: reasoning
+title: Problema · difference
+uri: null
+date: null
+locator: work/actual114/difference.proof.json / problem, answer and validity / 08aab13f36231bbc688dc16d602acdeff9b39647f4098ec43d7bb2cbf0febd8e
+excerpt: '{"problem":{"where":["polynomial",6,["sub",["mul",["monomial",0,0,1,0,0,0],["add",["mul",["monomial",1,0,0,0,0,0],["monomial",0,0,0,0,0,1]],["mul",["monomial",0,1,0,0,0,0],["monomial",0,0,0,0,1,0]]]],["mul",["monomial",0,0,0,0,1,0],["add",["mul",["monomial",1,0,0,0,0,0],["monomial",0,0,0,1,0,0]],["mul",["monomial",0,1,0,0,0,0],["monomial",0,0,1,0,0,0]]]]],["identity",["mul",["monomial",1,0,0,0,0,0],["sub",["mul",["monomial",0,0,1,0,0,0],["monomial",0,0,0,0,0,1]],["mul",["monomial",0,0,0,0,1,0],["monomial",0,0,0,1,0,0]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

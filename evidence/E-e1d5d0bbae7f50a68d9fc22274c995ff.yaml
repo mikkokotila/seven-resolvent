@@ -1,0 +1,13 @@
+id: E-e1d5d0bbae7f50a68d9fc22274c995ff
+kind: statement
+summary: An intermediate log in work/next/minimal.log contains the following diagnostic
+  categories — Lean diagnostic.
+source_ids:
+- S-4933f20067c250baa25de7a17ffefb8c
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-b650004ba68b54748d0ff40ec46e2016

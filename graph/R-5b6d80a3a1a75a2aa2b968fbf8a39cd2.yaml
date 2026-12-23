@@ -1,0 +1,11 @@
+id: R-5b6d80a3a1a75a2aa2b968fbf8a39cd2
+from: C-62a25669323250cca6c4b8f0070def36
+to: C-47aa226ba54a5cc1994f56597b77f0a5
+reason: The all-order statement for 921 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-cc9aba0bf3355afca131e37d1d6c1d67
+- E-62bcc65c754653d2ba80f71c307e2d8c
+state: active

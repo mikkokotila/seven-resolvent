@@ -1,0 +1,12 @@
+id: R-1b963c086c8c555d8cc2e6a70414109b
+from: C-9231dcd07bdf5028b3c0020b449e2080
+to: C-f4aefdfd360a5e11bc0430beb9140718
+reason: The independent finite count distinguishes a missing FAQE witness from an
+  empty residue problem.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f59f1377e8255e4f9c70d5eac911c076
+- E-56b6fb67c69c59b08c597bbbbccb9a07
+state: active

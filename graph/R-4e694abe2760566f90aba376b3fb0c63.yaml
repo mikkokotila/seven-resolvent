@@ -1,0 +1,11 @@
+id: R-4e694abe2760566f90aba376b3fb0c63
+from: C-4d1f7c55c97c587aa238ca7bd83c37f3
+to: C-c271b305cccd5cd1b212d2eaef5d9296
+reason: Both engines tested the unrestricted signed equation for 627. Agreement between
+  search failures does not imply nonexistence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-263cf491f46e5159af594a1e0084a4f2
+state: active

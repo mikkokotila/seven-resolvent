@@ -1,0 +1,36 @@
+id: C-921a0374139851b3b0db012c8b93dcfc
+statement: All 53 files in Three-cubes-replay.zip have matching byte digests in the
+  supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-55ac5dde9ad9564e8e8297b755d4a02c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Three-cubes-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 53 files in Three-cubes-replay.zip have matching byte digests in the
+        supplied tree.
+  provenance:
+    evidence_ids:
+    - E-55ac5dde9ad9564e8e8297b755d4a02c
+    source_ids:
+    - S-f072dc6c75bc5adf9023a228fd740013
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-replay.zip / ZIP directory and extracted member digests
+        / 44550082fe8f222ca57cccae050b9027117141f5a4627477f6ee5ec0fb447847
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

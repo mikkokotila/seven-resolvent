@@ -1,0 +1,12 @@
+id: R-6e0f7b350b41583b9360de0494e66a92
+from: C-2bb37e1ee83f54079cbc36f902a9ddb7
+to: C-4b09d3fd8a2953f68e30ab155ba44c52
+reason: The formal statements concern rectangles supplied to the checker, not how
+  their bounds were derived.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-18a7df850e4d5e7ebaa01f6aca0b599e
+- E-ac656e16d8ec53b8baeeda8d5b0d951a
+state: active

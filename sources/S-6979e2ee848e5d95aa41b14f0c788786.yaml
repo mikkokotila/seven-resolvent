@@ -1,0 +1,9 @@
+id: S-6979e2ee848e5d95aa41b14f0c788786
+kind: reasoning
+title: Seven sums of three signed cubes · lines 5–19
+uri: null
+date: null
+locator: outputs/Three-cubes.md / lines 5–19 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+excerpt: all seven exclude a nonzero relation ax+by+cz = 0 with max(|a|,|b|,|c|) ≤
+  22. Equivalently, all 12,167 sums ix+jy+ℓz for 0 ≤ i,j,ℓ ≤ 22 must be distinct.
+access: inspected

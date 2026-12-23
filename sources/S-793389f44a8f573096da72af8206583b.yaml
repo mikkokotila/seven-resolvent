@@ -1,0 +1,9 @@
+id: S-793389f44a8f573096da72af8206583b
+kind: reasoning
+title: Problema · inverse
+uri: null
+date: null
+locator: work/roots114/finalcheck/inverse.proof.json / problem, answer and validity
+  / da09f0d05ef113f02d5e19da5697ee00be249eb7d651188802a01e2b0507c894
+excerpt: '{"problem":{"where":["polynomial",7,["mul",["sub",["monomial",1,0,0,0,0,0,0],["mul",["monomial",0,1,0,0,0,0,0],["monomial",0,0,0,0,1,0,0]]],["add",["add",["mul",["monomial",1,0,0,0,0,0,0],["monomial",1,0,0,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1,0],["mul",["monomial",0,1,0,0,0,0,0],["monomial",0,1,0,0,0,0,0]]]],["add",["mul",["mul",["monomial",1,0,0,0,0,0,0],["monomial",0,1,0,0,0,0,0]],["monomial",0,0,0,0,1,0,0]],["mul",["mul",["monomial",0,1,0,0,0,0,0],["monomial",0,1,0,0,0,0,0]],["mul",["monomial",0,0,0,0,1,0,0],["monomial",0,0,0,0,1,0,0]]]]]],["identity",["sub",["add",["mul",["monomial",1,0,0,0,0,0,0],["add",["mul",["monomial",1,0,0,0,0,0,0],["monomial",1,0,0,0,0,0,0]],["mul",["monomial",0,0,0,0,0,1,0],["mul",["monomial",0,1,0,0,0,0,0],["monomial",0,1,0,0,0,0,0]]]]],["mul",["monomial",0,0,0,0,0,0,1],["pow",["monomial",0,1,0,0,0,0,0],3]]],["mul",["pow",["monomial",0,1,0,0,0,0,0],3],["add",["add",["pow",["monomial",0,0,0,0,1,0,0],3],["mul",["monomial",0,0,0,0,0,1,0],["monomial",0,0,0,0,1,0,0]]],["monomial",0,0,0,0,0,0,1]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

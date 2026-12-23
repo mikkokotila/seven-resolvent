@@ -1,0 +1,14 @@
+id: E-990531457b0555e8ac8d58803ebd93af
+kind: derivation
+summary: a vanishing leading form at the limiting slope with v-degree at most three
+  requires height at least 275099328.
+source_ids:
+- S-ebce6615e9655cf2a0cd1f487c2c9d95
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-3d0fa4415eac544480a63f119d9f258f

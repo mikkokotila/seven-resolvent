@@ -1,0 +1,37 @@
+id: C-4b7031c85a69555785b826543ad25bf7
+statement: The saved Problema response for substitution records [1,1] with coverage
+  inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e55dd97f14eb5f27a68c524979729da8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · substitution
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for substitution records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-e55dd97f14eb5f27a68c524979729da8
+    source_ids:
+    - S-b062a2046568515491d00a036f237efe
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/family/release/substitution.proof.json / problem, answer and validity
+        / e8b5e526e7b8d289863d956ca75a563dd7d769c27ac1cb7889157cf091fa268d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

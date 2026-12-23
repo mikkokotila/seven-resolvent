@@ -1,0 +1,35 @@
+id: C-880a3106f21a5fe4b570a26eeac9758f
+statement: Modulo 7 the cube sum 5 with plane normal (0, 1, 6) has 3 ordered residue
+  triples. The supplied FAQE run found a witness.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-17754bf3478e5cdf8f1a27ee90c0673c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite residue problem only. The import recounted all 343 triples.
+    observed: {}
+  outcome:
+    name: Modulo-seven cross-check · 20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Modulo 7 the cube sum 5 with plane normal (0, 1, 6) has 3 ordered residue
+        triples. The supplied FAQE run found a witness.
+  provenance:
+    evidence_ids:
+    - E-17754bf3478e5cdf8f1a27ee90c0673c
+    source_ids:
+    - S-54b64860c7fe5e96b292b8abc26d10ef
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/localcheck.json / residues/19 / 2a47f227570b8d5697e1e6ff9db6be33884fd76675b5b92bbd2113351afcbd82
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

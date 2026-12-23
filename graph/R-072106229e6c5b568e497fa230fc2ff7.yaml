@@ -1,0 +1,12 @@
+id: R-072106229e6c5b568e497fa230fc2ff7
+from: C-31cbb2629e205532b57002cd0a3cc36d
+to: C-0c44a569d0955aa2911d065dbaadda20
+reason: The export checks the finite clearing table. It cannot certify the general
+  tail estimate.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2f02bb565b7f511880c79dc0e8712d8c
+- E-9530acc908d25fb5be502eb1cceb60c3
+state: active

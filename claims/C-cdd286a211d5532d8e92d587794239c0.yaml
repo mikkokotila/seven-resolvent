@@ -1,0 +1,38 @@
+id: C-cdd286a211d5532d8e92d587794239c0
+statement: For 390, the companion argument requires z ∤ (x−y) and z ∤ (x+y) in every
+  ordering. Any reduced difference quotient a/b has b ≥ 2 and a² < 4761 b¹¹. The shortest
+  integral relations have pairwise distinct coefficients.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-0f1e79b3d05454fe9a81d4e85f9c8b0f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For each of 114, 390, 627, 633, 732, 921 and 975, over signed integers and
+        in every ordering. These restrictions alone do not exhaust the possible solutions.
+    observed: {}
+  outcome:
+    name: Necessary conditions · 390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 390, the companion argument requires z ∤ (x−y) and z ∤ (x+y) in every
+        ordering. Any reduced difference quotient a/b has b ≥ 2 and a² < 4761 b¹¹.
+        The shortest integral relations have pairwise distinct coefficients.
+  provenance:
+    evidence_ids:
+    - E-0f1e79b3d05454fe9a81d4e85f9c8b0f
+    source_ids:
+    - S-6cc4d6429e205c068bad0ef785f467ab
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-proof-notes.md / sections 6 and 7 / 390 / 5d47168dc8cc1b2016942765a91bef306ebaf93ef95ea9dbc96ef39a93dd7039
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

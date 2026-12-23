@@ -1,0 +1,9 @@
+id: S-9c445a28346f5a1783930f15be5ec05d
+kind: reasoning
+title: Plane certificate · 89
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/89.json / certs/89.json and all335.log row
+  89 / 1d4f451b7a44ccc3d6b71b7d6109d9f4794f23f63b183d5f8d895c60423465d5
+excerpt: '{"replay":"89 213067 12 893 900 nonprincipal","m":12,"basis":[3280876787232,-3930,2],"test":{"type":"ideal","M":3,"rows":[[1303,1180,304,840,95,1207],[1459,366,575,584,339,1]]}}'
+access: inspected

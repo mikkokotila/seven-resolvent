@@ -1,0 +1,11 @@
+id: R-9dd5ce1d79ae5769a17bf5b38cdb6883
+from: C-0fe25b01f3be5e7b8574303b797c4e20
+to: C-ac932fab7558518f965c568666fdd5ef
+reason: The row at 19 refines the earlier constraints on starting residues.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-b6b4e2e4a4ea56bdaa6e0a9e657c51ee
+- E-667ef062895e5660b6f77346d49950d0
+state: active

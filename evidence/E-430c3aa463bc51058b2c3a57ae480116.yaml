@@ -1,0 +1,13 @@
+id: E-430c3aa463bc51058b2c3a57ae480116
+kind: derivation
+summary: for d = −(x+y), |d| ≥ 185185185185185186 and |z−md| ≤ 20,000,000 with 1 ≤
+  m ≤ 64, the offset scan counts 1,634,976,700 divisor records and 1,135,650 square
+  tests. These bands overlap the interval scan.
+source_ids:
+- S-3d86db7c08555536841badae475b8d1a
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-bb04cdba48ea5566af526d0387b821af

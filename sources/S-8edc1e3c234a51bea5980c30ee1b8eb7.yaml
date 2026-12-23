@@ -1,0 +1,10 @@
+id: S-8edc1e3c234a51bea5980c30ee1b8eb7
+kind: reasoning
+title: Supplementary finite check · 329
+uri: null
+date: null
+locator: work/roots114/crosscheck.json / 329 / 10f2fdc71cca56601974f9d9525282621cbf48da3ebc7173d5500e709fa273fe
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+766*(x-0)-245*(x-0)*(x-1)-768)^2+(2+1302*(x-0)-935*(x-0)*(x-1)-2)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

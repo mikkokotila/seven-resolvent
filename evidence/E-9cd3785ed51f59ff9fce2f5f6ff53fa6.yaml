@@ -1,0 +1,13 @@
+id: E-9cd3785ed51f59ff9fce2f5f6ff53fa6
+kind: statement
+summary: An intermediate log in work/family/discover-53.log contains the following
+  diagnostic categories — stack overflow.
+source_ids:
+- S-fc3b36ab3d0652bc8785d1e616b5ee11
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-2add439d7cd65dafaf5e4262bb41914a

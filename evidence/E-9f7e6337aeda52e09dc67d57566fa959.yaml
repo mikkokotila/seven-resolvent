@@ -1,0 +1,14 @@
+id: E-9f7e6337aeda52e09dc67d57566fa959
+kind: derivation
+summary: the earlier 3-adic test alone leaves simple roots at 54, 102, 146, 172, 190
+  and 220 among the first 28 principal cases. Separate tests exclude these planes.
+source_ids:
+- S-104259d16db7597ab11409e2bf3d4412
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-9aa9d650c0f75b13bddef427c0d4732f

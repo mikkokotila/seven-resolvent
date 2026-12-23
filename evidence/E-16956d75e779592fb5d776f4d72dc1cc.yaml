@@ -1,0 +1,14 @@
+id: E-16956d75e779592fb5d776f4d72dc1cc
+kind: derivation
+summary: 870 = 217394³ − 211225³ − 94729³ survives both quotient exclusions and the
+  short-relation restrictions. Its displayed solution has shortest normal (141,268,−274)
+  up to sign.
+source_ids:
+- S-0a802183da9a5fa8a0372c0494b04c3e
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-19db82a11b165d31b6e528dc5135ec76

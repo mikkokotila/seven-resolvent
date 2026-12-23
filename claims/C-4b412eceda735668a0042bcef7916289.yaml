@@ -1,0 +1,41 @@
+id: C-4b412eceda735668a0042bcef7916289
+statement: For 114 on 464437(x−y) = 2789016z, j = 194, the replay identifies a nonprincipal
+  ideal in the specified order. This excludes this plane at every height under the
+  archived reduction.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5c96be9f8cde5fc2998658cbc42dcbe2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. The isolated checker tests ideal relations and finite-field alternatives.
+        The reduction to this test is a written argument.
+    observed: {}
+  outcome:
+    name: Plane certificate · 194
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 114 on 464437(x−y) = 2789016z, j = 194, the replay identifies a nonprincipal
+        ideal in the specified order. This excludes this plane at every height under
+        the archived reduction.
+  provenance:
+    evidence_ids:
+    - E-5c96be9f8cde5fc2998658cbc42dcbe2
+    source_ids:
+    - S-b98fab31a43e576b81a5ea92ace4c2b9
+    - S-3ab892ed7f0f5e3e96b8581b518b5e9d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/certs/194.json / certs/194.json and all335.log row
+        194 / 4bc2c59503d4803fa16caed6f5bc1c4b30e2168cf128a4796e53aad2f42690d6
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

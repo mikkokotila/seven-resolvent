@@ -1,0 +1,11 @@
+id: R-c4d3ba049b1f5a8497e8d96b8f3f7ca7
+from: C-7d86a94836e35ef5bb6815230e63a36a
+to: C-0c7f43941f3753cd92d0f1c8f85a3e89
+reason: The split into two certificate types is needed when nonprincipality fails.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-68d43c414f335812acf58dce1871f75a
+- E-7349fc2d31f954aeb4e11a66c7efa421
+state: active

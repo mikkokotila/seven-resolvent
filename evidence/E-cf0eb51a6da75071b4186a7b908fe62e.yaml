@@ -1,0 +1,12 @@
+id: E-cf0eb51a6da75071b4186a7b908fe62e
+kind: statement
+summary: All 225 files in Tail-114-replay.zip have matching byte digests in the supplied
+  tree.
+source_ids:
+- S-be08b1ea9a2e5c1a9c535eb0fb105218
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-8b66e0ff555c5e87a414f99d68535c33

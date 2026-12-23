@@ -1,0 +1,13 @@
+id: E-8b374f101eaa5ebbabe31ff0314800ca
+kind: derivation
+summary: PARI 2.15.4 via cypari, in unconditional mode, returned 161 empty solution
+  lists on 23 integral quotient forms and seven right sides. All 23 positive controls
+  were recovered.
+source_ids:
+- S-00dde22a33b6564b87cb6936d82e4b7e
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-2010e087866f5c38822879f2d9728762

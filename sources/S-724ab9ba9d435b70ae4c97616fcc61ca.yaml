@@ -1,0 +1,13 @@
+id: S-724ab9ba9d435b70ae4c97616fcc61ca
+kind: reasoning
+title: Lean export · Tandem.checked_batch181
+uri: null
+date: null
+locator: work/iso114/group1/audit.json / batch181 / Tandem.checked_batch181 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+excerpt: 'Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for batch181.
+  Exact statement · ∀ D ∈ ([[(48, [1, 15, 17, 31, 33, 47]), (16, [5, 11])], [(16,
+  [])], [(48, [21, 33]), (8, [1, 7]), (3, [1])], [(48, [2, 44]), (4, [])], [(16, [])],
+  [(48, [0, 12]), (4, [])], [(24, [])], [(16, [])], [(48, [25, 43]), (8, [1, 2]),
+  (1, [])], [(24, [1, 2, 9, 10, 17, 18]), (8, [])], [(12, [])], [(24, [])]] : List
+  Tandem.Data), ∀ n : Nat, ∃ r ∈ D, n % r.1 ∉ r.2'
+access: inspected

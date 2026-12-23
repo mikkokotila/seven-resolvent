@@ -1,0 +1,9 @@
+id: S-1b6dce7f766d5b919e975f3a6c826cdf
+kind: reasoning
+title: Global units on the planes for 114 · lines 1–14
+uri: null
+date: null
+locator: outputs/Global-units-114.md / lines 1–14 / aff2e9b4186e640ce15362868f55317d89beef983d91d3f5e2aca1078a016f4c
+excerpt: two separate tests exclude j = 280 through 291. At index 290 the first power
+  excludes the point, yet the powered test passes exactly for multiples of 36.
+access: inspected

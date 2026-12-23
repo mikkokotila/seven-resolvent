@@ -1,0 +1,14 @@
+id: E-79eba9fbf1ea5fcc811feae3a02bfaa8
+kind: derivation
+summary: three reciprocity conditions restrict the tail but leave admissible local
+  patterns.
+source_ids:
+- S-9e65630db6975c66b00ce4440f722bc2
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-8e0c70d49d455d4f9c552ec863b5425f

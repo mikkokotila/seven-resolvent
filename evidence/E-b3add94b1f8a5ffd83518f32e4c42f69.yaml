@@ -1,0 +1,13 @@
+id: E-b3add94b1f8a5ffd83518f32e4c42f69
+kind: derivation
+summary: the stronger trace restriction is conditional on the cited preprint. The
+  finite exclusions are separate.
+source_ids:
+- S-e5b03e602c475e548e7f24c716129ced
+independent: false
+limitations:
+- Conditional on the external preprint identified in the report. That input was not
+  independently verified. The finite certificates do not require it.
+premise_claim_ids: []
+claim_ids:
+- C-b4a537569a555e7f9a63034173cc6f1c

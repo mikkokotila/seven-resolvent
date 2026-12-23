@@ -1,0 +1,14 @@
+id: E-123e4eb8cfca5abcbf82cf44d7222e77
+kind: statement
+summary: '{"replay":"108 258553 1 741 745 principal, no linear generator","m":1,"basis":[4828041957888,-4776,10],"test":{"type":"split","row":{"q":3719,"roots":[130,899,2690],"R":[1655,245,1108],"U":[3451,636,1206],"good":[]}}}'
+source_ids:
+- S-f322881b89f15eeeb3db769e536ad2d4
+- S-59df2867b87a5393b5c61f85fb18d836
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. The isolated checker tests ideal relations and finite-field alternatives. The
+  reduction to this test is a written argument.
+premise_claim_ids: []
+claim_ids:
+- C-74a3950e729f58f69c4e621f2a031b50

@@ -1,0 +1,10 @@
+id: S-00dde22a33b6564b87cb6936d82e4b7e
+kind: reasoning
+title: Verification record for restrictions on rational quotients · lines 32–75
+uri: null
+date: null
+locator: outputs/Three-cubes-verification.md / lines 32–75 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+excerpt: PARI 2.15.4 via cypari, in unconditional mode, returned 161 empty solution
+  lists on 23 integral quotient forms and seven right sides. All 23 positive controls
+  were recovered.
+access: inspected

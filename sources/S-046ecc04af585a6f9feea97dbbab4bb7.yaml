@@ -1,0 +1,10 @@
+id: S-046ecc04af585a6f9feea97dbbab4bb7
+kind: reasoning
+title: Supplementary finite check · 251
+uri: null
+date: null
+locator: work/iso114/crosscheck.json / 251 / b7507fb1f6a5e04c865e25986272c58408663e81712fe89356d439be47c08a05
+excerpt: '{"first":{"assignment":1,"branches":[[0.0007217869879612812,0.5001804467469904],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+728*(x-0)+202*(x-0)*(x-1)-730)^2+(2+0*(x-0)+0*(x-0)*(x-1)-2016)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

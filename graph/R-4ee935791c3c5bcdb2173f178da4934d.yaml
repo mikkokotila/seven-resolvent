@@ -1,0 +1,12 @@
+id: R-4ee935791c3c5bcdb2173f178da4934d
+from: C-7d86a94836e35ef5bb6815230e63a36a
+to: C-72cac857ed1857e68410f5d02dcaa0e4
+reason: This certificate excludes j = 37 within the declared consecutive interval.
+  The test applies only on that indexed plane.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-68d43c414f335812acf58dce1871f75a
+- E-047fe36c16e35c0bb23d0b86703d21af
+state: active

@@ -1,0 +1,11 @@
+id: R-8d7e4724529a56928842df64dc232ffe
+from: C-9f60161baee552a096fb8bbc1e9a7fe0
+to: C-ada1774a06075672bf599b227bb939cc
+reason: The interval restriction fixes the allowable D and |z| for this row.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-38dc5f65e7a15d06a2d08e5ee3d59f46
+- E-0cc87e33762a542088012cfa8e61aea8
+state: active

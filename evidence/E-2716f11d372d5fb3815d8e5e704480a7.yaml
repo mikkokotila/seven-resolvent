@@ -1,0 +1,15 @@
+id: E-2716f11d372d5fb3815d8e5e704480a7
+kind: derivation
+summary: in the remaining principal cases the digit criterion characterizes the two-point
+  possibility using the fundamental unit. It supplies no uniform cutoff across the
+  unbounded family.
+source_ids:
+- S-c14ca98df40c5b61af3083a3f822edb3
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-42f0bd3d8c3b569bb1f2c8b706e794ac

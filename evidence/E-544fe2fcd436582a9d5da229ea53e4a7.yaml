@@ -1,0 +1,12 @@
+id: E-544fe2fcd436582a9d5da229ea53e4a7
+kind: derivation
+summary: the archived rational arithmetic checks include denominators through n =
+  120 and 54,672 residual substitutions.
+source_ids:
+- S-acc698dc9c2e565ca2d9f7f0e43280f7
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-cc57e9b7d0555a619ff991aaf14f1b9f

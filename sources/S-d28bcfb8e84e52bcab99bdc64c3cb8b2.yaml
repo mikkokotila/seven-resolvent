@@ -1,0 +1,9 @@
+id: S-d28bcfb8e84e52bcab99bdc64c3cb8b2
+kind: reasoning
+title: Plane certificate · 210
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/210.json / certs/210.json and all335.log row
+  210 / ae3c3f27693fbc9ce6390b82430b03f6d46672d7ff5118c57ef1faaf557bc4cf
+excerpt: '{"replay":"210 502741 1 911 917 principal, no linear generator","m":1,"basis":[18226789891200,-9294,2],"test":{"type":"split","row":{"q":8849,"roots":[4846,6409,6443],"R":[6597,3147,2932],"U":[5120,8527,211],"good":[]}}}'
+access: inspected

@@ -1,0 +1,11 @@
+id: R-6193029788e354a497400359dd00054d
+from: C-99eed66562fc54b9b69a12559767a8ec
+to: C-92a9d4ccf34e5bd79cd4477f2d35d873
+reason: Both engines tested the unrestricted signed equation for 921. Agreement between
+  search failures does not imply nonexistence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-18f7751026735ed7937c3e7be4340aa0
+state: active

@@ -1,0 +1,11 @@
+id: R-8df2d492ac60579fa6ef1bf08df44bb1
+from: C-05d46965708651289bcd15fafb21a2b0
+to: C-0ed1bad186c253ed8d23b4f37cc524f4
+reason: The two different rectangles in (j,t) overlap but leave an unbounded region.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f31aea8796f05e8e84421884e33eccfc
+- E-d80dd8fff7115bb9b1ee7a1416b15f4a
+state: active

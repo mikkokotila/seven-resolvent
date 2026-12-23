@@ -1,0 +1,12 @@
+id: R-8689d72f13eb5f54970611933a91e9fc
+from: C-47aa226ba54a5cc1994f56597b77f0a5
+to: C-462afe3ac0d65f809168977a2a76bb3d
+reason: The integral case b = 1 is exhausted by the finite list only after the large-quotient
+  argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-62bcc65c754653d2ba80f71c307e2d8c
+- E-747ec1c176b85cee9e6530801c368c7b
+state: active

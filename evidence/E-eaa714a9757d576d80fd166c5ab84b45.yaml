@@ -1,0 +1,14 @@
+id: E-eaa714a9757d576d80fd166c5ab84b45
+kind: derivation
+summary: the next interval j = 292 through 319 has no point at any height. It includes
+  26 nonprincipal and two principal certificates.
+source_ids:
+- S-948923197ea85d3399fdde7aef117ac1
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-e2a1f8c19cbb5910a3dad6798422110e

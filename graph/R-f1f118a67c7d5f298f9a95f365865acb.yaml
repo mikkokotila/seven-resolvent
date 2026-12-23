@@ -1,0 +1,12 @@
+id: R-f1f118a67c7d5f298f9a95f365865acb
+from: C-54f1841c469f56dc91d434c836e381ac
+to: C-a78f3bcadb0a5ff1a11bf48bbda2fccf
+reason: The new run used identical inputs and reproduced the reported split. It establishes
+  replayability, not independent evidence for the analytic steps.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2d89744b5541537eab79f0969c9005bd
+- E-ddddf00e0ea15a85a2013e96bf47533b
+state: active

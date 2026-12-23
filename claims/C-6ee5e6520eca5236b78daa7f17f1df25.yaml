@@ -1,0 +1,38 @@
+id: C-6ee5e6520eca5236b78daa7f17f1df25
+statement: Export c69f7b30d9 records Tandem.checked_rows83 as checked for Tandem.covers
+  83 29 4 ⟨10,22,26⟩ ⟨16,7,7⟩ ⟨11,15,16⟩ [1, 3] = true ∧ Tandem.covers 83 173 4 ⟨65,110,171⟩
+  ⟨132,51,73⟩ ⟨147,105,41⟩ [0] = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a694c00bea0454c88b490d0f82e614ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Tandem.checked_rows83
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export c69f7b30d9 records Tandem.checked_rows83 as checked for Tandem.covers
+        83 29 4 ⟨10,22,26⟩ ⟨16,7,7⟩ ⟨11,15,16⟩ [1, 3] = true ∧ Tandem.covers 83 173
+        4 ⟨65,110,171⟩ ⟨132,51,73⟩ ⟨147,105,41⟩ [0] = true
+  provenance:
+    evidence_ids:
+    - E-a694c00bea0454c88b490d0f82e614ed
+    source_ids:
+    - S-5ba4fd87e52f5c83a5f44c42c0cc4428
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/group1/audit.json / rows83 / Tandem.checked_rows83 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

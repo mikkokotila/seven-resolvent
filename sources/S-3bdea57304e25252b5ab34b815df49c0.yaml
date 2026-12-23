@@ -1,0 +1,9 @@
+id: S-3bdea57304e25252b5ab34b815df49c0
+kind: reasoning
+title: Plane certificate · 222
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/222.json / certs/222.json and all335.log row
+  222 / 97686892b257beb2f63cffa4a61bc7757258390733f87b2ba3e54039e34e3cdc
+excerpt: '{"replay":"222 531469 1 935 942 principal, no linear generator","m":1,"basis":[20367616998528,-9826,2],"test":{"type":"split","row":{"q":7307,"roots":[1343,1716,4248],"R":[4582,2169,1055],"U":[1274,347,1624],"good":[]}}}'
+access: inspected

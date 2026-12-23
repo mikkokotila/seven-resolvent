@@ -1,0 +1,36 @@
+id: C-bba3d1287fb253499bbc490c88b7e972
+statement: An intermediate log in work/exc114/logs/156.log contains the following
+  diagnostic categories — runtime exception.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-55cc055156d55d0d95287bc635d113e3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · 156.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/exc114/logs/156.log contains the following
+        diagnostic categories — runtime exception.
+  provenance:
+    evidence_ids:
+    - E-55cc055156d55d0d95287bc635d113e3
+    source_ids:
+    - S-f70856a815875282993ad8851f3b80bc
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/logs/156.log / 37a12236a6c6bf0d7c3721f6d29e89c1f173ee97f4f2747a8f6b67000223c788
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

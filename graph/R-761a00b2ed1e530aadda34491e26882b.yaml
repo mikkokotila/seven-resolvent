@@ -1,0 +1,12 @@
+id: R-761a00b2ed1e530aadda34491e26882b
+from: C-867384445a4b55c4bce0b27bffa56b18
+to: C-de0b50f346415da9a8068377a66ef9bb
+reason: One bound isolates a candidate, while the larger worst-case bound suffices
+  for the stated decision test at a fixed index.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-fbddd8cd11535bc8a195f546990af5d5
+- E-8961022044a459a28fd6c3516c4b6a8f
+state: active

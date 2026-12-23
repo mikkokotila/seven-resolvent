@@ -1,0 +1,38 @@
+id: C-563e38ff0f2d5c3fab11ca58f7a4c9a5
+statement: The archive conditionally argues that all but finitely many indices would
+  have no points if the cited December 2026 preprint applies. No effective list or
+  final index is supplied.
+class: hypothesis
+uncertainty: high
+evidence_ids:
+- E-4ddfdfa25bf05322a80b663636afdd26
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional on the external preprint identified in the report. That input
+        was not independently verified. The finite certificates do not require it.
+    observed: {}
+  outcome:
+    name: Can a first solution exist on the remaining planes for 114? · lines 24–89
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive conditionally argues that all but finitely many indices would
+        have no points if the cited December 2026 preprint applies. No effective list
+        or final index is supplied.
+  provenance:
+    evidence_ids:
+    - E-4ddfdfa25bf05322a80b663636afdd26
+    source_ids:
+    - S-15e53bd74fa05948adaed6e2b4075d20
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Tail-114.md / lines 24–89 / 7642dcac221c07b68ed8e06d1e30280c1de528edc65934c301f394777186a05d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

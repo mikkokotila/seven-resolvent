@@ -1,0 +1,11 @@
+id: R-ed70274d2fdc50a3ba8f9b367540f688
+from: C-a30095ea06f950b8a01d4222d8a05905
+to: C-8f22271f2b5b5c9bb7876113ca87cf48
+reason: The quantified bound is on the number of ordered points in each selected fiber.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3e8a6ca7db3f5862a2db3ecb36196597
+- E-9d108ecdab915735938f63e99ff7c29a
+state: active

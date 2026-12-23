@@ -1,0 +1,12 @@
+id: R-63657064059a586897f1b0a5600388d5
+from: C-cf86c3d7aad4534f9d3ad21f0a4df1e0
+to: C-47aa226ba54a5cc1994f56597b77f0a5
+reason: An integer slope falls under the full difference-quotient exclusion even if
+  local tests allow it.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-25882a138060566f81c27d754758e11f
+- E-62bcc65c754653d2ba80f71c307e2d8c
+state: active

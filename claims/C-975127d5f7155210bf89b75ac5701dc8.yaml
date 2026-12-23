@@ -1,0 +1,34 @@
+id: C-975127d5f7155210bf89b75ac5701dc8
+statement: The saved Problema response for cubeLift records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-803b04b45b735493b213f7853da6f70c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · cubeLift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for cubeLift records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-803b04b45b735493b213f7853da6f70c
+    source_ids:
+    - S-67e30fd0b1535f50809540f153540cd0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/cubeLift.proof.json / problem, answer and validity / 4373a7eec8e159b9d0c35504478015e82daa68fcd764b1be476a9b0e17f7b6f2
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

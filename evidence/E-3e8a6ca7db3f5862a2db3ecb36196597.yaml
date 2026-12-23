@@ -1,0 +1,14 @@
+id: E-3e8a6ca7db3f5862a2db3ecb36196597
+kind: derivation
+summary: in the selected 114 family b = 1 + 2394j and n = 3b + 1197. The equation
+  b(x−y) = 2nz reduces the cube sum to v³ + 12n²vt² + 4b³t³ = 57 with x = v+2nt, y
+  = v−2nt, z = 2bt, t ≠ 0.
+source_ids:
+- S-11d81d75ae145015a0a777114a8928e9
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-a30095ea06f950b8a01d4222d8a05905

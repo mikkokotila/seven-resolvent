@@ -1,0 +1,37 @@
+id: C-cddfd600cb895413aed444b0b4de2eca
+statement: The saved Problema response for multiplier records [1,1] with coverage
+  inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5466a3dbaedf52d7a020489802848f9e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · multiplier
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for multiplier records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-5466a3dbaedf52d7a020489802848f9e
+    source_ids:
+    - S-01bf011bb056597b8001deeab1a289f1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/multiplier.proof.json / problem, answer and validity
+        / e20ae190e48ab7704c46072d985a74edc756ae3f55ced9fa415ac34f06c81e99
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

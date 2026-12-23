@@ -1,0 +1,36 @@
+id: C-99eed66562fc54b9b69a12559767a8ec
+statement: The archived Nietslov invocation left x³+y³+z³ = 921 undecided. Its separate
+  mod-nine count in the finite problem is 1.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-18f7751026735ed7937c3e7be4340aa0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Search output and a bounded residue count. Neither settles the unrestricted
+        equation.
+    observed: {}
+  outcome:
+    name: Nietslov · 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archived Nietslov invocation left x³+y³+z³ = 921 undecided. Its separate
+        mod-nine count in the finite problem is 1.
+  provenance:
+    evidence_ids:
+    - E-18f7751026735ed7937c3e7be4340aa0
+    source_ids:
+    - S-0b90840da21d5dd9ab24fe78c954c780
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/localcheck.json / targets/921 / 2a47f227570b8d5697e1e6ff9db6be33884fd76675b5b92bbd2113351afcbd82
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,11 @@
+id: R-cafb6661fde958ccbf6b9ff8a309051b
+from: C-de0b50f346415da9a8068377a66ef9bb
+to: C-f7bd44ba6ff958c48ed36bb12f97e33f
+reason: A balanced generator sharpens the candidate bound.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8961022044a459a28fd6c3516c4b6a8f
+- E-30e208a6f7ca52929d78d958ff4e3ab3
+state: active

@@ -1,0 +1,8 @@
+id: S-0160aefab2a158639369900f5b9676a9
+kind: reasoning
+title: Problema · pair
+uri: null
+date: null
+locator: work/pair.proof.json / problem, answer and validity / 2d905787e162c2a4acdb819048f1cef179b6fb8ee965c1d6cac374ff310c1ab2
+excerpt: '{"problem":{"where":["polynomial",2,["mul",4,["add",["pow",["monomial",1,0],3],["pow",["monomial",0,1],3]]],["identity",["mul",["add",["monomial",1,0],["monomial",0,1]],["add",["pow",["add",["monomial",1,0],["monomial",0,1]],2],["mul",3,["pow",["sub",["monomial",1,0],["monomial",0,1]],2]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

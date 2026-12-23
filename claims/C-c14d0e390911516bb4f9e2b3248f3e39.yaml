@@ -1,0 +1,34 @@
+id: C-c14d0e390911516bb4f9e2b3248f3e39
+statement: The saved Problema response for digits records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e62c7a5673605939a0d3069c23e0a47c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · digits
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for digits records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-e62c7a5673605939a0d3069c23e0a47c
+    source_ids:
+    - S-446fe5d008055074afb9023bb6a76c02
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/digits.proof.json / problem, answer and validity / 723b6ab27fbb94be42aea12d11245a1b76a6c026dac6642796d2f69c76cb40fb
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

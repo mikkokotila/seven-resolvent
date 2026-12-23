@@ -1,0 +1,12 @@
+id: E-6d1ea9186a075a88b205e82c5b65315b
+kind: statement
+summary: The finite table records D_1 = 27 as the common clearing denominator for
+  the even convergent.
+source_ids:
+- S-7c14be3a37ba56a0b57b1a70fd779eb5
+independent: false
+limitations:
+- Only the supplied row and cleared coefficients are checked.
+premise_claim_ids: []
+claim_ids:
+- C-b3bc9fc811795683996ea3c1571269ab

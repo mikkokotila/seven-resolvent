@@ -1,0 +1,12 @@
+id: E-453657825f055b94989bc1d963443ce8
+kind: statement
+summary: All 202 files in Exceptions-114-replay.zip have matching byte digests in
+  the supplied tree.
+source_ids:
+- S-107c0481d29551c7b93a70df02146397
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-45664a01c6f35f98be0bfe2bccc343ef

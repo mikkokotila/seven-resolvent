@@ -1,0 +1,13 @@
+id: E-9530acc908d25fb5be502eb1cceb60c3
+kind: derivation
+summary: GapCheck.verified covers the finite arithmetic for the coefficients and overlap
+  inequalities. Two 620-declaration exports were checked. The general denominator
+  lemma and analytic argument lie outside this verification.
+source_ids:
+- S-33eb7f595bc759f099d43f9634168e38
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-0c44a569d0955aa2911d065dbaadda20

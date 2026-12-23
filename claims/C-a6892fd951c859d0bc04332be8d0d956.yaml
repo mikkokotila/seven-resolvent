@@ -1,0 +1,35 @@
+id: C-a6892fd951c859d0bc04332be8d0d956
+statement: The saved Problema response for quadratic records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5391bd6fb0a05c3fbad5bb09332230d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · quadratic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for quadratic records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-5391bd6fb0a05c3fbad5bb09332230d5
+    source_ids:
+    - S-14cc8b55e9b85e5c97136c2f44aa7e1b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/quadratic.proof.json / problem, answer and validity / 302692896fd9363398feee75673fc100fc24523747b916ddabbd13ae67c16b33
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

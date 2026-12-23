@@ -1,0 +1,14 @@
+id: E-9c24d194de0054f8abb32296ab5c0d0e
+kind: statement
+summary: Lean PASS, Nanoda PASS, 2398 declarations. The root is listed for rows172.
+  Exact statement · Tandem.covers 172 29 28 ⟨11,21,26⟩ ⟨10,22,17⟩ ⟨28,27,15⟩ [22]
+  = true ∧ Tandem.covers 172 113 28 ⟨3,28,82⟩ ⟨8,95,82⟩ ⟨101,13,21⟩ [24, 26] = true
+source_ids:
+- S-3910d6ddb7225e709884a813f02d593a
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-b47ee558c15959c480903bccbf2b5cd2

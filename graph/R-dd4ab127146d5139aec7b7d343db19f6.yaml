@@ -1,0 +1,12 @@
+id: R-dd4ab127146d5139aec7b7d343db19f6
+from: C-2010e087866f5c38822879f2d9728762
+to: C-a3dce19ab6c251299103a6307a8eabff
+reason: This exact coefficient row accounts for seven of the 161 recorded empty lists
+  and one represented control.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-8b374f101eaa5ebbabe31ff0314800ca
+- E-0e90ef2139035f7f9cb130f746c5f858
+state: active

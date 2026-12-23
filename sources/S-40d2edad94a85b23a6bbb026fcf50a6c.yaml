@@ -1,0 +1,10 @@
+id: S-40d2edad94a85b23a6bbb026fcf50a6c
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_210
+uri: null
+date: null
+locator: work/iso114/first/audit.json / 210 / FiniteOrbit.checked_210 / d2c64481a7c7f0665e642ca8cf8ba0225d1ea812a0b3c76c8e3abd3bc8ec2977
+excerpt: Lean PASS, Nanoda PASS, 380 declarations. The root is listed for 210. Exact
+  statement · FiniteOrbit.split 210 8849 ⟨4846,6409,6443⟩ ⟨6597,3147,2932⟩ ⟨5120,8527,211⟩
+  = true
+access: inspected

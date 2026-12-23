@@ -1,0 +1,46 @@
+id: C-62252bbd49a5579d942f2bb3aa7bd600
+statement: 'Export c69f7b30d9 records Tandem.checked_batch85 as checked for ∀ D ∈
+  ([[(24, [])], [(48, [21, 39]), (16, [3, 5]), (1, [])], [(48, [10, 14, 26, 30, 42,
+  46]), (8, [0, 6]), (1, [0]), (24, [])], [(48, [9, 45]), (4, [])], [(12, [1, 7]),
+  (4, [])], [(12, [])], [(48, [14, 38]), (4, [])], [(48, [0, 12, 16, 28, 32, 44]),
+  (8, [])], [(48, [9, 15]), (16, [1, 11])], [(16, [])], [(48, [3, 45]), (8, [])],
+  [(48, [3, 5, 19, 21, 35, 37]), (16, [9, 15])]] : List Tandem.Data), ∀ n : Nat, ∃
+  r ∈ D, n % r.1 ∉ r.2'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-08c328bd96bf54988a5bc5fab1a8e2aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Tandem.checked_batch85
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export c69f7b30d9 records Tandem.checked_batch85 as checked for ∀ D ∈
+        ([[(24, [])], [(48, [21, 39]), (16, [3, 5]), (1, [])], [(48, [10, 14, 26,
+        30, 42, 46]), (8, [0, 6]), (1, [0]), (24, [])], [(48, [9, 45]), (4, [])],
+        [(12, [1, 7]), (4, [])], [(12, [])], [(48, [14, 38]), (4, [])], [(48, [0,
+        12, 16, 28, 32, 44]), (8, [])], [(48, [9, 15]), (16, [1, 11])], [(16, [])],
+        [(48, [3, 45]), (8, [])], [(48, [3, 5, 19, 21, 35, 37]), (16, [9, 15])]] :
+        List Tandem.Data), ∀ n : Nat, ∃ r ∈ D, n % r.1 ∉ r.2'
+  provenance:
+    evidence_ids:
+    - E-08c328bd96bf54988a5bc5fab1a8e2aa
+    source_ids:
+    - S-a665b5b7f77f59ea87fa00c3c8f8eaf6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/group1/audit.json / batch85 / Tandem.checked_batch85 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,11 @@
+id: R-3b8ac4a0721758019c7a4cb66f85fdcf
+from: C-479ce00131d3537dbdcf78f23daece96
+to: C-443d068c6c8850cf89103a253c81f08d
+reason: Earlier noncoverage results warn against extrapolating from a finite list
+  of families. The selected rational slopes still require an exhaustive cover.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-dcb837c586f050cbbd726ae9766e479b
+state: active

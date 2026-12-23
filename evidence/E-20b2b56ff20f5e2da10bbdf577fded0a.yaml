@@ -1,0 +1,14 @@
+id: E-20b2b56ff20f5e2da10bbdf577fded0a
+kind: derivation
+summary: the nonintegral progression for 114 shows why excluding every integral quotient
+  leaves rational directions to examine.
+source_ids:
+- S-211c40c4d6435387aff17099ca5f510e
+independent: false
+limitations:
+- For each of 114, 390, 627, 633, 732, 921 and 975, over signed integers and in every
+  ordering. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-5275213712d151f08ae59f5729a6560c

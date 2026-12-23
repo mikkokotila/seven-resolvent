@@ -1,0 +1,14 @@
+id: E-9f2af9f5f57d5cbc8b3b3e84f18ce4a1
+kind: statement
+summary: Compare control_gap.py with Three-cubes-verification.md section B, small.py
+  and work/galley/control.log. All recorded controls use x = y + T and z = 1.
+source_ids:
+- S-c73929228c305b4e81d3d4f9a21d3fbf
+independent: false
+limitations:
+- The discrepancy is confined to the construction of the controls. The coefficient
+  polynomial in small.py uses floor(T/2). The 161 reported PARI outcomes were not
+  rerun here.
+premise_claim_ids: []
+claim_ids:
+- C-a45e79a57a505685a9143daf334b4c10

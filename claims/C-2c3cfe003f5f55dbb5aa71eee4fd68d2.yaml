@@ -1,0 +1,37 @@
+id: C-2c3cfe003f5f55dbb5aa71eee4fd68d2
+statement: The archive reports that overlapping approximation intervals impose exact
+  ratios for the remaining possible sizes of w, leaving two exceptional convergents.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-8a29380f088b5eb0b6dddd9ecacb7aca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Attributed written argument in the project notes. Its analytic and field-theoretic
+        steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Restrictions on rational quotients in sums of three integer cubes · lines
+      107–134
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that overlapping approximation intervals impose exact
+        ratios for the remaining possible sizes of w, leaving two exceptional convergents.
+  provenance:
+    evidence_ids:
+    - E-8a29380f088b5eb0b6dddd9ecacb7aca
+    source_ids:
+    - S-1967521f63e85fd6aeae4752b4ef224f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-proof-notes.md / lines 107–134 / 5d47168dc8cc1b2016942765a91bef306ebaf93ef95ea9dbc96ef39a93dd7039
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

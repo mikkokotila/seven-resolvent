@@ -1,0 +1,13 @@
+id: E-d2feaafd23d55bcaadf6d36cf1e60ca8
+kind: statement
+summary: '{"normal":[0,1,6],"k":4,"certificate":{"schema":"nietslov/goal/v1","problem":"Space
+  x,y,z in -3..3; h in -13..13; q in -8..8; where x^3+y^3+z^3=4+7*h; where 0*x+1*y+6*z=7*q;
+  count","depth":0,"answer":{"kind":"count","count":"9"}},"faqe_status":"found"}'
+source_ids:
+- S-0620a36692105003bcde101b902ab508
+independent: false
+limitations:
+- Finite residue problem only. The import recounted all 343 triples.
+premise_claim_ids: []
+claim_ids:
+- C-d35b262286f35550a18ea92c68523b53

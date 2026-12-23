@@ -1,0 +1,11 @@
+id: R-8c414e29febd5b86a61266904ec24b25
+from: C-767c3f451b5253daa1c5ef9a72bb3b16
+to: C-95a8d04d7b91593bb30a35102afd82f4
+reason: The companion inventory lists the same Adynatos commit as the earlier seven-case
+  retest. Both histories refer to that one implementation version.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-c18b340ef8805c7cb6020781920dc69b
+state: active

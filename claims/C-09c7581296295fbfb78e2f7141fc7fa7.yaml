@@ -1,0 +1,37 @@
+id: C-09c7581296295fbfb78e2f7141fc7fa7
+statement: The archive reports that the extension j = 209 through 279 contains 66
+  nonprincipal and five principal cases. The fixed tests cover all 279 indices.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-045163435d6b5c9fb0f35f97c9970835
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. Attributed written argument in the project notes. Its analytic and
+        field-theoretic steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Isolated arithmetic exceptions for 114 · lines 1–28
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that the extension j = 209 through 279 contains 66
+        nonprincipal and five principal cases. The fixed tests cover all 279 indices.
+  provenance:
+    evidence_ids:
+    - E-045163435d6b5c9fb0f35f97c9970835
+    source_ids:
+    - S-cd0c6a4d594e5ae9adf39e11c989aa4e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Isolated-114.md / lines 1–28 / 7325572e4b510581e18a96d9d2db311a4fcc2f8019410edd4545a691e9396018
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

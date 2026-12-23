@@ -1,0 +1,10 @@
+id: S-b31f5b23aa8d57e2b0d5cdc8ac01609f
+kind: reasoning
+title: Modulo-seven cross-check · 44
+uri: null
+date: null
+locator: work/localcheck.json / residues/43 / 2a47f227570b8d5697e1e6ff9db6be33884fd76675b5b92bbd2113351afcbd82
+excerpt: '{"normal":[1,1,6],"k":5,"certificate":{"schema":"nietslov/goal/v1","problem":"Space
+  x,y,z in -3..3; h in -13..13; q in -8..8; where x^3+y^3+z^3=5+7*h; where 1*x+1*y+6*z=7*q;
+  count","depth":0,"answer":{"kind":"count","count":"6"}},"faqe_status":"found"}'
+access: inspected

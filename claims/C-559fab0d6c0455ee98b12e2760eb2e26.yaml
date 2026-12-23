@@ -1,0 +1,35 @@
+id: C-559fab0d6c0455ee98b12e2760eb2e26
+statement: The saved Problema response for movingA records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-149eff5394c454148559ba95a0137843
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · movingA
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for movingA records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-149eff5394c454148559ba95a0137843
+    source_ids:
+    - S-9fe3d8c90e0051d3a540d7935fbd889b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/extraction.1Q6W/movingA.proof.json / problem, answer and validity
+        / 629ec1829f494948da76840db6cc6b9eb8c24c369d366d6d8996a87255f505d5
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

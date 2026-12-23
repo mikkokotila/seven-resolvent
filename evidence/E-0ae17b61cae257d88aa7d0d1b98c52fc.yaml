@@ -1,0 +1,14 @@
+id: E-0ae17b61cae257d88aa7d0d1b98c52fc
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 600 declarations. The root is listed for pair. Exact
+  statement · ∀ u v : Nat, u<19 → v<19 → (u^3+v^3+1)%19=0 → (7*u+11*v)%19≠0 ∧ (11*u+7*v)%19≠0
+  ∧ (FiniteCubeTests.unit19 u v ↔ u=0 ∨ v=0)'
+source_ids:
+- S-e3b3a7971e095fa1aca42fb601caa9fb
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-ff1731806c385525994a3789255afc6d

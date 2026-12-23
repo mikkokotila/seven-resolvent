@@ -1,0 +1,36 @@
+id: C-cdc7fa758d5f5bda9e2e2970aa01d895
+statement: The saved Problema response for difference records [1,1] with coverage
+  inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-285ba5cfd04859f39ddc4d4762de9352
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · difference
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for difference records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-285ba5cfd04859f39ddc4d4762de9352
+    source_ids:
+    - S-dd19c84e8d675728bfff1ca1439877c8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/difference.proof.json / problem, answer and validity / 08aab13f36231bbc688dc16d602acdeff9b39647f4098ec43d7bb2cbf0febd8e
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

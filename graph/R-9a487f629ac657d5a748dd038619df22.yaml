@@ -1,0 +1,11 @@
+id: R-9a487f629ac657d5a748dd038619df22
+from: C-57b87942b468573e9321b291d4640287
+to: C-f28f91eb58815f798dfed5a4f1955b6c
+reason: The target, period and split-prime row specialize the reciprocity construction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-98e963694c9958c2b2e7f7b54f559b59
+- E-20c3f44ace0157fab1e9f3937b0b6e92
+state: active

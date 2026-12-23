@@ -1,0 +1,12 @@
+id: E-b63ddcb490165ce88ac0d3c9b7f2cb07
+kind: statement
+summary: The finite table records D_15 = 24982998672082699814500830231 as the common
+  clearing denominator for the even convergent.
+source_ids:
+- S-874144ba827a53d3b79316f3ba833535
+independent: false
+limitations:
+- Only the supplied row and cleared coefficients are checked.
+premise_claim_ids: []
+claim_ids:
+- C-db47b4454bc05b4e86f0ad6e809fda84

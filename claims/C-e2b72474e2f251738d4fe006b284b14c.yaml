@@ -1,0 +1,34 @@
+id: C-e2b72474e2f251738d4fe006b284b14c
+statement: The saved Problema response for branch records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-521993dc4e0e58ed90a20ec637c3b74d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for branch records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-521993dc4e0e58ed90a20ec637c3b74d
+    source_ids:
+    - S-b1171fd9c3725fa2b185f5e71e65d4eb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/branch.proof.json / problem, answer and validity / 49bb688935a250d782070b5abc86b3dd4c9ed4543f65493727df815a1ab01fd3
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,14 @@
+id: E-667ef062895e5660b6f77346d49950d0
+kind: derivation
+summary: the extra row at 19 reduces the maximal surviving fraction of starting residues
+  to 1/48, or 1/144 when 9 does not divide the class number.
+source_ids:
+- S-8c04903766be572fb82d712b2fa2326a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-ac932fab7558518f965c568666fdd5ef

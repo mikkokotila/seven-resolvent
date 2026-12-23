@@ -1,0 +1,11 @@
+id: R-c6604fb36aaa55ecba42ceb24d50742c
+from: C-0c44a569d0955aa2911d065dbaadda20
+to: C-fb463c5816555691b83147bc98df3ee2
+reason: The finite denominator table is an input to the checked gap inequalities.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-9530acc908d25fb5be502eb1cceb60c3
+- E-d5f503216e865e48a0f31bfe8d1b1f5a
+state: active

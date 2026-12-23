@@ -1,0 +1,36 @@
+id: C-2e4a943d21fe50228427363e7e8a56cb
+statement: Export 6ec7694778 records Pencils.checked as checked for Pencils.allGood
+  = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cda1379c01825bcaa275644a29389e18
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Pencils.checked
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export 6ec7694778 records Pencils.checked as checked for Pencils.allGood
+        = true
+  provenance:
+    evidence_ids:
+    - E-cda1379c01825bcaa275644a29389e18
+    source_ids:
+    - S-af2a0c1187a85cbdb244010a1138034a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/tail114/pencils/audit.json / counts / Pencils.checked / 6ec76947789567c174eb071f4dabf0fbdd0182bd0bc716f3e373504bd8dc9371
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

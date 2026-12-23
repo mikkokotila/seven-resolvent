@@ -1,0 +1,36 @@
+id: C-a763c8d6e1005656bd7078ca8b61929d
+statement: Export 68f072ec89 records Flex114.checked as checked for Flex114.check
+  = true
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ea597926ed41508692d5e697464789d0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Flex114.checked
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export 68f072ec89 records Flex114.checked as checked for Flex114.check
+        = true
+  provenance:
+    evidence_ids:
+    - E-ea597926ed41508692d5e697464789d0
+    source_ids:
+    - S-3820784955ea541aa17eb2cbbb767929
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/tail114/flex/audit.json / counts / Flex114.checked / 68f072ec894b2260eb1b6e27e38c16922f4a3f4dd20fcaef8463f134221688ad
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

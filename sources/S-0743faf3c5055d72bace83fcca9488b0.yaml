@@ -1,0 +1,9 @@
+id: S-0743faf3c5055d72bace83fcca9488b0
+kind: reasoning
+title: Plane certificate · 304
+uri: null
+date: null
+locator: work/roots114/finalcheck/certs/304.json / certs/304.json and all335.log row
+  304 / c620a4f93404858de1239206e9588d44b01977b74d8a773efca768d07e3213ef
+excerpt: '{"replay":"304 727777 1 1313 1319 principal, no linear generator","m":1,"basis":[38177300662272,-13462,2],"test":{"type":"split","row":{"q":7703,"roots":[20,50,7633],"R":[6308,5837,2931],"U":[1285,4117,3780],"good":[]}}}'
+access: inspected

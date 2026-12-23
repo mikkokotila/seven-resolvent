@@ -1,0 +1,13 @@
+id: E-d8102dd2ef7f5948a188b12bdcca74b6
+kind: statement
+summary: '{"orbit":{"m":2,"s":0,"scale":3,"V":[8464,13317,2079],"steps":[],"roots":[],"R":[15774,16022,6115],"D":[9709,1497,7029],"nodes":[[0,1,0,[1,0,0],[]]],"coset":[0,1],"reason":"series"},"threshold":null,"character":null}'
+source_ids:
+- S-fcea2e0497355443a2f427f451316db5
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. This is an archived computation. The independent integer replay did not recompute
+  the 3-adic lifts.
+premise_claim_ids: []
+claim_ids:
+- C-6f097602511a5243977499470e726b71

@@ -1,0 +1,41 @@
+id: C-5f4da4dd6c5257d6a5a6bd3bbe77c5e3
+statement: For 114 on 734959(x−y) = 4412148z, j = 307, the replay identifies a principal
+  ideal with no linear generator. This excludes this plane at every height under the
+  archived reduction.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7abfe8fbe5e751b4bc2cb08cd8185525
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. The isolated checker tests ideal relations and finite-field alternatives.
+        The reduction to this test is a written argument.
+    observed: {}
+  outcome:
+    name: Plane certificate · 307
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 114 on 734959(x−y) = 4412148z, j = 307, the replay identifies a principal
+        ideal with no linear generator. This excludes this plane at every height under
+        the archived reduction.
+  provenance:
+    evidence_ids:
+    - E-7abfe8fbe5e751b4bc2cb08cd8185525
+    source_ids:
+    - S-ab4a3e8f91a8543e94a069bfab467250
+    - S-646022deb4015f4195085e7c12ecf003
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/certs/307.json / certs/307.json and all335.log row
+        307 / bef22b28f1a2dccaea502fabb7ed83b9d8d730af03793ad0ca05d4c45afb421a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

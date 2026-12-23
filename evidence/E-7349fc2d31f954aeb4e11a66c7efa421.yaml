@@ -1,0 +1,14 @@
+id: E-7349fc2d31f954aeb4e11a66c7efa421
+kind: derivation
+summary: nonprincipality and absence of a linear generator are separate sufficient
+  conditions for excluding a selected 114 plane. The second test is needed when the
+  ideal is principal.
+source_ids:
+- S-3bad1672ebae59808df17f889f74560f
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-0c7f43941f3753cd92d0f1c8f85a3e89

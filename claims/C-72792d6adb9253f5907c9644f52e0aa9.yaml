@@ -1,0 +1,36 @@
+id: C-72792d6adb9253f5907c9644f52e0aa9
+statement: All 114 files in Shortest-relations-replay.zip have matching byte digests
+  in the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5402923c4a775443915656e7ce472bbe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Shortest-relations-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 114 files in Shortest-relations-replay.zip have matching byte digests
+        in the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-5402923c4a775443915656e7ce472bbe
+    source_ids:
+    - S-7349e3266cb251fa804ee56e3a1b3c22
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Shortest-relations-replay.zip / ZIP directory and extracted member
+        digests / 4c4bed3e0b0cba6d5fd7544bfff1e57b20f8d979270e10b7d5975789d78dfcd5
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

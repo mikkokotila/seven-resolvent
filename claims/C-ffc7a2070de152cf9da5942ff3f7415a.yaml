@@ -1,0 +1,36 @@
+id: C-ffc7a2070de152cf9da5942ff3f7415a
+statement: All 406 files in Global-units-114-replay.zip have matching byte digests
+  in the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-47479a5df1f15ca8bd122b017df59f14
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Global-units-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 406 files in Global-units-114-replay.zip have matching byte digests
+        in the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-47479a5df1f15ca8bd122b017df59f14
+    source_ids:
+    - S-e09ae074cf6751078a2f0996651a1b54
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Global-units-114-replay.zip / ZIP directory and extracted member digests
+        / 08d402dd74e4bd67c0b553b3a44f39f724c71baf4ecbc80d539b7db95d282215
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

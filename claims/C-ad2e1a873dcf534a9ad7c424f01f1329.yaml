@@ -1,0 +1,44 @@
+id: C-ad2e1a873dcf534a9ad7c424f01f1329
+statement: 'Export c69f7b30d9 records Tandem.checked_batch205 as checked for ∀ D ∈
+  ([[(48, [3, 39]), (8, [])], [(16, [])], [(24, [])], [(12, [])], [(24, [])], [(48,
+  [8, 10, 24, 26, 40, 42]), (16, [8, 10]), (1, [])], [(24, [])], [(48, [9, 15]), (16,
+  [3, 9]), (3, [2])], [(24, [3, 18]), (4, [0, 1, 2, 3]), (1, [])], [(4, [])], [(48,
+  [8, 20]), (8, [3, 5])], [(12, [])]] : List Tandem.Data), ∀ n : Nat, ∃ r ∈ D, n %
+  r.1 ∉ r.2'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2ce4807e1cd7536d8d8e188940c66c08
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Tandem.checked_batch205
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export c69f7b30d9 records Tandem.checked_batch205 as checked for ∀ D
+        ∈ ([[(48, [3, 39]), (8, [])], [(16, [])], [(24, [])], [(12, [])], [(24, [])],
+        [(48, [8, 10, 24, 26, 40, 42]), (16, [8, 10]), (1, [])], [(24, [])], [(48,
+        [9, 15]), (16, [3, 9]), (3, [2])], [(24, [3, 18]), (4, [0, 1, 2, 3]), (1,
+        [])], [(4, [])], [(48, [8, 20]), (8, [3, 5])], [(12, [])]] : List Tandem.Data),
+        ∀ n : Nat, ∃ r ∈ D, n % r.1 ∉ r.2'
+  provenance:
+    evidence_ids:
+    - E-2ce4807e1cd7536d8d8e188940c66c08
+    source_ids:
+    - S-1748900379915767860b1ee40018d9f5
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/group1/audit.json / batch205 / Tandem.checked_batch205 / c69f7b30d9183d2e51ee783300bbe31492e165b3f0c31aa45d71a9537ea36c04
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

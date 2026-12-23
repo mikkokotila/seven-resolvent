@@ -1,0 +1,15 @@
+id: S-24ac9e26d9c652e09e2d64118d2f9409
+kind: reasoning
+title: Supplementary finite check · 261
+uri: null
+date: null
+locator: work/iso114/crosscheck.json / 261 / b7507fb1f6a5e04c865e25986272c58408663e81712fe89356d439be47c08a05
+excerpt: '{"first":{"assignment":9,"branches":[[0.0017065011411204806,0.5015562620249453],[0.5001878748967804,0.002240000818458606],[0.5001804467469904,0.0007217869879612812],[0.0,1.0]],"mode":"solve","nodes":31,"status":"found","task":"backtracking","zero_phase_probability":0.5048178188044883},"chunks":[{"offset":0,"length":4,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..3; where (6+4794*(x-0)-1983*(x-0)*(x-1)+103*(x-0)*(x-1)*(x-2)-8328)^2+(6+11766*(x-0)-10407*(x-0)*(x-1)+5670*(x-0)*(x-1)*(x-2)-13176)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}},{"offset":4,"length":4,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..3; where (4032-3294*(x-0)+2805*(x-0)*(x-1)-970*(x-0)*(x-1)*(x-2)-8328)^2+(13176-8724*(x-0)+3111*(x-0)*(x-1)-545*(x-0)*(x-1)*(x-2)-13176)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}},{"offset":8,"length":4,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..3; where (5496+2832*(x-0)-4521*(x-0)*(x-1)+3845*(x-0)*(x-1)*(x-2)-8328)^2+(13542-9816*(x-0)+10632*(x-0)*(x-1)-6437*(x-0)*(x-1)*(x-2)-13176)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}},{"offset":12,"length":1,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..0; where (501-1388)^2+(1116-2196)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

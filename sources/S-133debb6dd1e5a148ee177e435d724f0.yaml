@@ -1,0 +1,9 @@
+id: S-133debb6dd1e5a148ee177e435d724f0
+kind: reasoning
+title: Supplementary finite check · 39
+uri: null
+date: null
+locator: work/family/crosscheck.json / 39 / b0176b55f2d134ac13d9e9efab21a7ccc82f07d9df41c0a2771f285d1c803660
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (2+1462*x-1462*x*(x-1)-1464)^2+(2+3310*x-3310*x*(x-1)-2)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

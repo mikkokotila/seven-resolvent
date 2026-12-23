@@ -1,0 +1,35 @@
+id: C-92888a9cb5705726a8e3a2763563288f
+statement: The finite table records D_17 = 11944513787160864829867615196073 as the
+  common clearing denominator for the even convergent.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2aa43da06f3255939b1d6a81b831b1b0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the supplied row and cleared coefficients are checked.
+    observed: {}
+  outcome:
+    name: Approximation table · n = 17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The finite table records D_17 = 11944513787160864829867615196073 as the
+        common clearing denominator for the even convergent.
+  provenance:
+    evidence_ids:
+    - E-2aa43da06f3255939b1d6a81b831b1b0
+    source_ids:
+    - S-3f41dc374f6f5bf7b5fd3d953653d506
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-verification.md / section A / n = 17 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

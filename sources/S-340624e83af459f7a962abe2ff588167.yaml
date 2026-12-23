@@ -1,0 +1,9 @@
+id: S-340624e83af459f7a962abe2ff588167
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_local
+uri: null
+date: null
+locator: work/iso114/first/audit.json / local / FiniteOrbit.checked_local / d2c64481a7c7f0665e642ca8cf8ba0225d1ea812a0b3c76c8e3abd3bc8ec2977
+excerpt: Lean PASS, Nanoda PASS, 380 declarations. The root is listed for local. Exact
+  statement · FiniteOrbit.residues = true
+access: inspected

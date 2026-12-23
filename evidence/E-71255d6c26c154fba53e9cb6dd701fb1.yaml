@@ -1,0 +1,14 @@
+id: E-71255d6c26c154fba53e9cb6dd701fb1
+kind: statement
+summary: 'Lean PASS, Nanoda PASS, 3126 declarations. The root is listed for strip.
+  Exact statement · ∀ (A L D H p q j l u w : ℤ), 0 < q → p*u+q*w=1 → |A*j+D-L*l| ≤
+  H → ∃ h : ℤ, |(A*q-L*p)*j+q*D+L*h| ≤ q*H ∧ q ∣ j-h*u ∧ q*l=p*j-h'
+source_ids:
+- S-c6454dc0cbab553488060bfcb4a556a9
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-db29ec96681e560589d9d9ee8f43bab4

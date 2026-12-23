@@ -1,0 +1,36 @@
+id: C-7371f149252f51dd9f321c529b6402a5
+statement: All 193 files in Rational-planes-114-replay.zip have matching byte digests
+  in the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b129fb37d3465cce81eef84d2b9735f4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Rational-planes-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 193 files in Rational-planes-114-replay.zip have matching byte digests
+        in the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-b129fb37d3465cce81eef84d2b9735f4
+    source_ids:
+    - S-76e92434d3c75c5594f5af7088ba43ba
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Rational-planes-114-replay.zip / ZIP directory and extracted member
+        digests / 5350977f24ac8c0647a984116e68ffdffe879864f12fb9acc9ce0b11e21c5d92
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

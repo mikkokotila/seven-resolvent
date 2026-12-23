@@ -1,0 +1,14 @@
+id: E-27dce8f2f6745e4594441cf739ffe591
+kind: derivation
+summary: the fixed-prime test uses intersections of constraints on the same exponent.
+  Nonempty lists taken separately need not intersect. No period in j follows.
+source_ids:
+- S-eefff65e1d74526597f14b93645d8666
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-da1a83abbe3856c5b1ce0820600733c8

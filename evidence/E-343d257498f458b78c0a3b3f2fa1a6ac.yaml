@@ -1,0 +1,13 @@
+id: E-343d257498f458b78c0a3b3f2fa1a6ac
+kind: derivation
+summary: writing z = bw, x−y = aw and u = −(x+y) after ordering gives 4k = 4b³w³ −
+  3a²uw² − u³. Congruences force 3 ∣ a and 3 ∤ b.
+source_ids:
+- S-6a026eb63b4956eb8fc6ebd975d5d15a
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-e19f7b1f42cb5dde9bcafc69b02769bf

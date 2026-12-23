@@ -1,0 +1,10 @@
+id: S-302479ee6a885eef86755b367eb18403
+kind: reasoning
+title: Lean export · Link.determinant
+uri: null
+date: null
+locator: work/actual114/links/audit.json / line / Link.determinant / 1c5b05ce6e5b7f506ed29450e5a0360a98a639a8458b4745ded258ce64b25ba7
+excerpt: 'Lean PASS, Nanoda PASS, 2596 declarations. The root is listed for line.
+  Exact statement · ∀ {K : Type} [Field K] (b c x y v w : K), (b ≠ 0 ∨ c ≠ 0) → b*y+c*x=0
+  → b*w+c*v=0 → x*w-v*y=0'
+access: inspected

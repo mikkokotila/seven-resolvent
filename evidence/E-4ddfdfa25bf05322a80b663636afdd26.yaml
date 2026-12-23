@@ -1,0 +1,13 @@
+id: E-4ddfdfa25bf05322a80b663636afdd26
+kind: derivation
+summary: all but finitely many indices would have no points if the cited December
+  2026 preprint applies. No effective list or final index is supplied.
+source_ids:
+- S-15e53bd74fa05948adaed6e2b4075d20
+independent: false
+limitations:
+- Conditional on the external preprint identified in the report. That input was not
+  independently verified. The finite certificates do not require it.
+premise_claim_ids: []
+claim_ids:
+- C-563e38ff0f2d5c3fab11ca58f7a4c9a5

@@ -1,0 +1,11 @@
+id: R-ad6cadc2514c5ebbb91849762e32165a
+from: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+to: C-07770d5759a45f35b09ad2ee29e8d9a6
+reason: The approximation argument bounds the large-size part.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f6414eac82e5578f9d86c98cf8c212dc
+- E-a3f5422f16f855f980b758869625f962
+state: active

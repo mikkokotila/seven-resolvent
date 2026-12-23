@@ -1,0 +1,11 @@
+id: R-837fa32284aa50e4a2bffdb0883887f8
+from: C-1df392cec84e5f7695d26c2612928cf5
+to: C-38f3f0783c9c53719557736b74b6a67c
+reason: The all-order statement for 732 requires the corresponding general restriction.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-4d26ea5ee1855ccba4078f4df1baa201
+- E-e083f3753cf855988da35491023a7544
+state: active

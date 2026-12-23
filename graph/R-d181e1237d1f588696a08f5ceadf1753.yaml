@@ -1,0 +1,11 @@
+id: R-d181e1237d1f588696a08f5ceadf1753
+from: C-a30095ea06f950b8a01d4222d8a05905
+to: C-f4496c410d5d552fb78e861d8e0f868f
+reason: The plane substitution supplies the cubic defining the index-57 ideal problem.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3e8a6ca7db3f5862a2db3ecb36196597
+- E-3ba1dadd9fee5ea7be9fe3efc46b2b94
+state: active

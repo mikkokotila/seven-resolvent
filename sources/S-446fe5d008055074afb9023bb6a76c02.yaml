@@ -1,0 +1,8 @@
+id: S-446fe5d008055074afb9023bb6a76c02
+kind: reasoning
+title: Problema · digits
+uri: null
+date: null
+locator: work/exc114/digits.proof.json / problem, answer and validity / 723b6ab27fbb94be42aea12d11245a1b76a6c026dac6642796d2f69c76cb40fb
+excerpt: '{"problem":{"where":["polynomial",4,["mul",27,["sub",["add",["add",["mul",["monomial",1,0,0,0],["mul",["add",27,["monomial",0,0,0,1]],["add",27,["monomial",0,0,0,1]]]],["mul",["monomial",0,1,0,0],["add",27,["monomial",0,0,0,1]]]],["monomial",0,0,1,0]],["add",["add",["mul",729,["monomial",1,0,0,0]],["mul",27,["monomial",0,1,0,0]]],["monomial",0,0,1,0]]]],["identity",["add",["mul",["monomial",0,0,0,1],["sub",["mul",2,["sub",["add",["add",["mul",729,["monomial",1,0,0,0]],["mul",27,["monomial",0,1,0,0]]],["monomial",0,0,1,0]],["monomial",0,0,1,0]]],["mul",27,["monomial",0,1,0,0]]]],["mul",27,["mul",["monomial",1,0,0,0],["mul",["monomial",0,0,0,1],["monomial",0,0,0,1]]]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

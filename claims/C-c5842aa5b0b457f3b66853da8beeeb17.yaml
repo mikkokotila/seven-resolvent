@@ -1,0 +1,35 @@
+id: C-c5842aa5b0b457f3b66853da8beeeb17
+statement: The saved Problema response for slices records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e8777fc4ab115925bbc0e7e744fc7490
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · slices
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for slices records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-e8777fc4ab115925bbc0e7e744fc7490
+    source_ids:
+    - S-c6b5a6aba2ad5c36b80e3b3c70c22a9b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/iso114/extraction.soKz/slices.proof.json / problem, answer and validity
+        / 21d0946955913d26cba38f15f604d7ab60d0f5a4cf4323ae92ef7fba028d6563
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,13 @@
+id: E-feb7c854fb4751ddb9066b8b2c2cb90e
+kind: statement
+summary: An intermediate log in work/next/pack.log contains the following diagnostic
+  categories — Lean diagnostic.
+source_ids:
+- S-7553f00300ab52928af4f75adf16e15e
+independent: false
+limitations:
+- This records the presence of a diagnostic only. It may concern an intentional control
+  or a superseded run.
+premise_claim_ids: []
+claim_ids:
+- C-0a2e95cea0f85936b5874816721322f1

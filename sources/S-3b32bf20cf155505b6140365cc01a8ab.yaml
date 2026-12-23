@@ -1,0 +1,14 @@
+id: S-3b32bf20cf155505b6140365cc01a8ab
+kind: reasoning
+title: Lean export · Direction.checked_rows1000
+uri: null
+date: null
+locator: work/global114/formal/audit.json / rows1000 / Direction.checked_rows1000
+  / ce85c71fafb06f17916fd5d56d3ace00a8b27effa56384918ac71f64d087c138
+excerpt: 'Lean PASS, Nanoda PASS, 1880 declarations. The root is listed for rows1000.
+  Exact statement · ∀ t ∈ ([(9,3,[(3, 0), (6, 0), (3, 0), (3, 3)]),(16,1,[(12, 1),
+  (8, 0), (14, 2)]),(16,1,[(12, 1), (8, 0), (2, 2)]),(16,1,[(12, 1), (0, 0), (14,
+  2)]),(16,1,[(12, 1), (0, 0), (2, 2)]),(16,1,[(0, 1), (8, 0), (14, 2)]),(16,1,[(0,
+  1), (8, 0), (2, 2)]),(16,1,[(0, 1), (0, 0), (14, 2)]),(16,1,[(0, 1), (0, 0), (2,
+  2)])] : List Direction.Case), ∀ e : ℤ, ¬ Direction.works t.1 t.2.2 e'
+access: inspected

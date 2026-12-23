@@ -1,0 +1,11 @@
+id: R-bb9edbffe14b54eb9456c3b6c37b9a58
+from: C-4d1f7c55c97c587aa238ca7bd83c37f3
+to: C-abb42e567cc6544b8ddb9923b5a5406c
+reason: The archived search is attributed to the indicated Nietslov source snapshot.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-263cf491f46e5159af594a1e0084a4f2
+- E-fe31ec3dbb1e584a83d0ffcf14c37584
+state: active

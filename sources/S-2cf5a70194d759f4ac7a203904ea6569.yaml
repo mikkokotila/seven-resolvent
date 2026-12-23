@@ -1,0 +1,11 @@
+id: S-2cf5a70194d759f4ac7a203904ea6569
+kind: reasoning
+title: Lean export · Corner114.checked_quadratic
+uri: null
+date: null
+locator: work/exc114/formal/audit.json / quadratic / Corner114.checked_quadratic /
+  60a4f09a1c914659d359990f263384dee2c003abc8f4604177aa82a741808b60
+excerpt: 'Lean PASS, Nanoda PASS, 3126 declarations. The root is listed for quadratic.
+  Exact statement · ∀ (a b c x d : ℤ), |a| ≤ 2640 → |b| ≤ 2640 → |c| ≤ 2640 → (a ≠
+  0 ∨ b ≠ 0 ∨ c ≠ 0) → 0 < x → 0 < d → 62500*d ≤ 22*x → d^2 ≤ |a*(27*x+d)^2+b*(27*x+d)*x+c*x^2|'
+access: inspected

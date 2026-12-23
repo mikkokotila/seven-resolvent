@@ -1,0 +1,8 @@
+id: S-59f31428de395293821524146561fe3e
+kind: reasoning
+title: Enlarged orbit · 144
+uri: null
+date: null
+locator: work/roots114/finalcheck/primitive-1-319.json / index 144 / 5fa5d9775b30acd15a207342966f974f35e12fd9e5e2422d708f3aad71afb4d2
+excerpt: '{"orbit":{"m":18,"s":2,"scale":1,"V":[6400,9282,10473],"steps":[1,2],"roots":[[25,27,"simple"]],"R":[18864,14609,12207],"D":[7669,699,19164],"nodes":[[7,9,1,[1,1,0],[2]]],"coset":[7,9],"reason":"roots"},"threshold":[{"stop":119,"before":3,"witness":[231933523613984847368784795649388541559,197774421962356580]}],"character":[3,7,6,6,3,2]}'
+access: inspected

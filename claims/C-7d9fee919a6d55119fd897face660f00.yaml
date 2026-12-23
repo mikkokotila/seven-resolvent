@@ -1,0 +1,35 @@
+id: C-7d9fee919a6d55119fd897face660f00
+statement: The archive reports that the plane test recovers (−134,−77,142) for 651
+  with 3x+4y+5z = 0.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-6732a0daee2f584db00fc69f7cbac1bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Seven sums of three signed cubes · lines 17–19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that the plane test recovers (−134,−77,142) for 651
+        with 3x+4y+5z = 0.
+  provenance:
+    evidence_ids:
+    - E-6732a0daee2f584db00fc69f7cbac1bd
+    source_ids:
+    - S-fc5943351a76542f9719f738be10bef8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes.md / lines 17–19 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

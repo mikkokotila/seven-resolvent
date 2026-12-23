@@ -1,0 +1,12 @@
+id: R-80a04e594e165683b031d62ca9c0fb9e
+from: C-09c7581296295fbfb78e2f7141fc7fa7
+to: C-167e8a0abad45352927581e4aa74941d
+reason: This certificate excludes j = 234 within the declared consecutive interval.
+  The test applies only on that indexed plane.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-045163435d6b5c9fb0f35f97c9970835
+- E-2c4a7ea4873b50e99f2050624f0aba15
+state: active

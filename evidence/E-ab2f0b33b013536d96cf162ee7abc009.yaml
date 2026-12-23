@@ -1,0 +1,12 @@
+id: E-ab2f0b33b013536d96cf162ee7abc009
+kind: statement
+summary: All 463 files in Roots-114-replay.zip have matching byte digests in the supplied
+  tree.
+source_ids:
+- S-b84437214c11568ca9403fbbfdf9c51f
+independent: false
+limitations:
+- Archive integrity only. Repeated files are not independent checks.
+premise_claim_ids: []
+claim_ids:
+- C-79c01240e9e45eeab0baf2f62a09e3af

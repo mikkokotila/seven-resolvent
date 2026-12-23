@@ -1,0 +1,14 @@
+id: E-1c9234a3906551de8cbc34626626ffe9
+kind: derivation
+summary: the trace-data argument limits fixed polynomial and algebraic-curve descriptions
+  of the global units.
+source_ids:
+- S-085bd57ee02c5af48ceea8fbb2b33e6f
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-6df04eb335f45d9c9a54da13383442d9

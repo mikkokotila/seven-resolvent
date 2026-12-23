@@ -1,0 +1,9 @@
+id: S-5d69778d87985e20a5c3812a3b67e732
+kind: reasoning
+title: Problema · factor732
+uri: null
+date: null
+locator: work/galley/Shortest-relations/factor732.proof.json / problem, answer and
+  validity / 17321ca18aaf4a99cb556bd92ae19da8bea798a05fb16fc0ffc669c8290dd959
+excerpt: '{"problem":{"where":["polynomial",1,["sub",["add",["add",["pow",["add",["mul",19,["monomial",1]],144],3],["pow",["monomial",1],3]],1],["add",["add",["pow",["add",["mul",19,19],144],3],["pow",19,3]],1]],["identity",["mul",["sub",["monomial",1],19],["add",["mul",6860,["add",["add",["pow",["monomial",1],2],["mul",19,["monomial",1]]],361]],["add",["mul",155952,["add",["monomial",1],19]],1181952]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

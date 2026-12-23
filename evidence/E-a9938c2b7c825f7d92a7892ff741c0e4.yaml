@@ -1,0 +1,15 @@
+id: E-a9938c2b7c825f7d92a7892ff741c0e4
+kind: derivation
+summary: the initial-power test gives 65 contradictions at level 3 and four at level
+  9. The nine automatic passes at 54, 87, 102, 119, 146, 172, 174, 190 and 220 are
+  removed by the bounded rational test.
+source_ids:
+- S-b91b6476f3f95af98f5b21d08ce3d10a
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-2505c003f24958bf811731a371be0237

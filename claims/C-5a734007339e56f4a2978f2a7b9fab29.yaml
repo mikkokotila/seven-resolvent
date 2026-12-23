@@ -1,0 +1,36 @@
+id: C-5a734007339e56f4a2978f2a7b9fab29
+statement: The saved Problema response for factor921 records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f02c88f5681a56aa8db4bd916108dd2e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · factor921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for factor921 records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-f02c88f5681a56aa8db4bd916108dd2e
+    source_ids:
+    - S-553cf5a40ddc5e6b8db939896a978fde
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/Shortest-relations/factor921.proof.json / problem, answer and
+        validity / d0c91d243d2ddc9959e67f59a2fc1d6b6ee39a8f383169c80aef0b79c2688217
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

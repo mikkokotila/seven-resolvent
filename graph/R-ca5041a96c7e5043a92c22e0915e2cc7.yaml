@@ -1,0 +1,12 @@
+id: R-ca5041a96c7e5043a92c22e0915e2cc7
+from: C-47aa226ba54a5cc1994f56597b77f0a5
+to: C-19db82a11b165d31b6e528dc5135ec76
+reason: The represented control also satisfies the difference restriction. This rules
+  out using that restriction alone.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-62bcc65c754653d2ba80f71c307e2d8c
+- E-16956d75e779592fb5d776f4d72dc1cc
+state: active

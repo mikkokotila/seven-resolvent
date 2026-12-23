@@ -1,0 +1,37 @@
+id: C-16c4cc873765596fb12835ed2c37b79a
+statement: The saved Problema response for independent records [1,1] with coverage
+  inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-387f2fd9cf275e3d916d227df5fdb47b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · independent
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for independent records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-387f2fd9cf275e3d916d227df5fdb47b
+    source_ids:
+    - S-bce7ddcdd92f5a53b716fe3dc2aa782a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/independent.proof.json / problem, answer and validity
+        / 4113cb8814bb79393d654390c21a67565db3fde2cb476b19eb86945e2b3502e1
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

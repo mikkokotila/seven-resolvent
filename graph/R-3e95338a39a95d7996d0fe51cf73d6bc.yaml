@@ -1,0 +1,12 @@
+id: R-3e95338a39a95d7996d0fe51cf73d6bc
+from: C-1cb51cc4415b590bb01a0d411168b9e9
+to: C-a980af24627b5b768d2e228ff930dad8
+reason: The identity decides whether a reconstructed candidate descends to an actual
+  point.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-0cfd05a5597d53d2bcdb2871e8769811
+- E-8e89cfa72f935c36a4adc8bea3b088f9
+state: active

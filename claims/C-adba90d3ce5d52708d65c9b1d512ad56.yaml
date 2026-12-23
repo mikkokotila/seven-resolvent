@@ -1,0 +1,41 @@
+id: C-adba90d3ce5d52708d65c9b1d512ad56
+statement: For the selected 114 plane j = 197, the archived 3-adic cross-check reports
+  one simple local root. The recorded bounded rational count first reaches zero at
+  124 base-3 digits after 7 pairs one digit earlier. The initial-power test gives
+  a contradiction at level 3.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3f06704101a95cfbb1f05426b76e7921
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. This is an archived computation. The independent integer replay did
+        not recompute the 3-adic lifts.
+    observed: {}
+  outcome:
+    name: Enlarged orbit · 197
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the selected 114 plane j = 197, the archived 3-adic cross-check reports
+        one simple local root. The recorded bounded rational count first reaches zero
+        at 124 base-3 digits after 7 pairs one digit earlier. The initial-power test
+        gives a contradiction at level 3.
+  provenance:
+    evidence_ids:
+    - E-3f06704101a95cfbb1f05426b76e7921
+    source_ids:
+    - S-e44b4cd455c8589da53641ad56048ec4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/primitive-1-319.json / index 197 / 5fa5d9775b30acd15a207342966f974f35e12fd9e5e2422d708f3aad71afb4d2
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

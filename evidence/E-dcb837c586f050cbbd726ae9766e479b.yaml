@@ -1,0 +1,21 @@
+id: E-dcb837c586f050cbbd726ae9766e479b
+kind: derivation
+summary: For the selected 114 family the consecutive all-height exclusion ends at
+  j = 335. The first index outside this prefix is j = 336, where 804385(x−y) = 4828704z.
+  Neither an integral point at that index nor exhaustion of the remaining slopes follows.
+source_ids:
+- S-a49e4e6138255cf2889dc654245ee368
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. End of the recorded consecutive range.
+premise_claim_ids:
+- C-7d86a94836e35ef5bb6815230e63a36a
+- C-675b3b13cd325f78ada8fb29e34bada9
+- C-904bd7d238f45e56b9357b92ded80d7e
+- C-09c7581296295fbfb78e2f7141fc7fa7
+- C-062779fb8fd15b95b05d317700434309
+- C-e2a1f8c19cbb5910a3dad6798422110e
+- C-dea9617c73e55461ae86d9959b027f6e
+claim_ids:
+- C-479ce00131d3537dbdcf78f23daece96

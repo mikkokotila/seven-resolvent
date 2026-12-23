@@ -1,0 +1,45 @@
+id: C-663e78aafefd5278b558566930787577
+statement: 'Export ce85c71faf records Direction.checked_rows1000 as checked for ∀
+  t ∈ ([(9,3,[(3, 0), (6, 0), (3, 0), (3, 3)]),(16,1,[(12, 1), (8, 0), (14, 2)]),(16,1,[(12,
+  1), (8, 0), (2, 2)]),(16,1,[(12, 1), (0, 0), (14, 2)]),(16,1,[(12, 1), (0, 0), (2,
+  2)]),(16,1,[(0, 1), (8, 0), (14, 2)]),(16,1,[(0, 1), (8, 0), (2, 2)]),(16,1,[(0,
+  1), (0, 0), (14, 2)]),(16,1,[(0, 1), (0, 0), (2, 2)])] : List Direction.Case), ∀
+  e : ℤ, ¬ Direction.works t.1 t.2.2 e'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0fe195c0afe457e888c8b1169f9b0991
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · Direction.checked_rows1000
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Export ce85c71faf records Direction.checked_rows1000 as checked for ∀
+        t ∈ ([(9,3,[(3, 0), (6, 0), (3, 0), (3, 3)]),(16,1,[(12, 1), (8, 0), (14,
+        2)]),(16,1,[(12, 1), (8, 0), (2, 2)]),(16,1,[(12, 1), (0, 0), (14, 2)]),(16,1,[(12,
+        1), (0, 0), (2, 2)]),(16,1,[(0, 1), (8, 0), (14, 2)]),(16,1,[(0, 1), (8, 0),
+        (2, 2)]),(16,1,[(0, 1), (0, 0), (14, 2)]),(16,1,[(0, 1), (0, 0), (2, 2)])]
+        : List Direction.Case), ∀ e : ℤ, ¬ Direction.works t.1 t.2.2 e'
+  provenance:
+    evidence_ids:
+    - E-0fe195c0afe457e888c8b1169f9b0991
+    source_ids:
+    - S-3b32bf20cf155505b6140365cc01a8ab
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/global114/formal/audit.json / rows1000 / Direction.checked_rows1000 /
+        ce85c71fafb06f17916fd5d56d3ace00a8b27effa56384918ac71f64d087c138
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

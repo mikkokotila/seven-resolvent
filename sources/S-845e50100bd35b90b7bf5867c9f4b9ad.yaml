@@ -1,0 +1,9 @@
+id: S-845e50100bd35b90b7bf5867c9f4b9ad
+kind: reasoning
+title: Supplementary finite check · 296
+uri: null
+date: null
+locator: work/actual114/crosscheck.json / 296 / b0a8a8e73e7f87662d3473446fe4af237375bcf6b9efd8f2ef9cc28bef265de0
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"chunks":[{"offset":0,"length":2,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+1059*(x-0)-1060)^2+(1+1199*(x-0)-1)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

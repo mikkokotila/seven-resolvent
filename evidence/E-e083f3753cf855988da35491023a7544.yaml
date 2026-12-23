@@ -1,0 +1,12 @@
+id: E-e083f3753cf855988da35491023a7544
+kind: derivation
+summary: the elementary sum-quotient test found no case with z dividing x+y for any
+  ordering of the seven. The recorded positive control at 17 is (2,2,1).
+source_ids:
+- S-38672a10b5b4517ebd73af50d96d460f
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-38f3f0783c9c53719557736b74b6a67c

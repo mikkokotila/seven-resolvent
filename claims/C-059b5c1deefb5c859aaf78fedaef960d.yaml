@@ -1,0 +1,36 @@
+id: C-059b5c1deefb5c859aaf78fedaef960d
+statement: The supplied collection identifies b2fce44b4d8f265a41e2634b4b8e016e7257c7e5
+  as the source revision of faqe.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a1cb046e58e154f5b97b6dccafe82522
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This is snapshot attribution. It does not show that every experiment ran at
+        this revision.
+    observed: {}
+  outcome:
+    name: Archived implementation · faqe
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The supplied collection identifies b2fce44b4d8f265a41e2634b4b8e016e7257c7e5
+        as the source revision of faqe.
+  provenance:
+    evidence_ids:
+    - E-a1cb046e58e154f5b97b6dccafe82522
+    source_ids:
+    - S-e9252e7de06e5e3899d9c69c6c4529f8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - README.md / Working files / 74a1522ef2ba71f40fab2e4bad4896375992ee1b07648cc602015f28bde7109d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

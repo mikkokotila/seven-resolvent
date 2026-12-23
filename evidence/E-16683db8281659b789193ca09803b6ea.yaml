@@ -1,0 +1,14 @@
+id: E-16683db8281659b789193ca09803b6ea
+kind: derivation
+summary: for each of the seven, every nonzero shortest integral relation in the sup
+  norm has pairwise distinct coefficients, including all ties. The formal theorem
+  is for 114.
+source_ids:
+- S-b9e030ef53805b1db7e809ce26231ebc
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-b5ea2b7d399d557fbece30e761a854f9

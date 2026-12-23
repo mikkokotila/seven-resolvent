@@ -1,0 +1,9 @@
+id: S-9fe3d8c90e0051d3a540d7935fbd889b
+kind: reasoning
+title: Problema · movingA
+uri: null
+date: null
+locator: work/global114/extraction.1Q6W/movingA.proof.json / problem, answer and validity
+  / 629ec1829f494948da76840db6cc6b9eb8c24c369d366d6d8996a87255f505d5
+excerpt: '{"problem":{"where":["polynomial",4,["mul",["monomial",1,0,0,0],["add",["add",["mul",["sub",["monomial",1,0,0,0],["mul",["monomial",0,0,0,1],["monomial",0,0,1,0]]],["sub",["monomial",1,0,0,0],["mul",["monomial",0,0,0,1],["monomial",0,0,1,0]]]],["mul",["monomial",0,0,0,1],["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]]]],["mul",["mul",4,["monomial",0,1,0,0]],["monomial",0,0,1,0]]]],["identity",["add",["add",["add",["add",["pow",["monomial",1,0,0,0],3],["mul",["mul",["mul",-2,["monomial",0,0,0,1]],["mul",["monomial",1,0,0,0],["monomial",1,0,0,0]]],["monomial",0,0,1,0]]],["mul",["mul",["mul",["monomial",0,0,0,1],["monomial",0,0,0,1]],["monomial",1,0,0,0]],["mul",["monomial",0,0,1,0],["monomial",0,0,1,0]]]],["mul",["mul",["monomial",0,0,0,1],["monomial",1,0,0,0]],["mul",["monomial",0,1,0,0],["monomial",0,1,0,0]]]],["mul",["mul",["mul",4,["monomial",1,0,0,0]],["monomial",0,1,0,0]],["monomial",0,0,1,0]]]]],"ask":"unique"},"answer":[1,1],"coverage":{"status":"inhabited","witness":[1,1]},"coherence":["unique"],"validity":["member"]}'
+access: inspected

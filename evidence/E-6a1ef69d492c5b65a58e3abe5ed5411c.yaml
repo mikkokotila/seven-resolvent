@@ -1,0 +1,13 @@
+id: E-6a1ef69d492c5b65a58e3abe5ed5411c
+kind: statement
+summary: The proposed paper focuses on the quotient bound and treats shortest relations
+  and the selected planes as extensions. It records a need to separate formal checks,
+  computation and written mathematics.
+source_ids:
+- S-573eb106d3e85027b903cf075ec8db64
+independent: false
+limitations:
+- The Galley run stopped. Its seed and drafts are evidence of preparation only.
+premise_claim_ids: []
+claim_ids:
+- C-023baf8757c0599896266934fffad4a2

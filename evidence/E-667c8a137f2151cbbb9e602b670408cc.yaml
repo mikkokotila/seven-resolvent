@@ -1,0 +1,13 @@
+id: E-667c8a137f2151cbbb9e602b670408cc
+kind: derivation
+summary: the cited preprint would strengthen the finiteness argument through the geometry
+  of the exceptional set. This supplies no explicit cutoff.
+source_ids:
+- S-ad293919d84350e9acb67780e047655e
+independent: false
+limitations:
+- Conditional on the external preprint identified in the report. That input was not
+  independently verified. The finite certificates do not require it.
+premise_claim_ids: []
+claim_ids:
+- C-c67d9ddbb702587bb1e7921903628c66

@@ -1,0 +1,12 @@
+id: R-1e3b415d5147577d82f9568d0facaf6c
+from: C-31cbb2629e205532b57002cd0a3cc36d
+to: C-cc57e9b7d0555a619ff991aaf14f1b9f
+reason: Finite exact tests probe the denominator lemma through 120 without proving
+  it for every n.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2f02bb565b7f511880c79dc0e8712d8c
+- E-544fe2fcd436582a9d5da229ea53e4a7
+state: active

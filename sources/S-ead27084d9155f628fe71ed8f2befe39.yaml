@@ -1,0 +1,10 @@
+id: S-ead27084d9155f628fe71ed8f2befe39
+kind: reasoning
+title: Lean export · FiniteOrbit.checked_68
+uri: null
+date: null
+locator: work/family/orbits/audit.json / 68 / FiniteOrbit.checked_68 / ae0ac57d42a24c79a1b4f733cf4881b834fc85dc75252f9729ccba4613bfdffa
+excerpt: Lean PASS, Nanoda PASS, 470 declarations. The root is listed for 68. Exact
+  statement · FiniteOrbit.obstruction 68 9 3 ⟨757,711,494,211,729,27⟩ ⟨853,539,147,708,1,632⟩
+  = true
+access: inspected

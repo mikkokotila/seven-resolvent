@@ -1,0 +1,10 @@
+id: S-543af25a0bf452649668d36eaf4f9a4b
+kind: reasoning
+title: Supplementary finite check · 333
+uri: null
+date: null
+locator: work/roots114/crosscheck.json / 333 / 10f2fdc71cca56601974f9d9525282621cbf48da3ebc7173d5500e709fa273fe
+excerpt: '{"first":{"assignment":2,"branches":[[0.5001804467469904,0.0007217869879612812],[0.0,1.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+726*(x-0)-431*(x-0)*(x-1)-592)^2+(2+0*(x-0)+0*(x-0)*(x-1)-3084)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

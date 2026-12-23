@@ -1,0 +1,15 @@
+id: E-818f0af1f00854f2bf22b8061623cbb1
+kind: derivation
+summary: every geometrically irreducible curve defined over the rationals off the
+  boundary meets it in at least three distinct points on the smooth model. This does
+  not exclude isolated points.
+source_ids:
+- S-79d5d38ee70d5602933cc0ee05c6afb0
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-e6b2ffc080ee5bd5ad838c8247097197

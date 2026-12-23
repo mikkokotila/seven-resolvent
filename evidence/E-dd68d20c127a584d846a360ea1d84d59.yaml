@@ -1,0 +1,14 @@
+id: E-dd68d20c127a584d846a360ea1d84d59
+kind: statement
+summary: '{"replay":"158 378253 6 753 759 nonprincipal","m":6,"basis":[10323168271488,-6986,10],"test":{"type":"ideal","M":2,"rows":[[1489,253,120,1130,1,1488],[1609,585,719,942,1608,1]]}}'
+source_ids:
+- S-19ef58db94c55accaab8729000bc51a8
+- S-cc6a189baf0b5189803a25b9815620bc
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. The isolated checker tests ideal relations and finite-field alternatives. The
+  reduction to this test is a written argument.
+premise_claim_ids: []
+claim_ids:
+- C-9de84c9a0dae58b8944c880ab8f062b7

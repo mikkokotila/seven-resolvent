@@ -1,0 +1,14 @@
+id: E-98248949011454f39b3353cc21f25bca
+kind: derivation
+summary: taking higher ideal powers can erase an obstruction seen at the actual generator.
+  Index 290 demonstrates this loss.
+source_ids:
+- S-8a167bea0f205d90a832fa3b3ee63a0d
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-717dcae76ff451afb8f48615ae2c6f07

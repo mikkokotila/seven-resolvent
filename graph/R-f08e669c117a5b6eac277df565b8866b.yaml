@@ -1,0 +1,12 @@
+id: R-f08e669c117a5b6eac277df565b8866b
+from: C-9f60161baee552a096fb8bbc1e9a7fe0
+to: C-33c4a7b6a4685e8ca8bb8626521a971c
+reason: The per-target Thue count is the remaining part of the height-22 relation
+  test after local filtering.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-38dc5f65e7a15d06a2d08e5ee3d59f46
+- E-cd49ea609c2c56bd9f306bd8ab9d6b39
+state: active

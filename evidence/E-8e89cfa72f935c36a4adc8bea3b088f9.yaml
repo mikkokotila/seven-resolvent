@@ -1,0 +1,14 @@
+id: E-8e89cfa72f935c36a4adc8bea3b088f9
+kind: derivation
+summary: a surviving rational prefix candidate must also pass the descent from the
+  powered equation. Section 5 gives a finite test at 3 for each fixed plane.
+source_ids:
+- S-25778721dcad52119f8c6bac4fb20d6f
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-a980af24627b5b768d2e228ff930dad8

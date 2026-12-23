@@ -1,0 +1,35 @@
+id: C-79a933e1c9175ebc8b00da84e97dc719
+statement: For T = 36 the submitted PARI table reports empty lists at all seven targets
+  for 2v³ + 0v²z + 1944vz² + 1z³ = k. Its control at k = 3905 recovered (20,-16,1).
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-868b33f458905fcfa1210554d8d652eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Integral quotient T = 36
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For T = 36 the submitted PARI table reports empty lists at all seven targets
+        for 2v³ + 0v²z + 1944vz² + 1z³ = k. Its control at k = 3905 recovered (20,-16,1).
+  provenance:
+    evidence_ids:
+    - E-868b33f458905fcfa1210554d8d652eb
+    source_ids:
+    - S-e45ce9466e1752c185110ac9c51c20eb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes-verification.md / section B / T = 36 / 77b8f407582c25db5d6801137f7339533fb84f4ea5c1c31b458425c15b70396f
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

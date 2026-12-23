@@ -1,0 +1,34 @@
+id: C-cd01c3d923495e1d8db4185e3987fe4f
+statement: The saved Problema response for flex records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fb84beef4b445db98f3cd831511b11b5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · flex
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for flex records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-fb84beef4b445db98f3cd831511b11b5
+    source_ids:
+    - S-a5abf0b61f8a5fa3887410166e6812ea
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/exc114/flex.proof.json / problem, answer and validity / 949bc7509b3fcd27875b3970046a61f9d5464d29d8752ad7d7336d73cb61a732
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

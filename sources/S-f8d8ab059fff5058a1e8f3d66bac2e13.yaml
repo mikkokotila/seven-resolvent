@@ -1,0 +1,11 @@
+id: S-f8d8ab059fff5058a1e8f3d66bac2e13
+kind: reasoning
+title: Irrationality of the 3-adic exponents for 114 · lines 321–347
+uri: null
+date: null
+locator: outputs/Roots-114.md / lines 321–347 / 421a8ddaaecea90d3f8fc9eafed627006d6beb1bb24954b7c6d78df8fd45aa1b
+excerpt: with P = 12n², Q = 4b³, the two-point criterion asks for an integral expansion
+  ε^h = A+Bθ+Cθ², 1 ≤ h < K*, of a fundamental unit power in the stated order, with
+  g = gcd(|B|,|C|) > 0 and |B³+PBC²+QC³| = 57g³. K* is the index-dependent bound from
+  section 4.
+access: inspected

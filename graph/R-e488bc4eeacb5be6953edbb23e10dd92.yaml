@@ -1,0 +1,11 @@
+id: R-e488bc4eeacb5be6953edbb23e10dd92
+from: C-f28f91eb58815f798dfed5a4f1955b6c
+to: C-40716806cf365472b22aef8e3bba6561
+reason: Local solubility for each fixed modulus does not suffice in the archive’s
+  excluded progressions. Reciprocity uses a global compatibility condition.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-20c3f44ace0157fab1e9f3937b0b6e92
+state: active

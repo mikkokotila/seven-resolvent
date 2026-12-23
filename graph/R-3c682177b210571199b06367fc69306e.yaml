@@ -1,0 +1,11 @@
+id: R-3c682177b210571199b06367fc69306e
+from: C-16b0b8b7a70f5f8fa4a4cd3105a4e2d0
+to: C-e19f7b1f42cb5dde9bcafc69b02769bf
+reason: The inequality concerns the reduced quotient in the transformed cubic.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f6414eac82e5578f9d86c98cf8c212dc
+- E-343d257498f458b78c0a3b3f2fa1a6ac
+state: active

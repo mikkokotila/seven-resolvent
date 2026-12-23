@@ -1,0 +1,10 @@
+id: S-3bcd37786734585ca0d4831cf474f34f
+kind: reasoning
+title: Supplementary finite check · 298
+uri: null
+date: null
+locator: work/actual114/crosscheck.json / 298 / b0a8a8e73e7f87662d3473446fe4af237375bcf6b9efd8f2ef9cc28bef265de0
+excerpt: '{"first":{"assignment":0,"branches":[[0.5001804467469904,0.0007217869879612812],[1.0,0.0]],"mode":"solve","nodes":7,"status":"found","task":"backtracking","zero_phase_probability":0.5001878748967804},"chunks":[{"offset":0,"length":3,"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..2; where (2+1526*(x-0)-863*(x-0)*(x-1)-2)^2+(2+0*(x-0)+0*(x-0)*(x-1)-1278)^2=0;
+  count","depth":0,"answer":{"kind":"count","count":"0"}}}]}'
+access: inspected

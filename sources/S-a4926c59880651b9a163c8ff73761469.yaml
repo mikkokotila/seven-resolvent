@@ -1,0 +1,9 @@
+id: S-a4926c59880651b9a163c8ff73761469
+kind: reasoning
+title: Supplementary finite check · 128
+uri: null
+date: null
+locator: work/tail114/crosscheck.json / 128 / 098b6c38524f9f131cce7b3730c36efa18092ffec0722a570aeb4c87517ad609
+excerpt: '{"first":{"assignment":1,"branches":[[0.0,1.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (1+1707*(x-0)-1708)^2+(1+0*(x-0)-1972)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

@@ -1,0 +1,39 @@
+id: C-062779fb8fd15b95b05d317700434309
+statement: The archive reports that two separate tests exclude j = 280 through 291.
+  At index 290 the first power excludes the point, yet the powered test passes exactly
+  for multiples of 36.
+class: derived_inference
+uncertainty: medium
+evidence_ids:
+- E-163bb25e63265b8b8bb837038ffa78ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. Attributed written argument in the project notes. Its analytic and
+        field-theoretic steps are outside the finite proof check.
+    observed: {}
+  outcome:
+    name: Global units on the planes for 114 · lines 1–14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive reports that two separate tests exclude j = 280 through 291.
+        At index 290 the first power excludes the point, yet the powered test passes
+        exactly for multiples of 36.
+  provenance:
+    evidence_ids:
+    - E-163bb25e63265b8b8bb837038ffa78ae
+    source_ids:
+    - S-1b6dce7f766d5b919e975f3a6c826cdf
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Global-units-114.md / lines 1–14 / aff2e9b4186e640ce15362868f55317d89beef983d91d3f5e2aca1078a016f4c
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

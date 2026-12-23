@@ -1,0 +1,35 @@
+id: C-441acd027c8a5117b58e76b1efef874a
+statement: The archive has an opening draft alongside the consolidated proof notes
+  and the verification record. Its presence does not establish completion.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b71518274630554d9b710465c09ddd0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The Galley run stopped. Its seed and drafts are evidence of preparation only.
+    observed: {}
+  outcome:
+    name: Opening draft
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The archive has an opening draft alongside the consolidated proof notes
+        and the verification record. Its presence does not establish completion.
+  provenance:
+    evidence_ids:
+    - E-b71518274630554d9b710465c09ddd0c
+    source_ids:
+    - S-1141137f4125586195b1ef496d1b944e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/opening.md / a25b71cc0ad2880cf0d97b372a28af86ff2096f4befe7ca3b948ae78e8e90789
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

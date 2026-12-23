@@ -1,0 +1,36 @@
+id: C-1d0c2ffbb3b25a36983052c65f364d15
+statement: All 424 files in Actual-generators-114-replay.zip have matching byte digests
+  in the supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5286b530430659ca97ce1934157be917
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Actual-generators-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 424 files in Actual-generators-114-replay.zip have matching byte digests
+        in the supplied tree.
+  provenance:
+    evidence_ids:
+    - E-5286b530430659ca97ce1934157be917
+    source_ids:
+    - S-53f31ebccaca5e90bf03212914c235af
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Actual-generators-114-replay.zip / ZIP directory and extracted member
+        digests / 47a7aa7accc2a3080021eca012dd0269b44d1b007121dd64be5aaa87fc93458c
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

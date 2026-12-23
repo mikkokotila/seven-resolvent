@@ -1,0 +1,12 @@
+id: E-cd49ea609c2c56bd9f306bd8ab9d6b39
+kind: derivation
+summary: all seven exclude a nonzero relation ax+by+cz = 0 with max(|a|,|b|,|c|) ≤
+  22. Equivalently, all 12,167 sums ix+jy+ℓz for 0 ≤ i,j,ℓ ≤ 22 must be distinct.
+source_ids:
+- S-6979e2ee848e5d95aa41b14f0c788786
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-33c4a7b6a4685e8ca8bb8626521a971c

@@ -1,0 +1,9 @@
+id: S-09f32cf4339657ac9ab083e67e9c5dbe
+kind: reasoning
+title: Supplementary finite check · 15
+uri: null
+date: null
+locator: work/family/crosscheck.json / 15 / b0176b55f2d134ac13d9e9efab21a7ccc82f07d9df41c0a2771f285d1c803660
+excerpt: '{"first":{"assignment":0,"branches":[[1.0,0.0]],"mode":"solve","nodes":3,"status":"found","task":"backtracking","zero_phase_probability":0.5001804467469904},"count":{"schema":"nietslov/goal/v1","problem":"Space
+  x in 0..1; where (2+1510*x-1510*x*(x-1)-2)^2+(2+0*x+0*x*(x-1)-1520)^2=0; count","depth":0,"answer":{"kind":"count","count":"0"}}}'
+access: inspected

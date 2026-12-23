@@ -1,0 +1,12 @@
+id: E-765931af77785d58999ad1ac2aebefdc
+kind: derivation
+summary: Short.distinct_114 was checked with 5,970 declarations and UnitPlane.verify_all_exponents
+  with 2,495. Neither result certifies all seven analytic arguments.
+source_ids:
+- S-35ae7aff98665790a7d5daa0e9bac6b1
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-566425f9dafb5fa787b6cb3bf9d3e03a

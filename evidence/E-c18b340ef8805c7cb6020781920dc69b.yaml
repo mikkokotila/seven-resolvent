@@ -1,0 +1,13 @@
+id: E-c18b340ef8805c7cb6020781920dc69b
+kind: statement
+summary: The supplied collection identifies e9b51d448f5186fa89c468f1128411a0f82896a8
+  as the source revision of adynatos.
+source_ids:
+- S-5c719efa7861543e8f4fc8f930f843eb
+independent: false
+limitations:
+- This is snapshot attribution. It does not show that every experiment ran at this
+  revision.
+premise_claim_ids: []
+claim_ids:
+- C-767c3f451b5253daa1c5ef9a72bb3b16

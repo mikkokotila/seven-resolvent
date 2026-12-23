@@ -1,0 +1,12 @@
+id: R-9997354b59965a8ab89f74b9f3d0c094
+from: C-e2a1f8c19cbb5910a3dad6798422110e
+to: C-b5c0907e933c55868b44f94f620eb0f8
+reason: This certificate excludes j = 301 within the declared consecutive interval.
+  The test applies only on that indexed plane.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-eaa714a9757d576d80fd166c5ab84b45
+- E-d12479599fe85aceb23fe299d81f85ca
+state: active

@@ -1,0 +1,35 @@
+id: C-4ef416a419215e438979ca82cfe0a02e
+statement: The saved Problema response for triple records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5e385b860e835446ad070f4176aed07c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · triple
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for triple records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-5e385b860e835446ad070f4176aed07c
+    source_ids:
+    - S-dd0146ef6dfe5643b14581e4a71498e9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/roots114/finalcheck/triple.proof.json / problem, answer and validity
+        / 4628d2c6a87b2a4d8cb7c722ae2a5c89aca1325e977c1fb3bb638feff2b74db7
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

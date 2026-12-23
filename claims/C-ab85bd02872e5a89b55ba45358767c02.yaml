@@ -1,0 +1,34 @@
+id: C-ab85bd02872e5a89b55ba45358767c02
+statement: The saved Problema response for pair records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ba3042c6aeb257859701803bff30346c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · pair
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for pair records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-ba3042c6aeb257859701803bff30346c
+    source_ids:
+    - S-0160aefab2a158639369900f5b9676a9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/pair.proof.json / problem, answer and validity / 2d905787e162c2a4acdb819048f1cef179b6fb8ee965c1d6cac374ff310c1ab2
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

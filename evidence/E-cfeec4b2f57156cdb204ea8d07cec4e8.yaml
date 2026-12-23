@@ -1,0 +1,14 @@
+id: E-cfeec4b2f57156cdb204ea8d07cec4e8
+kind: derivation
+summary: for each ε > 0 the solutions satisfying |t| ≤ b^(1/2−ε) form a finite set.
+  This leaves larger t untreated.
+source_ids:
+- S-8d738751f625541ca1c58541290fb2fe
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-9fd0731c219b54d3b537f560c13163b1

@@ -1,0 +1,14 @@
+id: E-e5a53f5e5359590e838495b3bd40321c
+kind: derivation
+summary: the formal fraction bounds depend on the group at 17 and the direction at
+  3. The 1/48 maximum occurs for C272 and C307 with active direction at 3. The corresponding
+  zero-direction bound is 1/144.
+source_ids:
+- S-68fb6a1bcc2250ad8881b6e1c71af007
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. The denominators count ambient group elements, not probabilities.
+premise_claim_ids: []
+claim_ids:
+- C-7a6359eb19c85016b3ac281cf21e70c4

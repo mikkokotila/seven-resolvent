@@ -1,0 +1,14 @@
+id: E-499a477f4e42567e9f684a75322b0c12
+kind: statement
+summary: Lean PASS, Nanoda PASS, 388 declarations. The root is listed for 310. Exact
+  statement · FiniteOrbit.obstruction 310 20 2 ⟨1433,519,8,421,1,1432⟩ ⟨1733,1068,1586,1075,1732,1⟩
+  = true
+source_ids:
+- S-70a36b2f53e45063b13d2b7bd8cdf599
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-de01e4c154ed5a1a89d7d7a211d0429e

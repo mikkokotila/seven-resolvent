@@ -1,0 +1,37 @@
+id: C-9f60161baee552a096fb8bbc1e9a7fe0
+statement: For 732, the height-22 pass records 1410 Thue inputs. The specified interval
+  gives 5293790 roots and 4859 square checks. The offset bands give 260979228 divisor
+  records and 175662 square checks. No solution was reported.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-38dc5f65e7a15d06a2d08e5ee3d59f46
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived finite computation. The reported bounds and inputs delimit its conclusion.
+    observed: {}
+  outcome:
+    name: Height and pair-sum screen · 732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 732, the height-22 pass records 1410 Thue inputs. The specified interval
+        gives 5293790 roots and 4859 square checks. The offset bands give 260979228
+        divisor records and 175662 square checks. No solution was reported.
+  provenance:
+    evidence_ids:
+    - E-38dc5f65e7a15d06a2d08e5ee3d59f46
+    source_ids:
+    - S-113919f3b3c45fbfb4f3435e313355e5
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Three-cubes.md / Large pair sums / 732 / 6cfab12273f924fd96e9c7561a09746cf8ab9ef4e2c6d372ded8a091dff4ca2a
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

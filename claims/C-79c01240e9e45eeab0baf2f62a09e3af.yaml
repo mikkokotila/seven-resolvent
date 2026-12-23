@@ -1,0 +1,36 @@
+id: C-79c01240e9e45eeab0baf2f62a09e3af
+statement: All 463 files in Roots-114-replay.zip have matching byte digests in the
+  supplied tree.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ab2f0b33b013536d96cf162ee7abc009
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archive integrity only. Repeated files are not independent checks.
+    observed: {}
+  outcome:
+    name: Roots-114-replay.zip
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 463 files in Roots-114-replay.zip have matching byte digests in the
+        supplied tree.
+  provenance:
+    evidence_ids:
+    - E-ab2f0b33b013536d96cf162ee7abc009
+    source_ids:
+    - S-b84437214c11568ca9403fbbfdf9c51f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/Roots-114-replay.zip / ZIP directory and extracted member digests
+        / d5f39a79539d7291f94aeae30f3d3c3784f1ac73614b6e56e200ec591ebd7466
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

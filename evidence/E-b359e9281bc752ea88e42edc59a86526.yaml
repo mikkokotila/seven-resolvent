@@ -1,0 +1,13 @@
+id: E-b359e9281bc752ea88e42edc59a86526
+kind: derivation
+summary: if z divides x+y then z divides k. For the seven, |(x+y)/z| ≤ 15, which reduces
+  the sum case to signed divisors of k and a fixed finite quotient set.
+source_ids:
+- S-9537c79f387b532c94f0b7ad2be96f40
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-980a0d117dca5723adf2bb7796dafd82

@@ -1,0 +1,13 @@
+id: E-6a8b8feda1215654a6a8120490b7d88a
+kind: statement
+summary: Lean PASS, Nanoda PASS, 600 declarations. The root is listed for 633. Exact
+  statement · FiniteCubeTests.entry 211 1 90 42 163 14 34
+source_ids:
+- S-a5464af598b35a6abd13bf694ff5a5b5
+independent: false
+limitations:
+- Historical Lean and Nanoda export. Formal scope is the exact statement in its own
+  definitions. No claim is made for omitted analytic premises.
+premise_claim_ids: []
+claim_ids:
+- C-c2988ba29dcb58c0a48aeefb3946a3f0

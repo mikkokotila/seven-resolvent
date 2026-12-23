@@ -1,0 +1,36 @@
+id: C-0a2e95cea0f85936b5874816721322f1
+statement: An intermediate log in work/next/pack.log contains the following diagnostic
+  categories — Lean diagnostic.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-feb7c854fb4751ddb9066b8b2c2cb90e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · pack.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/next/pack.log contains the following diagnostic
+        categories — Lean diagnostic.
+  provenance:
+    evidence_ids:
+    - E-feb7c854fb4751ddb9066b8b2c2cb90e
+    source_ids:
+    - S-7553f00300ab52928af4f75adf16e15e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/pack.log / cf17ce591925bf1b282b508d96d43bf730b93b6e7c8259fb7186a066d263e94d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

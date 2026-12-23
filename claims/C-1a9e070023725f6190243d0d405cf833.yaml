@@ -1,0 +1,36 @@
+id: C-1a9e070023725f6190243d0d405cf833
+statement: Export 10817b28dd records FiniteCubeTests.row_921 as checked for FiniteCubeTests.entry
+  307 1 90 112 22 17 247
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6aedc4ab803f5eae9a9544b606fc1e2a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical Lean and Nanoda export. Formal scope is the exact statement in
+        its own definitions. No claim is made for omitted analytic premises.
+    observed: {}
+  outcome:
+    name: Lean export · FiniteCubeTests.row_921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Export 10817b28dd records FiniteCubeTests.row_921 as checked for FiniteCubeTests.entry
+        307 1 90 112 22 17 247
+  provenance:
+    evidence_ids:
+    - E-6aedc4ab803f5eae9a9544b606fc1e2a
+    source_ids:
+    - S-2154d1f2b906501e839daf72baaa2169
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/next/tables/audit.json / 921 / FiniteCubeTests.row_921 / 10817b28ddfb2aa5b67366feb9304989177e334b9a912f84df1a2fbe6dbf0daf
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

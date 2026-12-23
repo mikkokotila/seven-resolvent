@@ -1,0 +1,13 @@
+id: E-f59f1377e8255e4f9c70d5eac911c076
+kind: derivation
+summary: Nietslov left all unrestricted inputs unknown and certified finite counts.
+  FAQE supplied witnesses for 42 of 60 mod-seven cases. Counting determined the 18
+  empty cases. The Adynatos projection export has 3,704 declarations.
+source_ids:
+- S-f11323ca36a05c7396ed60897624f305
+independent: false
+limitations:
+- Archived finite computation. The reported bounds and inputs delimit its conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-9231dcd07bdf5028b3c0020b449e2080

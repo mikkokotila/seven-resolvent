@@ -1,0 +1,11 @@
+id: R-3e497ccc87f25204ace4a90f31b6a6f6
+from: C-e246e8d205b25b05aa5beae9f906077a
+to: C-4cf785b1732c56818cea5d843c7f26a4
+reason: Both engines tested the unrestricted signed equation for 114. Agreement between
+  search failures does not imply nonexistence.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-85f5cba44cd55ae59cfdae04042c451d
+state: active

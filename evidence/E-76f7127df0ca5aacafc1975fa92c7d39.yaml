@@ -1,0 +1,13 @@
+id: E-76f7127df0ca5aacafc1975fa92c7d39
+kind: derivation
+summary: two genus-one directions impose positive-rank conditions on a surviving point.
+source_ids:
+- S-3bd3cc2474e05a4699203c3d35a89af1
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-644063fea9d951efb6e410d0062b2cdd

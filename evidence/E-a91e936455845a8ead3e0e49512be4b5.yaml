@@ -1,0 +1,13 @@
+id: E-a91e936455845a8ead3e0e49512be4b5
+kind: derivation
+summary: At p = 19 the displayed coordinate ratios are (5,9). The supplied row gives
+  w = 7, R = 5 and R^((p−1)/3) = 7 modulo p.
+source_ids:
+- S-1212c74604865e719875beef8d6b4d11
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-ea1b39b4f2b059bd9bad0a64f104c424

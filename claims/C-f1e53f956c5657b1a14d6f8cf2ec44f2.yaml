@@ -1,0 +1,36 @@
+id: C-f1e53f956c5657b1a14d6f8cf2ec44f2
+statement: An intermediate log in work/planes20.log contains the following diagnostic
+  categories — runtime exception, stack overflow.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7323d1110b4e5703921ea7a55586612a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This records the presence of a diagnostic only. It may concern an intentional
+        control or a superseded run.
+    observed: {}
+  outcome:
+    name: Exploratory log · planes20.log
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An intermediate log in work/planes20.log contains the following diagnostic
+        categories — runtime exception, stack overflow.
+  provenance:
+    evidence_ids:
+    - E-7323d1110b4e5703921ea7a55586612a
+    source_ids:
+    - S-f1504f7f09635342bf752a94a4897939
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/planes20.log / d4af113cbe38dd6038a9944ec17ecbdd849ac5b3a3d6c8b318a1ff2ef3c50ece
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,12 @@
+id: R-a3ced2436cce55b6be57c972f8159a6a
+from: C-ac932fab7558518f965c568666fdd5ef
+to: C-bcbbb02fbfd35519b4328eeaa9e95c08
+reason: The direction can attain the formal bound at 220 while its actual starting
+  residue fails.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-667ef062895e5660b6f77346d49950d0
+- E-13f819026ad155f5b5f0279b327be24b
+state: active

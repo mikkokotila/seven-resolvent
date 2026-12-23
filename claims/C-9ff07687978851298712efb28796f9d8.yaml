@@ -1,0 +1,34 @@
+id: C-9ff07687978851298712efb28796f9d8
+statement: The saved Problema response for twist records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-34dfb38893dd57de8f01d13cb353b5de
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · twist
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for twist records [1,1] with coverage inhabited.
+  provenance:
+    evidence_ids:
+    - E-34dfb38893dd57de8f01d13cb353b5de
+    source_ids:
+    - S-c837ea5fd4635705bfe57f61010cc2c0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/actual114/twist.proof.json / problem, answer and validity / 64a48367d43f102ed8f90da2da3f4eac7c22525aebe91672c19174ad264fe8e8
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

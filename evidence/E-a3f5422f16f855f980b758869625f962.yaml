@@ -1,0 +1,13 @@
+id: E-a3f5422f16f855f980b758869625f962
+kind: derivation
+summary: a Gauss continued fraction gives consecutive rational approximants with controlled
+  error for the normalized root g + (16/27)(b/a)^6 g³ = 1.
+source_ids:
+- S-f269f0e5de625358a15a9db3697cee40
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-07770d5759a45f35b09ad2ee29e8d9a6

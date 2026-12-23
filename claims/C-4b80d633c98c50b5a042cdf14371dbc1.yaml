@@ -1,0 +1,35 @@
+id: C-4b80d633c98c50b5a042cdf14371dbc1
+statement: Galley preparation stopped without a completed manuscript. The seed is
+  a research plan, not an accepted mathematical conclusion.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a1d5c4b7bd5c5fe3985d98bfb547d818
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The Galley run stopped. Its seed and drafts are evidence of preparation only.
+    observed: {}
+  outcome:
+    name: Galley status
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Galley preparation stopped without a completed manuscript. The seed is
+        a research plan, not an accepted mathematical conclusion.
+  provenance:
+    evidence_ids:
+    - E-a1d5c4b7bd5c5fe3985d98bfb547d818
+    source_ids:
+    - S-6950b6243f015be59db335223fcf7475
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - README.md / Start here / 74a1522ef2ba71f40fab2e4bad4896375992ee1b07648cc602015f28bde7109d
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

@@ -1,0 +1,18 @@
+id: Q-7fdce09e345c55ea89ed7c3a43c39084
+question: Which working logs contain failure diagnostics that must stay separate from
+  the checked outputs?
+claim_ids:
+- C-78d8c18ca54a5ab6a38f5d73dacbc04a
+- C-bba3d1287fb253499bbc490c88b7e972
+- C-dd439a15937b5a0a967137e8969c527d
+- C-018dc2605f80599aa2e6e734d3d16b38
+- C-69a0a7440d6156e988c23157f0a7c859
+- C-2add439d7cd65dafaf5e4262bb41914a
+- C-b650004ba68b54748d0ff40ec46e2016
+- C-0a2e95cea0f85936b5874816721322f1
+- C-f1e53f956c5657b1a14d6f8cf2ec44f2
+- C-92e4e8c13f7c563bbbf459fabda49533
+- C-402e8a09697450c389f854f56a045f32
+- C-54f1841c469f56dc91d434c836e381ac
+- C-566425f9dafb5fa787b6cb3bf9d3e03a
+state: open

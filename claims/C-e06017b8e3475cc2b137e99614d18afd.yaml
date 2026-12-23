@@ -1,0 +1,36 @@
+id: C-e06017b8e3475cc2b137e99614d18afd
+statement: The saved Problema response for residual2 records [1,1] with coverage inhabited.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c9b1c453de63528193277ecaa861d74e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Archived symbolic check within the recorded polynomial input. It cannot certify
+        the surrounding argument.
+    observed: {}
+  outcome:
+    name: Problema · residual2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The saved Problema response for residual2 records [1,1] with coverage
+        inhabited.
+  provenance:
+    evidence_ids:
+    - E-c9b1c453de63528193277ecaa861d74e
+    source_ids:
+    - S-eb30aeeff2e95646afa507a69ba8240b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/Shortest-relations/quotient/residual2.proof.json / problem, answer
+        and validity / ba485213a256c58a607ea7c5e9e4fd94a6dc507e14cfdb3ec71e5e9d36d9950c
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

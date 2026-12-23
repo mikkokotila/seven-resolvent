@@ -1,0 +1,14 @@
+id: E-e37d1de58e6d54f68fa14f4e1ac3243b
+kind: derivation
+summary: the 319-plane archive carried 289388 signed factor relations. The separate
+  formal export checks 28 finite alternatives, 32 exponent incompatibilities and the
+  supplied determinant implication.
+source_ids:
+- S-2205b36efe075d3da9f8c88ee1776040
+independent: false
+limitations:
+- Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y) =
+  2nz. The field arguments remain outside those checks.
+premise_claim_ids: []
+claim_ids:
+- C-355451bf47955998a61b8dcf71675550

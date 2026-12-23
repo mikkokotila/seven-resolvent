@@ -1,0 +1,14 @@
+id: E-85a4439e0e4c56bf9125f9303fb9f092
+kind: derivation
+summary: for 114, of 965 tested distinct-coefficient planes, 602 pass local tests
+  and 388 still pass the three pairwise reciprocity conditions. Height-22 Thue checks
+  remove them.
+source_ids:
+- S-b46b5fa8414556d09b915867c00093da
+independent: false
+limitations:
+- Attributed written argument in the project notes. Its analytic and field-theoretic
+  steps are outside the finite proof check.
+premise_claim_ids: []
+claim_ids:
+- C-c2ca87e4737250b28da0c270c71719d0

@@ -1,0 +1,39 @@
+id: C-54f1841c469f56dc91d434c836e381ac
+statement: The retrospective replay of all 335 certificates reproduced the archive
+  byte for byte. It counted 301 nonprincipal ideals, 34 principal cases without a
+  linear generator, and 306523 signed relations.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2d89744b5541537eab79f0969c9005bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Selected 114 family only. Here j ≥ 1, b = 1 + 2394j, n = 3b + 1197 and b(x−y)
+        = 2nz. Identical checker and inputs. This establishes reproducibility of the
+        integer calculation.
+    observed: {}
+  outcome:
+    name: Closed integer replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The retrospective replay of all 335 certificates reproduced the archive
+        byte for byte. It counted 301 nonprincipal ideals, 34 principal cases without
+        a linear generator, and 306523 signed relations.
+  provenance:
+    evidence_ids:
+    - E-2d89744b5541537eab79f0969c9005bd
+    source_ids:
+    - S-ee0b605ab5bc5735a2bc303f584989f8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/galley/all335.log / rows 1–335 / f3f3add8352a787667afd02c1ac0efef9fafbcc3e1b3b558ad04993951a0d9e5
+edition:
+  submission_id: RUN-78bbbed31836597abe2830b2c8e363a6
+  number: 1

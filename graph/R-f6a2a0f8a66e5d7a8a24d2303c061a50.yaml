@@ -1,0 +1,11 @@
+id: R-f6a2a0f8a66e5d7a8a24d2303c061a50
+from: C-47aa226ba54a5cc1994f56597b77f0a5
+to: C-2010e087866f5c38822879f2d9728762
+reason: Each quotient form must be tested at each target.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-62bcc65c754653d2ba80f71c307e2d8c
+- E-8b374f101eaa5ebbabe31ff0314800ca
+state: active
