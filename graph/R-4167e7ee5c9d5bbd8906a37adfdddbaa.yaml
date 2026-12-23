@@ -1,0 +1,12 @@
+id: R-4167e7ee5c9d5bbd8906a37adfdddbaa
+from: C-635f7c3d36505ba9949d63d246e3039f
+to: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+reason: The score is determined by the 17 target outcomes, treating the seven represented
+  controls separately.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e69316274ac45bf9ac2d2362ed8e27cf
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+state: active

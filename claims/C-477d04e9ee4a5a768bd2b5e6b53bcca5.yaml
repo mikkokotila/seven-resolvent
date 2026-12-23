@@ -1,0 +1,38 @@
+id: C-477d04e9ee4a5a768bd2b5e6b53bcca5
+statement: Milfoil guidance at move 1 — Give Adynatos the expanded equations 6t²−5t+1=0
+  and 6t²−t=0 with their factors hidden. Require it to discover and certify the first
+  equation's impossibility while preserving the second equation's witness t=0.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-02b56d1c77605fd18b9f49ea3159dd29
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 1. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Every modulus passes. Only the control has an integer root.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 1 — Give Adynatos the expanded equations 6t²−5t+1=0
+        and 6t²−t=0 with their factors hidden. Require it to discover and certify
+        the first equation's impossibility while preserving the second equation's
+        witness t=0.
+  provenance:
+    evidence_ids:
+    - E-02b56d1c77605fd18b9f49ea3159dd29
+    source_ids:
+    - S-1ccf4270d4f651dc9c188ba7dce8c5e7
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:44d0aa70a15c48166640d294cc06c085671ba10a56da443d46e5597cb250fdf3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

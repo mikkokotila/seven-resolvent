@@ -1,0 +1,21 @@
+id: E-fd4413f156ec5f8cb35eb0d232afc83e
+kind: external
+summary: The source tuple was visually checked in the PDF; exact substitution gives
+  (−1/2)^3+2+85*(1/2)^3+68*(−1/2)^3=4. This is a source-bound arithmetic discrepancy,
+  not an acquired external result.
+source_ids:
+- S-ed816e468eef52de94f4a4bd35c4826f
+- S-3ef52320547e5903a0e66625e6bf5e6a
+- S-384ce112633359e6996032f06415e85e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected an exact check of
+  the tuple in Remark 8.4. This evidence reuses the mathematical source family LMU2026
+  represented by E12 and E13 for the same q=17 source context; it is not an independently
+  observed or independently acquired confirmation of the associated claim. Source-bound
+  arithmetic or logical recombination is a verification/derivation using those equations
+  and does not create an external evidence source.'
+premise_claim_ids: []
+claim_ids:
+- C-bfaafdafc35c517aaa471928b9d6a6d8

@@ -1,0 +1,40 @@
+id: C-9f55ca1ec39553d4975a010f7303ba08
+class: observed_fact
+statement: First coefficient-only trial found maps for the 17, 53 and Cassels–Guy
+  cases and returned no map proving 71. Cassels–Guy used scale 3, with the two outside
+  coordinates congruent to -1 mod 3 and the middle coordinate odd. The earlier assisted
+  proof used scale 15 and the condition at 5.
+uncertainty: medium
+evidence_ids:
+- E-dbc120e4afae5725815d4957878c2214
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Python candidate generation, all four unlabelled polynomial inputs
+    observed: {}
+  outcome:
+    name: Independent discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: First coefficient-only trial found maps for the 17, 53 and Cassels–Guy
+        cases and returned no map proving 71. Cassels–Guy used scale 3, with the two
+        outside coordinates congruent to -1 mod 3 and the middle coordinate odd. The
+        earlier assisted proof used scale 15 and the condition at 5.
+  provenance:
+    evidence_ids:
+    - E-dbc120e4afae5725815d4957878c2214
+    source_ids:
+    - S-8551889cbfde5ab781d7f726aa86e039
+    derivation:
+      kind: calculated
+      method: Use only the four numeric polynomial coefficients and the two arithmetic
+        profiles
+      inputs:
+      - transfer/explore.py and engine/paired_forms.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,45 @@
+id: C-4c42cfd764a054e595a4ea94dcb1a0c7
+class: derived_inference
+statement: 'Bright’s reduction-to-a-cone analysis in arXiv:0810.3535v4 (14 September
+  2010), §3, cannot justify Kresch and Tschinkel’s (2008; inspected 2006 preprint),
+  §9, local computation for X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 at v = (sqrt(-3)) of
+  Q(exp(2 pi i/3)), because Bright assumes residue characteristic different from 3.'
+uncertainty: medium
+evidence_ids:
+- E-df74ff96017a54628ae6a01dd652455b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Bright’s reduction-to-a-cone analysis in arXiv:0810.3535v4 (14 September
+        2010), §3, cannot justify Kresch and Tschinkel’s (2008; inspected 2006 preprint),
+        §9, local computation for X: 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 at v = (sqrt(-3))
+        of Q(exp(2 pi i/3)), because Bright assumes residue characteristic different
+        from 3.'
+  provenance:
+    evidence_ids:
+    - E-df74ff96017a54628ae6a01dd652455b
+    source_ids:
+    - S-9cabc2bdb270558aa21d1a94f5fb4da5
+    - S-5b1f71a4756c50e1849311cb26972157
+    - S-1d1d6a134d3d560f95444162e7caf91e
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    - S-bc4ece04c6465a8ea12e8e912f88a90e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

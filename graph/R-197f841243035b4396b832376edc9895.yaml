@@ -1,0 +1,15 @@
+id: R-197f841243035b4396b832376edc9895
+from: C-097c94652d355af08a3317c9479d4617
+to: C-e149a929bc4b56fb8441d4156ba58fac
+type: dependency
+spec: structural:strong:outward
+reason: C04 is needed for the explicit mathematical inference in C25. Specify the
+  defining equation, finite residue field, target modulus and allowed output residues;
+  enumerate the entire coordinate quotient and compare its norm image with the allowed
+  residues. A successful universal statement requires complete residue coverage. Smaller
+  bounds or unit-subgroup formulas need their separate hypotheses; this procedure
+  does not claim optimal precision.
+uncertainty: medium
+evidence_ids:
+- E-6175244d5a70585db80a435090f28ebe
+state: active

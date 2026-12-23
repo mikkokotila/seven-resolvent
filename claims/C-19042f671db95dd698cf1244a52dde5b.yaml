@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-18d7d6e4fb1b5b4dab7763ff77b08a6a
+id: C-19042f671db95dd698cf1244a52dde5b
+statement: At least one growth proof uses an independently synthesized reduction beyond
+  the previously catalogued family templates.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least one growth proof uses an independently synthesized reduction
+        beyond the previously catalogued family templates.
+  provenance:
+    evidence_ids:
+    - E-18d7d6e4fb1b5b4dab7763ff77b08a6a
+    source_ids:
+    - S-8b1fcf213f2e58c4887aac1b61e6641f
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

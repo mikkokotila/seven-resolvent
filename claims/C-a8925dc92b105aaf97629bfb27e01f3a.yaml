@@ -1,0 +1,36 @@
+id: C-a8925dc92b105aaf97629bfb27e01f3a
+statement: 'Adynatos 136c8a7 · feat: derive global cofactor bounds from variable square
+  divisors (#3)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-27519eacc2cb56a999f8243aa31531cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 136c8a7 · feat: derive global cofactor bounds from variable
+        square divisors (#3)'
+  provenance:
+    evidence_ids:
+    - E-27519eacc2cb56a999f8243aa31531cb
+    source_ids:
+    - S-1c850521a3e55bdb83e6e78ee18dd8a3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 136c8a7e831a111129c5aeeb577068ad743400da
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

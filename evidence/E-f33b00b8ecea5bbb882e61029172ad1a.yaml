@@ -1,0 +1,21 @@
+id: E-f33b00b8ecea5bbb882e61029172ad1a
+kind: external
+summary: A common point whose polynomial values vanish in every finite coordinate
+  is a zero in the inverse-limit ring precisely because its elements are coherent
+  residue families.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L04 correctly uses C01 for
+  C07: equality in every inverse-limit coordinate implies equality of the represented
+  profinite elements. The row reuses the named source construction/example rather
+  than adding an independent investigation. Its source-bound reason, prerequisite
+  direction, structural:strong:outward specification and low ordinal uncertainty agree
+  with the inspected deduction.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+claim_ids: []

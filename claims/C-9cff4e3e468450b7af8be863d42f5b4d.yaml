@@ -1,0 +1,37 @@
+id: C-9cff4e3e468450b7af8be863d42f5b4d
+class: observed_fact
+statement: Incompleteness concerns formal theories under specified expressivity, effectiveness
+  and consistency assumptions. It does not identify a particular open equation as
+  independent.
+uncertainty: medium
+evidence_ids:
+- E-73602a95198c59babbcb2ac68eeacca9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General theorem.
+    observed: {}
+  outcome:
+    name: Gödel's Incompleteness Theorems
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Incompleteness concerns formal theories under specified expressivity,
+        effectiveness and consistency assumptions. It does not identify a particular
+        open equation as independent.
+  provenance:
+    evidence_ids:
+    - E-73602a95198c59babbcb2ac68eeacca9
+    source_ids:
+    - S-6fc5e8b08497560c9fb362bd47356316
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Introduction and first theorem
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-137524beec8950b6a5f6b8a7422c68f8
+class: observed_fact
+statement: PR 49 remained merged at the ten-minute follow-up. The four-stage archive
+  matched all counted inputs exactly and all 178 archived files passed integrity checking.
+  Replaying the extracted package started.
+uncertainty: medium
+evidence_ids:
+- E-63c3abd8ff54537286fb42c3954795fb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Two assisted stages plus previous automatic and method-limit exports
+    observed: {}
+  outcome:
+    name: Scope audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 49 remained merged at the ten-minute follow-up. The four-stage archive
+        matched all counted inputs exactly and all 178 archived files passed integrity
+        checking. Replaying the extracted package started.
+  provenance:
+    evidence_ids:
+    - E-63c3abd8ff54537286fb42c3954795fb
+    source_ids:
+    - S-9d126574f1095192af016684cd0c62fa
+    derivation:
+      kind: calculated
+      method: Check manifests and theorem strings against cases.json
+      inputs:
+      - cassels/bundle.py, cassels/ProofRecord.md, GitHub PR 49
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

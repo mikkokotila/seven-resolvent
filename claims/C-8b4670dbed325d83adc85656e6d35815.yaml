@@ -1,0 +1,31 @@
+id: C-8b4670dbed325d83adc85656e6d35815
+class: derived_inference
+statement: For all b=3 mod 4, r²+s²+z²+zw=zw−q²+bw²=0 forces the zero integer tuple.
+uncertainty: medium
+evidence_ids:
+- E-2c8ddb49f3d1590689d1afd9c9a91ecb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All five coordinates unrestricted.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For all b=3 mod 4, r²+s²+z²+zw=zw−q²+bw²=0 forces the zero integer tuple.
+  provenance:
+    evidence_ids:
+    - E-2c8ddb49f3d1590689d1afd9c9a91ecb
+    source_ids:
+    - S-2e02911b76f8531ea5a90a436728f8f7
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

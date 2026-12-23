@@ -1,0 +1,35 @@
+id: C-78ba45de93cf584c88d755bc129a5bef
+class: decision
+statement: The first family replay left the cubic definition folded in the gap subgoal.
+  Explicit unfolding fixed the ring proof. No axiom or change to the statement.
+uncertainty: medium
+evidence_ids:
+- E-beb10884409c5e23a71295ca03651f74
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - pilot feat/scale-witnesses based on d08686c
+    observed: {}
+  outcome:
+    name: Build record
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first family replay left the cubic definition folded in the gap subgoal.
+        Explicit unfolding fixed the ring proof. No axiom or change to the statement.
+  provenance:
+    evidence_ids:
+    - E-beb10884409c5e23a71295ca03651f74
+    source_ids:
+    - S-6c1167a907675ebcb6be86e97db49ed2
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - work/ScaleSearch/trial1.log, trial2.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

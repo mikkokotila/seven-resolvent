@@ -1,0 +1,36 @@
+id: C-ae702300cac65593807ac3114391c3d3
+statement: 'Adynatos c6fbaa0 · feat: certify simultaneous prime lifts in linked number
+  fields (#45)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4c654acc3e3a51f186d5ae90e1c5b902
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos c6fbaa0 · feat: certify simultaneous prime lifts in linked number
+        fields (#45)'
+  provenance:
+    evidence_ids:
+    - E-4c654acc3e3a51f186d5ae90e1c5b902
+    source_ids:
+    - S-3e99baf3d3835b2ebae930160b08e06d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - c6fbaa0685e5f115eed064d2d40ce93dd8738dc3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

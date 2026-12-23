@@ -1,0 +1,16 @@
+id: E-5116156ecd6550a99ac8d1109c18ea3d
+kind: external
+summary: The inward spanning-tree construction can satisfy all vertices except the
+  chosen root; odd total charge then forces the remaining violation.
+source_ids:
+- S-723aa1ca73715f1e9e3349a29000ee2f
+- S-f4e5adeb5fd250888a0ed56e8060961a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-U’s spanning-tree construction
+  invokes contradiction from odd charge for the final exceptional vertex, supporting
+  C09→C10. This reuses the parity and extension lemmas represented by E09 and E10.'
+premise_claim_ids:
+- C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+claim_ids: []

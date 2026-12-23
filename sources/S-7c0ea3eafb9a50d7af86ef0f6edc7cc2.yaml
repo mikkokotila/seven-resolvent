@@ -1,0 +1,9 @@
+id: S-7c0ea3eafb9a50d7af86ef0f6edc7cc2
+kind: reasoning
+title: World readback
+uri: null
+date: null
+locator: World.json through 160
+excerpt: All 26 supported Canary claims appeared exactly once in the same world with
+  no quarantined claims, and no missing admission ID through 160.
+access: inspected

@@ -1,0 +1,42 @@
+id: C-8014609bba005f4fa16ffe211aa5dcd4
+statement: Canary export local-norm carried 26 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1b5f31f9a79853da8d71485699f7c43e
+- E-ef486934325e5213ba755617cc3e3d4e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · local-norm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export local-norm carried 26 supported claims and withheld 0 candidates.
+        The source ledger retains 1 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-1b5f31f9a79853da8d71485699f7c43e
+    source_ids:
+    - S-319a5ca933555a448eb21f20c7e664ed
+    - S-ced8ff7a2c735e93acf87e4f2a8ee2ca
+    - S-ced190d7ba8856b282a79c8b361c0627
+    - S-7700539798445ac1a5d983b2c72cb5b1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-e15be9cb5bb24e8f90540be9c202bcf0 / bd09b322719ddc6d88f8ef2698159b6ec3bfee6fc6085eef57c2d20274ffe9a9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

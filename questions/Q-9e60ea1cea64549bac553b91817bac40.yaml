@@ -1,0 +1,14 @@
+id: Q-9e60ea1cea64549bac553b91817bac40
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/offsets/surviving/audit.json?
+claim_ids:
+- C-322d173e8a215e9685f6a26a26e4956e
+- C-c8976f98786b59c38dd3ca7fecb150a4
+- C-299856d9cc545810b67fbf132a2134e5
+- C-3341d25ffe1450c19f20dfe4257a277c
+- C-5705adbea98750bdb6912477a1fcbbf2
+- C-bad94996c5505ac7a76c2bbf097ed40d
+- C-79b15d72724b5143a99d50cab6401f4a
+- C-cd93c6f104fb5c6194baef8af174cde5
+- C-39eed4e6314f5e01a71ff1845adfaf22
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

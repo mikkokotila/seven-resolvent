@@ -1,0 +1,10 @@
+id: S-a208f19a19ee5d88890b022e6006f4ef
+kind: reasoning
+title: Global projection plan
+uri: null
+date: null
+locator: Adynatos general integrality rule
+excerpt: Use an arbitrary nonzero scale n and offset m, s=x+y, and any common divisor
+  g of n and s. The transformed residual R=(n*z-m*s)^3-k*n^3 should be nonzero and
+  divisible by s*g^2, so every integer solution satisfies |s*g^2|<=|R|.
+access: inspected

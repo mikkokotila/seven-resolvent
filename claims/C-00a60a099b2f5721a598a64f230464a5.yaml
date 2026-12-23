@@ -1,0 +1,33 @@
+id: C-00a60a099b2f5721a598a64f230464a5
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, c*a*b=720720 → a+b+c=13 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-83989fe96814540f9e6c20d809e87d53
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for swap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, c*a*b=720720 → a+b+c=13 → False'
+  provenance:
+    evidence_ids:
+    - E-83989fe96814540f9e6c20d809e87d53
+    source_ids:
+    - S-bb540948d71b531990c85f0be1cf0f03
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 01628cee8272b780ede5241a4b48717b44443b17c03bb1167bfda73ea1962941
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

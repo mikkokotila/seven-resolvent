@@ -1,0 +1,12 @@
+id: S-ccbefb429b505c44874b1046e284832c
+kind: reasoning
+title: Double checks
+uri: null
+date: null
+locator: refutation/verified/audit.json, obligations.json and refutation/triangle/audit.json
+excerpt: Final joint replay passed 25 theorem roots with 4564 exported declarations
+  and no disallowed axiom. Six complete examples, two infinite control families, seven
+  restricted equivalences and seven method limits, one restricted positive control
+  and two known control identities. The direct triangle CLI emitted UNKNOWN with one
+  probe and double-checked PROVED with 19 probes.
+access: inspected

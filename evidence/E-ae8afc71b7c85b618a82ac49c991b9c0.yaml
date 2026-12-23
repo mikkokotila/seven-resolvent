@@ -1,0 +1,17 @@
+id: E-ae8afc71b7c85b618a82ac49c991b9c0
+kind: external
+summary: The original Pythagorean validation separately requires the tautology proof
+  so that the refuted cubes cover the complete encoded search space before concluding
+  the bound-7825 result.
+source_ids:
+- S-9cf784a7d5c156eca01291272cabd059
+- S-e2673297ba7a52c49cad2e42b497f1e2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This relationship evidence
+  reuses the source’s own proof-composition account for the identified mathematical
+  instance. It is not a new independent validation; the prerequisite direction and
+  source conditions were checked separately from family membership.'
+premise_claim_ids: []
+claim_ids: []

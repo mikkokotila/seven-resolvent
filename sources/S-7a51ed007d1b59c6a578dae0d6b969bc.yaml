@@ -1,0 +1,9 @@
+id: S-7a51ed007d1b59c6a578dae0d6b969bc
+kind: reasoning
+title: Adynatos current documentation
+uri: null
+date: null
+locator: README.md lines 3–9 and 62
+excerpt: Adynatos searches for checked proofs, with PROVED and UNKNOWN. For impossibility,
+  lack of a proof is inconclusive. The default search does not look for counterexamples.
+access: inspected

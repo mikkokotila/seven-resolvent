@@ -1,0 +1,11 @@
+id: R-354f9ecfa746583d864323665eaa9681
+from: C-8f93cffc41b05b64b7fbe7845cd7a792
+to: C-8d11930bc1885c86bcc32ffd8b3f9130
+type: dependency
+spec: structural:strong:outward
+reason: The source-bound comparison records the actual mechanisms inspected, delimiting
+  the conclusion about the still-unverified character definitions.
+uncertainty: medium
+evidence_ids:
+- E-a481ea849f5a52ba95747b5fc349cee7
+state: active

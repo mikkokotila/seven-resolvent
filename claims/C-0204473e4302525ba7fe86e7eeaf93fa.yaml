@@ -1,0 +1,37 @@
+id: C-0204473e4302525ba7fe86e7eeaf93fa
+class: observed_fact
+statement: Adynatos proved fourth powers, mixed sixth and third powers, a weighted
+  sixth power, a quartic product, and a cubic. Four witnessed cases remained unknown.
+  Both proof checkers passed and each positive used the expected intermediate.
+uncertainty: medium
+evidence_ids:
+- E-c2156523fc0e5252bae109b18c79e3d6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nine additional cases in test_transport.py
+    observed: {}
+  outcome:
+    name: Transfer controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos proved fourth powers, mixed sixth and third powers, a weighted
+        sixth power, a quartic product, and a cubic. Four witnessed cases remained
+        unknown. Both proof checkers passed and each positive used the expected intermediate.
+  provenance:
+    evidence_ids:
+    - E-c2156523fc0e5252bae109b18c79e3d6
+    source_ids:
+    - S-79fc1f2777385806bd36e38f0c34b5b1
+    derivation:
+      kind: calculated
+      method: Inspect tests and final routes
+      inputs:
+      - global-cubics/transfer.log and test_transport.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,25 @@
+id: S-e44d269569f258859c421d121bed2d5c
+kind: model
+title: Gödel · Every unproved branch must survive the equivalence
+uri: null
+date: '2026-12-22'
+locator: sha256:fbe561cd7665b7d89bea65d3ac98a3a56d53dee2189dab9e324a417309e2d892
+excerpt: 'The equivalence must preserve every original witness, including those outside
+  a rule’s applicability guard. Failure to apply a rule leaves a branch open until
+  a separate proof eliminates it.
+
+  Gödel · Move 59, 2026-12-22. Report t59 advances default signed-product integration,
+  finite proof replay and rejection of two malformed proofs. Full regression and learned-tree
+  benchmark replay remain pending. Decision d59 proposes combining certified residue
+  exclusions with exact interval exclusions. Initial probes are exploratory. Require
+  a witness-preserving equivalence retaining every unresolved branch and every unmet
+  guard. All seven unrestricted targets remain UNKNOWN. Separate records preserved
+  in adynatos/evidence-59.md.
+
+  Recommended proof structure for combining guarded residue and interval exclusions.
+  Every path requires an explicit disposition before the original goal can close.
+
+  The reported rejection of a missing child and of an x=0 exclusion reused at x=1
+  addresses two specific soundness failures. Neither establishes that the proposed
+  combination of modular and interval exclusions preserves every original witness.'
+access: inspected

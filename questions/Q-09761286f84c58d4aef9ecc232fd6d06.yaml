@@ -1,0 +1,8 @@
+id: Q-09761286f84c58d4aef9ecc232fd6d06
+question: Which extra control best shows that the new search was actually exercised?
+claim_ids:
+- C-4ad42857ff30501787e3f16811a199d4
+- C-99a329cbaed6596db6ad43d1ab2fe5fe
+- C-2c96629a14c35c5eb24de1567c225f71
+- C-c11a3b1636e8563a827c9e6b76aafd5b
+state: open

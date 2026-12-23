@@ -1,0 +1,11 @@
+id: S-a4d76bbac4565f079d5acf696e958d16
+kind: reasoning
+title: Next stage
+uri: null
+date: null
+locator: global-cubics/PureBox.lean and Selmer example
+excerpt: For an order with d divisible by 3 and Z prime to 3, missing coefficient
+  in A forces the last coordinate of C to vanish modulo 3. Multiplication by a unit
+  preserving that residue should reduce to a bounded real embedding interval and a
+  finite norm check.
+access: inspected

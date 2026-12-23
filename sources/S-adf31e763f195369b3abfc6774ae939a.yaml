@@ -1,0 +1,10 @@
+id: S-adf31e763f195369b3abfc6774ae939a
+kind: reasoning
+title: Controls for both directions
+uri: null
+date: null
+locator: godel/universal/Case7.lean through Case10.lean
+excerpt: Controls 3 and 6 have ordinary points and no such recognizer. The growth
+  control has a compatible family, no ordinary solution, and a constant rejecting
+  recognizer. The 4 control is refuted modulo 9.
+access: inspected

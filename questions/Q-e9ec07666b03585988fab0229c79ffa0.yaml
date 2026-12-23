@@ -1,0 +1,9 @@
+id: Q-e9ec07666b03585988fab0229c79ffa0
+question: Check acceptance even when a rule may diverge, and the vacuous constant
+  refusal in the reverse direction. Is any extra premise needed?
+claim_ids:
+- C-485a13fc40d454a397893fe027321b50
+- C-11a391e3c62052199e6520e0eab5538b
+- C-678a7956a14f5c64ae9f7da1dc644bce
+- C-4295201acb315493962c5edb0d477eff
+state: open

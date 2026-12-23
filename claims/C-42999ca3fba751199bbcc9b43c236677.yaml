@@ -1,0 +1,35 @@
+id: C-42999ca3fba751199bbcc9b43c236677
+class: observed_fact
+statement: Canary final audit exported 26 scoped claims after corrections. This batch
+  covers the final eight records on dependencies, Galois action and source limitations.
+uncertainty: medium
+evidence_ids:
+- E-db00eeb367d557c79a7c7560f50f1026
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - One publication only, reported propositions and arithmetic checks
+    observed: {}
+  outcome:
+    name: Global cubics Canary audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary final audit exported 26 scoped claims after corrections. This batch
+        covers the final eight records on dependencies, Galois action and source limitations.
+  provenance:
+    evidence_ids:
+    - E-db00eeb367d557c79a7c7560f50f1026
+    source_ids:
+    - S-fcfa7a3c3e155dfba01de2f1592a5994
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/global-cubics.index.json and canary/global-cubics.original.json.gz
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

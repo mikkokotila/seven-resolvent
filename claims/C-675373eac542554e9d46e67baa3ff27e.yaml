@@ -1,0 +1,37 @@
+id: C-675373eac542554e9d46e67baa3ff27e
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^4-y^4=65 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-894ac0d0e2d550b0b462a7a65891303e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_fourth_difference
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^4-y^4=65 → False'
+  provenance:
+    evidence_ids:
+    - E-894ac0d0e2d550b0b462a7a65891303e
+    source_ids:
+    - S-1c412aff4c9057679bbd1f70127fef82
+    - S-116c2959c80056f28e5ea6a0372b5d6e
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-4a7c7fd9beb35021a986558723270945
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 92b8e71ad3fcd9528ef35897603311507198ef1e7db72e46219c9c29dfc2f904
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

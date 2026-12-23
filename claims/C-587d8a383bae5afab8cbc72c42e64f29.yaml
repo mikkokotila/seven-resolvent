@@ -1,0 +1,41 @@
+id: C-587d8a383bae5afab8cbc72c42e64f29
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x^3+y^3+z^3 = 42 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fed858cc1e5d5e6a9d7a1a4e90e9f9b9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for test_42
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x^3+y^3+z^3 = 42 → False'
+  provenance:
+    evidence_ids:
+    - E-fed858cc1e5d5e6a9d7a1a4e90e9f9b9
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-78110d735715558da7d5c1b15c32bceb
+    - S-c6f838d7052059118d05d769f8748194
+    - S-b5c851e679a05014b70599f852233db9
+    - S-a26f25ab4cac5995ab1815ed68a3ec61
+    - S-4422f71ba76258c8bdd7555979ef6e65
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e47553a19dd96c4f5181146212e6e44ef3b393dd9ad113f5521902ca179bb429
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

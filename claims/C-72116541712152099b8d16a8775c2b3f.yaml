@@ -1,0 +1,38 @@
+id: C-72116541712152099b8d16a8775c2b3f
+class: observed_fact
+statement: Tseitin (1968, printed pp. 235–236) states that his subformula-variable
+  encoding, with the top-formula variable negated, is contradictory exactly when the
+  original propositional formula is tautological.
+uncertainty: medium
+evidence_ids:
+- E-701bbdfe726b59b8bee74b5160545288
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin (1968, printed pp. 235–236) states that his subformula-variable
+        encoding, with the top-formula variable negated, is contradictory exactly
+        when the original propositional formula is tautological.
+  provenance:
+    evidence_ids:
+    - E-701bbdfe726b59b8bee74b5160545288
+    source_ids:
+    - S-8ac14493c3a85cc58d5cc78e12e0248d
+    - S-e069f495ef475ef595f3c03faa2a30ce
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

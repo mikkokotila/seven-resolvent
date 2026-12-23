@@ -1,0 +1,12 @@
+id: S-c0f7e2a9b6bb5984a10c97d3ddc5ad71
+kind: reasoning
+title: Exceptional primes
+uri: null
+date: null
+locator: global-cubics/pair/ram.py
+excerpt: w=(1+b+b²)/3 norm 3 generates the ramified L prime. At this prime t=(1+a)^2/w
+  is Eisenstein with trace 3/w, e2=-9/w² and norm 9/w³. Norm of A+B t+C t² reduces
+  modulo w² to A³ + A²B tr(t)+ B³ N(t) = ±1 because 3/w²=-1 modulo w. Integral t-w
+  has absolute norm 768. 1+a has norm 27 in F. These relations remove both primes
+  over 3 from class generation. 1+a²+c of norm 460 and c remove both primes over 5.
+access: inspected

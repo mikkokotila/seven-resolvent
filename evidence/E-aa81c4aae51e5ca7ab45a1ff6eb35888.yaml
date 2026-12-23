@@ -1,0 +1,13 @@
+id: E-aa81c4aae51e5ca7ab45a1ff6eb35888
+kind: statement
+summary: Results by export, case, status and theorem · [["audit73","projective71","PROVED","Check.projective71"],["audit81","projective71","PROVED","Check.projective71"],["audit84","projective71","PROVED","Check.projective71"]]
+source_ids:
+- S-519694f671575f798376d343325c0bee
+- S-bab28af45d6f5b76875949f271f75633
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c10d5b57903d521ab6de30fd3f8c7218

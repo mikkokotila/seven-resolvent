@@ -1,0 +1,24 @@
+id: E-5aa6ec71be4c551a9a605560a63d3e5c
+kind: external
+summary: The zero evaluation at 2 concerns the fixed global class represented by compatible
+  cyclic algebras. The source constructs it in §6, proves compatibility in §8, and
+  in §9 shows that an available representative at each 2-adic point is a norm. A new
+  source-bound C10-to-C14 link records this previously omitted prerequisite; existing
+  direct evidence and links remain.
+source_ids:
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-304baf17fd345f4eaedd8810883be6f9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C14; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-915ff6b5e33159c7a66d50793caa7712

@@ -1,0 +1,38 @@
+id: C-d28c002cb4575c888df7d2b4026a6844
+class: observed_fact
+statement: Updated archive of five certificate bundles has SHA256 10c7af44849eab5b31034963e6f61e15472e6d46fc3fe33b2598ee79435dccd3.
+  All member hashes, testzip and original input comparisons pass. Replaying a freshly
+  extracted archive as a final check.
+uncertainty: medium
+evidence_ids:
+- E-15490a1e574658d499d72b03037eacb6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local archive with both search depths, validation, prime pairs and ideal class
+        coverage
+    observed: {}
+  outcome:
+    name: Archive preparation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Updated archive of five certificate bundles has SHA256 10c7af44849eab5b31034963e6f61e15472e6d46fc3fe33b2598ee79435dccd3.
+        All member hashes, testzip and original input comparisons pass. Replaying
+        a freshly extracted archive as a final check.
+  provenance:
+    evidence_ids:
+    - E-15490a1e574658d499d72b03037eacb6
+    source_ids:
+    - S-abfae2c798ae5ce5b257d7f7ea9eb2df
+    derivation:
+      kind: calculated
+      method: Manifest comparison and extraction
+      inputs:
+      - global-cubics/pack_global.py and Adynatos-cubic-certificates.zip
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

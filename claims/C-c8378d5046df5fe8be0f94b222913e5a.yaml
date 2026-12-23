@@ -1,0 +1,36 @@
+id: C-c8378d5046df5fe8be0f94b222913e5a
+statement: 'Adynatos db2ec95 · feat: connect cubic reduction to integer proof search
+  (#27)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1efd20a4ecac58b1a25415166ced77ac
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos db2ec95 · feat: connect cubic reduction to integer proof search
+        (#27)'
+  provenance:
+    evidence_ids:
+    - E-1efd20a4ecac58b1a25415166ced77ac
+    source_ids:
+    - S-4dfa09beecfc5e898c8d9a92af944323
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - db2ec95377c5d7517833d2412a009859ce435826
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

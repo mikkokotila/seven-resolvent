@@ -1,0 +1,10 @@
+id: Q-347820b0005d54a2b3316b5b9ab1833a
+question: Is holding the pair residues modulo 27k sufficient for the named admissibility
+  condition if the original congruence holds at all multiples of 81k? Brief only.
+claim_ids:
+- C-570ddd373ce352949fca0ab78fe843ef
+- C-f62ad1bf591a5bd8b5f2af31afbf2272
+- C-05b14978108156be85db84941ed798a4
+- C-9871a1c833515ece8c6c01091de779d5
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

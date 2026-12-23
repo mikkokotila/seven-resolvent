@@ -1,0 +1,11 @@
+id: E-a2e7c2f8e4bd532e83b3b790c4d0b72a
+kind: statement
+summary: Which domain conditions must survive a corrected proof?
+source_ids:
+- S-f8541fb952d15e29bb81984e081c52ac
+independent: false
+limitations:
+- Historical response to move 113. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8d240d005ce75cfbaf03966180c032f7

@@ -1,0 +1,11 @@
+id: R-d6d9dd69b2e75393aa10cd888e1df1df
+from: C-f8c835a74b325888a2270ab936e71f59
+to: C-1244522c822953b0bc2bb0562349b36a
+type: dependency
+spec: structural:strong:outward
+reason: The explicit polynomial axiomatic refutations supply the other half of the
+  comparison and preclude interpreting the lower bound as logical independence.
+uncertainty: medium
+evidence_ids:
+- E-51fe6f044b205873b220e7915dccd1a9
+state: active

@@ -1,0 +1,19 @@
+id: E-baab8fa3fb9e5ec09bcf2702250f75dc
+kind: derivation
+summary: cube_390, product_390, branch_k390_0, branch_k390_1, pos390, neg390 had zero
+  exclusions in the retest.
+source_ids:
+- S-5f539fc203a950f6bfe3dbe1d0154a63
+independent: false
+limitations:
+- Recorded search outcome only. Neither existence nor impossibility follows.
+premise_claim_ids:
+- C-dcb0e5796d125af281461165da6b0c0d
+- C-f5c2a8d49d3e568e8b77f1d9d78f25a3
+- C-adacf59d3f275434b588c5355ab7cd2d
+- C-46eb27409b78514a80a724400912f14d
+- C-256cf8dd4a8956e6ad31de8d877f47d8
+- C-bc40ccc66d6f5fdd83f3d9936e0c3a67
+- C-9b375308f92359bd9973e04f54285fb6
+claim_ids:
+- C-c5c7d408e2f453adaa854dd51d6d670b

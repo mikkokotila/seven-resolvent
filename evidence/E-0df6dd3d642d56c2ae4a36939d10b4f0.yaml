@@ -1,0 +1,16 @@
+id: E-0df6dd3d642d56c2ae4a36939d10b4f0
+kind: external
+summary: Equation (4.7) and Remark 4.1 supply the uniformizer/unit term L(b) and the
+  coefficient precision required by the recommended 3-adic decomposition.
+source_ids:
+- S-705439614884590a9e88b79d785d30c2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L15, C21 -> C22. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-04906b02169b52dda972ae26c76fe3c0
+claim_ids: []

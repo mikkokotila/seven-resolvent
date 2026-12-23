@@ -1,0 +1,13 @@
+id: S-25d4a083234b51f3a44473eee6a4c70e
+kind: reasoning
+title: No independent coordinate choice
+uri: null
+date: null
+locator: local-norm/Cassels-precision.md and lean/LocalNorm.lean
+excerpt: Choose a denominator d of minimal valuation at λ=1+a in the relative basis
+  over K. The existing cancelStep yields divisibility of all coefficients by λ if
+  λ divides d, contradicting minimality by canceling inside the same element equality.
+  Then N(d) is prime to 3 by reduction at a=-1. Multiplying by the adjugate of d puts
+  N(d)X in the common order without altering either character. The 19683 representative
+  check would suffice without proving group generation.
+access: inspected

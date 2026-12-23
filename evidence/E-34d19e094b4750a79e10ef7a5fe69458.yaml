@@ -1,0 +1,11 @@
+id: E-34d19e094b4750a79e10ef7a5fe69458
+kind: statement
+summary: Results by export, case, status and theorem · [["audit32","level_633_pos","PROVED","AdynatosClaim_level_633_pos"]]
+source_ids:
+- S-2d4d006f463053648996da5413eba18e
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-04caa2300172564080a661b3f6cd30ca

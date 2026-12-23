@@ -1,0 +1,14 @@
+id: E-b410e7b1b34f5fa8a024842dc3cd46a4
+kind: statement
+summary: The supplied Collatz discussion used a reported odd-value ratio above 4.00836
+  through 2^100000 odd steps to motivate discovery of incompatible bounds. The quoted
+  bound by itself does not exclude longer cycles.
+source_ids:
+- S-f8cd245c9bab5c2f88930c3c4f978652
+independent: false
+limitations:
+- Origin of the research question only. No verification of the quoted ratio or cycle
+  theorem is asserted.
+premise_claim_ids: []
+claim_ids:
+- C-e4b5e2f220575be7b92bd245d4d8540e

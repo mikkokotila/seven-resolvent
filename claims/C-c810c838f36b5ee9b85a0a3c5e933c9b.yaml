@@ -1,0 +1,35 @@
+id: C-c810c838f36b5ee9b85a0a3c5e933c9b
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, 0<a → 0<b → a*b ∣ a^2+b^2+1
+  → a^2+b^2+1 ≠ 4*a*b → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3bd4717520605dd5a2750bd50b11ce42
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b : ℤ, 0<a → 0<b → a*b ∣ a^2+b^2+1
+        → a^2+b^2+1 ≠ 4*a*b → False)'
+  provenance:
+    evidence_ids:
+    - E-3bd4717520605dd5a2750bd50b11ce42
+    source_ids:
+    - S-99a49193b5d35754bb8abc1a35a94b5d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1d8a1ec66994bf527269668a67289ac3d953dfaec0641de1c95893f13c7a0d79
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

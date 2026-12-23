@@ -1,0 +1,11 @@
+id: S-f84acef8f6fc500b961e6d1a229de798
+kind: reasoning
+title: Publication and tests
+uri: null
+date: null
+locator: Arithmology/Adynatos pull 41, global-cubics/audit_tests.py
+excerpt: PR 41 head ac7ef18 publishes general character discovery, stable predicate
+  bounds, equal norm transfer, two written class group arguments, scope controls and
+  replay drivers. The current regression ledger has 200 passing tests in 32 modules
+  including the unrestricted equal norm counterexample.
+access: inspected

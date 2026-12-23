@@ -1,0 +1,35 @@
+id: C-00f7207b633955779e7bf721e0af20cb
+class: observed_fact
+statement: Buss explicitly credits the lower bounds of Statman and Orevkov and develops
+  sharper results.
+uncertainty: medium
+evidence_ids:
+- E-6b7f5bab831c58469204605d66ce65d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - English-language proof theory.
+    observed: {}
+  outcome:
+    name: Lower bounds on cut elimination
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Buss explicitly credits the lower bounds of Statman and Orevkov and develops
+        sharper results.
+  provenance:
+    evidence_ids:
+    - E-6b7f5bab831c58469204605d66ce65d2
+    source_ids:
+    - S-116f46642eb05316a08d2fdfb9076164
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Buss, introduction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

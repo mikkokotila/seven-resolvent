@@ -1,0 +1,269 @@
+id: S-071c3beaa4bd5a1a8cf1ee07b40b5dce
+kind: conversation
+title: Adynatos research history · a68
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T16:49:56.068Z / a68
+excerpt: 'Assistant report a68
+
+  **Adynatos has now proved five of the nine previously missed cases.** All five proofs
+  passed Lean and Nanoda independently.
+
+
+  | Cases | Established impossibility | Adynatos |
+
+  |---|---|---:|
+
+  | [Lyczak–Mitankin–Uppal](https://arxiv.org/pdf/2311.10008v4#page=22), equal coefficients
+  | Yes | **3/3** |
+
+  | [Selmer](https://kconrad.math.uconn.edu/blurbs/gradnumthy/selmerexample.pdf) |
+  Yes | **1/1** |
+
+  | [Fermat, exponent three](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FLT/Three.html)
+  | Yes | **1/1** |
+
+  | [Cassels–Guy](https://www.numdam.org/article/RSMUP_1995__93__187_0.pdf#page=9)
+  | Yes | 0/1 |
+
+  | Prime parameters 17 and 53 | Proposed corrected proofs | 0/2 |
+
+  | Prime parameter 71 | Unresolved in our investigation | 0/1 |
+
+
+  ### A significant finding
+
+
+  We identified an error in the [published proof](https://arxiv.org/pdf/2311.10008v4#page=33).
+  Lean verified the contradiction in its algebraic premise.
+
+
+  Restoring the omitted term gives the following obstruction values, assuming the
+  paper’s remaining local calculations.
+
+
+  - **17 and 53** — ⅔, supporting impossibility.
+
+  - **71** — zero, leaving the integer question undecided.
+
+
+  ### What we learned
+
+
+  Adynatos now has three stronger universal capabilities.
+
+
+  - Discovering integral descent through algebraic number rings.
+
+  - Reusing existing impossibility theorems through verified transformations.
+
+  - Proving when finite checks cover unbounded families of ideal classes.
+
+
+  The next shared challenge is automatically proving the hypotheses required by that
+  third capability.
+
+
+  **203 tests passed across the work.** [PR #41](https://github.com/Arithmology/Adynatos/pull/41),
+  [#42](https://github.com/Arithmology/Adynatos/pull/42) and [#43](https://github.com/Arithmology/Adynatos/pull/43)
+  were self-approved as authorized and merged. All five proof bundles passed independent
+  replay.
+
+
+  [Full research report] · [Verified proof archive]
+
+
+  The original seven ordinary sums of three cubes remain unresolved by Adynatos.
+
+  Earlier observations in this exchange
+
+  p485 · I’ll check the current engine and proof pipeline, then use Milfoil and Canary
+  to identify which reusable arguments can close the nine cases.
+
+  p486 · The baseline is still 0/9. I found two routes worth testing. One maps equations
+  to existing Lean theorems while preserving every nonzero condition. The other uses
+  a property of prime divisors that could exclude three weighted cases even though
+  they pass every fixed modulus.
+
+  p487 · I’ll trace each case to its published proof and separate the reusable mathematical
+  steps from the parts Adynatos still needs to learn. Lean also caught an error in
+  the first version of the scaling rule on a quartic test. I’ll fix that and rerun
+  it.
+
+  p488 · Lean has now checked the key prime-divisor lemma. The next step is to prove
+  that it applies to every possible factorization, including repeated prime factors.
+  I also traced the Cassels–Guy proof to ideal class groups and found a later proof
+  using a global sum of local invariants.
+
+  p489 · Lean checked the descent through repeated factors. The search rule can now
+  use a polynomial identity to connect that theorem to an input equation. I’ll test
+  it on the frozen cases and on equations with different degrees and mixed terms.
+
+  p490 · Fermat’s cubic passed Lean and Nanoda. The same rule proved a scaled fourth-power
+  equation and left a version allowing zero unresolved, as required. The three weighted
+  cases now have Lean-checked intermediate proofs. I’m checking the exported proofs
+  of the original statements next.
+
+  p491 · I found a coordinate mismatch in the paper covering the three prime-weighted
+  cases. Substituting \([5x:-1:y:z]\) fixes the map and gives the required condition
+  modulo 5. I also checked rational examples for all six weighted equations, which
+  confirms why the proofs must preserve integrality.
+
+  p492 · **Adynatos has moved from 0/9 to 4/9.** Lean and Nanoda verified the three
+  equal-coefficient cases and Fermat’s cubic. All seven represented controls stayed
+  unresolved. The new rules also passed separate tests on mixed terms, sixth powers
+  and fourth powers. Five benchmark cases remain.
+
+  p494 · [PR #41](https://github.com/Arithmology/Adynatos/pull/41) is open and conflict-free.
+  The full regression suite is running. For Selmer, Lean has checked a lemma for removing
+  common factors in cubic rings. I’m now working on the step that would guarantee
+  every original solution reaches that reduction.
+
+  p495 · Lean checked the step Milfoil flagged as critical for Selmer. Under explicit
+  hypotheses, the proof reduces an unbounded problem to a finite table of small primes.
+  I still need to verify that table, the remaining coefficient bounds and the link
+  back to Selmer’s original equation.
+
+  p496 · Lean checked Selmer’s exact statement with a manually supplied certificate.
+  I’m now making Adynatos discover the transformation, prime table, unit and bounds
+  from the input equation. I’ll count it only after the automated run passes both
+  checkers.
+
+  p497 · Adynatos generated Selmer’s proof steps from the equation and found a second
+  cubic order for a transfer test. I’m checking the original claims and the negative
+  controls now, including Selmer with the nonzero condition removed.
+
+  p498 · I’ll use the PDF skill to check the notation on the original pages, then
+  verify the projective point and the exact hypotheses in Lean.
+
+  p499 · Adynatos has now proved five of the nine earlier misses. Lean and Nanoda
+  accepted the three equal-coefficient cases, Fermat and Selmer. I’m checking the
+  disputed \(q=71\) arithmetic separately so it can’t inflate the proof count.
+
+  p500 · The transfer tests caught a scoring issue. One example closed modulo 7 before
+  the new descent was used. I’ve kept it as a control and added a second example that
+  passes that check. I’ll count a method only when the final proof actually uses it.
+
+  p501 · The independent audit passed all 21 checks, including the arithmetic behind
+  the \(q=71\) challenge. I also found Cassels’s own account of the Cassels–Guy case.
+  Mike Guy’s computation identified the candidate. Cassels supplied the proof that
+  excluded every rational point. That distinction matters for how Adynatos scores
+  a discovery.
+
+  p502 · The new proofs and source audit are on [PR #41](https://github.com/Arithmology/Adynatos/pull/41).
+  The transfer tests now pass. I also found a counterexample to a proposed shortcut
+  for the remaining cases. Two expressions can have the same norm while their residue
+  conditions disagree. I’m testing which extra conditions the original equations guarantee.
+
+  p503 · I’ve narrowed the candidate argument to a check on prime factors. The original
+  equation gives an extra condition that excludes the counterexample. The Lean proof
+  now has to cover all three ways a prime can divide the second expression, including
+  repeated factors.
+
+  p504 · Lean has accepted the general reduction from a shared norm to the behavior
+  of its prime divisors. I’m now checking exactly what that gives for \(q=17,53,71\).
+  The unresolved step is proving that the required residue relation holds at every
+  possible prime.
+
+  p505 · The deeper benchmark finished with the same five new proofs. For 17 and 53,
+  Lean now shows that any integer solution would force an exceptional prime. For 71,
+  I found an exact example that passes the reduced conditions while violating one
+  coordinate equation. That identifies information the reduction loses.
+
+  p506 · The first depth-six replay passed both checkers. I’m integrating the prime
+  reduction as a general theorem and keeping the cubic equations in the benchmark.
+  The search will still report UNKNOWN for 17 and 53 unless it proves the condition
+  for all primes.
+
+  p507 · I have a candidate argument for covering all primes in the 17 and 53 cases.
+  It uses a theorem that bounds which prime ideals are needed to generate an ideal
+  class group. I’m checking the bound, the exceptional primes and the finite calculations
+  independently before treating it as a proof.
+
+  p508 · The bound comes out below 600. That leaves 75 pairs of roots to check, plus
+  separate arguments at 2, 3 and 5. I’m writing out the number-theory argument and
+  running the expanded Lean check. I’ll report the mathematical result separately
+  from what Lean and Nanoda certify.
+
+  p509 · All 197 regression tests passed across 31 modules. The written argument now
+  covers the exceptional primes. I’m checking its discriminants, norms and lattice
+  index with exact arithmetic, independently of the formulas in the draft.
+
+  p510 · The same search found a matching pair of residue tests for Cassels–Guy, using
+  different cubic fields. I’ve checked the finite arithmetic for that case and am
+  documenting how it connects to the original equation. It remains outside the engine’s
+  certified score.
+
+  p511 · Lean has accepted the full table through 599. Nanoda is checking the export
+  now. All 200 regression tests passed, including the test that catches the false
+  equal-norm shortcut. The all-prime argument is still a written proof and doesn’t
+  count toward the engine’s score.
+
+  p512 · Nanoda accepted all five auxiliary statements, including the prime table
+  and the two checks for 71. [PR #41](https://github.com/Arithmology/Adynatos/pull/41)
+  now separates the five complete proofs from the proposed arguments for 17, 53 and
+  Cassels–Guy. The saved-proof replays and final test run are still in progress.
+
+  p513 · Both search depths proved the same 13 targets from the unchanged inputs.
+  Independent replay passed for the benchmark, the 21 source checks and all five prime-related
+  statements. I’m waiting for an earlier regression run to finish before self-approval
+  and merge.
+
+  p515 · [PR #41](https://github.com/Arithmology/Adynatos/pull/41) merged as `711ccf3`.
+  Local `main` matches the reviewed code. While the delayed check runs, I’m testing
+  whether Lean’s existing number-field library can prove the general step from a finite
+  set of prime ideals to every ideal class.
+
+  p516 · The source review separates six established cases from three that need closer
+  scrutiny. Adynatos has certified five of the six. I’m now checking the step that
+  would let a finite list of prime ideals cover an unbounded family, including primes
+  excluded from the calculation.
+
+  p517 · Lean accepted the general coverage theorem and the numerical bound. I’m testing
+  the boundary cases now, including whether the proof fails when a required prime
+  has no representative. The cubic applications still need proofs that their specific
+  fields meet the theorem’s assumptions.
+
+  p518 · [PR #42](https://github.com/Arithmology/Adynatos/pull/42) is open. Lean checked
+  the five conditional bounds of 2, 4, 8, 599 and 388. Nanoda is checking the exported
+  proofs. The benchmark stays at five certified cases out of the nine previous misses.
+
+  p519 · Nanoda accepted all five conditional proofs, checking 64,816 declarations.
+  I’m replaying the saved exports independently and packaging them with the original
+  benchmark proofs so you can inspect exactly what each result establishes.
+
+  p520 · [PR #42](https://github.com/Arithmology/Adynatos/pull/42) merged, and local
+  `main` matches the reviewed code. All three new tests passed, including the missing-witness
+  check. I also confirmed that [PR #41](https://github.com/Arithmology/Adynatos/pull/41)
+  remained merged after ten minutes. I’ll use the final verification window to check
+  where the published argument for 71 loses information.
+
+  p521 · I found a specific error in the paper’s proof. Proposition 8.8 assumes an
+  automorphism fixes a chosen number. The paper’s own definitions imply it can fix
+  that number only if its norm is a rational cube. The required norm is \(-5q\), which
+  fails that test for all three primes. This invalidates that proof step and leaves
+  the integer equations to be judged separately.
+
+  p522 · Lean checked the contradiction in [PR #43](https://github.com/Arithmology/Adynatos/pull/43).
+  The check is precise about its limit. It proves the paper cannot drop a factor for
+  the reason given. Whether that factor changes the final value requires a separate
+  calculation.
+
+  p523 · I recalculated the omitted term using the paper’s own formula. It contributes
+  zero for 17 and 53, and one third for 71. That cancels the obstruction at 71. I’m
+  adding the arithmetic to the independent checks and keeping the calculation separate
+  from an impossibility verdict.
+
+  p524 · [PR #43](https://github.com/Arithmology/Adynatos/pull/43) merged. Lean and
+  Nanoda verified 23 source checks, including the two new ones. A second calculation
+  using the residue ring gave the same three values. The proof archive will include
+  those checks alongside the benchmark results.
+
+  p525 · The [case report] now lists the original authors, proof methods and Adynatos’s
+  result for each group. I’m checking a fresh extraction of the archive and waiting
+  for the scheduled post-merge confirmations.
+
+  p526 · All five bundles passed independent replay from the extracted archive. Both
+  search depths produced the same 13 proofs from 17 targets, and all seven controls
+  stayed inconclusive. The ten-minute check also confirmed PR #42 remains on `main`.'
+access: inspected

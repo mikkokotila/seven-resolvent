@@ -1,0 +1,11 @@
+id: S-9f68d1e27d2157c3874c6770708f7490
+kind: reasoning
+title: Source correction and review
+uri: https://github.com/Arithmology/Adynatos/pull/43
+date: null
+locator: global-cubics/source-audit/v43b, digits.log, ideals/pr43-confirmed.json
+excerpt: PR 43 with the orbit and digit checks merged as 21056c69e4ba32e2c36216eb7bcbdf86d3076e5c,
+  approved explicitly as self-approval by bit-mis. All 23 source claims passed Lean,
+  Nanoda and independent replay with 15516 declarations. The previous 21 remain unchanged.
+  Direct arithmetic in F3[ω]/(1+ω+ω²) also gives omitted digits 0,0,1.
+access: inspected

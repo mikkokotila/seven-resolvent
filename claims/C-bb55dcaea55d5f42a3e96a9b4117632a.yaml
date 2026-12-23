@@ -1,0 +1,37 @@
+id: C-bb55dcaea55d5f42a3e96a9b4117632a
+statement: Milfoil guidance at move 192 — Yes. Have Lean verify the generated affine
+  images in both directions, then certify both one-sided covers separately. Their
+  witnesses may have different signed norms.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-8bd3bf900ab755e5a9f5edf8125a9139
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 192. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Two one-sided covers leave q=71 unresolved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 192 — Yes. Have Lean verify the generated affine
+        images in both directions, then certify both one-sided covers separately.
+        Their witnesses may have different signed norms.
+  provenance:
+    evidence_ids:
+    - E-8bd3bf900ab755e5a9f5edf8125a9139
+    source_ids:
+    - S-a8fbe47f359852d88de5ccdd52363f60
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6b658a989c32b1c1c0ca0f0766fada96238f1837bec3a8d0dd32703453da0db2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-b59a06832f8453bbbae1bbef2cdfc206
+class: observed_fact
+statement: Published non-draft PR 53 under mikkokotila. No conflicts or open threads.
+  Retained 71 as disputed. Verified Python character predictors independently against
+  prior formulas on units. Independent original benchmark validation replay passed
+  15516 declarations.
+uncertainty: medium
+evidence_ids:
+- E-583479b939405de2829b62d1bd4c402b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current PR 53
+    observed: {}
+  outcome:
+    name: Development and checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Published non-draft PR 53 under mikkokotila. No conflicts or open threads.
+        Retained 71 as disputed. Verified Python character predictors independently
+        against prior formulas on units. Independent original benchmark validation
+        replay passed 15516 declarations.
+  provenance:
+    evidence_ids:
+    - E-583479b939405de2829b62d1bd4c402b
+    source_ids:
+    - S-3318f51ee15a5a74a627be98a475392a
+    derivation:
+      kind: calculated
+      method: GitHub metadata, local test and validation logs
+      inputs:
+      - f782f02e0cbe4737885de7268db0a9e264cb36d6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

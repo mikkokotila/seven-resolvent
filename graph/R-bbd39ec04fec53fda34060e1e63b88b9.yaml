@@ -1,0 +1,12 @@
+id: R-bbd39ec04fec53fda34060e1e63b88b9
+from: C-856a06b13de6564db6b1f7743c86559b
+to: C-0a11a46cc1f051e9a0094addd43ac65b
+reason: A proof with a fixed pair sum needs exhaustive coverage before the unrestricted
+  conclusion follows.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-22306ceb9301563ea903cd368ef25f4f
+- E-5191a596ccd95c479c86cdbfddabdf25
+state: active

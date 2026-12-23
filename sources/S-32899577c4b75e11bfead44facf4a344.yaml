@@ -1,0 +1,10 @@
+id: S-32899577c4b75e11bfead44facf4a344
+kind: reasoning
+title: Projection tests
+uri: null
+date: null
+locator: cassels/ntest50.log and cassels/50reg.log
+excerpt: Five projection tests and twelve regressions passed with no skips. Lean rejected
+  removal of one residue even though each remaining witness matched. Reuse across
+  four further pairs of orders was checked.
+access: inspected

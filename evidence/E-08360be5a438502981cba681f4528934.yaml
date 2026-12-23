@@ -1,0 +1,12 @@
+id: E-08360be5a438502981cba681f4528934
+kind: statement
+summary: After global class coverage what single unproved premise is shared most widely
+  across applications?
+source_ids:
+- S-6f7406fa8c4a52a6986403e3c3097035
+independent: false
+limitations:
+- Historical response to move 131. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-2dd70d97a71e54e5b4756b1e0f969490

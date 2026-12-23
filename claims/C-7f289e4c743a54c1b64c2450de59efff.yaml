@@ -1,0 +1,38 @@
+id: C-7f289e4c743a54c1b64c2450de59efff
+statement: Milfoil guidance at move 170 — The Cassels–Guy tower now offers a test
+  of joint character cancellation at 3. A reusable certificate would extend cancellation
+  from verified local unit generators to every admissible principal ideal.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f7b97384a0fe57839c18a3219c56918b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 170. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The next reusable method is paired principal-ideal cancellation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 170 — The Cassels–Guy tower now offers a test
+        of joint character cancellation at 3. A reusable certificate would extend
+        cancellation from verified local unit generators to every admissible principal
+        ideal.
+  provenance:
+    evidence_ids:
+    - E-f7b97384a0fe57839c18a3219c56918b
+    source_ids:
+    - S-5b6bf79b47a75e91b57c62d1a7048268
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b2f6f7b52d9408848660ba76978cfd10233c5b0764f6028d110bca7c8cd69bbd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

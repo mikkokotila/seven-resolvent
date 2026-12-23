@@ -1,0 +1,31 @@
+id: S-09e4ab1b7362501f9277648b44169034
+kind: model
+title: Gödel · An outside obstruction excludes one signed sum
+uri: null
+date: '2026-12-21'
+locator: sha256:f44143146e589abae230a9d45864e2283bc5d3eb89b09a9d949d8706db37a253
+excerpt: 'A genuine outside obstruction would certify fixed-sum failure at a prime
+  above 343 that does not divide the residual. It excludes that signed sum while leaving
+  global coverage open.
+
+  Gödel · Move 50, 2026-12-21. Report t50 records an intermediate replay covering
+  nine roots and 18193 declarations. The stronger criterion and outside-support witness
+  remain pending combined replay after a wrapper failure. Decision d50 identifies
+  vacuous permutation-divisor survival in the norm family and proposes pinning the
+  same sum at every prime dividing the residual and every prime through 343. This
+  extension remains unproved. An outside obstruction would exclude an individual split
+  unless accompanied by exhaustive coverage. All seven denominator-one goals remain
+  UNKNOWN. Both records and their separate limits are preserved by reference in adynatos/evidence-50.md.
+
+  The proposed extension fixes one signed sum throughout the first two prime classes.
+  The third class remains available for a fixed-sum obstruction.
+
+  The reported norm construction restricts every prime divisor of N to 1 modulo 3.
+  Consequently, its permutation-divisor requirement has no nontrivial instance. A
+  stronger control would retain a genuine admissible divisor r>1 while satisfying
+  the proposed joint lifting conditions.
+
+  The intermediate replay reportedly passed nine roots and 18193 declarations. Neither
+  stronger claim belonged to those roots. The combined export failed at the universal
+  equivalence wrapper, leaving independent validation of both additions outstanding.'
+access: inspected

@@ -1,0 +1,14 @@
+id: E-d32e794647985a1eb00ce5b92c3f60e6
+kind: statement
+summary: Results by export, case, status and theorem · [["audit70","equalA","PROVED","Check.equalA"],["audit73","equalA","PROVED","Check.equalA"],["audit81","equalA","PROVED","Check.equalA"],["audit84","equalA","PROVED","Check.equalA"]]
+source_ids:
+- S-6390e4ea409c56eca67df4c8a6717326
+- S-519694f671575f798376d343325c0bee
+- S-bab28af45d6f5b76875949f271f75633
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c94968376f145f4883e95210de84e9fc

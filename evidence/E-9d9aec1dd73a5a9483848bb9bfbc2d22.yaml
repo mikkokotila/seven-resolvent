@@ -1,0 +1,13 @@
+id: E-9d9aec1dd73a5a9483848bb9bfbc2d22
+kind: statement
+summary: The proposed general application was to discover obstructions and supply
+  replayable certificates.
+source_ids:
+- S-0b5f63a838e75641bc78d9ecda6dcc7c
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-c8d7dff737c95508b00c4e5e4722aebe

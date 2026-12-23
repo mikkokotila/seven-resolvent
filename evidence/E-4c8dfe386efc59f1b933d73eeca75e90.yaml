@@ -1,0 +1,20 @@
+id: E-4c8dfe386efc59f1b933d73eeca75e90
+kind: statement
+summary: 'Source fidelity: Lemma 2.3 excludes nonzero integer triples under precisely
+  the listed support, valuation, factor-count and forced-divisibility hypotheses.
+  The number of quadratic factors preserves total degree n. The last condition is
+  an assumption on the Fermat-type factor, not a result for arbitrary parameters.
+  Standalone wording retains this distinction. E24 and L26 correctly record C07 as
+  the factor-separation prerequisite before the primitivity contradiction. Freshness:
+  historical policy, source as_of 2020-07-15, null review_after, correction trigger
+  and rationale are consistent with the inspected edition; no reassessment date has
+  passed.'
+source_ids:
+- S-495f83c1df3756e0af685d0c5be9459b
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-7aa9421c50835aaa9c349117dcceadca

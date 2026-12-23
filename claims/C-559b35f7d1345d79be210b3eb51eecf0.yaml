@@ -1,0 +1,34 @@
+id: C-559b35f7d1345d79be210b3eb51eecf0
+statement: Adynatos recorded PROVED for Windows.Both 732 ∧ Windows.Both (-732)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-86838f540dc4507abf94ed67772aa06b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for limit732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Windows.Both 732 ∧ Windows.Both (-732)
+  provenance:
+    evidence_ids:
+    - E-86838f540dc4507abf94ed67772aa06b
+    source_ids:
+    - S-024cfe167bf753c59ff311f72b81c6d3
+    - S-b62f9d710615578eb246a7ddf5434b36
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f576c3585b78eb584f21a74f92cc592b95ebbb5c21c43e0edd0238663120d17b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

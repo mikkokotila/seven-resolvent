@@ -1,0 +1,26 @@
+id: E-e8133691f11050f48cb723f54c6967e2
+kind: external
+summary: 'Using C1’s exact-quotient quadratic, write D = w² ≥ 0. Since 3 divides D,
+  3 divides w; set m = w/3. Then 3m² = 4q − d². Reduction modulo 4 gives m² ≡ d²,
+  hence m ≡ d modulo 2. Thus the halves in equation (3) are integers; parity is implied
+  by exact q and the square condition, not an extra rejection rule. With σ = sgn(N),
+  substituting x = σ(d + m)/2 and y = σ(d − m)/2 gives x³ + y³ = σd(d² + 3m²)/4 =
+  σdq = N and |x + y| = d. Booker’s test 3d(4|N| − d³) being a square is equivalent,
+  because it equals d²D with d a nonzero integer and D integral. The source states
+  the divisor-and-square equivalence explicitly in its §2 setting; the integrality
+  explanation here is derived from equation (3). Zero is allowed as a square: D =
+  0 forces d even through q = d²/4, so the repeated root introduces no missing parity
+  case.'
+source_ids:
+- S-33616737f869500a84f5f16497fe7162
+- S-ea4a30916adc5541ad707f42e6690bf6
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The reconstruction and integrality
+  explanation extend the exact identity used in E1; they are not an independent mathematical
+  family. The recorded C1 premise is appropriate.'
+premise_claim_ids:
+- C-4d7ab455fd1e5138adf92b2fea3ddf1f
+claim_ids:
+- C-9e7c873b2ed45c97ad0a387caceb1f5b

@@ -1,0 +1,42 @@
+id: C-876216b30d1f5328bd34a696bf2b2936
+class: decision
+statement: Compare the same nine previous native inputs at be1e17a with and without
+  just the two new proposal hooks. Keep all existing engines including the upstream
+  conic method, Lean kernel checks, theorem library and search depth fixed. Run on
+  a separate temporary copy for the disabled condition. Repeat the normal release
+  run on the identical batch.
+uncertainty: medium
+evidence_ids:
+- E-72311333d0075055a33b469d3bd381a1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The two prior batches native and combined, including represented controls,
+        a direct contradiction and 114.
+    observed: {}
+  outcome:
+    name: Matched ablation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Compare the same nine previous native inputs at be1e17a with and without
+        just the two new proposal hooks. Keep all existing engines including the upstream
+        conic method, Lean kernel checks, theorem library and search depth fixed.
+        Run on a separate temporary copy for the disabled condition. Repeat the normal
+        release run on the identical batch.
+  provenance:
+    evidence_ids:
+    - E-72311333d0075055a33b469d3bd381a1
+    source_ids:
+    - S-3bafefcf8d335975a34bff505d8f8a88
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - reductions/combined/inputs.json and reductions/native/inputs.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

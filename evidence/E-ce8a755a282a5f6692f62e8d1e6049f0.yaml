@@ -1,0 +1,16 @@
+id: E-ce8a755a282a5f6692f62e8d1e6049f0
+kind: derivation
+summary: Target a general local norm argument. For a monic Eisenstein cubic t³=c₂t²+c₁t+c₀
+  over a domain and any element (a+bt+ct²)/d of integral relative norm N, π dividing
+  d forces π³ dividing the numerator norm and then π dividing a,b,c. Cancel repeatedly.
+  When d is a unit locally, prove a character obstruction by reduction modulo π or
+  π².
+source_ids:
+- S-4d988b1067a354dea446d641279715b0
+independent: false
+limitations:
+- Only the route for the principal ideal premise. Need a guard against non-Eisenstein
+  data, bad denominators and nonunit norms.
+premise_claim_ids: []
+claim_ids:
+- C-6fad7c8648ac50a4b5da83a633ef9ad5

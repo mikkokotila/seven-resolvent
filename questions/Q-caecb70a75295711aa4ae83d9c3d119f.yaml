@@ -1,0 +1,12 @@
+id: Q-caecb70a75295711aa4ae83d9c3d119f
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/coupled/baseline/audit.json?
+claim_ids:
+- C-853d51011833584ea0f5c47732b1830a
+- C-c159ab2e683757fabe0eb3daa61ddfd7
+- C-57a17f08d65c5350b834b88f4024e42b
+- C-0f50c48290aa5d2ca1bc8dcdcab0ac7a
+- C-66a2702edd0352dd91ba789032c3256b
+- C-43c8fed3ee3e5bcba9ea46cf0188004a
+- C-2f155ee3ec7954899757e4cd7764f0ae
+- C-e57de0ed729355868f077e6eb8ca48f4
+state: open

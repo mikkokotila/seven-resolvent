@@ -1,0 +1,13 @@
+id: S-e1a59dbc865a5cddb61003d356e4c483
+kind: reasoning
+title: PR 36 and checksums
+uri: https://github.com/Arithmology/Adynatos/pull/36
+date: null
+locator: refutation/Adynatos-verified.zip and test_refutation.py
+excerpt: PR 36 is open as mikkokotila at 00905c036f4ae6a85cfd56bd72ab12c05001d580.
+  The 157 discovered tests passed across 25 modules without a skip, including rejection
+  of an erased surviving parameter class. The separate repeat of the integration modules
+  started before the final adapter was in place is still in progress. The ZIP of the
+  25 checked theorem roots has SHA-256 45200d0d4bf1ad73434530e1da78fd22113dfa93c94a5d05f5f7ce6fc914858d
+  and its 43 manifest entries matched.
+access: inspected

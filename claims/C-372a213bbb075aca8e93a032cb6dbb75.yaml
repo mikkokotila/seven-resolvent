@@ -1,0 +1,31 @@
+id: C-372a213bbb075aca8e93a032cb6dbb75
+class: derived_inference
+statement: None of these seven targets has the standard integral Brauer–Manin obstruction.
+uncertainty: medium
+evidence_ids:
+- E-1d2b3fd730035133968c4ce850d8f159
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Nonzero k outside 4 or 5 mod 9.
+    observed: {}
+  outcome:
+    name: Colliot-Thélène and Wittenberg
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: None of these seven targets has the standard integral Brauer–Manin obstruction.
+  provenance:
+    evidence_ids:
+    - E-1d2b3fd730035133968c4ce850d8f159
+    source_ids:
+    - S-c3a237ae73595e46ad8edc035459dc4d
+    derivation:
+      kind: reported
+      method: Read source
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

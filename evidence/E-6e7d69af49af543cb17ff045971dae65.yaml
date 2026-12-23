@@ -1,0 +1,14 @@
+id: E-6e7d69af49af543cb17ff045971dae65
+kind: derivation
+summary: All seven have a compatible family, a modular calculus limitation and the
+  matching nonlifting completion property. For each k, existence of a residue observer
+  recognizing exactly its liftable families is equivalent to the absence of an ordinary
+  triple. Original status UNKNOWN for each.
+source_ids:
+- S-2e4793abf4e15d3698ba04b0018f79ef
+independent: false
+limitations:
+- Neither direction decides the right hand side. No conclusion of independence.
+premise_claim_ids: []
+claim_ids:
+- C-140a4d848b8b5ca5affd4c434a770a82

@@ -1,0 +1,11 @@
+id: E-578d6afc3bf953bdbdffcac5dafaead4
+kind: statement
+summary: What check prevents unrelated proofs from being counted as closure?
+source_ids:
+- S-da796b6c797d5ea7a806599be8461b32
+independent: false
+limitations:
+- Historical response to move 75. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1c9d4ec0dee050a8a4c387ee30575001

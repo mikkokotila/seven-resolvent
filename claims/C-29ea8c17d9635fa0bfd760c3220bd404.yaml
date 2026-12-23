@@ -1,0 +1,49 @@
+id: C-29ea8c17d9635fa0bfd760c3220bd404
+class: observed_fact
+statement: Atserias and Kolaitis (2025, Theorem 1) prove that a nontrivial positive
+  commutative monoid gives exact pairwise-to-global consistency for finitely supported
+  annotated relations on every finite acyclic schema if and only if the monoid has
+  the transportation property.
+uncertainty: medium
+evidence_ids:
+- E-7c65bc03e6d85a849138d2ddb5d5fb47
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C23 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2025, Theorem 1) prove that a nontrivial positive
+        commutative monoid gives exact pairwise-to-global consistency for finitely
+        supported annotated relations on every finite acyclic schema if and only if
+        the monoid has the transportation property.
+  provenance:
+    evidence_ids:
+    - E-7c65bc03e6d85a849138d2ddb5d5fb47
+    source_ids:
+    - S-c098cfc6a0445442b8eed741905f86a6
+    - S-d7400d9d0e3d58d6a00277dc909b1ec7
+    - S-c4a3da8af37d5ed391cd783469fac88d
+    - S-aa0c4c87bf75510aaeb15864acbf2ce0
+    - S-b0390b8c6de15fd4b79d7f200ccd6dff
+    - S-6c0b3133d1a95946aa9f8aa0929c82b9
+    - S-caa35b15efdb5863883ed0e37935cd87
+    - S-52cded1dacb151acbf4c6b4a9e9a4052
+    - S-19957b82ef7551878786cd7006be6358
+    - S-531eb73bafcc58dba57a64747fce75f2
+    - S-34eb9bf698d85f1a9bd2d4bf5555f8d9
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

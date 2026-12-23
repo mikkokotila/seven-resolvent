@@ -1,0 +1,39 @@
+id: C-fb237b78b2fe5d59b13fb92951c0499b
+class: observed_fact
+statement: Definition 8.1 defines U as the complement of the curve x1=0 in X. Proposition
+  8.3 gives Br(U)/Br(Q) cyclic order three and constant evaluation of its generator
+  on U(Q_v) for v other than p. Its proof of constancy at 3 uses local rationality
+  rather than the subsequent numerical calculation.
+uncertainty: medium
+evidence_ids:
+- E-d4fbc3a7e9e953b4857b3cf454c8d0c6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - v4, l=2,p=5,q=71 satisfy all hypotheses of Definition 8.1.
+    observed: {}
+  outcome:
+    name: Lyczak, Mitankin, Uppal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Definition 8.1 defines U as the complement of the curve x1=0 in X. Proposition
+        8.3 gives Br(U)/Br(Q) cyclic order three and constant evaluation of its generator
+        on U(Q_v) for v other than p. Its proof of constancy at 3 uses local rationality
+        rather than the subsequent numerical calculation.
+  provenance:
+    evidence_ids:
+    - E-d4fbc3a7e9e953b4857b3cf454c8d0c6
+    source_ids:
+    - S-68ed3659318d502f96f35e00a1bb52b1
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - pp.30–31 Definition 8.1 and Proposition 8.3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

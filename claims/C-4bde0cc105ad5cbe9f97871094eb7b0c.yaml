@@ -1,0 +1,39 @@
+id: C-4bde0cc105ad5cbe9f97871094eb7b0c
+class: derived_inference
+statement: Adynatos.Refutation.survives is now checked for arbitrary witness and filter
+  types. If each finite positive query list has a common model arbitrarily high, any
+  finite family of filters respecting those queries has a simultaneous survivor above
+  any bound.
+uncertainty: medium
+evidence_ids:
+- E-04f68c76383856719d9983408f512f13
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Lean 4.37 checked general theorem
+    observed: {}
+  outcome:
+    name: General limit rule
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos.Refutation.survives is now checked for arbitrary witness and
+        filter types. If each finite positive query list has a common model arbitrarily
+        high, any finite family of filters respecting those queries has a simultaneous
+        survivor above any bound.
+  provenance:
+    evidence_ids:
+    - E-04f68c76383856719d9983408f512f13
+    source_ids:
+    - S-62b61c7e6b96531fbaab7dfa4e9233e7
+    derivation:
+      kind: calculated
+      method: Inspected checked theorem and proof
+      inputs:
+      - refutation/verified/Refutation.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

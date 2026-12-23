@@ -1,0 +1,34 @@
+id: C-ed2dd0ef1e4859f6af4dfbba7b0b718a
+statement: 'Adynatos recorded UNKNOWN for ∀ y x t : ℤ, y^2+1=(4*x+3)*t → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fadc8f21780158a69a4d6a678ac75447
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_sign
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ y x t : ℤ, y^2+1=(4*x+3)*t → False'
+  provenance:
+    evidence_ids:
+    - E-fadc8f21780158a69a4d6a678ac75447
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - da604acc8cd57ad0095ca1235e6e7bd15de10f2629c72b6933585931bd458542
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

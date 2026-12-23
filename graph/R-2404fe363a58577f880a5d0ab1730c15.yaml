@@ -1,0 +1,12 @@
+id: R-2404fe363a58577f880a5d0ab1730c15
+from: C-837f24ea978a548abc1ad328340404bc
+to: C-443d068c6c8850cf89103a253c81f08d
+reason: The later noncoverage result limits extrapolation from complete success on
+  sampled families.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-38f3e39973a95092843ee926fb4fdc07
+- E-cd9ff55a32b353ca8adbf8d960afeeda
+state: active

@@ -1,0 +1,44 @@
+id: C-fb3e5acb4f0951e485a2fb2419c72a51
+class: observed_fact
+statement: Atserias and Dalmau’s manuscript dated 2005-09-02 proves that a nonempty
+  restriction-closed family of partial assignments for a finite Boolean conjunctive
+  normal form formula F, falsifying no input clause, remembering at most k+1 variables
+  and extending to every requested variable below capacity, certifies that F has no
+  resolution refutation of width at most k.
+uncertainty: medium
+evidence_ids:
+- E-2550fe25c65554b3b073bb9a4e82fe7f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Dalmau’s manuscript dated 2005-09-02 proves that a nonempty
+        restriction-closed family of partial assignments for a finite Boolean conjunctive
+        normal form formula F, falsifying no input clause, remembering at most k+1
+        variables and extending to every requested variable below capacity, certifies
+        that F has no resolution refutation of width at most k.
+  provenance:
+    evidence_ids:
+    - E-2550fe25c65554b3b073bb9a4e82fe7f
+    source_ids:
+    - S-d6fdad9c779c5f2790351bad0656b1f0
+    - S-2aaed135642158de9b990dfd7c7fcccb
+    - S-49e88a8e976357dca9875c1004048f2d
+    - S-fedcecfc15be5ec088ad4d82cabb5f46
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

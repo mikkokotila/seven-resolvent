@@ -1,0 +1,22 @@
+id: E-bfafb2d97f2c52b29a8b301c8fdc79c7
+kind: external
+summary: The profinite coordinate projections and integer embedding identify the closed
+  congruence cylinders used in the least-common-multiple finite-intersection argument.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L02 correctly uses C01''s coordinate
+  projections for C06''s congruence cylinders; the source also identifies the integer
+  embedding. The row reuses the named source construction/example rather than adding
+  an independent investigation. Its source-bound reason, prerequisite direction, structural:strong:outward
+  specification and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-1aa2665c81bd5eceaa5a944f25440691
+claim_ids: []

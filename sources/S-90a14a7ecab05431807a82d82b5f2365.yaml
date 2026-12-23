@@ -1,0 +1,10 @@
+id: S-90a14a7ecab05431807a82d82b5f2365
+kind: reasoning
+title: Principal relation
+uri: null
+date: null
+locator: local-norm/IdealProjection.lean and OrderProjection.lean
+excerpt: Lean checked the generic relation on projected ideal generators, its principal-ideal
+  vanishing for the two specified cubic extensions and the resulting disjunction for
+  conflicting parameters.
+access: inspected

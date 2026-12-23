@@ -1,0 +1,12 @@
+id: E-b51cb27693e8517cbfe7b7598d30f2d1
+kind: statement
+summary: Should a one-unit change to 114's rational numerator be rejected before publication
+  of a certificate and what scope check should accompany it?
+source_ids:
+- S-890ffe81528456c184eea292b66b8a8f
+independent: false
+limitations:
+- Historical response to move 34. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-e89e267550e8541d94f815163dc69f30

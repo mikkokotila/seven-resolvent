@@ -1,0 +1,12 @@
+id: S-87a9761204c55dedb010f1a0ed9d589e
+kind: conversation
+title: Combination experiment
+uri: null
+date: null
+locator: Test plan for automatic reductions
+excerpt: Certify whether the selected impossible example survives every fixed modulus.
+  Extend discovery to polynomial combinations of several equations, searching over
+  multipliers and carrying the full identity. Try existing proof rules on discovered
+  consequences, including binary norms and integrality. Test obscured inputs, ablations
+  and known-soluble controls.
+access: inspected

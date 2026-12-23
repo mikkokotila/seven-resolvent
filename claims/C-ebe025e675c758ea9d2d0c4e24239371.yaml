@@ -1,0 +1,33 @@
+id: C-ebe025e675c758ea9d2d0c4e24239371
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^7+y^7= -1234 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3b3ec413026a5783be425b8b9a00fb68
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for seventh
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^7+y^7= -1234 → False'
+  provenance:
+    evidence_ids:
+    - E-3b3ec413026a5783be425b8b9a00fb68
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4d0538a7a0e0e626b7d7b9512f7d0bde0b27e5faa7c7a82eb1b7cf3e3fbf20b3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

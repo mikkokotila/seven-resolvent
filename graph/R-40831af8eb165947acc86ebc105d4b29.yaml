@@ -1,0 +1,11 @@
+id: R-40831af8eb165947acc86ebc105d4b29
+from: C-e9c6a7f79c3d5527bbfba35dcc2a21b3
+to: C-c547a8ae6e2e5154a034fb36a23ea59d
+type: dependency
+spec: structural:strong:outward
+reason: A rational affine triple would give a projective rational point on the very
+  equation Sato reports to have none.
+uncertainty: medium
+evidence_ids:
+- E-8843b3b62ce8573ebd5ab5ec30ea5872
+state: active

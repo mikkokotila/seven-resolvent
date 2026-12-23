@@ -1,0 +1,38 @@
+id: C-fe9c7a03bdee5527893a5b7e8e4d4cc7
+class: derived_inference
+statement: Every norm u²-uv+v² prime to 3 with v divisible by 3 has even v whenever
+  all of its prime factors congruent to 1 modulo 3 admit 2 as a cube. The certificate
+  uses Jacobi sums and descent removing split and common factors.
+uncertainty: medium
+evidence_ids:
+- E-f7d58679d2a45178b9c4fe2656acaa01
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The universal conditional parity theorem in lean/SplitNorm.lean
+    observed: {}
+  outcome:
+    name: Norm restriction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Every norm u²-uv+v² prime to 3 with v divisible by 3 has even v whenever
+        all of its prime factors congruent to 1 modulo 3 admit 2 as a cube. The certificate
+        uses Jacobi sums and descent removing split and common factors.
+  provenance:
+    evidence_ids:
+    - E-f7d58679d2a45178b9c4fe2656acaa01
+    source_ids:
+    - S-9d2ccd70bab95a18a4e9dd41af410a07
+    derivation:
+      kind: calculated
+      method: Orbit sizes two and three force divisibility by six, norm division preserves
+        the local restrictions.
+      inputs:
+      - lean/CubeSymbol.lean norm_of_cube and lean/SplitNorm.lean parity, obstruction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

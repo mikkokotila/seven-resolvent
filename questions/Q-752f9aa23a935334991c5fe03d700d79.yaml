@@ -1,0 +1,14 @@
+id: Q-752f9aa23a935334991c5fe03d700d79
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/godel/density/audit.json?
+claim_ids:
+- C-11f6c00f89095996b4d884c294b3c175
+- C-3230cc71f9c2578a926edf4012443baf
+- C-15180d5649f95af484c3e29029d833c2
+- C-435074af3db353e2a65dc30b91659e3b
+- C-e65da12751615554bde8162e45326196
+- C-a971a620f5685aaf844f1ef687219afa
+- C-93d0257a234d5764bc30615b2c46ae65
+- C-8d7e09735dcf5200ad6191cac79c0552
+- C-dcb01f3ca271564984e8aa44b12f390f
+- C-4295201acb315493962c5edb0d477eff
+state: open

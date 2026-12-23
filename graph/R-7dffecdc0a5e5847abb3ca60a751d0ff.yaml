@@ -1,0 +1,11 @@
+id: R-7dffecdc0a5e5847abb3ca60a751d0ff
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-8f93cffc41b05b64b7fbe7845cd7a792
+type: dependency
+spec: structural:strong:outward
+reason: The inspection-limited definition gap is a specific evidential basis for verifying
+  the two arithmetic characters before claiming the requested proof complete.
+uncertainty: medium
+evidence_ids:
+- E-d863a703d83b550eafdf423979ebb4ac
+state: active

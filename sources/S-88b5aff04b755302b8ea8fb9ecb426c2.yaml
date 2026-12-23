@@ -1,0 +1,11 @@
+id: S-88b5aff04b755302b8ea8fb9ecb426c2
+kind: reasoning
+title: Replay
+uri: null
+date: null
+locator: refutation/full/audit.json, obligations.json and test_refutation.py
+excerpt: The first combined pilot passed Lean, Nanoda and recheck with 16 roots and
+  4271 declarations, including six complete non-cube claims. Seven restricted window
+  + one-residue reductions left seven original problems UNKNOWN. Both incomplete proof
+  controls were rejected.
+access: inspected

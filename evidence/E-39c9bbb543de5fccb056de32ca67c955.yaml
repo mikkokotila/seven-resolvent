@@ -1,0 +1,12 @@
+id: E-39c9bbb543de5fccb056de32ca67c955
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-04f0d8bc1b305fd98e2fa38bcb7a7cc0
+summary: The existing proof rules can derive a contradiction from at least one fresh
+  ordered remainder within the fixed budget.
+claim_ids:
+- C-47a2fb2f81455038a328d8499851a0bf

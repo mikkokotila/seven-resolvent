@@ -1,0 +1,10 @@
+id: S-1e48539fc631552199a36aa431b433e7
+kind: reasoning
+title: Local to global composition
+uri: null
+date: null
+locator: cassels/{NormPrecision,LocalFiltration,OrderProjection,JointProjection}.lean
+excerpt: Development Lean accepts cubic norm interpolation at every odd precision,
+  the relation-valued full-ring annihilation criterion, and joint transfer from the
+  sum on one principal square. A single projection need not be zero.
+access: inspected

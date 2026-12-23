@@ -1,0 +1,16 @@
+id: E-21e407007d53585797e39e6eb330a2ee
+kind: external
+summary: Sato defines the Hasse principle using Q_p-points for every prime and identifies
+  the displayed Cassels–Guy equation as a counterexample. This is a historical report,
+  not a local-solubility proof reproduced in the reviewed passage.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The all-prime local assertion
+  comes from the same introductory historical counterexample statement used by E1
+  and E4, not a second local-solubility proof.'
+premise_claim_ids: []
+claim_ids:
+- C-0349611200db5497a78438eb0bb55184

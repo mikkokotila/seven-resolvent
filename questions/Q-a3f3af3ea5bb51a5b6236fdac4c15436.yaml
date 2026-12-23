@@ -1,0 +1,11 @@
+id: Q-a3f3af3ea5bb51a5b6236fdac4c15436
+question: Freeze the grammar, inference rules and budget. Supply expanded coefficients
+  alone for familiar and unfamiliar families under concealed integer affine transformations.
+  Compare generated identities and proof dependencies with reduction synthesis disabled
+  under the same budget.
+claim_ids:
+- C-7704bae6cd6e5897aaa8892c32aa9678
+- C-9e5a9cfd82d25daa8a7db4055da49547
+- C-9c1d465c7df15c4485d599a11170e84b
+- C-772594fd00d65ce199a57849e05034f2
+state: open

@@ -1,0 +1,37 @@
+id: C-5ac37cb90bda5a22a39d575d363ef9dc
+class: observed_fact
+statement: The unrestricted equal-norm character hypothesis is false. At norm 31^3=29791,
+  (25,-23,10) in d=2 has left character 1 and (31,0,0) in d=10 has right character
+  0.
+uncertainty: medium
+evidence_ids:
+- E-366be721e2365a84818b2e55ca409805
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed relation for norms coprime to 15
+    observed: {}
+  outcome:
+    name: Common norm counterexample
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The unrestricted equal-norm character hypothesis is false. At norm 31^3=29791,
+        (25,-23,10) in d=2 has left character 1 and (31,0,0) in d=10 has right character
+        0.
+  provenance:
+    evidence_ids:
+    - E-366be721e2365a84818b2e55ca409805
+    source_ids:
+    - S-c04d6e37a1185fc5a432bd8211d4b7e7
+    derivation:
+      kind: calculated
+      method: exact norms and residue characters
+      inputs:
+      - global-cubics/common.py, evalpair.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

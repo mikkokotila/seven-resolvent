@@ -1,0 +1,11 @@
+id: R-71ac899b8fa259628afd17656c56fa83
+from: C-39ae7e1b8de651febd876f59f32c819d
+to: C-3cc42c8af031540385442d8a0d697bd2
+type: dependency
+spec: structural:strong:outward
+reason: Lemma 5.6 explicitly uses the principal-unit formula (4.6), with b2*c1≡2 mod
+  3, to obtain the 3-adic value 2/3.
+uncertainty: medium
+evidence_ids:
+- E-60692c2b1e8351f684f93a5159c4bc54
+state: active

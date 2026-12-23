@@ -1,0 +1,17 @@
+id: E-f77eddc7b5a95be582a1570ac0dffbc0
+kind: external
+summary: The source gives a noncontainment for N(U_(p^m-1),K) in U_(m+1),Qp, so the
+  primary-unit domain cannot be enlarged to arbitrary units.
+source_ids:
+- S-c4608361e6b053cc95848dbca2e6109d
+- S-5f64abd946c85c6da9c5f620d8a905fc
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-2b8a2a5496765cc1a178e156e8044190

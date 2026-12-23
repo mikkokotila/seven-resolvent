@@ -1,0 +1,18 @@
+id: E-4a5e6b0e1eec5926b50c871ac1c1019d
+kind: external
+summary: The proof of the no-obstruction theorem uses the complete affine Brauer-group
+  calculation, rather than only testing a subgroup inherited from a compactification.
+source_ids:
+- S-5c1e5a392bae5357addcaa2c3d425de0
+- S-c4b8b98c99ec5df78ddebb871fa36131
+- S-b07602857dfd58d2a2bfa1b6914d701d
+- S-e2019dd119af560f8cdb1616d55c4ffe
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E14. The no-obstruction theorem reuses the
+  same group computation, local-solubility lemma and surjectivity result as E11–E15.'
+premise_claim_ids:
+- C-089fc9d16ca956aa9945e4969dd59b8b
+claim_ids: []

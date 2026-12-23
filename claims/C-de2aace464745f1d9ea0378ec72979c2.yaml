@@ -1,0 +1,36 @@
+id: C-de2aace464745f1d9ea0378ec72979c2
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ u v : ℤ, 146*v^2-u^2=17 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3495ba1f0563590fa9324c3c532ce687
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for shifted_norm
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ u v : ℤ, 146*v^2-u^2=17 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-3495ba1f0563590fa9324c3c532ce687
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7850e3e760de32e0c3f7b5990b8adfa3220f77e936e89db06373eef64a7a9d89
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: E-cf5a379f18b654b1b87d976cf2c7329b
+kind: external
+summary: The source account of the original ratio and non-principal idèle is compared
+  with the explicitly constructed cyclic class and its local norm coset and invariant
+  sum. C08 establishes that the original ratio is not a representing Brauer function
+  over its compositum; C21 fixes the distinct geometric divisor criterion. These premises
+  distinguish mechanisms without inferring the requested arithmetic character definitions.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. This is retained claim-linked evidence
+  for C22a; its source fidelity is assessed separately in that claim check. This packet
+  combines the named mathematical investigations. Their different constructions are
+  addressable, but the inspected introductions and historical attributions show common
+  Cassels–Guy/CKS ancestry; the packet does not establish independent corroboration
+  of its endpoint or a new independently verified arithmetic character proof.'
+premise_claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+- C-8394edd05acc5a03979b1452debcae6e
+- C-baad2a568a915a41be0100b1c3347710
+- C-250cf4cf0ecf59cea08837b40f739ea2
+- C-4849406de0115be48d42a5f0509ec3b4
+- C-8fb3093bf50e52b98f05ad7f5079ac5a
+- C-738810cf756b5287be4cc231be965817
+claim_ids:
+- C-8d11930bc1885c86bcc32ffd8b3f9130

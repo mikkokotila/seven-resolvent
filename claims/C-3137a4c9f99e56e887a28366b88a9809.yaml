@@ -1,0 +1,43 @@
+id: C-3137a4c9f99e56e887a28366b88a9809
+class: derived_inference
+statement: The witness-encoding comparison between Tseitin (1968) and the Pythagorean
+  formalization of Cruz-Filipe and Schneider-Kamp (LPAR-21 proceedings, 2017) shows
+  that transferring unsatisfiability requires the direction “an original witness exists
+  ⇒ the checked encoding is satisfiable.”
+uncertainty: medium
+evidence_ids:
+- E-3b51200c21875c8fbd71d5dbbfadfdae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C24 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C24
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The witness-encoding comparison between Tseitin (1968) and the Pythagorean
+        formalization of Cruz-Filipe and Schneider-Kamp (LPAR-21 proceedings, 2017)
+        shows that transferring unsatisfiability requires the direction “an original
+        witness exists ⇒ the checked encoding is satisfiable.”
+  provenance:
+    evidence_ids:
+    - E-3b51200c21875c8fbd71d5dbbfadfdae
+    source_ids:
+    - S-8ac14493c3a85cc58d5cc78e12e0248d
+    - S-e069f495ef475ef595f3c03faa2a30ce
+    - S-2520bb236b2656d99137ac4efb636e05
+    - S-332d4236dcfc5dd1ab1e5a1d18419262
+    - S-3d1a660dee075a96b486ce082f310119
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

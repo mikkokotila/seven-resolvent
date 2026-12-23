@@ -1,0 +1,37 @@
+id: C-c10d5b57903d521ab6de30fd3f8c7218
+statement: 'Adynatos recorded PROVED for Nat.Prime 71 ∧ 71%9=8 ∧ (71:ℕ)≠2 ∧ (71:ℕ)≠5
+  ∧ ∃ a b c d : ℤ, a^3+2*b^3+5*71*c^3+4*71*d^3=0 ∧ d=1 ∧ a%5=0 ∧ b%5≠0 ∧ b%3=0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-aa81c4aae51e5ca7ab45a1ff6eb35888
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for projective71
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for Nat.Prime 71 ∧ 71%9=8 ∧ (71:ℕ)≠2 ∧ (71:ℕ)≠5
+        ∧ ∃ a b c d : ℤ, a^3+2*b^3+5*71*c^3+4*71*d^3=0 ∧ d=1 ∧ a%5=0 ∧ b%5≠0 ∧ b%3=0'
+  provenance:
+    evidence_ids:
+    - E-aa81c4aae51e5ca7ab45a1ff6eb35888
+    source_ids:
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 02fbe1ee7a5640ad995a2e4f1bed400dc4515f8c6a7fb64900effeefdeb57f98
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

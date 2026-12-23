@@ -1,0 +1,19 @@
+id: E-0198a0d5feb450fb8e7df578be670ea7
+kind: derivation
+summary: cube_732, product_732, branch_k732_0, branch_k732_1, pos732, neg732 had zero
+  exclusions in the retest.
+source_ids:
+- S-c8da6e9132cb50169319119159339057
+independent: false
+limitations:
+- Recorded search outcome only. Neither existence nor impossibility follows.
+premise_claim_ids:
+- C-556045953fa2536d8fdb503b1d961b6d
+- C-7d19a70e3ff450bca7648b7758c4e140
+- C-a788c0b5f810522ea46af57c8ca3753b
+- C-25ff0faa2fb75d85a07c3f93e00c794b
+- C-0f3e51c612ef5627b9c601a9f1ac23a9
+- C-0da911fd96ea5fc0b213400af67a28eb
+- C-9b375308f92359bd9973e04f54285fb6
+claim_ids:
+- C-bfb92760f91058c19683132239999d7d

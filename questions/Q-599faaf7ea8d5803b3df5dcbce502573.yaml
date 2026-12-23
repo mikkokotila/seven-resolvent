@@ -1,0 +1,11 @@
+id: Q-599faaf7ea8d5803b3df5dcbce502573
+question: Compare the proposed enabled and disabled runs on identical original inputs
+  at be1e17a, retaining the existing engines and fixed search conditions. Inspect
+  the final checked dependencies and the normal release repeat. A gain without the
+  proposed dependency leaves its mechanism unresolved.
+claim_ids:
+- C-b022f97091f05b929607cfa9301e33f2
+- C-163d502dd8ed5875be52c1513d6b3cbe
+- C-d9a061e6f31d5335b6e743b93db92511
+- C-dea1e487a0e75dfda95282d0a87845af
+state: open

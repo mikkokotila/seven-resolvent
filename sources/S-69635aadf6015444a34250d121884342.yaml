@@ -1,0 +1,9 @@
+id: S-69635aadf6015444a34250d121884342
+kind: conversation
+title: Plan
+uri: null
+date: null
+locator: Adynatos feat/scale-witnesses based on d08686c
+excerpt: Integrate the signed divisibility gap test with polynomial discovery. Also
+  test it against primitive rational witnesses on generated families.
+access: inspected

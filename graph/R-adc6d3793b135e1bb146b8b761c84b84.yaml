@@ -1,0 +1,13 @@
+id: R-adc6d3793b135e1bb146b8b761c84b84
+from: C-2705800ce48c55aeb3fc7e2a1d9bea7a
+to: C-e149a929bc4b56fb8441d4156ba58fac
+type: dependency
+spec: structural:strong:outward
+reason: C04 is needed for the explicit mathematical inference in C17. Use F(T)=T^3-3
+  in the integral multiplication determinant with a=b=1,c=0; the determinant is 4.
+  The element is a unit since v_L(pi)>0. This is an exact algebraic calculation, not
+  an empirical study result.
+uncertainty: medium
+evidence_ids:
+- E-95b3712d59105d1ebe1b174438e27649
+state: active

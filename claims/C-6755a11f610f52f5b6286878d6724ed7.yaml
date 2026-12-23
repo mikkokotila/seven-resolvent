@@ -1,0 +1,38 @@
+id: C-6755a11f610f52f5b6286878d6724ed7
+statement: Milfoil guidance at move 79 — The initial search closed only controls 4
+  and 5. The earlier survivor theorem establishes a structural limitation of the specified
+  relaxation, while the reason the broader search failed remains unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-82f0ac22c7245bd88e754082e12a4cd2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 79. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The search left all 14 branches open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 79 — The initial search closed only controls
+        4 and 5. The earlier survivor theorem establishes a structural limitation
+        of the specified relaxation, while the reason the broader search failed remains
+        unresolved.
+  provenance:
+    evidence_ids:
+    - E-82f0ac22c7245bd88e754082e12a4cd2
+    source_ids:
+    - S-1c9794aa09695b41bea5b9b2b16b3491
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1f359df30c341d18bc780c9e4bce4473312315a1f76f9d40ff001de91c1bb1bd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

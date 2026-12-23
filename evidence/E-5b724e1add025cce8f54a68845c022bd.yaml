@@ -1,0 +1,12 @@
+id: E-5b724e1add025cce8f54a68845c022bd
+kind: external
+summary: 'feat: certify exhaustive refutations across witness domains (#36)'
+source_ids:
+- S-a60bbc1988da5d30a85e083b6c96b71f
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-ef788b925ed951f3829834e29e398b23

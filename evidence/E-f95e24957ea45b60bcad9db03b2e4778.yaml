@@ -1,0 +1,15 @@
+id: E-f95e24957ea45b60bcad9db03b2e4778
+kind: external
+summary: Rechecked the source PDF for Julian Lyczak, Vladimir Mitankin and H. Uppal,
+  Cubic surfaces failing the integral Hasse principle, v4. Proposition 8.11 concerns
+  the equation 125x³ + 5qy³ + 4qz³ = 2 for primes congruent to 8 mod 9 and asserts
+  absence of integer points by the Brauer–Manin obstruction.
+source_ids:
+- S-dadfa7d7f947567192444e3bf056cad5
+independent: false
+limitations:
+- A claim by the authors. The previously audited difficulty with the proof remains,
+  particularly for 71. It is not a premise in the independent Adynatos proof.
+premise_claim_ids: []
+claim_ids:
+- C-b4c0caf61410587db99f4fdd48c79307

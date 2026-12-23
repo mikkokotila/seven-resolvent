@@ -1,0 +1,44 @@
+id: C-1aa2665c81bd5eceaa5a944f25440691
+class: derived_inference
+statement: 'Cégielski, Grigorieff and Guessarian (2015, Section 3 and Appendix) identify
+  the profinite integer ring Ẑ with the inverse limit of Z/mZ over positive integers
+  ordered by divisibility: a point is a family (a_m) satisfying a_n mod m = a_m whenever
+  m divides n.'
+uncertainty: medium
+evidence_ids:
+- E-875a821369615bab89cee06c16c01974
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Cégielski, Grigorieff and Guessarian (2015, Section 3 and Appendix) identify
+        the profinite integer ring Ẑ with the inverse limit of Z/mZ over positive
+        integers ordered by divisibility: a point is a family (a_m) satisfying a_n
+        mod m = a_m whenever m divides n.'
+  provenance:
+    evidence_ids:
+    - E-875a821369615bab89cee06c16c01974
+    source_ids:
+    - S-6c5b652d04915c3cb2db2b9747351dc5
+    - S-73e5bf809335564f952140e3c420c08b
+    - S-1ec9c355474e55b289fbb6fa1195f9ab
+    - S-673564a8942c5389afd5ae949b33e1f6
+    - S-e045c734ea7455b384e6a6d4303c98d2
+    - S-b1bf67e19d885e3a8a1e9c315ed45275
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

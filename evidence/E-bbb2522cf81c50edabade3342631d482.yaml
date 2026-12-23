@@ -1,0 +1,19 @@
+id: E-bbb2522cf81c50edabade3342631d482
+kind: external
+summary: The proof has |P|−1 resolution steps for the cube set P; the count is a proof
+  construction, not a sample estimate.
+source_ids:
+- S-eddbe9e65e0751d1832f6cf96bed57b6
+- S-467de2fcf5b65482b7a45eea3c45c5f9
+- S-bd5164297ed85aa3af49d8bc5e1315b9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-ce268cc9b89a52ba8a2401910d52372c

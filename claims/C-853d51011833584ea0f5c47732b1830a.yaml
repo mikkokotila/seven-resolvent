@@ -1,0 +1,36 @@
+id: C-853d51011833584ea0f5c47732b1830a
+statement: 'Adynatos recorded PROVED for ∀ t v : ℤ, 4*t*v*(v+1)=t^3-3*t+4 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-78cc6e079e8453858381192892639ed8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for split
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t v : ℤ, 4*t*v*(v+1)=t^3-3*t+4 → False'
+  provenance:
+    evidence_ids:
+    - E-78cc6e079e8453858381192892639ed8
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-201720e2a34b5b2c91a9e14b11ab43e4
+    - S-3fa8a2edb3c95390a3d9adf1df86e854
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7189437121766b04a49c8aa991ce56f0db7ecfa4d7523e958a295bc1d4c23d7d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

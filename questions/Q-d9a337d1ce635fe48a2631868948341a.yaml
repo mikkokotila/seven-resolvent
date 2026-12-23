@@ -1,0 +1,13 @@
+id: Q-d9a337d1ce635fe48a2631868948341a
+question: What single additional check would best distinguish real transfer from circularity?
+claim_ids:
+- C-024823461fd95d76b496e8ee518aa603
+- C-0f21b5ba9cad5d81805312aff1b0f20c
+- C-b19ce0c3158751ab94ed2f4adea9d61c
+- C-8d89b81e8b9c501e892280d6883b4adb
+- C-bb445f5d535c50c0aa0f5b8366c482ab
+- C-25329989742754e493e3eeda5df355d4
+- C-5c0d6a57f1255da385ce8da716192c20
+- C-fc073dfbcc87578c97f9d50b006b318e
+- C-6646ce7de09259b581ab7a02609fbb57
+state: open

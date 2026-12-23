@@ -1,0 +1,13 @@
+id: E-7bc08f256ebd56509e0f35446ca9955a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","divzero","PROVED","AdynatosClaim_divzero"],["audit51","divzero","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-7f537324f54b5b44a60a5f14a70fddb9

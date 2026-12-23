@@ -1,0 +1,39 @@
+id: C-7b7c1441e2365e1d953b45f9603f27b3
+class: observed_fact
+statement: PR 41 confirmed still merged on remote main at 16:29:55Z more than ten
+  minutes after merge. PR 42 open at 5470add. All prior 32 test modules remain byte
+  unchanged and their existing 200 passing test records were audited. New PR has a
+  separate test module.
+uncertainty: medium
+evidence_ids:
+- E-44303fa9ca2350908032198c50df7a43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos, 2026-12-22
+    observed: {}
+  outcome:
+    name: Remote verification and test scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 41 confirmed still merged on remote main at 16:29:55Z more than ten
+        minutes after merge. PR 42 open at 5470add. All prior 32 test modules remain
+        byte unchanged and their existing 200 passing test records were audited. New
+        PR has a separate test module.
+  provenance:
+    evidence_ids:
+    - E-44303fa9ca2350908032198c50df7a43
+    source_ids:
+    - S-0e7b379c566b5900b29fff2cb4b6f1a8
+    derivation:
+      kind: calculated
+      method: GitHub REST, git diff and saved log inventory
+      inputs:
+      - global-cubics/ideals/pr41-confirmed.json and PR 42
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-1bea243a7a3854169c4e25a1bb41d574
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-7c7e5ca21c9a52be8c226e64e8a0a841
+summary: The engine can combine independently discovered reductions with different
+  contradiction rules through their checked mathematical consequences.
+claim_ids:
+- C-f863972d197054bcbf34d97782e6eeb1

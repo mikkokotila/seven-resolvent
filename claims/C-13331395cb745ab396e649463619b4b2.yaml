@@ -1,0 +1,35 @@
+id: C-13331395cb745ab396e649463619b4b2
+class: decision
+statement: Study the authors, published proofs and transferable moves behind the nine
+  benchmark problems.
+uncertainty: medium
+evidence_ids:
+- E-849e5b111a4f5d598675e80d51143278
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - User follow-up
+    observed: {}
+  outcome:
+    name: User follow-up
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Study the authors, published proofs and transferable moves behind the
+        nine benchmark problems.
+  provenance:
+    evidence_ids:
+    - E-849e5b111a4f5d598675e80d51143278
+    source_ids:
+    - S-ddd4003f22d654a8b2970cf4b391fa73
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current question
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

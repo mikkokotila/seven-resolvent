@@ -1,0 +1,12 @@
+id: E-f34287fb9d4f5d9f8a9bf83204e73eb2
+kind: statement
+summary: What caveat is needed if r or the auxiliary test modulus can change after
+  z is chosen? One sentence.
+source_ids:
+- S-98e9ee8775e250fb8454fafb6f5dda88
+independent: false
+limitations:
+- Historical response to move 45. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-891961837f8a5135a688a5309f9af7f4

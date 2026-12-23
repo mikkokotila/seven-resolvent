@@ -1,0 +1,21 @@
+id: E-346c84ea328057aeb64f7218e4cbf816
+kind: external
+summary: Remark 1.10 displays a ratio of coordinate-dependent forms on the surface.
+  The forms have coefficients in cubic number fields; they are not themselves elements
+  of those number fields before evaluation. The original C02 proposition is split
+  into the function identity and two separately scoped value-field deductions.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C02; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344

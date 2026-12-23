@@ -1,0 +1,10 @@
+id: S-413b2d84fb3f5f1791a048de2bb471a1
+kind: reasoning
+title: Discover joint character constraints
+uri: null
+date: null
+locator: engine/norm_characters.py and cassels/ShiftNorm.lean
+excerpt: Extend the character search with exact local generator pairs computed until
+  the first cleared power. Ask Lean to recompute the full sequence from the polynomial
+  coefficients and test false opposite sign and one-short precision.
+access: inspected

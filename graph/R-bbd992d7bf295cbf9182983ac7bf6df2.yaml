@@ -1,0 +1,11 @@
+id: R-bbd992d7bf295cbf9182983ac7bf6df2
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-1bf1a612c2e65eb299b474b2fc0a5e24
+type: dependency
+spec: structural:strong:outward
+reason: The inspection-limited arithmetic bridge gap is a specific evidential basis
+  for checking units, ideal factorisations and principality hypotheses.
+uncertainty: medium
+evidence_ids:
+- E-6e08df4cdcc952de83b171a2fb6d12ba
+state: active

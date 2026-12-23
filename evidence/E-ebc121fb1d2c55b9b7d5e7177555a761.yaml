@@ -1,0 +1,16 @@
+id: E-ebc121fb1d2c55b9b7d5e7177555a761
+kind: external
+summary: Equation (4.6) supplies the unit/unit term D(b,c) in the recommended decomposition
+  at the ramified prime 3.
+source_ids:
+- S-705439614884590a9e88b79d785d30c2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L14, C20 -> C22. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-3cc42c8af031540385442d8a0d697bd2
+claim_ids: []

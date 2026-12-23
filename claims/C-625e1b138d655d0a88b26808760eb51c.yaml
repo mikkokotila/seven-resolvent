@@ -1,0 +1,38 @@
+id: C-625e1b138d655d0a88b26808760eb51c
+statement: Milfoil guidance at move 166 — If the linked tower closes and the original
+  signed exclusions for 17 and 53 independently replay, credit two assisted formal
+  proofs. Automatic discovery requires separate evidence from the original inputs.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-71ffd7c345c753a5a0dd222961004d6f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 166. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Assisted proof and discovery require separate credit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 166 — If the linked tower closes and the original
+        signed exclusions for 17 and 53 independently replay, credit two assisted
+        formal proofs. Automatic discovery requires separate evidence from the original
+        inputs.
+  provenance:
+    evidence_ids:
+    - E-71ffd7c345c753a5a0dd222961004d6f
+    source_ids:
+    - S-a5a989ade32953f692271a5fa52f7ff9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c38843e34fabd060ef36bc990c7bf4bf1b353b4b19b8a1ee88ac812121fbc8e4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

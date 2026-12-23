@@ -1,0 +1,32 @@
+id: E-aa829e16288851339ac0544ef5474aae
+kind: external
+summary: C1 supplies a necessary image condition, not a reconstruction of edges or
+  face diagonals. Section 6 explicitly leaves the inverse problem from elementary
+  multisymmetric coordinates to original lengths unresolved. Theorem 5.2 concerns
+  integer solutions of the invariant 22-equation system after weighted scaling; its
+  proof does not identify those invariant points with positive rational lengths. Accordingly
+  the recommendation requires the six original positive rational lengths and direct
+  satisfaction of all four quadratics. Uniformly multiplying verified rational lengths
+  and their space diagonal by a common denominator then gives integer lengths because
+  the original equations are homogeneous quadratics. This is an existence-preserving
+  scaling, not proof that the original unscaled invariant coordinates were integral
+  lifts.
+source_ids:
+- S-16946a9b0bc3513dbc1e72b5c038ce99
+- S-2790415121f15741ab14a4de14cf722e
+- S-ca923e041b0e5bff86f14695cf3f9cd1
+- S-8347f027957557c5ab1f3e3014766742
+- S-e6e95b7a962b5851bd85a6d04a7ff76f
+- S-35bca77bddf953b4927a10c83733f4fb
+- S-c1c6303471665007813e682719f7592c
+- S-9ea85932a4645732af6b862e693f1d6d
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. E3 interprets the original-length
+  inverse problem and scaling from the same mathematical construction as E1/E2. The
+  conditional recommendation supplies no independent study or dataset.'
+premise_claim_ids:
+- C-659ed39f2fb05d438c33911530304dde
+claim_ids:
+- C-acdba58d205e586d920cfa168856dfdc

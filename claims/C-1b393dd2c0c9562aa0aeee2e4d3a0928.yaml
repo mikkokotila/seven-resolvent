@@ -1,0 +1,37 @@
+id: C-1b393dd2c0c9562aa0aeee2e4d3a0928
+statement: Milfoil guidance at move 136 — Source checks validate individual steps.
+  Conditional reductions prove implications under stated premises. Only complete,
+  replayed engine refutations of original inputs earn points.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0b437dd890795a6c9baffba767844b9f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 136. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Source validation advances, engine score stays at 13 of 17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 136 — Source checks validate individual steps.
+        Conditional reductions prove implications under stated premises. Only complete,
+        replayed engine refutations of original inputs earn points.
+  provenance:
+    evidence_ids:
+    - E-0b437dd890795a6c9baffba767844b9f
+    source_ids:
+    - S-1260880721f85de1ae6d82564c3ad281
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c0165fb685f301fdca5e077e58da76e2033eb27412c0089b8f9ab593d74026b4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

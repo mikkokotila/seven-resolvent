@@ -1,0 +1,12 @@
+id: E-37c9ad9c41bf55c8aa76bc013c9ee652
+kind: statement
+summary: Results by export, case, status and theorem · [["audit24","control_irrational","UNKNOWN",null]]
+source_ids:
+- S-7793f2e48e565ca49f09a226e412c24a
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-86232785291d578bae290027e83cff06

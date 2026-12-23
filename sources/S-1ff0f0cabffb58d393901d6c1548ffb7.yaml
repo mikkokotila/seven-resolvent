@@ -1,0 +1,11 @@
+id: S-1ff0f0cabffb58d393901d6c1548ffb7
+kind: reasoning
+title: SignedCubes.ProjectionTrial.Result
+uri: null
+date: null
+locator: work/ScaleSearch/proj2/audit.json, 3704 declarations
+excerpt: For each of 114,390,627,633,732,921,975 and each integer triple solving the
+  original equation the bounds hold simultaneously for all three pairs, all m, all
+  nonzero n and any g dividing n and s. With s=x+y, R=(nz-ms)^3-k*n^3, s*g^2 divides
+  R and |s*g^2|<=|R|.
+access: inspected

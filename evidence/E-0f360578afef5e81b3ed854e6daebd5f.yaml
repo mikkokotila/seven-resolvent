@@ -1,0 +1,12 @@
+id: E-0f360578afef5e81b3ed854e6daebd5f
+kind: external
+summary: Tseitin uses labelled graph vertices, incident edge variables and total charge
+  modulo two.
+source_ids:
+- S-4da05134d455597b8952ffd5e911ea00
+independent: false
+limitations:
+- No statement about cubic Diophantine equations.
+premise_claim_ids: []
+claim_ids:
+- C-d49f43bb6be95240b538e0f01cdfd4c3

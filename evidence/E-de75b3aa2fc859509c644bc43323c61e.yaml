@@ -1,0 +1,11 @@
+id: E-de75b3aa2fc859509c644bc43323c61e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit95","claim","PROVED","Checked.refutation"]]
+source_ids:
+- S-c8e412a52e7456478f17480d6897867c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-e7aacd9f8d965354b6bca59712036832

@@ -1,0 +1,29 @@
+id: S-f637f148e5f256019f3f9ffd7cdcda8d
+kind: model
+title: Gödel · The decisive test is an empty intersection
+uri: null
+date: '2026-12-22'
+locator: sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f
+excerpt: 'The strongest discriminator is a case where each weakened test admits a
+  divisor separately, yet a checked argument excludes every shared divisor. Completing
+  the square alone leaves that obligation open.
+
+  Gödel · Move 84, 2026-12-22. Decision d84 selects exact divisibility and squareness
+  using the same solution-dependent divisor, building on ba21798. Hypothesis h84 proposes
+  a monic quadratic reduction and unbounded divisor exclusion. Recommend a checked
+  empty-intersection certificate, independent relaxation controls and a matched comparison
+  against the existing divisor-cover rules. Move 78 establishes a reported limitation
+  of fixed modular relaxations. Move 82 supplies development-corpus evidence for earlier
+  discovery hooks only. All seven original denominator-one goals remain UNKNOWN. Canary
+  review has started without supplied findings. Both new envelopes and their limits
+  are referenced in adynatos/evidence-84.md.
+
+  Proposed separation control with fixed background parameters and identical guards.
+  Both outer regions must have certified support. The middle region requires an exhaustive
+  exclusion.
+
+  The strongest negative control deliberately separates the two tests. Require independently
+  certified support for each relaxation at the same fixed input, with no common divisor.
+  Then weaken the implementation by allowing different divisors. The contradiction
+  must disappear on that control. A genuine soluble control must survive both versions.'
+access: inspected

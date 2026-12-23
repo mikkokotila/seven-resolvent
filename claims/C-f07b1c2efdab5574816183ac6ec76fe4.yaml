@@ -1,0 +1,39 @@
+id: C-f07b1c2efdab5574816183ac6ec76fe4
+class: decision
+statement: Automatically combine checked branch results when all required sides close
+  and independently verify the resulting source theorem. Exercise this with a designed
+  mod-13 pipeline control where the first stage tries moduli through 9. Missing or
+  partial proof lists must never close a parent.
+uncertainty: medium
+evidence_ids:
+- E-371262f8f414507ebca499c6f352681a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - End-to-end integration control
+    observed: {}
+  outcome:
+    name: Promotion test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Automatically combine checked branch results when all required sides close
+        and independently verify the resulting source theorem. Exercise this with
+        a designed mod-13 pipeline control where the first stage tries moduli through
+        9. Missing or partial proof lists must never close a parent.
+  provenance:
+    evidence_ids:
+    - E-371262f8f414507ebca499c6f352681a
+    source_ids:
+    - S-210752b8ff3a5e18b7bc3c51ed421319
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - reduce_claims.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

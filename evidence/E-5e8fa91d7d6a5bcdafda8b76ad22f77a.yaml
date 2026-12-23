@@ -1,0 +1,14 @@
+id: E-5e8fa91d7d6a5bcdafda8b76ad22f77a
+kind: derivation
+summary: PR 44 (3526c02, mikkokotila) proposes the local norm and ideal projection
+  certificates. The initial 14-statement export and clean replay succeeded in Lean
+  and Nanoda (66874 declarations). A fresh run using the final explicit prime proof
+  is pending.
+source_ids:
+- S-e819cfa50c0a52ecb4d6345ae8f16413
+independent: false
+limitations:
+- No additional benchmark exclusions.
+premise_claim_ids: []
+claim_ids:
+- C-fd1014cba31959518338b71a15468770

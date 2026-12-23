@@ -1,0 +1,36 @@
+id: C-f3cf2b9687e359fcb37672ad1b891a7f
+class: decision
+statement: Report the exact proof for z=-937 separately from the prime obstruction
+  on selected unbounded splits and the unproved assertion about all possible splits.
+uncertainty: medium
+evidence_ids:
+- E-f3aa558b7e3656eda1b444c09cbc2556
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 7 signed sums
+    observed: {}
+  outcome:
+    name: Protocol
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Report the exact proof for z=-937 separately from the prime obstruction
+        on selected unbounded splits and the unproved assertion about all possible
+        splits.
+  provenance:
+    evidence_ids:
+    - E-f3aa558b7e3656eda1b444c09cbc2556
+    source_ids:
+    - S-67b22433c3d0561986eaf006caebef7f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Offsets.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

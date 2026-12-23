@@ -1,0 +1,12 @@
+id: E-45c34d86af6554e796a2c81008e893f7
+kind: statement
+summary: Which per-input changes would demonstrate that discovering the reduction
+  contributed to the proof, and how should overlapping variants be counted?
+source_ids:
+- S-32db0c30a66b52dc85bd43a4309102d0
+independent: false
+limitations:
+- Historical response to move 81. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-97866bbd5e6954d684d2dcb440131519

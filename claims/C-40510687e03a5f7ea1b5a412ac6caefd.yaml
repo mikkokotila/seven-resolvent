@@ -1,0 +1,36 @@
+id: C-40510687e03a5f7ea1b5a412ac6caefd
+statement: 'Adynatos 9f225e7 · feat: certify global exclusions for integral tangent
+  directions (#8)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3e2705bda7695e91a93488c035750535
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 9f225e7 · feat: certify global exclusions for integral tangent
+        directions (#8)'
+  provenance:
+    evidence_ids:
+    - E-3e2705bda7695e91a93488c035750535
+    source_ids:
+    - S-b346b2a2c3ea50aa932b24ddb8250e29
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 9f225e7ad53434d72a74e3ccab0c7ddca021e7e9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

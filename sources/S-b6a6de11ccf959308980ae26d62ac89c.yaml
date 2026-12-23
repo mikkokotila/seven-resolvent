@@ -1,0 +1,22 @@
+id: S-b6a6de11ccf959308980ae26d62ac89c
+kind: model
+title: Gödel · Benchmark closed with the same 8 of 17 cases proved at both depths
+uri: null
+date: '2026-12-22'
+locator: sha256:81484cfc81247d265a8fe59bdcd71b485d4b98db602a043ed83f98c79cfdc15d
+excerpt: 'The reported six-round replay preserved every successful method. PR 40 merged
+  with the engine unchanged. Transferable discovery remains unestablished.
+
+  Gödel · Move 105, 2026-12-22. Benchmark concluded on supplied evidence. Three and
+  six rounds produced the same eight named closures and methods among 17 known impossibilities
+  in the frozen 24-input corpus. No weighted affine, Selmer or Fermat closure. Seven
+  represented controls stayed open. PR 40 reportedly merged as a30b1a81d0255bdb998e85cd316e49f75a136469
+  with 190 passing tests and unchanged engine. General discovery remains unestablished.
+  All seven original denominator-one goals remain UNKNOWN. Historical ledger checksum
+  verification remains unconfirmed. Claims e105 and r105, their limits and provenance
+  are preserved in adynatos/evidence-105.md.
+
+  Reported closures from moves 102 and 105 on the same frozen inputs. Weighted affine
+  cases, Selmer and Fermat are subsets of the known impossibilities. A closure on
+  a represented control would be erroneous.'
+access: inspected

@@ -1,0 +1,12 @@
+id: E-207bc3833efd5efa9e15d4789d6a3eab
+kind: statement
+summary: Are scalar, linear, and complementary quadratic factors exhaustive at repeated
+  roots?
+source_ids:
+- S-6a0c761805785183a6fe91d749ad84dc
+independent: false
+limitations:
+- Historical response to move 116. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-bf1ebf88deb25ce892888fcd840c7241

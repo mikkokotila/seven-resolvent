@@ -1,0 +1,18 @@
+id: E-2550fe25c65554b3b073bb9a4e82fe7f
+kind: external
+summary: Lemma 3 applies the invariant to the empty clause, which every partial assignment
+  falsifies; nonemptiness of the family therefore excludes a refutation.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is Lemma 3’s no-refutation
+  conclusion from the invariant represented by E03. Both rows belong to S-AD and do
+  not provide independent confirmations of soundness.'
+premise_claim_ids: []
+claim_ids:
+- C-fb3e5acb4f0951e485a2fb2419c72a51

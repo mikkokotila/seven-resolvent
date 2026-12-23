@@ -1,0 +1,13 @@
+id: E-0625b3584f3a5251b36229c560a58fc9
+kind: derivation
+summary: Merge 45 confirmed ten minutes later. Both generator replays for PR 46 passed
+  including Nanoda checking 71899 declarations. Five new tests passed. Archived all
+  3 stages and verified all 127 files against the originals.
+source_ids:
+- S-0a7e729e33145f778a1157c826fecf80
+independent: false
+limitations:
+- Existing regressions still finishing. No additional original refutation.
+premise_claim_ids: []
+claim_ids:
+- C-7594c4bd5666588f8ad69effb16b8698

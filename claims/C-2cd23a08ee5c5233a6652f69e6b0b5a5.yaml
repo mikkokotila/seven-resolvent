@@ -1,0 +1,34 @@
+id: C-2cd23a08ee5c5233a6652f69e6b0b5a5
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^3+y^3+(-5)^3=282 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-24d18c152b2350589fbdecae6775030f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_282
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^3+y^3+(-5)^3=282 → False'
+  provenance:
+    evidence_ids:
+    - E-24d18c152b2350589fbdecae6775030f
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6c32169cc3d335786eea843278abf8c0da477fb2b779b272e988e89def08e44d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

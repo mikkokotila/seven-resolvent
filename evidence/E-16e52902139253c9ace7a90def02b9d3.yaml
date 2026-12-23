@@ -1,0 +1,13 @@
+id: E-16e52902139253c9ace7a90def02b9d3
+kind: assumption
+summary: Use an arbitrary nonzero scale n and offset m, s=x+y, and any common divisor
+  g of n and s. The transformed residual R=(n*z-m*s)^3-k*n^3 should be nonzero and
+  divisible by s*g^2, so every integer solution satisfies |s*g^2|<=|R|.
+source_ids:
+- S-a208f19a19ee5d88890b022e6006f4ef
+independent: false
+limitations:
+- Still a necessary condition unless the complementary region is eliminated.
+premise_claim_ids: []
+claim_ids:
+- C-712aa07d875c5b0b91f891560db72835

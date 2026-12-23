@@ -1,0 +1,18 @@
+id: E-f91f7ccd9d755669a43bb945d81dba8b
+kind: external
+summary: The statement concerns U_a(R) and U_a(Zp), not a global integer solution.
+  Their proof uses smooth finite-field points and Hensel lifting, with the dyadic
+  and 3-adic checks stated as finite calculations.
+source_ids:
+- S-9809b6b5bd105274904ac2254704f949
+- S-9a5282b18e6a58a48960d0e231d4385b
+- S-99b26509790b519e8cf70004b60e940c
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Lemma 4.5 is part of the same
+  2012 proof used by E14,E15 and E_L19; local points and orthogonal local points are
+  distinct results within that proof, not replications.'
+premise_claim_ids: []
+claim_ids:
+- C-cf00fdf129a559f0960b05f4d1da3f3d

@@ -1,0 +1,14 @@
+id: E-73e0468ac19554199719cfe69fe7961e
+kind: derivation
+summary: We can use prime elements in two monogenic orders to turn the residue congruences
+  into actual vanishing. To avoid a false maximal-order assumption use a basis of
+  the ambient field with integral coefficients only when justified; fractional coordinates
+  are allowed by the general theorem.
+source_ids:
+- S-8d161c41f4f156649178241d4168581a
+independent: false
+limitations:
+- Character and ideal maps must be separately linked
+premise_claim_ids: []
+claim_ids:
+- C-f53591ca25005aa2aa0ef0dfb055a879

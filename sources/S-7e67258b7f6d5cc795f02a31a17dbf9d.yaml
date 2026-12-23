@@ -1,0 +1,12 @@
+id: S-7e67258b7f6d5cc795f02a31a17dbf9d
+kind: reasoning
+title: Final archive
+uri: null
+date: null
+locator: cassels/bundle52.py, cassels/*-zip52.log and outputs/Adynatos_Cubic_Proofs/ProofRecord.md
+excerpt: The final six-stage archive Adynatos-verified-cubics.zip SHA256 99cca03d81deccad0493d67714f3622c648ad7d33952c96699108993769fa79d
+  contains 228 files. All manifests and exact benchmark statements were checked. Nanoda
+  rechecked all six extracted exports with 72029,72128,72107,5577,5466,3613 declarations
+  respectively. The proof record documents historical citations, the distinction between
+  automatic and assisted proofs, the gap at 71 and exact command lines.
+access: inspected

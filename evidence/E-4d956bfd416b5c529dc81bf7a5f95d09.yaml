@@ -1,0 +1,18 @@
+id: E-4d956bfd416b5c529dc81bf7a5f95d09
+kind: statement
+summary: 'Source fidelity: Lemma 8.7 uses degree-one ideals above 5 and q and class
+  number one to obtain an integral generator of norm -5q after a possible sign change.
+  Standalone wording names the precise field and prime restriction. E12 is direct
+  source evidence. L28 records its actual role in the subsequent invariant computation,
+  without turning single-norm existence into nonrepresentation. Freshness: historical
+  policy, source as_of 2026-06-01, null review_after, correction trigger and rationale
+  are consistent with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-b42efc6d9e965a54916102162d4539d3
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-bd9940ffdc9359f18ccfca2acf79f125

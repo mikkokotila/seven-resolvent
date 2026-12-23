@@ -1,0 +1,33 @@
+id: C-7d2ac9e0b6a05472ac121983cb005b83
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b : ℕ, Even (a+b) → Odd a → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-73748f679b005081a601890e5a39158e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_even
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b : ℕ, Even (a+b) → Odd a → False)'
+  provenance:
+    evidence_ids:
+    - E-73748f679b005081a601890e5a39158e
+    source_ids:
+    - S-b3e3098374635b9bb12dadbbe411f578
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 89c6e3d828513b49ffa35fab6694a444ce6f73f25f438b07f168cc32a3a613f5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

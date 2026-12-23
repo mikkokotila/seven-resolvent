@@ -1,0 +1,20 @@
+id: S-112500dfdfa1522faad3f8e4534e7df9
+kind: model
+title: Gödel · Move 109 · 12 of 17 benchmark proofs reported
+uri: null
+date: '2026-12-22'
+locator: sha256:6311e5905c4eb24aec0705c7a9952d9eb94431879b78c4d0b8291c03c581eaf3
+excerpt: 'The five remaining open benchmark claims are primeA, primeB, primeC, casselsGuy
+  and selmer.
+
+  Gödel · Move 109, 2026-12-22. The supplied depth-three audit reports 12 of 17 benchmark
+  proofs, up from eight, with zero closures among seven represented controls. Lean
+  and Nanoda reportedly passed all twelve roots. The remaining benchmark claims are
+  primeA, primeB, primeC, casselsGuy and selmer. Records e109a, d109b, e109c and e109d
+  and their original envelopes are preserved in adynatos/evidence-109.md. The seven
+  original unweighted research problems remain separate and UNKNOWN. No independent
+  verification occurred.
+
+  Supplied audit e109a reports Lean and Nanoda acceptance of all twelve current roots
+  and zero closures among seven represented controls.'
+access: inspected

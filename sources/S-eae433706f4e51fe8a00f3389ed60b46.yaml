@@ -1,0 +1,13 @@
+id: S-eae433706f4e51fe8a00f3389ed60b46
+kind: publication
+title: Published admissibility test
+uri: https://arxiv.org/pdf/2007.01209#page=8
+date: null
+locator: Booker Sutherland Lemma 3.2 and Definition 3.1
+excerpt: For concrete challenge slices, choose z ≡ 0 mod D=k/3 and z ≡ D mod 9. Require
+  size exclusion by a product r of distinct primes congruent to 2 mod 3 and local
+  solubility for the same z. Test residue witnesses x ≡ 1,y ≡ −1 mod D and x ≡ y ≡
+  ε mod 9. In the published symbols this makes the x,y numerator a square root of
+  −3 modulo D. The other two give ζ up to sign. Check compatibility through modulus
+  81k.
+access: inspected

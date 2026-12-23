@@ -1,0 +1,12 @@
+id: E-a65321b23d245219a00df9320bb1b26a
+kind: statement
+summary: Does the inverse representative argument miss any possible branch? Identify
+  a minimal universal Lean interface that avoids choosing all primes explicitly.
+source_ids:
+- S-45cf3e753c2350479cd536ef2ea58939
+independent: false
+limitations:
+- Historical response to move 164. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-dcec7671dba75b0eba08f535679f5c71

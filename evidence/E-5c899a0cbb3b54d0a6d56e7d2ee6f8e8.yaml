@@ -1,0 +1,16 @@
+id: E-5c899a0cbb3b54d0a6d56e7d2ee6f8e8
+kind: external
+summary: The no-falsified-derived-clause invariant excludes the empty clause because
+  the family is nonempty.
+source_ids:
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-AD’s invariant excludes the
+  empty clause and supports C03→C04. This is the same soundness proof as E03 and E04,
+  with no independent family.'
+premise_claim_ids:
+- C-f5f79719168853398190fc3cdfe4e028
+claim_ids: []

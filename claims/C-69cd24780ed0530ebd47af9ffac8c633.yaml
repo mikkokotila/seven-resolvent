@@ -1,0 +1,40 @@
+id: C-69cd24780ed0530ebd47af9ffac8c633
+statement: Milfoil guidance at move 210 — Avoid claiming fully autonomous impossibility
+  discovery or general transfer beyond the tested families, since the 16/17 automatic
+  exclusions relied on two supplied field laws. At q=71 the Brauer–Manin argument
+  remains conditional, the reference disputed and the integer verdict UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-23d5ca5427555c6bbbaaaf1345d15522
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 210. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · 16/17 automatic exclusions under two supplied laws
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 210 — Avoid claiming fully autonomous impossibility
+        discovery or general transfer beyond the tested families, since the 16/17
+        automatic exclusions relied on two supplied field laws. At q=71 the Brauer–Manin
+        argument remains conditional, the reference disputed and the integer verdict
+        UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-23d5ca5427555c6bbbaaaf1345d15522
+    source_ids:
+    - S-2b5c3cf9e31e5300816ce32d3652ace1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7d1d9f7abc7cfa845c3edc0df166119f9a23e99778e8b62346ce0c62df82a4d8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-5b0526a014a4509eb922d9eca6875b64
+statement: "Adynatos recorded PROVED for ∀ (h : ℕ) (r s : ℤ), r%3=2 → s%3=1 → Adynatos.Periodic.Collide\
+  \ (fun N : ℤ => ∃ x : ℤ, N = 125*x^3-2) (fun N : ℤ => ∃ y z : ℤ, y ≡ r [ZMOD (3:ℤ)^h]\
+  \ ∧ z ≡ s [ZMOD (3:ℤ)^h] ∧\n          N = -355*y^3-284*z^3)"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d39581fe8b68524d80a87c8632db1d6a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for overlap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (h : ℕ) (r s : ℤ), r%3=2 → s%3=1 → Adynatos.Periodic.Collide\
+        \ (fun N : ℤ => ∃ x : ℤ, N = 125*x^3-2) (fun N : ℤ => ∃ y z : ℤ, y ≡ r [ZMOD\
+        \ (3:ℤ)^h] ∧ z ≡ s [ZMOD (3:ℤ)^h] ∧\n          N = -355*y^3-284*z^3)"
+  provenance:
+    evidence_ids:
+    - E-d39581fe8b68524d80a87c8632db1d6a
+    source_ids:
+    - S-b001b96480595ed19fd0c17c37a8a238
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b06b815a7f78b274e82aa726716f23b915eb707ce1946d230ce92dc8fdcb1c09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

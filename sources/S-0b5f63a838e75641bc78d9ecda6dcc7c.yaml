@@ -1,0 +1,71 @@
+id: S-0b5f63a838e75641bc78d9ecda6dcc7c
+kind: conversation
+title: Adynatos research history · a5
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T15:26:42.181Z / a5
+excerpt: 'Assistant report a5
+
+  The highest-value application right now is **automated discovery of mathematical
+  obstructions**.
+
+
+  We already have five practical capabilities.
+
+
+  | Capability | Practical value |
+
+  |---|---|
+
+  | Invariant discovery | Find hidden relationships governing a problem. |
+
+  | Impossibility detection | Eliminate entire classes of candidate solutions. |
+
+  | Proof limitation detection | Establish when a particular mathematical approach
+  cannot succeed. |
+
+  | Representation refinement | Identify when additional variables or observations
+  could simplify a proof. |
+
+  | Proof generalization | Extend a result from individual instances to entire families.
+  |
+
+
+  I just tested three applications using our existing engine.
+
+
+  - **Number theory.** Starting with whether 6, 9 and 20 can sum to 43, we obtained
+  a criterion deciding every nonnegative target.
+
+  - **Combinatorics.** Discovered a parity obstruction governing knight movements
+  on arbitrary boards.
+
+  - **Recurrence relations.** Rediscovered a fourth-degree Fibonacci invariant and
+  proved that lower-degree polynomial equalities could not exclude the target. Adding
+  one manually chosen history bit reduced the required degree to two.
+
+
+  All five certificates verified offline.
+
+
+  [Download the working examples and proofs]
+
+
+  **My recommendation is to concentrate on proof limitation detection and representation
+  discovery.**
+
+
+  The ability to tell a mathematician that an entire class of approaches is insufficient,
+  explain precisely why, and suggest what mathematical structure is missing could
+  save enormous amounts of research effort.
+
+
+  We can already do the first two within specific proof languages. Automating the
+  third is where I would concentrate our research.
+
+  Earlier observations in this exchange
+
+  p20 · I tested three examples offline. The most useful finding was that one bit
+  of history reduced the degree needed for a Fibonacci proof from four to two. The
+  engine also verified why lower-degree equalities failed in the original variables.'
+access: inspected

@@ -1,0 +1,13 @@
+id: E-f1093d187ac053ac977e8dbaf0d6dcdf
+kind: statement
+summary: Results by export, case, status and theorem · [["audit37","control_unequal_degrees","UNKNOWN",null],["audit189","control_unequal_degrees","UNKNOWN",null]]
+source_ids:
+- S-7aeeaa02fb97582c8795f389dee4f344
+- S-4830ffd165335f04b625a28b6c54d879
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-a8abfab71f1654c99c5c8e72556558c3

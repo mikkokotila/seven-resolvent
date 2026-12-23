@@ -1,0 +1,12 @@
+id: R-eb6a2f5ead0753b58760d1fac8c64b2c
+from: C-4cf785b1732c56818cea5d843c7f26a4
+to: C-bafa65b24b605dd1bd522e2d0f03a86a
+reason: The recorded equivalent product supplies this component of the result for
+  114. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-312edbf4a29556ac95baa15d7cf1996a
+- E-bcb2c4fbf3b35edb811f644859051b69
+state: active

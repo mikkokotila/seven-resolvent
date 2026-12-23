@@ -1,0 +1,35 @@
+id: C-65350184690c5d71be84a74d2ebb2aa3
+class: derived_inference
+statement: Possible starting points are transport to library theorems under variable
+  scaling and relation dependent reciprocity obstructions.
+uncertainty: medium
+evidence_ids:
+- E-73ba9329751c59589c143c7f17f1aeb2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the original statements are search inputs.
+    observed: {}
+  outcome:
+    name: Baseline
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Possible starting points are transport to library theorems under variable
+        scaling and relation dependent reciprocity obstructions.
+  provenance:
+    evidence_ids:
+    - E-73ba9329751c59589c143c7f17f1aeb2
+    source_ids:
+    - S-8b7af12462185feb90ec93185d51b092
+    derivation:
+      kind: calculated
+      method: Inspect missed proof routes
+      inputs:
+      - research/known_cubics/README.md and cases.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

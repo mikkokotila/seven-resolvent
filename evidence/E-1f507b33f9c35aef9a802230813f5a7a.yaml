@@ -1,0 +1,13 @@
+id: E-1f507b33f9c35aef9a802230813f5a7a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","mixed","PROVED","AdynatosClaim_mixed"],["audit174","mixed","PROVED","AdynatosClaim_mixed"],["audit175","mixed","PROVED","AdynatosClaim_mixed"]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-815e0cba4f8753398951af31c115606f
+- S-4f1332dc3df2552cbe96006f807be4c2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-56adef0e725452698faff355def40efc

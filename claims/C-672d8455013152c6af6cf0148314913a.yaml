@@ -1,0 +1,42 @@
+id: C-672d8455013152c6af6cf0148314913a
+class: derived_inference
+statement: Freeze engine/paired_forms.py, norm_laws.py, lean/PairLaw.lean, theorems.py
+  in this order before choosing one new coefficient per field law. Select SHA256 of
+  concatenated raw files interpreted as a big endian integer modulo the number of
+  ascending prime choices in each interval. q in [502,850] congruent 8 mod 9, a in
+  [182,400] congruent 5 mod 18. Retain both results without replacement or tuning.
+uncertainty: medium
+evidence_ids:
+- E-3114bf3c252659b78b1f496bab68fdb6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fresh selection after freezing
+    observed: {}
+  outcome:
+    name: Prospective transfer check
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Freeze engine/paired_forms.py, norm_laws.py, lean/PairLaw.lean, theorems.py
+        in this order before choosing one new coefficient per field law. Select SHA256
+        of concatenated raw files interpreted as a big endian integer modulo the number
+        of ascending prime choices in each interval. q in [502,850] congruent 8 mod
+        9, a in [182,400] congruent 5 mod 18. Retain both results without replacement
+        or tuning.
+  provenance:
+    evidence_ids:
+    - E-3114bf3c252659b78b1f496bab68fdb6
+    source_ids:
+    - S-13670a495e655f008528314bbb8a2984
+    derivation:
+      kind: calculated
+      method: Precommit to range before computing hash
+      inputs:
+      - transfer/frozen.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

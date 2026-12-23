@@ -1,0 +1,12 @@
+id: E-6ff453af3886580e9bf976908fb61fd3
+kind: external
+summary: 'feat: discover integral paired norm reductions from coefficients (#53)'
+source_ids:
+- S-270543b43deb56d7aa141ff18afbd9b3
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-95a8d04d7b91593bb30a35102afd82f4

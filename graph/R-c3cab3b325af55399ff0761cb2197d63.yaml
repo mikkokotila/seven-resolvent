@@ -1,0 +1,11 @@
+id: R-c3cab3b325af55399ff0761cb2197d63
+from: C-2bfd389a352c5a6b9e6a7762ca04ea7e
+to: C-e76051e90965580b906b5ddf0e82d955
+type: dependency
+spec: structural:strong:outward
+reason: The section 6 nonzero invariant sum excludes global integral points through
+  the reciprocity inclusion of section 2.
+uncertainty: medium
+evidence_ids:
+- E-f90a7861f4965d6dac121a0e3f6ee44f
+state: active

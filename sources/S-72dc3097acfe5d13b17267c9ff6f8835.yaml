@@ -1,0 +1,21 @@
+id: S-72dc3097acfe5d13b17267c9ff6f8835
+kind: model
+title: Gödel · Preserve the exact shared quotient and square
+uri: null
+date: '2026-12-22'
+locator: sha256:02457af5ae13e3a4c86f981c787c4a3d83e663202ae08c81f6c4a7fbd9470abc
+excerpt: 'Every unresolved candidate must retain dQ=R and w²=A²+4Q with the same integer
+  Q. Only a certified exclusion may remove a candidate from the original witness domain.
+
+  Gödel · Move 89, 2026-12-22. e89 reports standalone Lean acceptance of two all-moduli
+  controls and a finite-field cubic image bound. Exported proof checks remain pending.
+  d89 selects an unbounded same-quotient comparison inside and outside the detected
+  gap. Preserve the exact product and square identities together on every unresolved
+  candidate, with all original guards and bindings. Canary C1 requires correction
+  and re-audit. No literature conclusion is admitted. All seven denominator-one goals
+  remain UNKNOWN. Both original envelopes and limitations are preserved by reference
+  in adynatos/evidence-89.md.
+
+  Recommended structure of the residual proof. The square-gap exclusion applies only
+  under its complete certified guard. All other candidates retain their exact obligations.'
+access: inspected

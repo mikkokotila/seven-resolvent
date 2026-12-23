@@ -1,0 +1,11 @@
+id: R-267279884c8b50c6a99c2d117fc9632e
+from: C-39ae7e1b8de651febd876f59f32c819d
+to: C-4ec21903382c54ad95c3ef4f6b6f1911
+type: dependency
+spec: structural:strong:outward
+reason: The proofs of Lemmas 5.6 and 5.7 explicitly invoke Lemma 5.1 to pass from
+  the corestricted class to the local cyclic symbol.
+uncertainty: medium
+evidence_ids:
+- E-7a86e3d971fc5d05a860bef3d7eea34e
+state: active

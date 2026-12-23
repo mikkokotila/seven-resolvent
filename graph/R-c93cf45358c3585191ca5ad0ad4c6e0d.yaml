@@ -1,0 +1,11 @@
+id: R-c93cf45358c3585191ca5ad0ad4c6e0d
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-4e4a21278e8f5b15ac2afc11b3ed4344
+type: dependency
+spec: structural:strong:outward
+reason: The original ratio and its coefficient compositum identify the two-field function
+  in the mechanism comparison.
+uncertainty: medium
+evidence_ids:
+- E-fe85f5c0c5db5621a14318328c19840b
+state: active

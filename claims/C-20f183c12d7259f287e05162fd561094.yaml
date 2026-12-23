@@ -1,0 +1,35 @@
+id: C-20f183c12d7259f287e05162fd561094
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 3*x^3+4*y^3+7*z^3=0 → ¬ (x=0
+  ∧ y=0 ∧ z=0) → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-24fbe7edf063576cb41b50868cae6b9b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_selmer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 3*x^3+4*y^3+7*z^3=0 → ¬
+        (x=0 ∧ y=0 ∧ z=0) → False)'
+  provenance:
+    evidence_ids:
+    - E-24fbe7edf063576cb41b50868cae6b9b
+    source_ids:
+    - S-99a49193b5d35754bb8abc1a35a94b5d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ae17cf23bcfa557b6e41160de498688817420c14cc285c26331cc2fd15c9534c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-59bf116303f759b5a74858055a808bd5
+statement: 'Adynatos recorded UNKNOWN for ∀ n : ℕ, 0 < n → ¬ n.Prime → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-dac79f7ad36b5024bc0e15ee08038b4d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_prime
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ n : ℕ, 0 < n → ¬ n.Prime → False'
+  provenance:
+    evidence_ids:
+    - E-dac79f7ad36b5024bc0e15ee08038b4d
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 06e62c22b0e38ef6cf13aec088f08d3d44687113419e4709f07085526c5da8b1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

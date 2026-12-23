@@ -1,0 +1,35 @@
+id: C-6d8141e340fe5372976363ac1061fba1
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z w : ℤ, x^4+2*y^4=1*z^4+8*w^4 →
+  ¬ (x=0 ∧ y=0 ∧ z=0 ∧ w=0) → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0baf180f8d8f52b381f23e31ec2ef02d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_quartic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z w : ℤ, x^4+2*y^4=1*z^4+8*w^4
+        → ¬ (x=0 ∧ y=0 ∧ z=0 ∧ w=0) → False)'
+  provenance:
+    evidence_ids:
+    - E-0baf180f8d8f52b381f23e31ec2ef02d
+    source_ids:
+    - S-59e1450a2cc95d0bad6b8ac0603e94e8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a24a9c4e800932d47b859114822e29b6c71eb900f349731e35fcd9331e8abb55
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

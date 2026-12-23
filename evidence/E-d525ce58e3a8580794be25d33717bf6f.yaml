@@ -1,0 +1,15 @@
+id: E-d525ce58e3a8580794be25d33717bf6f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","odd_cube","PROVED","AdynatosClaim_odd_cube"],["audit166","odd_cube","PROVED","AdynatosClaim_odd_cube"],["audit168","odd_cube","PROVED","AdynatosClaim_odd_cube"],["audit186","odd_cube","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-b3e70fd404c45392ac90b9f9a8708057
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-4a3ed6bc60bd5d1abb89429f071f4ac2
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-dbe8919047365cb0a592cbac85afa96f

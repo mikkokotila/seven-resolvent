@@ -1,0 +1,37 @@
+id: C-9c8d2b79a42d540094f2f50d4ab573c7
+statement: Milfoil guidance at move 87 — Finite-field counting addresses the first
+  local obligation. Ruling out a method requires a common unbounded survivor on each
+  signed branch and proof that every permitted inference preserves one.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-c62455c0c4b3511b9c34ec0a26d23f5a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 87. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The proposed method limit remains unproved
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 87 — Finite-field counting addresses the first
+        local obligation. Ruling out a method requires a common unbounded survivor
+        on each signed branch and proof that every permitted inference preserves one.
+  provenance:
+    evidence_ids:
+    - E-c62455c0c4b3511b9c34ec0a26d23f5a
+    source_ids:
+    - S-660c6023ad33553e8c4f64e5a2537240
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:e6f8f19d80627202da63001080109260963ee9e365bfaa0ac4ef93bbbb9593ae
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

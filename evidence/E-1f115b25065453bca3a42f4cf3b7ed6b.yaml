@@ -1,0 +1,21 @@
+id: E-1f115b25065453bca3a42f4cf3b7ed6b
+kind: external
+summary: The representing-function criterion concerns a norm of geometric divisors,
+  explaining the mathematical object used in the Brauer mechanism comparison.
+source_ids:
+- S-9bea736556f85c38a1830393383c6a25
+- S-b112708888eb56f6b4bad1d8d4a35fee
+- S-1a5ad11e89425c3c92ce6480e0788aab
+- S-94b152a00f575e8aa6027f5358d95082
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L35 supplies the source-bound
+  C21 -> C22a relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-738810cf756b5287be4cc231be965817
+claim_ids: []

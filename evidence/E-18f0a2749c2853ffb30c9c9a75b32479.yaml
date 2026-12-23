@@ -1,0 +1,13 @@
+id: E-18f0a2749c2853ffb30c9c9a75b32479
+kind: statement
+summary: The initial unbounded-square comparisons were four explicit equations of
+  moderate difficulty. Their coefficients are in the research record.
+source_ids:
+- S-53245432f5f25870ac6d3157208cb2a6
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-37b8b4821653560087e61401a486b875

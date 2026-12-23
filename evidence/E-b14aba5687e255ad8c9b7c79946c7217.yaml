@@ -1,0 +1,25 @@
+id: E-b14aba5687e255ad8c9b7c79946c7217
+kind: external
+summary: The original model is everywhere integrally locally soluble, Br(U)/Br(Q)
+  is cyclic of order 3, and one may choose the 5-adic invariant to cancel all other
+  local values. This establishes only absence of this obstruction, not existence of
+  an integral point.
+source_ids:
+- S-c8dd04c779f45ede8d4bd06708bcfa20
+- S-e8dbdde3712a5a56b5d0ec6dc98bce1b
+- S-91e8f11e4ef0552c954db55bef7403d6
+- S-8d4a0f7bb1805b27ad02ceed4150040d
+- S-4f657465c48959a9b475a4aba8ccc994
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the cancellation
+  consequence of Lemma 8.2 and Proposition 8.3. This evidence reuses the mathematical
+  source family LMU2026 represented by E09 and EL10; it is not an independently observed
+  or independently acquired confirmation of the associated claim. Source-bound arithmetic
+  or logical recombination is a verification/derivation using those equations and
+  does not create an external evidence source.'
+premise_claim_ids:
+- C-751a91f57b04550ab25e559acbc4d49a
+claim_ids:
+- C-1743765cc7ef51598cf4a752a7186bd5

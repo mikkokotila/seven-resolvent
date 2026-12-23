@@ -1,0 +1,14 @@
+id: E-ec6cd22c444f53a59cd4f1df3c960c06
+kind: derivation
+summary: Every prime over 7 in the proposed second tower contains one of the three
+  norm-7 first-field lifts. Its norm divides 343. Its residue field contains a cube
+  root of 2, which excludes cardinalities 7 and 49 via Frobenius. It therefore has
+  norm 343 and equals the principal ideal of that lift, leaving the identity representative.
+source_ids:
+- S-30fe03a9f5235cc89ae861f0232ad78f
+independent: false
+limitations:
+- Needs a formal proof. Other parts of the Cassels–Guy exclusion are independent obligations.
+premise_claim_ids: []
+claim_ids:
+- C-7d7dd37f2ecc5e12b363e36b4f22b6f2

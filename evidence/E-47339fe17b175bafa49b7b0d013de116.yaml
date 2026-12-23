@@ -1,0 +1,13 @@
+id: E-47339fe17b175bafa49b7b0d013de116
+kind: statement
+summary: Exhausting 49 candidate transformations at 114 rules out a method of descent
+  without exhausting solutions.
+source_ids:
+- S-f503ee36ddc1521fa72063647362af19
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-460365eb29a45fdb995e4417f21912e7

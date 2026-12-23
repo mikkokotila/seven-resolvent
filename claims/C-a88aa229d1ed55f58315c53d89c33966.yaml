@@ -1,0 +1,37 @@
+id: C-a88aa229d1ed55f58315c53d89c33966
+class: observed_fact
+statement: Minkowski class bound and ideal norm formulas are the standard theorems
+  used in the written argument. Local power-basis generation invokes the Eisenstein
+  case of Theorem 11.5.
+uncertainty: medium
+evidence_ids:
+- E-5fd6858947845e5e87965fc9b7634a1d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - MIT 18.785 lecture notes 6, 11 and 14
+    observed: {}
+  outcome:
+    name: Minkowski class coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Minkowski class bound and ideal norm formulas are the standard theorems
+        used in the written argument. Local power-basis generation invokes the Eisenstein
+        case of Theorem 11.5.
+  provenance:
+    evidence_ids:
+    - E-5fd6858947845e5e87965fc9b7634a1d
+    source_ids:
+    - S-4d537bbeb61e58359a8320cbcfc31c58
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Lectures 6.10, 11.5, 14.20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

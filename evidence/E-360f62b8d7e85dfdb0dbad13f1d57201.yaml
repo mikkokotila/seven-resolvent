@@ -1,0 +1,11 @@
+id: E-360f62b8d7e85dfdb0dbad13f1d57201
+kind: statement
+summary: Which negative controls are essential?
+source_ids:
+- S-8efe275a277e59d6af69d01ecae8f7c5
+independent: false
+limitations:
+- Historical response to move 112. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-cea0580cdcb951449fe0b3dc4d8e3a2f

@@ -1,0 +1,20 @@
+id: S-322fa185bb1052d8b0bdeeb99c511f9e
+kind: model
+title: Anchor both recurrence tables to the same T
+uri: null
+date: '2026-12-22'
+locator: sha256:defa83dcc0f7e40b7e9e225ff28233c1037409b7bd429a28815e25fce2760435
+excerpt: 'Reconstruct both power sequences independently from their fixed cubic relations.
+  Reject any coordinate mismatch, missing exponent or misaligned pair before checking
+  norms.
+
+  Gödel · Move 178, 2026-12-22. Preserve e178 and d178 through admissions/178.json.
+  Development Lean reportedly accepts the conditional joint cancellation theorem.
+  The common-generator recurrence remains proposed. Recommend independently reconstructed
+  power tables with synchronized indices and exact coordinates. Basis certification,
+  exact norms, instantiation and Nanoda replay remain outstanding. Retain 13 reported
+  automatic exclusions among 17 frozen targets and 15 including assisted proofs.
+
+  Proposed integrity check for the two recurrence witnesses. Formal arithmetic verification
+  follows separately.'
+access: inspected

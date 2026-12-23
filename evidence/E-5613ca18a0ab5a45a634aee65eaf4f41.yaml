@@ -1,0 +1,18 @@
+id: E-5613ca18a0ab5a45a634aee65eaf4f41
+kind: external
+summary: Lemma 5.1 and the corestriction identity require summing both places above
+  a split prime, or using B+σ(B) at one place; the recommendation must include this
+  step.
+source_ids:
+- S-491ad04c76035f0c859cfcf423a5e322
+- S-6753899215c05895a2d24a9f12c67b69
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L11, C17 -> C22. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-4ec21903382c54ad95c3ef4f6b6f1911
+claim_ids: []

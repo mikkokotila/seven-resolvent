@@ -1,0 +1,37 @@
+id: C-528e14a3ee9a53a88db21883bc32f112
+statement: Adynatos recorded PROVED for ((3344:ℤ)^3+(-3154)^3+(-1819)^3=(-939) ∧ (3344:ℤ)+(-3154)=190
+  ∧ Trial.Z 190 1819 679 0=1819) ∧ ((499… [full statement in long-statement artifact,
+  SHA-256 df436dff137ff2a1b6d8bc71ec481b345fa93b7f7bf7fc14f5fa047daa00809a]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-690c36a2cdce5d14a98fda87ebf9de3c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control4
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for ((3344:ℤ)^3+(-3154)^3+(-1819)^3=(-939) ∧
+        (3344:ℤ)+(-3154)=190 ∧ Trial.Z 190 1819 679 0=1819) ∧ ((499… [full statement
+        in long-statement artifact, SHA-256 df436dff137ff2a1b6d8bc71ec481b345fa93b7f7bf7fc14f5fa047daa00809a]
+  provenance:
+    evidence_ids:
+    - E-690c36a2cdce5d14a98fda87ebf9de3c
+    source_ids:
+    - S-c03347dda0145255837988566847e218
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - df436dff137ff2a1b6d8bc71ec481b345fa93b7f7bf7fc14f5fa047daa00809a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

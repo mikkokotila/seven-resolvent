@@ -1,0 +1,21 @@
+id: E-db92e50817df5116887aeeab4acdfae4
+kind: external
+summary: Lyczak, Mitankin and Uppal (2026, section 6) prove everywhere integral local
+  solubility for a*u1^3+a*u2^3−2*b*u3^3=b when a,b are positive coprime integers,
+  a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6).
+source_ids:
+- S-2a3fea85a446566099f1c4d6b0c8bcf0
+- S-af7ada23a962523a915e5c7e1a2b0804
+- S-dbc937a6291454f2a464c6515537f13b
+- S-40b43655052f57c7a72ed2206bf1295e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the local-solubility
+  proof for equation (6.1). This evidence reuses the mathematical source family LMU2026
+  represented by E04, E05 and E06 for the identical coefficient family; it is not
+  an independently observed or independently acquired confirmation of the associated
+  claim.'
+premise_claim_ids: []
+claim_ids:
+- C-8dead62a664954fb95f4a123a375a828

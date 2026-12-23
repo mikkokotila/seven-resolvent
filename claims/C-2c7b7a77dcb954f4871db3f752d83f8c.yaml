@@ -1,0 +1,37 @@
+id: C-2c7b7a77dcb954f4871db3f752d83f8c
+class: observed_fact
+statement: Exploratory equal norm character relation in pure cubic orders for 2 and
+  10 survived a finite sample. Proposed obstruction separates q=17,53 but does not
+  separate 71, which suggested this countercheck.
+uncertainty: medium
+evidence_ids:
+- E-6a53e62088ad5d25b3cd3c9872c331f1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - sampled common norms only
+    observed: {}
+  outcome:
+    name: Transfer experiment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Exploratory equal norm character relation in pure cubic orders for 2 and
+        10 survived a finite sample. Proposed obstruction separates q=17,53 but does
+        not separate 71, which suggested this countercheck.
+  provenance:
+    evidence_ids:
+    - E-6a53e62088ad5d25b3cd3c9872c331f1
+    source_ids:
+    - S-7036cfde27075f3985189776e566c54a
+    derivation:
+      kind: calculated
+      method: finite character checks
+      inputs:
+      - global-cubics/paired.py, evalpair.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

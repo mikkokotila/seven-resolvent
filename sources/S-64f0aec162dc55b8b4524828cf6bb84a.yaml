@@ -1,0 +1,27 @@
+id: S-64f0aec162dc55b8b4524828cf6bb84a
+kind: conversation
+title: Adynatos research history · a18
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T19:29:31.904Z / a18
+excerpt: 'Assistant report a18
+
+  Created [Arithmology/Adynatos](https://github.com/Arithmology/Adynatos) as a private
+  GitHub repository.
+
+
+  The complete project is on `main`, including the engine, theorem catalogue, verified
+  proofs and three-cubes pilot.
+
+
+  All 20 tests passed. Local and remote are synchronized.
+
+  Earlier observations in this exchange
+
+  p92 · I’ll check the workspace instructions and locate `Arithmology/Adynatos`, then
+  bring the engine and verified pilot into the project.
+
+  p93 · The pilot contains an identical copy of the engine. I’ll keep one shared copy,
+  put the pilot under `pilots/three_cubes`, and preserve the original proof exports
+  and checksums.'
+access: inspected

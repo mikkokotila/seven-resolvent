@@ -1,0 +1,11 @@
+id: S-18fac44032f75a398a0afb0806fff031
+kind: reasoning
+title: Affine image merge
+uri: https://github.com/Arithmology/Adynatos/pull/51
+date: null
+locator: cassels/test51.log and cassels/normreg51.log
+excerpt: PR 50 confirmed remote merged again at ten minutes. PR 51 self-approved as
+  disclosed by bit-mis and merged to ffc6bae104b4e050211bc1b3792719ef48d91fcd. The
+  local main tree matches the reviewed tree. No remote CI. Twelve tests passed with
+  no skips including four unrelated maps and 300 matrix checks.
+access: inspected

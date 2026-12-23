@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-c10ca21a853f51a3bfd1c4230e478cf5
+id: C-75ebb1d910e850bf815b45789b1dd865
+statement: The same discovery rules produce additional checked closures on structurally
+  unfamiliar families, with generated reductions present in the source proofs.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The same discovery rules produce additional checked closures on structurally
+        unfamiliar families, with generated reductions present in the source proofs.
+  provenance:
+    evidence_ids:
+    - E-c10ca21a853f51a3bfd1c4230e478cf5
+    source_ids:
+    - S-b225d46d9b2053d6861cda4220306331
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

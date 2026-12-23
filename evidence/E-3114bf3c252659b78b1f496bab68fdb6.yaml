@@ -1,0 +1,16 @@
+id: E-3114bf3c252659b78b1f496bab68fdb6
+kind: derivation
+summary: Freeze engine/paired_forms.py, norm_laws.py, lean/PairLaw.lean, theorems.py
+  in this order before choosing one new coefficient per field law. Select SHA256 of
+  concatenated raw files interpreted as a big endian integer modulo the number of
+  ascending prime choices in each interval. q in [502,850] congruent 8 mod 9, a in
+  [182,400] congruent 5 mod 18. Retain both results without replacement or tuning.
+source_ids:
+- S-13670a495e655f008528314bbb8a2984
+independent: false
+limitations:
+- Prospective deterministic check within two families, not a fully blind study or
+  a guarantee.
+premise_claim_ids: []
+claim_ids:
+- C-672d8455013152c6af6cf0148314913a

@@ -1,0 +1,39 @@
+id: C-2a910acd68815ff3b4cf55e02a053e43
+statement: 'Adynatos recorded PROVED for ∀ s b a : ℤ, 1≤s → 0<a → a≤b → (-1)*b*s*s*s*s
+  + (-2)*a*b*s*s + (6)*a*a*b + (18)=0 → Adynatos.ExactPartition.Cell (⟨[18], (fun
+  _ _ => (-6)), (fun s _ => (2)*s*s), (fun s _ => (1)*s*s*s*s)⟩ : Adynatos.ExactPartition.Form)
+  3 s b'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-236566ad7210520abb42666bebf4e556
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for represented_quartic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ s b a : ℤ, 1≤s → 0<a → a≤b → (-1)*b*s*s*s*s
+        + (-2)*a*b*s*s + (6)*a*a*b + (18)=0 → Adynatos.ExactPartition.Cell (⟨[18],
+        (fun _ _ => (-6)), (fun s _ => (2)*s*s), (fun s _ => (1)*s*s*s*s)⟩ : Adynatos.ExactPartition.Form)
+        3 s b'
+  provenance:
+    evidence_ids:
+    - E-236566ad7210520abb42666bebf4e556
+    source_ids:
+    - S-485e13c3429c5fa7a0bc8da2791de49b
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 87ecff5968667210970e5855a6af41422a6844e44eac43d33ce5a740d63ae66f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-9c9a9fdeceff527eb6c2b32f68d8973e
+class: derived_inference
+statement: All 142 local regression tests in 23 modules passed with zero skips, verified
+  by matching test names to discovery. PR 31 provided no remote CI checks. The module-specific
+  replay, independent Nanoda recheck and mutation test are separate.
+uncertainty: medium
+evidence_ids:
+- E-e98fe3667e875897a3e2132966eb6668
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Base 9c29f8c with PR 31 research files only. No engine package change in PR
+        31.
+    observed: {}
+  outcome:
+    name: Adynatos full regression
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 142 local regression tests in 23 modules passed with zero skips, verified
+        by matching test names to discovery. PR 31 provided no remote CI checks. The
+        module-specific replay, independent Nanoda recheck and mutation test are separate.
+  provenance:
+    evidence_ids:
+    - E-e98fe3667e875897a3e2132966eb6668
+    source_ids:
+    - S-e2629196e61355a694b9bb6251049dd7
+    derivation:
+      kind: calculated
+      method: Compare discovery IDs to individual shard reports
+      inputs:
+      - godel/regression.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

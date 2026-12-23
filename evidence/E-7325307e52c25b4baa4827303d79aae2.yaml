@@ -1,0 +1,16 @@
+id: E-7325307e52c25b4baa4827303d79aae2
+kind: derivation
+summary: The partial Canary connector edition retained 21 supported statements and
+  withheld nine after a complete initial audit and two dependency rechecks. The two
+  Milfoil admissions 64 and 65 included all supported statements exactly once and
+  none of the withheld ones. Original labels, edition ID and full digest verified
+  against the ledger.
+source_ids:
+- S-8209ac3aa90a52e6802ae091a24759de
+independent: false
+limitations:
+- The optional correction round was stopped. No historical priority or independent
+  replication claim.
+premise_claim_ids: []
+claim_ids:
+- C-9044d4b511c65f9094bf8e9e396a3ff7

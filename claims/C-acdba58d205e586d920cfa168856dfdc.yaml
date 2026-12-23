@@ -1,0 +1,48 @@
+id: C-acdba58d205e586d920cfa168856dfdc
+class: derived_inference
+statement: For Sharipov’s (2012) perfect-cuboid reduction, accept a positive rational
+  point of the reduced biquadratic equation as an integer cuboid only after recovering
+  six positive rational edges and face diagonals that satisfy the original four quadratic
+  equations, followed by uniform scaling of all seven lengths, including the rational
+  space diagonal, to clear their denominators.
+uncertainty: medium
+evidence_ids:
+- E-aa829e16288851339ac0544ef5474aae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C3 of RUN-0466761dda574020bf5a94dccecd5ba1
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Sharipov’s (2012) perfect-cuboid reduction, accept a positive rational
+        point of the reduced biquadratic equation as an integer cuboid only after
+        recovering six positive rational edges and face diagonals that satisfy the
+        original four quadratic equations, followed by uniform scaling of all seven
+        lengths, including the rational space diagonal, to clear their denominators.
+  provenance:
+    evidence_ids:
+    - E-aa829e16288851339ac0544ef5474aae
+    source_ids:
+    - S-16946a9b0bc3513dbc1e72b5c038ce99
+    - S-2790415121f15741ab14a4de14cf722e
+    - S-ca923e041b0e5bff86f14695cf3f9cd1
+    - S-8347f027957557c5ab1f3e3014766742
+    - S-e6e95b7a962b5851bd85a6d04a7ff76f
+    - S-35bca77bddf953b4927a10c83733f4fb
+    - S-c1c6303471665007813e682719f7592c
+    - S-9ea85932a4645732af6b862e693f1d6d
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

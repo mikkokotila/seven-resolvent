@@ -1,0 +1,14 @@
+id: E-29dbaf3b500152dbaf8e3dd8195d616f
+kind: statement
+summary: Integrate the signed fixed sum-product adapter in default proof search. Add
+  explicit partial coverage checking, learn reusable local exclusions where sufficient
+  observations are available and reject incomplete trees in negative tests. Re-run
+  the public path and all source-level proofs.
+source_ids:
+- S-473c0c0723eb5c9aa0818332fcce6a15
+independent: false
+limitations:
+- A learned scope cannot be trusted without checking its reuse in context.
+premise_claim_ids: []
+claim_ids:
+- C-d9451292a90b54d99e68fb777d6f051c

@@ -1,0 +1,41 @@
+id: C-fb1e2079a72c59b6b310b2e38982c9fe
+statement: 'Adynatos recorded PROVED for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<22*(3+w)
+  → 21*(3+w)<32*v → 13*u*v*((-((1)*(-1*(3+w))))+u+v)=(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))
+  → 13*u^2*((-((1)*(-1*(3+w))))+2*u)≤(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))
+  → (13*u*((-((1)*(-1*(3+w))))+u))^2+4*13*u*(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))=(13*u*((-((1)*(-1*(3+w))))+u+2*v))^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5ed8bb06775b5ea09406a238a3bd49fa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_chain_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<22*(3+w)
+        → 21*(3+w)<32*v → 13*u*v*((-((1)*(-1*(3+w))))+u+v)=(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))
+        → 13*u^2*((-((1)*(-1*(3+w))))+2*u)≤(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))
+        → (13*u*((-((1)*(-1*(3+w))))+u))^2+4*13*u*(-((1) + (13)*(-1*(3+w))*(-1*(3+w))*(-1*(3+w))))=(13*u*((-((1)*(-1*(3+w))))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-5ed8bb06775b5ea09406a238a3bd49fa
+    source_ids:
+    - S-6ee6b09cf2b45155843761e3f5fe637f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 07940bc78961a7c04d07caa116654d767804337ea4cb4f26804394508cb16dc5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

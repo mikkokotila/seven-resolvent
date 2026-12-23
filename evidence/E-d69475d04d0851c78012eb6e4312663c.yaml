@@ -1,0 +1,16 @@
+id: E-d69475d04d0851c78012eb6e4312663c
+kind: derivation
+summary: We can attempt to replace the supplied maps by discovering two homogeneous
+  linear maps whose norms differ by a nonzero multiple of the input polynomial. A
+  reusable catalogue should supply only arithmetic laws quantified over unrestricted
+  pairs in fields, with no knowledge of the equations, target names, or substitutions.
+  Biased recognition of the known theorem instances must be excluded.
+source_ids:
+- S-4c77015ec9bb5dbc850358f2720bed28
+independent: false
+limitations:
+- The supplied arithmetic lemmas remain substantial background mathematics. A negative
+  search yields no conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-e2eddd7372c158a09000d4ff647ffed0

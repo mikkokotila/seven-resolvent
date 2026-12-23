@@ -1,0 +1,18 @@
+id: E-4b91b5ca7fae5928a703e3c7db9086f3
+kind: external
+summary: Vavilov’s §5.2 displays the three-cube factorization and then describes enumeration
+  by d = x + y, a signed divisor parameter. C3 records the Russian account’s stated
+  parameter, without attributing the full exact-discriminant theorem or its originality
+  to Vavilov.
+source_ids:
+- S-ab1e1e1deed45785ac081d01fbf2851d
+- S-bb9158dee3c55d019b7afc39b8a8bfa5
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. E5 and E7 come from the same
+  Vavilov documentary exposition. C3 concerns what that article presents; E5 does
+  not independently validate Booker’s complete reconstruction criterion.'
+premise_claim_ids: []
+claim_ids:
+- C-448cffb230a75dac915d5a171eee3c6d

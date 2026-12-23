@@ -1,0 +1,38 @@
+id: C-97ac471639845b6a96a1189c3f1088fd
+statement: Canary export cassels carried 28 supported claims and withheld 0 candidates.
+  The source ledger retains 0 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-56568f5e6cfb55f3971990a9125cab48
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · cassels
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export cassels carried 28 supported claims and withheld 0 candidates.
+        The source ledger retains 0 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-56568f5e6cfb55f3971990a9125cab48
+    source_ids:
+    - S-de7f128239d65cdf9d20d9c367bed7c0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-4725a5275a4d4f6095be774c15807fbc / 8ff64345d8e1464ade34eba84b589313d04f9cc3ae7c46cad6644a298c9c30cf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

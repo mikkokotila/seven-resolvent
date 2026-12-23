@@ -1,0 +1,22 @@
+id: S-30772304b0395b05b0e1ae0e77caf60b
+kind: model
+title: C07 identifies a checkable limit on resolution
+uri: null
+date: '2026-12-21'
+locator: sha256:9959fc46f2ba35e544349e8f4009df84bbdc3c90872dfd126177c2dcee710041
+excerpt: 'C07 identifies an explicitly listed Duplicator family as a finite certificate
+  excluding every resolution refutation of a fixed formula within width k. C04 supplies
+  the reported exclusion theorem.
+
+  Adynatos move 32, Gödel phase, 2026-12-21. Canary review RUN-b22e748fa8bc4f6f95835ee78132f83f,
+  SHA-256 1fd011ac93cec6f154071d3727e9f078442664d1afdf2b3e640861a31a191431. The eleven
+  supplied scoped findings and original envelope references are preserved in adynatos/evidence-32.md.
+  C05, C12 and C13 are withheld. C07 most directly identifies a finite checkable certificate
+  excluding every resolution refutation within a specified width bound. C02–C04 supply
+  its reported foundation. No certificate implementation, independent verification
+  or axiomatic independence claim follows. All seven original integer goals remain
+  UNKNOWN.
+
+  The supplied Canary review connects the finite witness conditions to a universal
+  exclusion within the specified proof method. No concrete witness was checked here.'
+access: inspected

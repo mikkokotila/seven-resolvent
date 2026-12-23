@@ -1,0 +1,19 @@
+id: E-ef486934325e5213ba755617cc3e3d4e
+kind: external
+summary: Example 5.5 proves strictness in a small residue field and warns against
+  dropping the size hypothesis for equality.
+source_ids:
+- S-ced8ff7a2c735e93acf87e4f2a8ee2ca
+- S-ced190d7ba8856b282a79c8b361c0627
+- S-7700539798445ac1a5d983b2c72cb5b1
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. This is Keating''s own strictness
+  counterexample in Example 5.5, within the same acquired manuscript as the bound.
+  It is important adverse context for equality, not independent evidence against the
+  containment or a separate study.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-8014609bba005f4fa16ffe211aa5dcd4

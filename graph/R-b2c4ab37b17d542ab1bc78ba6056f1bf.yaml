@@ -1,0 +1,12 @@
+id: R-b2c4ab37b17d542ab1bc78ba6056f1bf
+from: C-d958c70559d75ccda76712f656ef29c1
+to: C-20352bcfd1645d968455e3a96e62cb2f
+reason: This per-statement verdict is one of the 26 entries in the reported first
+  corrected audit.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d4aa1220363c525491a6bdac57ab521c
+- E-f1fd7160744b5b94b2f81ce8ef8685a8
+state: active

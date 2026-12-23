@@ -1,0 +1,41 @@
+id: C-250770db8600565793b9c32f58559818
+class: observed_fact
+statement: PR 47 at 56f5742e5f8850b67c6b66779d7e3e825a845775 proves product discriminants
+  for rational relative trace and integral column replacement. All-signature bounds
+  48550,10486,305 and four supplied changes to the first grid give 599. The 17,53
+  original exclusions now require a linked tower and coverage through ideal norm 599.
+uncertainty: medium
+evidence_ids:
+- E-efb23f389e2e5ca8b3dbf4fc28f04bff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Seven Lean statements with two exports checked by Nanoda, 71938 declarations
+        each, 5+5 green tests.
+    observed: {}
+  outcome:
+    name: Verified tower estimates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 47 at 56f5742e5f8850b67c6b66779d7e3e825a845775 proves product discriminants
+        for rational relative trace and integral column replacement. All-signature
+        bounds 48550,10486,305 and four supplied changes to the first grid give 599.
+        The 17,53 original exclusions now require a linked tower and coverage through
+        ideal norm 599.
+  provenance:
+    evidence_ids:
+    - E-efb23f389e2e5ca8b3dbf4fc28f04bff
+    source_ids:
+    - S-bcd8efe3f3c555c3849fa9122dee6305
+    derivation:
+      kind: calculated
+      method: Compile statements and recheck exports.
+      inputs:
+      - local-norm/tower/audit.json, tower.rechecked, tower47.log, t47.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

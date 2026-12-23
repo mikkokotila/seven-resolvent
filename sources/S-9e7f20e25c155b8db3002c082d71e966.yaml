@@ -1,0 +1,13 @@
+id: S-9e7f20e25c155b8db3002c082d71e966
+kind: conversation
+title: Frame design
+uri: null
+date: null
+locator: Prospective discovery experiment after a1fe564
+excerpt: Discover polynomial frames by restricting the input to small integral affine
+  hyperplanes and grouping the restrictions that collapse to the same univariate polynomial
+  in a discovered parameter. Recover a common sum by solving a linear relation, then
+  check the full product identity from the original polynomial. Use a growth bound
+  on nonzero integer factors for a global refutation, and test the surviving unrestricted
+  region when growth fails.
+access: inspected

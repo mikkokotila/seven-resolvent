@@ -1,0 +1,12 @@
+id: E-4c654acc3e3a51f186d5ae90e1c5b902
+kind: external
+summary: 'feat: certify simultaneous prime lifts in linked number fields (#45)'
+source_ids:
+- S-3e99baf3d3835b2ebae930160b08e06d
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-ae702300cac65593807ac3114391c3d3

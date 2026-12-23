@@ -1,0 +1,13 @@
+id: E-473cbb151cf9505fadc19b0827670b91
+kind: statement
+summary: The pilot excluded 546 of 588 tested pair sums. Every selected fixed-pair
+  case closed without a bound on the third base.
+source_ids:
+- S-7a08b71d70ba50d7a33123e559937b41
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-6715d1684f8e5969b8522db40218f09f

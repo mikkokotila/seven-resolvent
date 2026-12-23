@@ -1,0 +1,10 @@
+id: S-5b0bdc84547950b1895aede1a343fc08
+kind: reasoning
+title: Projection proof
+uri: null
+date: null
+locator: research/known_cubics/cassels.md
+excerpt: Original reduction uses y=2+5h, h=1+2j, x=z+3k. For the first adjugate (r,s,t),
+  -7r+3s+18t=2 and t=1+2(80j²+121j+46) imply a direct Bezout witness. Check the joint
+  character from equal norms on all h,k,z modulo 9.
+access: inspected

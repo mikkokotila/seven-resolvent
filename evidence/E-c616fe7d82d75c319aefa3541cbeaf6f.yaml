@@ -1,0 +1,13 @@
+id: E-c616fe7d82d75c319aefa3541cbeaf6f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit75","pair2_6","PROVED","idealCoverage_9_4_24794911296"],["audit79","pair2_6","PROVED","idealCoverage_9_4_24794911296"],["audit152","pair2_6","PROVED","idealCoverage_9_4_24794911296"]]
+source_ids:
+- S-56bf02b8aa4952c99b801ef98c2f82d5
+- S-7d3e934fb78654cd938a5e460e308781
+- S-ea03b6a04b0151419f026e577a88b863
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-2675ce50ce635de9a8d8933e06d83c1e

@@ -1,0 +1,11 @@
+id: R-895ff3a8e0e65afa9a508d73aaf0d24c
+from: C-f8c835a74b325888a2270ab936e71f59
+to: C-da190b559af55e44a46ce17c2e1968ad
+type: dependency
+spec: structural:strong:outward
+reason: The resolution half of the same-formula proof-system comparison is Theorem
+  5.7’s exponential lower bound.
+uncertainty: medium
+evidence_ids:
+- E-935c6bd5996d5f848e4cbcfeedc19b3b
+state: active

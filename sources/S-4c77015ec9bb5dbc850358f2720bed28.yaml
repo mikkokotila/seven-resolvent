@@ -1,0 +1,12 @@
+id: S-4c77015ec9bb5dbc850358f2720bed28
+kind: reasoning
+title: Common-norm discovery
+uri: null
+date: null
+locator: lean/PairedNorm.lean and research/known_cubics/SurfaceReduction.lean
+excerpt: We can attempt to replace the supplied maps by discovering two homogeneous
+  linear maps whose norms differ by a nonzero multiple of the input polynomial. A
+  reusable catalogue should supply only arithmetic laws quantified over unrestricted
+  pairs in fields, with no knowledge of the equations, target names, or substitutions.
+  Biased recognition of the known theorem instances must be excluded.
+access: inspected

@@ -1,0 +1,35 @@
+id: C-104dfe7bd04f549081fb3cd5a2c7916b
+class: derived_inference
+statement: For coprime integers a,b, (at−1)(bt−1) has a root modulo every positive
+  m. The four test polynomials all pass. For P neither factor has a root modulo 6
+  but t=5 works for their product.
+uncertainty: medium
+evidence_ids:
+- E-fcf58a57e63951a79831814eaa18b3fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proof by lifting with Bezout and induction on m.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For coprime integers a,b, (at−1)(bt−1) has a root modulo every positive
+        m. The four test polynomials all pass. For P neither factor has a root modulo
+        6 but t=5 works for their product.
+  provenance:
+    evidence_ids:
+    - E-fcf58a57e63951a79831814eaa18b3fd
+    source_ids:
+    - S-16780241c10557269b4607782c4c2b07
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

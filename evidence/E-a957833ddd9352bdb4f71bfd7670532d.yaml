@@ -1,0 +1,41 @@
+id: E-a957833ddd9352bdb4f71bfd7670532d
+kind: external
+summary: For X:x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0 with prime q≡8 (mod 9), Lyczak, Mitankin
+  and Uppal (2026, Propositions 8.8–8.9 and Corollary 8.10) report the local-invariant
+  vector (inv_3 B′,inv_5 B′,inv_v B′ for v≠3,5)=(1/3,1/3,0) on adeles whose primitive
+  5-adic coordinates satisfy x0≡0 and x1≠0 (mod 5), for their section 8.2 representative
+  B′=Cor_{Q(ω)/Q}B constructed by Table 2 with α^3=2, γ^3=2/5, β=α*γ, ε∈O_{Q(β)},
+  N_{Q(β)/Q}(ε)=−5*q and η=1; ω is fixed primitive and symbol index i denotes i/3
+  in Q/Z.
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-cc3377bd3e845e10b4456c2282310c5d
+- S-6407cf393f63597d92d24d67f1f1f339
+- S-83f1ee649535506c9cdae70b8c59d6bd
+- S-9c998be428c65949b8f0e50f508be921
+- S-63c9ccabae4f5f97b94af31de1a1f289
+- S-822243e9dd425e6887d38c555dd4ac2a
+- S-3410cacc60a75d438207c5236c31d6c0
+- S-c773a1e1049554ba9a457d135ad4ef66
+- S-2f42bbdcddda593ab2eabdc3079d4fc9
+- S-a313ac6eb56f500bb39bb8f62190aefd
+- S-467622783f1d516d92cc48f9a85048b8
+- S-1265e633a01d55f18c3823674be73bb6
+- S-4afed80e035f548baa1052e23197ea61
+- S-71c5e4b649665adb9bab0ff2dee525b3
+- S-63abe6edf9995b21a182ffa49b453e97
+- S-491ad04c76035f0c859cfcf423a5e322
+- S-4909ed302fea5fc592d2b230ec316e50
+- S-ea3041396bd1562a82ddb31e05827e82
+- S-44f4da858be955b59bcf2ada4b539675
+- S-7aeb2ff0c1ee5116b2804da5f2e86ea1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Propositions 8.8–8.9
+  for X_{2,5,q}. This evidence reuses the mathematical source family LMU2026 represented
+  by E07, E08, EL05, EL19 and EL25; it is not an independently observed or independently
+  acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-0ff7c7ddf4f55ea1ba5a514864f05a9e

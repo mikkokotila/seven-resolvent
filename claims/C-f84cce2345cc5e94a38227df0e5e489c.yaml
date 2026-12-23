@@ -1,0 +1,36 @@
+id: C-f84cce2345cc5e94a38227df0e5e489c
+statement: Research report a65 · The initial cubic comparison closed eight of seventeen
+  targets and missed all seven closely weighted cubics, Selmer and Fermat.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f356c82fdfb95239823f1bdd88480e56
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a65
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a65 · The initial cubic comparison closed eight of seventeen
+        targets and missed all seven closely weighted cubics, Selmer and Fermat.
+  provenance:
+    evidence_ids:
+    - E-f356c82fdfb95239823f1bdd88480e56
+    source_ids:
+    - S-f36945b20cd85c898add1426621702e9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T14:33:05.253Z / a65
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

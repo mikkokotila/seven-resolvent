@@ -1,0 +1,13 @@
+id: E-e29843047be65f9791486803641858fa
+kind: statement
+summary: Published non-draft PR 31 as mikkokotila, 15b7e09 on 9c29f8c. Validate against
+  an intentionally wrong rational witness in a temporary copy and verify the proof
+  and open goal manifests before merge.
+source_ids:
+- S-d457839fcf3c526aa350bba3449bf99d
+independent: false
+limitations:
+- Automatic method choice remains unimplemented. Tests underway.
+premise_claim_ids: []
+claim_ids:
+- C-ad5feb8b36ca5e6ab07dafd03261e30e

@@ -1,0 +1,36 @@
+id: C-0170b96737dc5d7ea85e2d38fe3710b2
+statement: Research report a22 · Combining Adynatos and Grind closed 16 of 16 sample
+  problems versus 14 and 8 separately. Four false controls remained unproved.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-023b886b3e9258b284ee2c54548da757
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a22 · Combining Adynatos and Grind closed 16 of 16 sample
+        problems versus 14 and 8 separately. Four false controls remained unproved.
+  provenance:
+    evidence_ids:
+    - E-023b886b3e9258b284ee2c54548da757
+    source_ids:
+    - S-4463884d8b1454c2bc817aacb084775f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T22:05:16.235Z / a22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

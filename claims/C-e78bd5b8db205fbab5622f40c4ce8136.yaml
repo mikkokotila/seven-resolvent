@@ -1,0 +1,36 @@
+id: C-e78bd5b8db205fbab5622f40c4ce8136
+statement: 'Adynatos b8e2862 · feat: certify coverage by bounded prime ideal classes
+  (#42)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-97992d0cdc445de882ad4482fd9db3f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos b8e2862 · feat: certify coverage by bounded prime ideal classes
+        (#42)'
+  provenance:
+    evidence_ids:
+    - E-97992d0cdc445de882ad4482fd9db3f6
+    source_ids:
+    - S-11c9a9dad7f5561d868839031ebc542a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - b8e286282bdc6b58bc104279b1ede636976afe74
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-08c62d26f9d15db5b2c6714233987aa3
+statement: Milfoil guidance at move 86 — Retain a separate proof that every admissible
+  source candidate reaches a certified exclusion or an explicit remainder. An unbounded
+  interval can pass every arithmetic check while leaving other unbounded regions untouched.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-75b75831ad835afba98915218f1df1e8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 86. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · An unbounded exclusion still needs a coverage proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 86 — Retain a separate proof that every admissible
+        source candidate reaches a certified exclusion or an explicit remainder. An
+        unbounded interval can pass every arithmetic check while leaving other unbounded
+        regions untouched.
+  provenance:
+    evidence_ids:
+    - E-75b75831ad835afba98915218f1df1e8
+    source_ids:
+    - S-27a7c868e9b658c19e7949be751170e8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:548b722529c722356c15581bcbe5bed3db1a57ae360ee02fd4a763a68ba4d192
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

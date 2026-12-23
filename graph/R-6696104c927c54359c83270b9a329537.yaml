@@ -1,0 +1,11 @@
+id: R-6696104c927c54359c83270b9a329537
+from: C-9aa6047f8bda559881176856754c6cd8
+to: C-4e4a21278e8f5b15ac2afc11b3ed4344
+type: dependency
+spec: structural:strong:outward
+reason: The exact coefficients of the two source linear forms show why neither form
+  can vanish at a nontrivial rational point.
+uncertainty: medium
+evidence_ids:
+- E-25e4075a37f05d8391e21da7605491ff
+state: active

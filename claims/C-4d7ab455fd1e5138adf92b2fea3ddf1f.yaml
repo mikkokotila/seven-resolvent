@@ -1,0 +1,47 @@
+id: C-4d7ab455fd1e5138adf92b2fea3ddf1f
+class: derived_inference
+statement: Booker’s (2019, arXiv:1903.04284v2, §1, PDF pp. 1–2, equation (3)) three-integer-cubes
+  reduction excludes a fixed candidate (d, z) whenever D = 3(4q − d²) is not a nonnegative
+  integer square, where N = k − z³ ≠ 0, d > 0 is the candidate |x + y| dividing |N|,
+  q = |N|/d is the exact quotient for that same d, and 3t² − 3dt + d² − q = 0 is the
+  quadratic in t = |x| after ordering |x| ≥ |y|.
+uncertainty: medium
+evidence_ids:
+- E-20df2cd562a05e8dacba25fd6ed1cf36
+- E-33f924dd97c55d2689e665263bed8510
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C1 of RUN-734f1ab2487a46709f3d307d7cef49c4
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Booker’s (2019, arXiv:1903.04284v2, §1, PDF pp. 1–2, equation (3)) three-integer-cubes
+        reduction excludes a fixed candidate (d, z) whenever D = 3(4q − d²) is not
+        a nonnegative integer square, where N = k − z³ ≠ 0, d > 0 is the candidate
+        |x + y| dividing |N|, q = |N|/d is the exact quotient for that same d, and
+        3t² − 3dt + d² − q = 0 is the quadratic in t = |x| after ordering |x| ≥ |y|.
+  provenance:
+    evidence_ids:
+    - E-33f924dd97c55d2689e665263bed8510
+    - E-20df2cd562a05e8dacba25fd6ed1cf36
+    source_ids:
+    - S-411c970c6cfc50e5a53662f13960b656
+    - S-33616737f869500a84f5f16497fe7162
+    - S-2d86060fe35458c580b3d2160de18ae2
+    - S-6daa024103935242bcf71870abf2c871
+    - S-c767a0b5e9f355b5b4757bf0b3c0f48a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

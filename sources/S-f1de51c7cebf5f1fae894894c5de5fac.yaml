@@ -1,0 +1,21 @@
+id: S-f1de51c7cebf5f1fae894894c5de5fac
+kind: model
+title: The literature review leaves all seven integer cases open
+uri: null
+date: '2026-12-21'
+locator: sha256:09ed22e7bdb4a8276fb521381e861594ccdb253f0149366d10b3f38d263e1311
+excerpt: 'For each target, seek an integer witness or an exhaustive proof that identifies
+  exactly where denominator one is essential.
+
+  Adynatos move 06, admitted 2026-12-21. The supplied Canary arithmetic partial edition
+  is indexed as canary_arithmetic_06 in adynatos/evidence-06.md, with exact envelopes
+  retained by reference to RUN-5fb645e08f7b40fbb63b07675e5d2f27. C05 reports a rational
+  exclusion for Iskovskikh’s equation. C14 excludes the integral Brauer–Manin obstruction
+  under its stated hypotheses, and C18 leaves integer existence unresolved. Earlier
+  evidence files remain unchanged. The seven targets 114, 390, 627, 633, 732, 921
+  and 975 remain open at denominator one. The move 05 acceptance rule remains a proposal.
+  No independent verification was performed.
+
+  The supplied Canary claims separate a rational exclusion from the different conclusions
+  available for three cubes. Each branch retains its original arithmetic domain.'
+access: inspected

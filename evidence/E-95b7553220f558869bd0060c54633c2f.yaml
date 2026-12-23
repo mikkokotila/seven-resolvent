@@ -1,0 +1,12 @@
+id: E-95b7553220f558869bd0060c54633c2f
+kind: external
+summary: 'feat: certify finite precision limits for cubic characters (#50)'
+source_ids:
+- S-43700bf41c4058a6b0fd7592ee7bbbfa
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-66a67db3859d58da815b1e98ee64ff11

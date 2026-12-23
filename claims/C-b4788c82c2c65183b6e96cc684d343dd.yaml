@@ -1,0 +1,36 @@
+id: C-b4788c82c2c65183b6e96cc684d343dd
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+y^3+z^3=116 → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2a3498b6be3d5391a209c8f49612cc5b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for representedSum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+y^3+z^3=116 → False)'
+  provenance:
+    evidence_ids:
+    - E-2a3498b6be3d5391a209c8f49612cc5b
+    source_ids:
+    - S-6390e4ea409c56eca67df4c8a6717326
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ba59e4e2b77ca3094ba45d1a2eba4d659419ef6c1a535232a5a794bb150f534c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

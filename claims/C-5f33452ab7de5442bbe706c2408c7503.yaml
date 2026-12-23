@@ -1,0 +1,43 @@
+id: C-5f33452ab7de5442bbe706c2408c7503
+class: observed_fact
+statement: Lean compiled singleLeft and singleRight. For all primes greater than 5
+  and all specified roots, both smaller orders have a generator of norm p with the
+  required evaluation. The order search found identity and -1+3w-w². Lean verified
+  the covering matrices and rejected deletion of the latter multiplier. A second generated
+  example passes from cube root 2 to its square in the index-two order.
+uncertainty: medium
+evidence_ids:
+- E-84d134d84a9255e5a4966e1b2c695505
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Under the specified bases only. Scratch verification.
+    observed: {}
+  outcome:
+    name: Field generators
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled singleLeft and singleRight. For all primes greater than
+        5 and all specified roots, both smaller orders have a generator of norm p
+        with the required evaluation. The order search found identity and -1+3w-w².
+        Lean verified the covering matrices and rejected deletion of the latter multiplier.
+        A second generated example passes from cube root 2 to its square in the index-two
+        order.
+  provenance:
+    evidence_ids:
+    - E-84d134d84a9255e5a4966e1b2c695505
+    source_ids:
+    - S-24f5240cd97056acbc3fcf70b756d3d7
+    derivation:
+      kind: calculated
+      method: Generate and verify norm-preserving matrix certificates plus signed
+        prime generator proof
+      inputs:
+      - local-norm/SingleFields.lean, UnitProofs.lean, MissingUnit.log and engine/order_units.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

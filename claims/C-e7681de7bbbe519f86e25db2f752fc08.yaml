@@ -1,0 +1,35 @@
+id: C-e7681de7bbbe519f86e25db2f752fc08
+class: derived_inference
+statement: For q=2r+1 and cubic norm M, interpolate M(x+qy)-M(x)=q*((r+1)*M(x+y)+r*M(x-y)-q*M(x)+(q²-1)*M(y)).
+  Evaluate at integral x,y in both projections separately, with the same x,y.
+uncertainty: medium
+evidence_ids:
+- E-49cc7e14429851cdbf505ae0cc48e014
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Odd q including 9.
+    observed: {}
+  outcome:
+    name: Relative precision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For q=2r+1 and cubic norm M, interpolate M(x+qy)-M(x)=q*((r+1)*M(x+y)+r*M(x-y)-q*M(x)+(q²-1)*M(y)).
+        Evaluate at integral x,y in both projections separately, with the same x,y.
+  provenance:
+    evidence_ids:
+    - E-49cc7e14429851cdbf505ae0cc48e014
+    source_ids:
+    - S-a8a248140b8c57bbbe34ddc64bc748f9
+    derivation:
+      kind: calculated
+      method: Homogeneity and cubic expansion
+      inputs:
+      - cassels/LocalFiltration.lean and local-norm/Cassels-precision.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

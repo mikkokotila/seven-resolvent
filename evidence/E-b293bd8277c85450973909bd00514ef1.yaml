@@ -1,0 +1,13 @@
+id: E-b293bd8277c85450973909bd00514ef1
+kind: derivation
+summary: Scratch Lean checked a generic residue map extension using a common denominator
+  and its application to a relative power basis with discriminant nonzero in the residue
+  field.
+source_ids:
+- S-37d084dbf049539f81d8908e7766c4e9
+independent: false
+limitations:
+- No existence yet of the prescribed order evaluation. No new ideal lift claimed.
+premise_claim_ids: []
+claim_ids:
+- C-534e7198c821550e99f65c0d1dba5e59

@@ -1,0 +1,12 @@
+id: E-9076f0df3bd251999204ea99adaacd54
+kind: external
+summary: 'feat: discover integral norm descents and transport power obstructions (#41)'
+source_ids:
+- S-f6d141cf4e7b5c4fad690324b99666fb
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-1c874a8a145154ed9dba8ca8527ca586

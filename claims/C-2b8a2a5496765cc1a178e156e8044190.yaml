@@ -1,0 +1,38 @@
+id: C-2b8a2a5496765cc1a178e156e8044190
+class: derived_inference
+statement: Pisolkar’s acquired 2008 manuscript, Example 3.2 discussion, p. 8, states
+  that the congruence N_K/Qp(alpha)=1 modulo p^(m+1) can fail for units that are not
+  p-primary, even when K=Q_p(zeta_(p^m)) and m>=1.
+uncertainty: medium
+evidence_ids:
+- E-f77eddc7b5a95be582a1570ac0dffbc0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C21 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C21
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pisolkar’s acquired 2008 manuscript, Example 3.2 discussion, p. 8, states
+        that the congruence N_K/Qp(alpha)=1 modulo p^(m+1) can fail for units that
+        are not p-primary, even when K=Q_p(zeta_(p^m)) and m>=1.
+  provenance:
+    evidence_ids:
+    - E-f77eddc7b5a95be582a1570ac0dffbc0
+    source_ids:
+    - S-c4608361e6b053cc95848dbca2e6109d
+    - S-5f64abd946c85c6da9c5f620d8a905fc
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

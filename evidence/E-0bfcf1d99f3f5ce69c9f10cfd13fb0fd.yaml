@@ -1,0 +1,19 @@
+id: E-0bfcf1d99f3f5ce69c9f10cfd13fb0fd
+kind: external
+summary: For X:x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0 with prime q≡8 (mod 9), Lyczak, Mitankin
+  and Uppal (2026, Lemma 8.7) choose an integral ε in Q(β), β^3=4/5, of norm −5*q
+  that is a unit away from 5 and q, using degree-one prime ideals and the trivial
+  class group of Q(β).
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-cc3377bd3e845e10b4456c2282310c5d
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Lemma 8.7 for the
+  fixed cubic norm field and X_{2,5,q}. This evidence reuses the mathematical source
+  family LMU2026 represented by E11 and EL05; it is not an independently observed
+  or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-556180865fd751c4bd9c34f720c89937

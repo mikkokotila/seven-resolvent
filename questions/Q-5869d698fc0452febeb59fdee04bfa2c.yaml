@@ -1,0 +1,21 @@
+id: Q-5869d698fc0452febeb59fdee04bfa2c
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/refutation/full/audit.json?
+claim_ids:
+- C-884b3376385c5ebea069adc7d5a03d63
+- C-0fa77dab04205be4882b89c4a5865770
+- C-e1df110f9c2258f8a84181fa00489c97
+- C-b08b2492729b53faa6db0658c3d9e3e8
+- C-3ffed23c01f655559ba41a3343e15cc0
+- C-c99777aa9ea35f5aab76d895ca27bb6a
+- C-3fd4446713bc55d6a76d1ca3ce4338c8
+- C-b69d7d1fe0bc5283adc51522f6f4fde1
+- C-48546a6dbea95fb69c8f7a8138be813d
+- C-85158362838a57538968802e6fdc6f04
+- C-f8eb734a701253ed99943fb2ce3c2ee2
+- C-7403c31ee31d5c8b92774b77be61b92a
+- C-225d695f3ba35f48b5af199312e7f725
+- C-f07cf04f28d454cc927fa07297ae5119
+- C-08d74d70a6d852b9b6e99854dbd5ce03
+- C-666dd6af7ae45803b79deda5323c9258
+- C-c47937bae51d5d83a007991a8cd0adff
+state: open

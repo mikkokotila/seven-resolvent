@@ -1,0 +1,22 @@
+id: E-7e28ba47421e597abdf908416f7a2e29
+kind: external
+summary: The nonzero invariant sum violates the zero-sum condition required of a global
+  rational point.
+source_ids:
+- S-929a9bb62f1c56f588685463329a4a80
+- S-9a470bc94f395f3fb3c22220c740fcd1
+- S-5b44cbdf63f25990b11bbe6551c0bbb2
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L16 supplies the source-bound
+  C16 -> C17 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-250cf4cf0ecf59cea08837b40f739ea2
+- C-8fb3093bf50e52b98f05ad7f5079ac5a
+claim_ids: []

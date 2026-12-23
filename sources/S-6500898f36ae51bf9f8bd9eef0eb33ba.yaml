@@ -1,0 +1,20 @@
+id: S-6500898f36ae51bf9f8bd9eef0eb33ba
+kind: model
+title: The strongest negative test targets the missing digit at 3
+uri: null
+date: '2026-12-22'
+locator: sha256:d3dc4467a72ebe18692546e4e70a638328280e7dae24aea0e6295334787384da
+excerpt: 'I recommend the false lifted digit without the ramification guard. It challenges
+  principal vanishing directly while retaining the intended ZMod 3 character domain.
+
+  Gödel · Move 143, 2026-12-22. Preserve e143 and d143 through admissions/143.json.
+  Generic projected-generator relations, principal vanishing for the two specified
+  cubic extensions and the resulting disjunction reportedly compile in Lean. Explicit
+  towers, class coverage, simultaneous lifting and independent replay remain outstanding.
+  Prioritize the missing-ramification negative control. Retain 13 reported engine
+  proofs among 17 frozen targets, q=71 as the obstruction control and all seven original
+  denominator-one goals as UNKNOWN.
+
+  Proposed failure control for the principal relation reported in e143. The middle
+  implication is the critical proof obligation.'
+access: inspected

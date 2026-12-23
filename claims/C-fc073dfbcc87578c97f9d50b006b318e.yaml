@@ -1,0 +1,37 @@
+id: C-fc073dfbcc87578c97f9d50b006b318e
+statement: Milfoil guidance at move 205 — Use one concealed cubic that independently
+  requires a new substitution within the frozen search grammar. The six proposed exclusions
+  remain provisional until replay and provenance checks succeed.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f7455387d26f54498e0427accd9a94b2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 205. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Test transfer on a cubic that defeats every supplied map
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 205 — Use one concealed cubic that independently
+        requires a new substitution within the frozen search grammar. The six proposed
+        exclusions remain provisional until replay and provenance checks succeed.
+  provenance:
+    evidence_ids:
+    - E-f7455387d26f54498e0427accd9a94b2
+    source_ids:
+    - S-d825624c6aa55c269fd0d9e397bec694
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:5bcd895b68a62d0825f274b874d50e2a56b7a8471cf9f129d56314df2bd230c0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

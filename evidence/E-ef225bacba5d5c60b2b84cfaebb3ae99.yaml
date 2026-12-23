@@ -1,0 +1,25 @@
+id: E-ef225bacba5d5c60b2b84cfaebb3ae99
+kind: external
+summary: H renames the source's subgroup N, not the norm operator. Monge assumes local
+  K with finite residue field; H is closed of finite index and H O_K^*=K^*, so it
+  represents a totally ramified abelian class field. The unit filtration is U_0=O_K^*
+  and U_u=1+p_K^u for u>=1. The setup gives surjective nu_u with kernel H U_(u+1).
+  The source identifies V_u as an F_p-vector space for positive breaks and treats
+  the tame nu_0 condition separately. No vector-space structure at u=0 is inferred.
+source_ids:
+- S-d783c46509835497a314b7f13efef0c8
+- S-9323fd5a1f20524f81ca5d736b811431
+- S-e802a74942c0511592f5627a036968b7
+- S-fcaeb867efd15ff885e3d2cae8d3d753
+- S-be41642bc6fc5919be825641f972a82d
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-3c9f48b1985c56998868a0e011ea23cc

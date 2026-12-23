@@ -1,0 +1,43 @@
+id: C-3d511f6a6ccd5487b1f23366efd54e6b
+class: derived_inference
+statement: The complete divisor sweep from 2 through 29 identifies only 11 dividing
+  11 and 29 dividing 29. Both coefficients have remainder two modulo three. Z3 supports
+  3∤p−1 for every integer p≡2 modulo three.
+uncertainty: medium
+evidence_ids:
+- E-e8b6f8bc33cb5e4a930cb8f2f73da13e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"multiplier":1,"symbols":32,"width":1}
+      - controls={"modulus":{"count":28,"start":2,"step":1}}
+      - hypotheses={"b11":{"word":11},"b29":{"word":29}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The complete divisor sweep from 2 through 29 identifies only 11 dividing
+        11 and 29 dividing 29. Both coefficients have remainder two modulo three.
+        Z3 supports 3∤p−1 for every integer p≡2 modulo three.
+  provenance:
+    evidence_ids:
+    - E-e8b6f8bc33cb5e4a930cb8f2f73da13e
+    source_ids:
+    - S-c566ba8e8685599489334dc15137aa4b
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"multiplier":1,"symbols":32,"width":1}
+      - controls = {"modulus":{"count":28,"start":2,"step":1}}
+      - hypotheses = {"b11":{"word":11},"b29":{"word":29}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

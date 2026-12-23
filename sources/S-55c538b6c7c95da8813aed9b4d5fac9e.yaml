@@ -1,0 +1,11 @@
+id: S-55c538b6c7c95da8813aed9b4d5fac9e
+kind: reasoning
+title: First joint replay
+uri: null
+date: null
+locator: godel/combined/audit.json
+excerpt: A single Adynatos replay from the research worktree at base 9c29f8c generated
+  the exact division proof and passed Lean, Nanoda and recheck.py for 11 roots and
+  7836 declarations. Seven Boundary, DenseFailure and ObserverResult conjunctions.
+  Four controls for 3, 6, 4 and growth.
+access: inspected

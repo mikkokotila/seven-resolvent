@@ -1,0 +1,37 @@
+id: C-a96375edadac5751931915bd9614a75b
+class: decision
+statement: Implement the signed quotient argument for all integer pairs on each chosen
+  z, with machine checked same-slice separation. Challenge on genuinely represented
+  controls. Run the full repository suite.
+uncertainty: medium
+evidence_ids:
+- E-2d3a076bace95a31af781d5482c7840e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only after proving each implication may we call a slice excluded.
+    observed: {}
+  outcome:
+    name: Next proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Implement the signed quotient argument for all integer pairs on each chosen
+        z, with machine checked same-slice separation. Challenge on genuinely represented
+        controls. Run the full repository suite.
+  provenance:
+    evidence_ids:
+    - E-2d3a076bace95a31af781d5482c7840e
+    source_ids:
+    - S-8c15b200972c56f59afc448513143d78
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/38.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

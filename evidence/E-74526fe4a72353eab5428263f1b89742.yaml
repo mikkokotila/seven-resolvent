@@ -1,0 +1,13 @@
+id: E-74526fe4a72353eab5428263f1b89742
+kind: derivation
+summary: Imposing gcd of the three adjugate coefficients of the d=2 element a power
+  of 2 gave no violation on 36,030 common norms up to coordinate bound 52. This is
+  automatic for alpha*(X-alpha) since the adjugate has a coefficient 2 up to sign.
+source_ids:
+- S-a29b3bd129525f57b277fd12ce2a57e0
+independent: false
+limitations:
+- Necessary hypothesis under study. No proof of sufficiency.
+premise_claim_ids: []
+claim_ids:
+- C-8d3ebd16adb75e7898e74308d3ba41fa

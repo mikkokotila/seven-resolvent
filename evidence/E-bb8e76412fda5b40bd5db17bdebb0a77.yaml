@@ -1,0 +1,19 @@
+id: E-bb8e76412fda5b40bd5db17bdebb0a77
+kind: statement
+summary: 'Source fidelity: Proposition 3.3 establishes exactly the forced-divisibility
+  endpoint under the specified full fundamental-unit orbit and norm-generator hypotheses.
+  Section 3 fixes the odd prime and choice of i; Lemma 3.4 justifies the class-group
+  step. Standalone text retains these restrictions and integer coefficients. E09 and
+  L02 explicitly record C08; no assertion of a general paired-field theorem or empirical
+  replication is made. Freshness: historical policy, source as_of 2020-07-15, null
+  review_after, correction trigger and rationale are consistent with the inspected
+  edition; no reassessment date has passed.'
+source_ids:
+- S-d2a167ce668256529fd18532d0068285
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-0d811a3f91b358f0afd6e0be9dadd5b7

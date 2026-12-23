@@ -1,0 +1,16 @@
+id: E-ead9c26d99ff540c8f4ac1a966225268
+kind: external
+summary: Theorem 4 explicitly equates Vorobev regularity and join-tree existence as
+  characterizations of the same hypergraph acyclicity property.
+source_ids:
+- S-2447cd6abeff574ba8112102cd336472
+- S-4e2c839e56c0598689ab6db6d949b3a3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

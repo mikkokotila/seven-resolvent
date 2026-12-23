@@ -1,0 +1,11 @@
+id: Q-eade512754865296aa2d4a454b1ad18d
+question: Compare identical anonymous remainders under the frozen rules and with the
+  separately verified separation lemma available. Hold normalization and search budgets
+  fixed. Audit proof dependencies and preserve matched soluble controls. Failure in
+  both configurations leaves the comparison inconclusive.
+claim_ids:
+- C-47a2fb2f81455038a328d8499851a0bf
+- C-98a1cde5222955748652dff4231dc2c2
+- C-99ffdd9fb99057cb9f5698ba28341937
+- C-aaa6aa8debd05a56b852020879f2d6bd
+state: open

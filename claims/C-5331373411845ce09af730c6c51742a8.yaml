@@ -1,0 +1,36 @@
+id: C-5331373411845ce09af730c6c51742a8
+statement: 'Adynatos dbd2817 · feat: compile and verify formal problem manifests in
+  Adynatos (#9)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4825e494c0905f339457a5e26ec628a3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos dbd2817 · feat: compile and verify formal problem manifests
+        in Adynatos (#9)'
+  provenance:
+    evidence_ids:
+    - E-4825e494c0905f339457a5e26ec628a3
+    source_ids:
+    - S-166c1ed78c4957809acc1d56de35fe0a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - dbd2817f59ad59c4dfa709ffc2a3c25f1dcde80f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

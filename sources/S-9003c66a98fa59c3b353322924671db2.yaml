@@ -1,0 +1,20 @@
+id: S-9003c66a98fa59c3b353322924671db2
+kind: model
+title: Remove the sole opposite-sign multiplier
+uri: null
+date: '2026-12-22'
+locator: sha256:78d2fdbc3a0fce3f4adf1d3cf5f7f465591b912d052bcc984768858fb60ca6cc
+excerpt: 'Delete ε from the proposed denominator-three cover while retaining every
+  eligible residue. Require rejection specifically because an opposite-sign residue
+  loses its only certified multiplier.
+
+  Gödel · Move 153, 2026-12-22. Preserve e153, e_e153, s_e153, d153, e_d153 and s_d153
+  through admissions/153.json. PR 45 reportedly merged as c6fbaa0 with two successful
+  replays of eight roots and 71736 declarations. The generic denominator-and-matrix
+  adjustment is proposed. Recommend deleting the indispensable opposite-sign multiplier
+  from the denominator-three cover while retaining every eligible residue. No benchmark
+  change.
+
+  Proposed rejection test using the two residue branches from move 152. These are
+  expected checker outcomes, with no execution claimed.'
+access: inspected

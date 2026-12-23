@@ -1,0 +1,9 @@
+id: Q-6c06325dffcb5466913210e574ff2852
+question: What minimal certificate would avoid assuming a joint lift?
+claim_ids:
+- C-fd1014cba31959518338b71a15468770
+- C-40aaf4b5636552b893cc5825b2c1100f
+- C-981d45113dce536c94cfbad86804c4ed
+- C-dc0bd2a648c65cb6a269bd4ada8f38c1
+- C-de690d76614956df8d78c75087638646
+state: open

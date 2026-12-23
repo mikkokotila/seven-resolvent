@@ -1,0 +1,39 @@
+id: C-296f5ff815015d37aa9176978f2311f9
+class: observed_fact
+statement: Remote and local main match ef8cfa8. The earlier merged progress left three
+  assisted exclusions with supplied norm maps and a disputed unproved comparison at
+  71. Milfoil turn 200 completed, all 12 previous Canary reviews are accounted for.
+  A scoped review of paired norm forms began under how-can-paired-norm-forms-in-distinct-pu-202612222009.
+uncertainty: medium
+evidence_ids:
+- E-c86087ecbb055fa3a43e21e3c4aac3d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - New move from the 24-case benchmark
+    observed: {}
+  outcome:
+    name: Current state
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Remote and local main match ef8cfa8. The earlier merged progress left
+        three assisted exclusions with supplied norm maps and a disputed unproved
+        comparison at 71. Milfoil turn 200 completed, all 12 previous Canary reviews
+        are accounted for. A scoped review of paired norm forms began under how-can-paired-norm-forms-in-distinct-pu-202612222009.
+  provenance:
+    evidence_ids:
+    - E-c86087ecbb055fa3a43e21e3c4aac3d5
+    source_ids:
+    - S-cdb851d987f450b78117bda6dcc73e64
+    derivation:
+      kind: calculated
+      method: Check main, Milfoil state and review receipt
+      inputs:
+      - research/known_cubics/README.md, World.json, canary/transfer.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

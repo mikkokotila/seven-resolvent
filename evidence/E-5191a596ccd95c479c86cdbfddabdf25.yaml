@@ -1,0 +1,12 @@
+id: E-5191a596ccd95c479c86cdbfddabdf25
+kind: statement
+summary: The unrestricted goal still requires excluding every possible pair sum.
+source_ids:
+- S-970c9c67a1fc523baf47a86d53cb3ca8
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-0a11a46cc1f051e9a0094addd43ac65b

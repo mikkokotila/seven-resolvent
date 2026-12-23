@@ -1,0 +1,13 @@
+id: Q-d8d46d338e8459d68e96622d461eae21
+question: Which exact checks should be retained to distinguish a coverage theorem
+  from a successful rejection of an unbounded interval?
+claim_ids:
+- C-6c35fa1815c951a8a05fc8de297c6b7a
+- C-c3ca748049ee54e3abb5d7cc08e99b0d
+- C-742e7c4c37a25224b19fd49238c5f880
+- C-7dc926db728f5653b2c10b6f95b0a9b9
+- C-5bf11aea0b0a57d89c8091d3a293f9a9
+- C-8c9c1d7bd3825703a9609d7ca72e3c14
+- C-08c62d26f9d15db5b2c6714233987aa3
+- C-e57de0ed729355868f077e6eb8ca48f4
+state: open

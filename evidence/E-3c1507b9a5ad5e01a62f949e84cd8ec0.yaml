@@ -1,0 +1,15 @@
+id: E-3c1507b9a5ad5e01a62f949e84cd8ec0
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","control_cubic_with_square","UNKNOWN",null],["audit179","control_mixed_cubic","UNKNOWN",null],["audit180","control_mixed_cubic","UNKNOWN",null],["audit181","control_cubic_with_square","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-112f7cfa551b52809421e2b5850663ef
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-9f5c4daf988b5b4a91ad4cffb039a086

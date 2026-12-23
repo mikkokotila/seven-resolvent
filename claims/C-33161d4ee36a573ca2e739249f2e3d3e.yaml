@@ -1,0 +1,37 @@
+id: C-33161d4ee36a573ca2e739249f2e3d3e
+statement: Milfoil guidance at move 50 — A genuine outside obstruction would certify
+  fixed-sum failure at a prime above 343 that does not divide the residual. It excludes
+  that signed sum while leaving global coverage open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-4d61770546a85e0b908096c2e5c413f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 50. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · An outside obstruction excludes one signed sum
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 50 — A genuine outside obstruction would certify
+        fixed-sum failure at a prime above 343 that does not divide the residual.
+        It excludes that signed sum while leaving global coverage open.
+  provenance:
+    evidence_ids:
+    - E-4d61770546a85e0b908096c2e5c413f8
+    source_ids:
+    - S-09e4ab1b7362501f9277648b44169034
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f44143146e589abae230a9d45864e2283bc5d3eb89b09a9d949d8706db37a253
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-960f779e4f985eef8ccdb5452cb38876
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-738810cf756b5287be4cc231be965817
+type: dependency
+spec: structural:strong:outward
+reason: The representing-function criterion concerns a norm of geometric divisors,
+  explaining the mathematical object used in the Brauer mechanism comparison.
+uncertainty: medium
+evidence_ids:
+- E-1f115b25065453bca3a42f4cf3b7ed6b
+state: active

@@ -1,0 +1,53 @@
+id: S-8b45864ef4e95a88adf30e48ffa2e289
+kind: conversation
+title: Adynatos research history · a17
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T19:24:44.422Z / a17
+excerpt: 'Assistant report a17
+
+  **Adynatos proved 0 of the 7 open cases impossible.** All seven remain unresolved
+  in our tests.
+
+
+  However, we established something valuable across all seven.
+
+
+  **No finite combination of fixed modular tests on these equations can prove impossibility.**
+  We proved this for arbitrarily large integer triples, for every positive modulus
+  simultaneously within any finite collection.
+
+
+  Lean and Nanoda verified the result.
+
+
+  The test also exposed a weakness in Adynatos. Its automatic search missed even the
+  known impossibility of 4 and 5, which we subsequently verified separately.
+
+
+  **My recommendation** is to strengthen the universal engine’s ability to discover
+  intermediate mathematical arguments. The theorem library is useful, but the engine
+  currently needs too much guidance to deploy it effectively.
+
+
+  [Results and proofs] · [Complete package]
+
+  Earlier observations in this exchange
+
+  p88 · I’ll read the workspace instructions, verify which cases are still open below
+  1,000, then run Adynatos on the unrestricted equations and check what it can prove.
+
+  p89 · Adynatos returned UNKNOWN for all seven unrestricted equations and all seven
+  equivalent factorizations. I’m now testing whether any combination of fixed congruence
+  checks could rule them out, extending the previous check through modulus 256.
+
+  p90 · I found two rational representations with coprime denominators for each target.
+  That gives a way to build one integer triple that passes any finite list of modular
+  tests. Adynatos supplied the coprimality steps, and I’m checking the full argument
+  in Lean and Nanoda.
+
+  p91 · Lean and Nanoda verified the simultaneous modular result for all seven. The
+  direct search also missed 4 and 5, which are known to be impossible modulo 9. I
+  checked those controls separately, so we can distinguish a search limitation from
+  a mathematical result.'
+access: inspected

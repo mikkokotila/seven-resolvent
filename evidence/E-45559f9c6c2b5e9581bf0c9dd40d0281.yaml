@@ -1,0 +1,13 @@
+id: E-45559f9c6c2b5e9581bf0c9dd40d0281
+kind: statement
+summary: Eight of the nine initial misses had verified proofs at the final comparison
+  checkpoint. The total reached 16 of 17 and q = 71 remained open in Adynatos.
+source_ids:
+- S-4976e1a37ee25486be66d9ec87add5a6
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1

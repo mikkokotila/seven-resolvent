@@ -1,0 +1,12 @@
+id: E-d712769d757d544f89df27294cca1cea
+kind: statement
+summary: Does the projection cover every solution for every n,m? Test noncube descent,
+  arbitrary common divisor and recombination with soluble controls.
+source_ids:
+- S-41bb14b05b6d5558946dc9fddc0fd486
+independent: false
+limitations:
+- Historical response to move 12. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-4e2c7881f3b750ae9752c9be3261775a

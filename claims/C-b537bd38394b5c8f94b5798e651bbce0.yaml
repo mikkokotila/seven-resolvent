@@ -1,0 +1,42 @@
+id: C-b537bd38394b5c8f94b5798e651bbce0
+statement: Milfoil guidance at move 217 — Both uncached core runs reportedly reproduced
+  the prior reduction plans and left all seven targets and their equivalent products
+  UNKNOWN, refuting only controls 4 and 5. If every signed check completes successfully
+  and again returns UNKNOWN, neither the update nor the increase from three to six
+  rounds adds an exclusion on these seven, whose integer solvability remains unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-fba4a3fb3fde56afa14550894950e476
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 217. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · All seven remain UNKNOWN at both depths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 217 — Both uncached core runs reportedly reproduced
+        the prior reduction plans and left all seven targets and their equivalent
+        products UNKNOWN, refuting only controls 4 and 5. If every signed check completes
+        successfully and again returns UNKNOWN, neither the update nor the increase
+        from three to six rounds adds an exclusion on these seven, whose integer solvability
+        remains unresolved.
+  provenance:
+    evidence_ids:
+    - E-fba4a3fb3fde56afa14550894950e476
+    source_ids:
+    - S-19e2ccfd047b539287f4a98350b96a87
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7d4fb4ab3ead7523470718d421fc6b6d82f34747530923daa60ee459236b5aeb
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

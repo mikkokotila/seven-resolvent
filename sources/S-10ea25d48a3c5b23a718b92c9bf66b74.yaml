@@ -1,0 +1,12 @@
+id: S-10ea25d48a3c5b23a718b92c9bf66b74
+kind: reasoning
+title: Translation regressions
+uri: null
+date: null
+locator: test_reductions.py and engine/frames.py
+excerpt: Symbolic offset recovery and translating the hidden parameter to center its
+  sum recovered the same cutoff 13, slopes 11/32 and 12/32, and cubic remainder for
+  mixed translations with last shifts 1, 2, −27, and 10000. The former failure at
+  2 is corrected. The affine search recovered offsets as large as 10001 without enumerating
+  them.
+access: inspected

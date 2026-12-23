@@ -1,0 +1,39 @@
+id: C-bdb4a6b044d75beb86224b98da7f42d2
+class: observed_fact
+statement: The current test ledger shows 197 passes from 31 modules. Three module
+  runner labels marked FAIL because a PASS line followed the unittest OK line. Direct
+  inspection confirms all 31 OK and zero skips. Updated depth 3 replay verified 72029
+  declarations. The larger table and depth 6 rerun are in progress.
+uncertainty: medium
+evidence_ids:
+- E-764c264085a3556da205be9c9b4c02d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Post-refactor checks
+    observed: {}
+  outcome:
+    name: Rerun
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The current test ledger shows 197 passes from 31 modules. Three module
+        runner labels marked FAIL because a PASS line followed the unittest OK line.
+        Direct inspection confirms all 31 OK and zero skips. Updated depth 3 replay
+        verified 72029 declarations. The larger table and depth 6 rerun are in progress.
+  provenance:
+    evidence_ids:
+    - E-764c264085a3556da205be9c9b4c02d5
+    source_ids:
+    - S-302c50ebc015543bbce1c340db26ba33
+    derivation:
+      kind: calculated
+      method: inspect complete logs
+      inputs:
+      - global-cubics/audit_tests.py and post3.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

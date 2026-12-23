@@ -1,0 +1,15 @@
+id: E-c3bf412449ba5e76b5d3c6953d37ba6d
+kind: derivation
+summary: 'Development Lean accepts NormShadow.check and ProjectionLimit.reached: for
+  every x and every y,z in the necessary classes modulo 3, some primitive equal-norm
+  pair prime to 15 shares both residue projections. This implies allPredicates and
+  allPowers for any relation on local additive characters on the full p-unit domains.'
+source_ids:
+- S-f98c35ddf99e5b61868dfacbf0ed983a
+independent: false
+limitations:
+- All-power extension is only for additive ZMod 3 characters on all local units of
+  finite p-power precision. No integer existence result. Independent replay underway.
+premise_claim_ids: []
+claim_ids:
+- C-ab18260552495e23b9297fdf38780dac

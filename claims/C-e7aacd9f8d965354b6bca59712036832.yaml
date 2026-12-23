@@ -1,0 +1,37 @@
+id: C-e7aacd9f8d965354b6bca59712036832
+statement: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ Adynatos.Refutation.Satisfies
+  [Adynatos.Refutation.mono [0, 1],Adynatos.Refutation.mono [1, 2],Adynatos.Refutation.mono
+  [2, 0]] (Adynatos.Refutation.values f)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-de75b3aa2fc859509c644bc43323c61e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for claim
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ Adynatos.Refutation.Satisfies
+        [Adynatos.Refutation.mono [0, 1],Adynatos.Refutation.mono [1, 2],Adynatos.Refutation.mono
+        [2, 0]] (Adynatos.Refutation.values f)'
+  provenance:
+    evidence_ids:
+    - E-de75b3aa2fc859509c644bc43323c61e
+    source_ids:
+    - S-c8e412a52e7456478f17480d6897867c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 66484490032716784195773e9edbb0872ece152eaf21f4582358b283ff3ab8b0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

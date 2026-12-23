@@ -1,0 +1,13 @@
+id: Q-7f2055966f4d51c2a2b400deed071ca4
+question: Which necessary constraints from cubic reciprocity apply to signed integer
+  solutions of x^3+y^3+z^3=k for cubefree k congruent to 3 or -3 modulo 9? Use Cassels
+  and Booker–Sutherland, distinguish these from direct congruences, and state limits
+  for excluding all solutions.
+claim_ids:
+- C-e0170b0fecbd587cb0a6829845210fd6
+- C-fda2ae60ef8a5640902a48b6b11a0c78
+- C-17323b9d78275207918ea530b0691fe9
+- C-e91920e1c3d75c37a10104cbc1aaf75d
+- C-768df8bc467c50de84ba1f7a0b25e702
+- C-33beeeb466125b66b8a671ec271cadde
+state: open

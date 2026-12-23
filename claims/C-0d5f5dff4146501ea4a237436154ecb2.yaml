@@ -1,0 +1,39 @@
+id: C-0d5f5dff4146501ea4a237436154ecb2
+statement: Milfoil guidance at move 57 — The reported source bridges broaden the engine’s
+  reach. The strongest next advance would be automatic discovery of reusable contradictions
+  across unrelated problems, with every assumption checked and unresolved branches
+  preserved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-bbb206cce21a56729604d854f199ebe3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 57. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Generalize contradiction discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 57 — The reported source bridges broaden the
+        engine’s reach. The strongest next advance would be automatic discovery of
+        reusable contradictions across unrelated problems, with every assumption checked
+        and unresolved branches preserved.
+  provenance:
+    evidence_ids:
+    - E-bbb206cce21a56729604d854f199ebe3
+    source_ids:
+    - S-e84e354357925b64a771b993af62868d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:09738f42e4a259b76360be6c2a18477504409d80fd59757d709f277e048f0ee0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

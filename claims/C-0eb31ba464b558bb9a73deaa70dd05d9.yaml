@@ -1,0 +1,39 @@
+id: C-0eb31ba464b558bb9a73deaa70dd05d9
+class: derived_inference
+statement: The three-round native run at the initial revision over exactly the 14
+  new obligations, seven original claims and four original controls proved only totals
+  4 and 5. All 14 branches, seven sources and totals 3 and 6 remain UNKNOWN. The two
+  closed roots passed Lean and Nanoda, with 2808 declarations checked.
+uncertainty: medium
+evidence_ids:
+- E-8dfba44ea21854fc87f5ccab13c67835
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Inputs checked against the exact output strings for all 14 branches.
+    observed: {}
+  outcome:
+    name: Search outcome
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The three-round native run at the initial revision over exactly the 14
+        new obligations, seven original claims and four original controls proved only
+        totals 4 and 5. All 14 branches, seven sources and totals 3 and 6 remain UNKNOWN.
+        The two closed roots passed Lean and Nanoda, with 2808 declarations checked.
+  provenance:
+    evidence_ids:
+    - E-8dfba44ea21854fc87f5ccab13c67835
+    source_ids:
+    - S-01359bc44e2853e59cd25c5d44dc974d
+    derivation:
+      kind: calculated
+      method: Compared each input and status and checked the independent replay.
+      inputs:
+      - reductions/fresh/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-09777201a0bf5a80ac0636d5d24a4e05
+kind: derivation
+summary: 'Canary final audited reductions batch, original labels in attachment order:
+  C1, C2, C3, C4. Withheld labels excluded: .'
+source_ids:
+- S-fcb70b74361e5b559852f3ca22ffc369
+independent: false
+limitations:
+- Supported claims only. No claims of historical priority, novelty or independent
+  reproduction.
+premise_claim_ids: []
+claim_ids:
+- C-98fd986f522b5745b38482e86a3c9050

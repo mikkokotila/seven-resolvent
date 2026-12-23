@@ -1,0 +1,40 @@
+id: C-bc4c8286b93c5379b03009659974a32b
+class: derived_inference
+statement: For every x in a finite separable totally ramified extension L/K, where
+  K is complete for a normalized discrete valuation v_K with perfect residue field
+  of characteristic p and v_L is normalized, N_L/K(x) belongs to O_K if and only if
+  x belongs to O_L, including x=0.
+uncertainty: medium
+evidence_ids:
+- E-711d95fec024588b93daa608d61d8271
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every x in a finite separable totally ramified extension L/K, where
+        K is complete for a normalized discrete valuation v_K with perfect residue
+        field of characteristic p and v_L is normalized, N_L/K(x) belongs to O_K if
+        and only if x belongs to O_L, including x=0.
+  provenance:
+    evidence_ids:
+    - E-711d95fec024588b93daa608d61d8271
+    source_ids:
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

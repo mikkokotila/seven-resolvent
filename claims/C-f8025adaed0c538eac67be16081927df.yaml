@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-8949765ea3e8591d8ca3caadfbb4abb5
+id: C-f8025adaed0c538eac67be16081927df
+statement: The imposed plane-offset bound is the only obstacle to recovering these
+  translated frames within the existing direction grammar.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The imposed plane-offset bound is the only obstacle to recovering these
+        translated frames within the existing direction grammar.
+  provenance:
+    evidence_ids:
+    - E-8949765ea3e8591d8ca3caadfbb4abb5
+    source_ids:
+    - S-342e8a26c5105c46bbbfb79721b61ef3
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: E-73a7d3ab4f1759388acde13ee46883ff
+kind: derivation
+summary: 'Lean and Nanoda verified impossibility: (t²+2) divides t³+2t+1'
+source_ids:
+- S-6be777354e895353a56c06c3f600923e
+independent: false
+limitations:
+- One control equation only.
+premise_claim_ids: []
+claim_ids:
+- C-f2d4e70fa27353f7a99cfbc9d53f8659

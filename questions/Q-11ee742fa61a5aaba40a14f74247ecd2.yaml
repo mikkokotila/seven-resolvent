@@ -1,0 +1,9 @@
+id: Q-11ee742fa61a5aaba40a14f74247ecd2
+question: Does this explicit test carry further than locally soluble slices? Limit
+  response to caveats only.
+claim_ids:
+- C-730695f5e5b55545bf2ccf3056255827
+- C-a3980b5e14055e9eaed2236504fa036a
+- C-2cc2999920545c75b72599e619d91e5d
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

@@ -1,0 +1,35 @@
+id: C-cfb284c218f25147a7d450be02a84440
+statement: 'Adynatos recorded PROVED for ∀ a b c d : ℤ, d ≠ 0 → Adynatos.LocalNorm.form
+  (0) (0) (7) a b c = d^3*(2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3c74c6b421ee55f08b3282b2d29a67bc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for firstDigit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c d : ℤ, d ≠ 0 → Adynatos.LocalNorm.form
+        (0) (0) (7) a b c = d^3*(2) → False'
+  provenance:
+    evidence_ids:
+    - E-3c74c6b421ee55f08b3282b2d29a67bc
+    source_ids:
+    - S-597a2d77fc4a5efb8c58c65955ae76b6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c23bdd766c6151b9087ce93e6e594924f47d054f7f85012840418f78a451940b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,17 @@
+id: E-780e72fae77e5601824a6b2ed0d848f8
+kind: external
+summary: The stated field-valued formulation explicitly assumes a monic scalar polynomial.
+  It is not being extended here to arbitrary nonmonic polynomials or to general systems
+  over Q_p.
+source_ids:
+- S-83d9a0064ebc524480de5da46cd71ece
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. The exact monic equivalence is supported
+  in Sonn (2009), but the inspected proof explicitly attributes it to Sonn (2008).
+  The older original was not acquired. E15 concerns a different construction, so sharing
+  a report cannot settle independence of this criterion.'
+premise_claim_ids: []
+claim_ids:
+- C-5b6292d1eb1f5717853555154bfa30c3

@@ -1,0 +1,19 @@
+id: Q-4c65dac98c9c5fafba277ffd41c99373
+question: Prioritize a sound trigger for a stronger rule. Distinguish partial extension
+  failure, exact infeasibility and unknown. Keep all seven open.
+claim_ids:
+- C-c5486baf0fc850598c8221a11ca7fc50
+- C-ac0f520350fd57e098fdbf16f543ccd2
+- C-9d21b1fc12235d9cb3aaa428d7b55202
+- C-ecee92c558d659919bdf7ac4e0bc144c
+- C-8ebd4f1abc2457278cbc0d56606e16ea
+- C-8b4670dbed325d83adc85656e6d35815
+- C-789b4e990f315beb963c23d3c207032f
+- C-20e750b43e8152cd8b652b35cdb40ee2
+- C-8f76125298e35cc8ac5f509d9b184ba0
+- C-372a213bbb075aca8e93a032cb6dbb75
+- C-8217f1b7674454c89a8ef4703bd10e7d
+- C-104dfe7bd04f549081fb3cd5a2c7916b
+- C-d8af5755e87051ee8d3e35de22f319c5
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

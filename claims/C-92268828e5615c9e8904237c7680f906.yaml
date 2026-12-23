@@ -1,0 +1,36 @@
+id: C-92268828e5615c9e8904237c7680f906
+statement: Research report a24 · The descent search extended to mixed cubic, translated
+  cubic and higher-power comparisons.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f02fc3a73f155edc93130a2bd180d9e0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a24
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a24 · The descent search extended to mixed cubic, translated
+        cubic and higher-power comparisons.
+  provenance:
+    evidence_ids:
+    - E-f02fc3a73f155edc93130a2bd180d9e0
+    source_ids:
+    - S-72a90f58fa33531c8a23954a602fa272
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T23:03:54.524Z / a24
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

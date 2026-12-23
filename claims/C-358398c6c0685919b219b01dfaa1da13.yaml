@@ -1,0 +1,38 @@
+id: C-358398c6c0685919b219b01dfaa1da13
+statement: 'Adynatos recorded PROVED for ∀ u d v n : ℕ, u.Coprime d → 0 < n → v ∣
+  d^n → ¬ u.Coprime v → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3942e8eb084a5225b2982686e0a476d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for coprime_right
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ u d v n : ℕ, u.Coprime d → 0 < n → v ∣
+        d^n → ¬ u.Coprime v → False'
+  provenance:
+    evidence_ids:
+    - E-3942e8eb084a5225b2982686e0a476d5
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-824363bec8e65683921b2038f1caf55e
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 58a6a7f82b380d7651c02ba6965dfad13de53f851d911eb73f1b681bac874fa0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

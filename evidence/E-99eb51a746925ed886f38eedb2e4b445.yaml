@@ -1,0 +1,38 @@
+id: E-99eb51a746925ed886f38eedb2e4b445
+kind: external
+summary: The 2020 theorem allows scaling equivalence; the 2021 theorem preserves integer
+  multiplicities; the 2025 exact-monoid theorem identifies transportation as necessary
+  for the guarantee over all acyclic schemas. These are condition-specific theorems,
+  not a contradiction.
+source_ids:
+- S-7467e682779c5101be0b504e09e3c106
+- S-6b087457aacd54d19f790ea262cb63f6
+- S-38ed04953af05d16a9ae12db3fa5528a
+- S-64c957e98d2f5cc29a0d9b9551f9848a
+- S-37e7fd68613b58b396ccdafe564b3f41
+- S-ab1e024c299e545699cafe4e1a0f7910
+- S-65cf4659243650cf84557927f59fca5e
+- S-1dfa314bd763545fa4fc6fab6b372e52
+- S-c4a3da8af37d5ed391cd783469fac88d
+- S-aa0c4c87bf75510aaeb15864acbf2ce0
+- S-b0390b8c6de15fd4b79d7f200ccd6dff
+- S-6c0b3133d1a95946aa9f8aa0929c82b9
+- S-caa35b15efdb5863883ed0e37935cd87
+- S-df2bc9d7b9ec57f8b80d11e6608c61c6
+- S-35d7a48db13e50e296d5e6ffb6659069
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID. It is a cross-work comparison:
+  the source definitions and explicit earlier-work discussions establish distinct
+  endpoints and shared ancestry, not independent replications of a common endpoint.'
+- 'Original evidence premises excluded: C08, C19. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-0a3768fd4c2f5bab8153988a9920ad0b
+- C-29ea8c17d9635fa0bfd760c3220bd404
+claim_ids:
+- C-75232f67a50f5570b04819a63b226f42

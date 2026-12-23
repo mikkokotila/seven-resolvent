@@ -1,0 +1,20 @@
+id: S-e4e52207ed8e53cbac813fef2295ea4b
+kind: model
+title: Periodic separation fails at q=71. The integer verdict remains UNKNOWN.
+uri: null
+date: '2026-12-22'
+locator: sha256:8fdd445ce8aadb799b353203bcce65150b5398cea914360f26cc17b8d071b5a4
+excerpt: 'The reported proof excludes eventually periodic tests of the signed norm
+  alone across every allowed ternary branch. Exact norm equality and additional ideal-lift
+  conditions remain unresolved.
+
+  Gödel · Move 198, 2026-12-22. e198 reports verification of the universal periodic
+  separation criterion. f198 reports formal verification of the all-depth q=71 collision
+  and periodicity limitation previously proposed in move 197. g198 reports successful
+  five-stage archive replay and replication of the 24 depth-three outcomes at ffc6bae
+  with changed proof bytes. Six-stage archive pending. Preserve 13/17 automatic and
+  16/17 including verified assisted proofs. q=71 and all seven original denominator-one
+  goals remain UNKNOWN.
+
+  The scope of the reported theorem in f198 and the remaining mathematical obligation.'
+access: inspected

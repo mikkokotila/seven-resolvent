@@ -1,0 +1,11 @@
+id: S-7cb5d94fce395bb593906f8fb648f494
+kind: reasoning
+title: Original proposition
+uri: null
+date: null
+locator: cassels/SurfaceReduction.lean and cassels/global49.log
+excerpt: Development Lean accepts SurfaceReduction.impossible for all signed integers
+  x,y,z and only the hypothesis 5x³+9y³+10z³=12. The projection deduces substitutions
+  from residues and proves a Bezout witness. Clean build with regenerated inputs and
+  Nanoda started.
+access: inspected

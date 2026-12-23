@@ -1,0 +1,40 @@
+id: C-027fb48ea10d5ebab8227707571e0df5
+class: observed_fact
+statement: Lean compiled commonRoot and compatibleOfGenerators for all primes outside
+  3dm. A single prime kernel has both projected ideals. In the 17 and 53 applications
+  joint uses this for p>5. Sufficient uses a finite check through 5 including p=2,
+  with 3 and 5 removed by the coprimality theorem.
+uncertainty: medium
+evidence_ids:
+- E-bdf8b8f8e7dd5583a8026e969e820662
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Explicit linked bases, size and bounded class representatives, and two separate
+        root-generator hypotheses.
+    observed: {}
+  outcome:
+    name: Joint lift
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled commonRoot and compatibleOfGenerators for all primes outside
+        3dm. A single prime kernel has both projected ideals. In the 17 and 53 applications
+        joint uses this for p>5. Sufficient uses a finite check through 5 including
+        p=2, with 3 and 5 removed by the coprimality theorem.
+  provenance:
+    evidence_ids:
+    - E-bdf8b8f8e7dd5583a8026e969e820662
+    source_ids:
+    - S-19be46cf63c053169ec65dbf29c34fb8
+    derivation:
+      kind: calculated
+      method: Compile transfer and parametrized reduction
+      inputs:
+      - local-norm/PrimeTransfer.lean, CubicRoot.lean, Joint.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,26 @@
+id: E-882612d014e05f09b68b59113e431016
+kind: external
+summary: For the defined rational coordinate values, the pure cubic norm formula gives
+  N(a)=x^3+(12/5)y^3 and N(b)=z^3+(10/9)w^3. Exact arithmetic verifies 90^2/15^3=12/5
+  and 30/3^3=10/9. The source surface equation yields the single claimed zero relation.
+  Original premises C01 and C02 are retained; the newly separated value-field propositions
+  are added.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C03; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-7ff7faf8bdcc5230984416efdb13de70
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+- C-8ac583e08be7592c92cbff01cf3de544
+- C-a9e9d25b9d505cfc87445fc2495c1797
+claim_ids:
+- C-9a55e3080989561a846c8905124ea0da

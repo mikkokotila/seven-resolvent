@@ -1,0 +1,15 @@
+id: E-57b48b66cb955be9a6b7c55fcbe84e01
+kind: derivation
+summary: If b=a*c, a³=d and c³=m then for p not dividing 3dm, every pair of roots
+  t³=d and s³=dm admits the compatible choice r=s/t for c. Vanishing of projected
+  elements can be checked using their evaluations and absolute norms, avoiding a global
+  choice of generators.
+source_ids:
+- S-c8aff8fc3aed569190b5cdcc556079d3
+independent: false
+limitations:
+- The construction must handle p dividing d separately or use an independently checked
+  finite-prime table.
+premise_claim_ids: []
+claim_ids:
+- C-7fb89bd530b35472a6e76aa31ff0918e

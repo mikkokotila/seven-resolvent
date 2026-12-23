@@ -1,0 +1,43 @@
+id: S-53fc944bf042597f9043e16a86c59e07
+kind: conversation
+title: Adynatos research history · a67
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T14:46:29.715Z / a67
+excerpt: 'Assistant report a67
+
+  Superseded for q = 71. The following text is the earlier assessment.
+
+  **Yes. All nine are mathematically proven impossible under their stated conditions.**
+
+
+  | Benchmark | Known impossible | Adynatos proved |
+
+  |---|---:|---:|
+
+  | Weighted three-cube analogues | 7/7 | 0/7 |
+
+  | Selmer and Fermat cubics | 2/2 | 0/2 |
+
+
+  The published proofs are available for [six weighted cubics](https://arxiv.org/pdf/2311.10008),
+  [Cassels–Guy](https://arxiv.org/pdf/1409.8423), [Selmer](https://kconrad.math.uconn.edu/blurbs/gradnumthy/selmerexample.pdf)
+  and [Fermat](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FLT/Three.html).
+
+
+  **This makes them exceptionally valuable development targets.** We know impossibility
+  proofs exist, so we can identify precisely which mathematical capabilities Adynatos
+  lacks.
+
+
+  The original seven unweighted problems remain separate and unresolved.
+
+  Earlier observations in this exchange
+
+  p483 · I’ll check the exact equations and their nonzero conditions against the published
+  results.
+
+  p484 · Yes. All nine are known impossible under the benchmark’s conditions. The
+  zeros count how many proofs Adynatos found independently. I’ll check the source
+  references against the existing Milfoil and Canary records.'
+access: inspected

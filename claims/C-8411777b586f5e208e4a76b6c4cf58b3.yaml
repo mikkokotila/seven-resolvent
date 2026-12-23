@@ -1,0 +1,37 @@
+id: C-8411777b586f5e208e4a76b6c4cf58b3
+statement: Adynatos recorded PROVED for Adynatos.Offset.Example 114 38 (-1) (5852)
+  (-71379712406811744163) (66407583497327836883) (-71379712406811738311) 71379712406811738311
+  5 3078
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-33de6dddb19a55b48a783f3f9614d419
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for example114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Offset.Example 114 38 (-1) (5852)
+        (-71379712406811744163) (66407583497327836883) (-71379712406811738311) 71379712406811738311
+        5 3078
+  provenance:
+    evidence_ids:
+    - E-33de6dddb19a55b48a783f3f9614d419
+    source_ids:
+    - S-d01eaa3c01385fe5ba08fc7acb39e03c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5bc641bd4381e40ea42b00ab3ee587b585c439b3e553d721d7b251c36bce931f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-e21589e4dda057fba773a97fbe79b74d
+class: decision
+statement: Fixed the side selected by a positive-product lemma in the initial proof
+  and ran a separate density export, preserving both earlier exports.
+uncertainty: medium
+evidence_ids:
+- E-5379d401e28d5181aa834e3d99ea45ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Standalone Gödel experiment.
+    observed: {}
+  outcome:
+    name: Build record
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fixed the side selected by a positive-product lemma in the initial proof
+        and ran a separate density export, preserving both earlier exports.
+  provenance:
+    evidence_ids:
+    - E-5379d401e28d5181aa834e3d99ea45ff
+    source_ids:
+    - S-e251d757c1915024adf36c928f53cdcf
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - godel/replay.py --density
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

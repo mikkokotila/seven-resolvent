@@ -1,0 +1,14 @@
+id: E-86c362d959f35a41a7041a94e6d67fbf
+kind: derivation
+summary: Both checks passed on all five exported method theorems with 5577 declarations,
+  including projectedCharacters, for arbitrary positive or zero finite exponents and
+  all functions satisfying the local-unit assumptions. The result contains no cubic
+  refutation.
+source_ids:
+- S-b07e18ec1cab5b1db55a76e6e090cd92
+independent: false
+limitations:
+- No claim that 71 has an integral solution, no impossibility conclusion for 71.
+premise_claim_ids: []
+claim_ids:
+- C-3eb6abaa253b5be8b9a6aeb927148f81

@@ -1,0 +1,11 @@
+id: S-772bba528786569c8ff8708f952b0d1d
+kind: reasoning
+title: Order adjustment
+uri: null
+date: null
+locator: local-norm/RootGenerator.lean and Units.lean
+excerpt: Search for norm-one multipliers U and integral matrices M such that evaluation
+  of Mx in a smaller order equals D times U times the original element. A finite cover
+  of all eligible residues by matrices with Mx=0 modulo D permits cancellation by
+  D in the full integer ring.
+access: inspected

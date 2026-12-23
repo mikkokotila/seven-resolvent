@@ -1,0 +1,12 @@
+id: E-0d4b2b17515c5e6cbaf4973de4c5d480
+kind: statement
+summary: What limitation must be stated when a finite search recovers large shifts
+  analytically?
+source_ids:
+- S-7f773ef25ce350628d4a9f2f939e0e7c
+independent: false
+limitations:
+- Historical response to move 74. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-c56fb0f8b4d75cce9c3f09eb96221618

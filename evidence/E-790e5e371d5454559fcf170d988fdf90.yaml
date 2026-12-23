@@ -1,0 +1,21 @@
+id: E-790e5e371d5454559fcf170d988fdf90
+kind: external
+summary: The coefficient-2 family has a quaternion class B′ outside the compactification’s
+  Brauer group, whereas Proposition 3.1 gives no such extra class for the equal-coefficient
+  family.
+source_ids:
+- S-5c1e5a392bae5357addcaa2c3d425de0
+- S-f02565c7ed155eacb90cae823424a657
+- S-76c9451542a3535e83d755ba57bbaf00
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The coefficient-2 contrast
+  is another result of the same 2012 affine Brauer investigation. Its different equation
+  must stay separate, and it is not a second independent equal-coefficient proof.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids:
+- C-089fc9d16ca956aa9945e4969dd59b8b
+- C-45bdd1ef3e20548fb22298fe2c67f3c8
+claim_ids:
+- C-118f1ddb97a65fdc8acec557b47a6fcb

@@ -1,0 +1,13 @@
+id: E-91fdbbe77f0d526a89debdb0b5e2711d
+kind: external
+summary: 'feat: discover integral quotient descent and certify tangent restrictions
+  (#7)'
+source_ids:
+- S-65c7020da3a85cd79ec2b4d65e4a8c23
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-b7e04fde16695e2f8a4b5841c7332e37

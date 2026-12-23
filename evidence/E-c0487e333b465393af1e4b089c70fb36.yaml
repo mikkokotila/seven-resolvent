@@ -1,0 +1,15 @@
+id: E-c0487e333b465393af1e4b089c70fb36
+kind: derivation
+summary: Pinned mathlib provides NumberField.exists_ideal_in_class_of_norm_le and
+  ideal norm factorization lemmas. A new standalone Lean theorem compiles in scratch
+  and repo branch feat/ideal-class-coverage. It permits a representative of a small
+  prime class or its inverse and proves vanishing of an arbitrary additive ideal character
+  on its multiplicative domain from principal vanishing and these representatives.
+source_ids:
+- S-4f4c0eb9d6505afea5e7eb255088f876
+independent: false
+limitations:
+- Nanoda and PR pending. Not yet instantiated on either composite field.
+premise_claim_ids: []
+claim_ids:
+- C-b2343c916b03573b9dfd697f8299fec4

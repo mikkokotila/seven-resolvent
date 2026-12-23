@@ -1,0 +1,10 @@
+id: S-1230c201cf8051d78b577247856b5350
+kind: conversation
+title: Derived proposed implication
+uri: null
+date: null
+locator: research/offsets/Adaptive.lean
+excerpt: Prove a uniform detection theorem for positive nonsquares T. A prime dividing
+  T must witness a failed prime-power test. For T=(4q-s^2)/3 on these coprime splits,
+  aim to force that prime above 343 and outside the support of s*q.
+access: inspected

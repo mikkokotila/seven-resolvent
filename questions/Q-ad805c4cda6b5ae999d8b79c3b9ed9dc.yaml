@@ -1,0 +1,11 @@
+id: Q-ad805c4cda6b5ae999d8b79c3b9ed9dc
+question: Can Lean and Nanoda verify the signed claims and do zero, equality, soluble
+  and missing-coverage controls remain open?
+claim_ids:
+- C-defab4dd71d95f5cb6732d285c20a30d
+- C-33bfdda0c649591ea0d798c7d41f8ca1
+- C-bfd59668a3e057f4962f4232691fb4be
+- C-21a0a4efad4a531e864e19442e8f90e9
+- C-ac86c70db5f85ec0ae78da9d462bf4ab
+- C-4295201acb315493962c5edb0d477eff
+state: open

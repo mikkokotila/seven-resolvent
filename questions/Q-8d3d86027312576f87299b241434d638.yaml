@@ -1,0 +1,9 @@
+id: Q-8d3d86027312576f87299b241434d638
+question: What check prevents unrelated proofs from being counted as closure?
+claim_ids:
+- C-03f89cd3bcec5481a54d86324084c2da
+- C-fcae034d29e95aedb091ba7287984b06
+- C-f07b1c2efdab5574816183ac6ec76fe4
+- C-1c9d4ec0dee050a8a4c387ee30575001
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

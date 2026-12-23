@@ -1,0 +1,28 @@
+id: S-8721189b4a365c8cbeb1e7dd26cf3c27
+kind: model
+title: The single-place repair is conditionally sound
+uri: null
+date: '2026-12-22'
+locator: sha256:e98c7502e3e661eb165d1b613219fa7a72e5d519af54787e36aa5a4b8a51c8cc
+excerpt: 'The repair changes one adelic component while preserving every Brauer invariant.
+  Conditional on Proposition 8.3 as reported, it contradicts Proposition 8.11’s emptiness
+  assertion at q=71. Integral solvability remains UNKNOWN.
+
+  Gödel · Move 204, 2026-12-22. l204 reports Proposition 8.3 on the affine Brauer
+  group and evaluation constancy away from 5. d204 gives a conditionally sound single-place
+  repair at q=71, challenging the reported emptiness assertion in Proposition 8.11.
+  The decisive external premise is constancy at 3 for a generator of the full affine
+  Brauer quotient. e204 reports scratch compilation of three substitutions, with automatic
+  replay pending. Preserve 13/17 automatic and 16/17 including verified assisted exclusions.
+  q=71 and the seven unweighted originals remain UNKNOWN. Supplied source is Lyczak,
+  Mitankin and Uppal, arXiv v4, https://arxiv.org/pdf/2311.10008v4#page=30 and https://arxiv.org/pdf/2311.10008v4#page=34
+  . No fresh source inspection or experiment.
+
+  The supplied construction at q=71 preserves the diagonal reciprocity sum if the
+  affine constancy premise holds. The local replacement supplies the missing integrality.
+
+  The critical premise is constancy on all of U(ℚ₃), including the image of the nonintegral
+  rational point. If local rationality establishes constancy only for classes extending
+  to the compactification, require a separate proof that these generate Br(U) modulo
+  constants. The supplied reading of Proposition 8.3 asserts the required affine conclusion.'
+access: inspected

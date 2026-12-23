@@ -1,0 +1,11 @@
+id: E-1b1797ce4ceb5e698007503d150f4dd2
+kind: statement
+summary: What single control most clearly tests transfer to the difficult global cases?
+source_ids:
+- S-5a956d4223745f5dbf0e2b651e11beff
+independent: false
+limitations:
+- Historical response to move 97. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-10ec63c2e467527ba5b447dc596a1754

@@ -1,0 +1,35 @@
+id: C-1fa1d91a53e1560991912b4d4ee29727
+class: observed_fact
+statement: Tseitin’s 1968 annihilation rule infers A∪B from A∨x and B∨¬x because any
+  valuation satisfying both parent clauses satisfies the resolvent.
+uncertainty: medium
+evidence_ids:
+- E-6df5067736f35bddb858461509dd587d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin’s 1968 annihilation rule infers A∪B from A∨x and B∨¬x because
+        any valuation satisfying both parent clauses satisfies the resolvent.
+  provenance:
+    evidence_ids:
+    - E-6df5067736f35bddb858461509dd587d
+    source_ids:
+    - S-e069f495ef475ef595f3c03faa2a30ce
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

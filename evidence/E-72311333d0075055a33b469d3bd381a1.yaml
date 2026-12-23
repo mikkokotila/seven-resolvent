@@ -1,0 +1,16 @@
+id: E-72311333d0075055a33b469d3bd381a1
+kind: statement
+summary: Compare the same nine previous native inputs at be1e17a with and without
+  just the two new proposal hooks. Keep all existing engines including the upstream
+  conic method, Lean kernel checks, theorem library and search depth fixed. Run on
+  a separate temporary copy for the disabled condition. Repeat the normal release
+  run on the identical batch.
+source_ids:
+- S-3bafefcf8d335975a34bff505d8f8a88
+independent: false
+limitations:
+- This is a fixed development corpus. Related variants cannot count as independent
+  mathematical families or estimate population success.
+premise_claim_ids: []
+claim_ids:
+- C-876216b30d1f5328bd34a696bf2b2936

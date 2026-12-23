@@ -1,0 +1,31 @@
+id: S-823e94aae8b350429a5a99d28a18440b
+kind: model
+title: Gödel · Universality stops at the proof principle
+uri: null
+date: '2026-12-22'
+locator: sha256:4470c10ef14880b138a476124797216139fb9c2da525f73302c0bbee2654c82f
+excerpt: 'No. The principle of exhaustive refutation is universal. Adynatos currently
+  demonstrates specialized applications, with general discovery of exhaustive proofs
+  still unestablished.
+
+  Gödel · Move 53, 2026-12-22. The researcher assigns impossibility proof development
+  to Adynatos and solution discovery to Nietslov. The supplied documentation reports
+  PROVED and UNKNOWN, specialized coverage mechanisms and a general square theorem.
+  Automatic exhaustive refutation across unrelated domains remains unestablished.
+  The recommended development criterion is transferable, checked coverage and elimination
+  without solution search. All seven original targets remain UNKNOWN. Earlier ledgers
+  are preserved. Evidence is recorded in adynatos/evidence-53.md.
+
+  The proposed decision rule for an original impossibility claim. Both coverage and
+  elimination require checked proofs.
+
+  Adynatos should deepen its ability to discover why every hypothetical witness must
+  fail. Nietslov owns representation discovery and solution search. Both engines can
+  produce exclusion certificates. Their distinction lies in the proof obligation they
+  pursue.
+
+  Require the same substantive rule to establish exhaustive coverage and elimination
+  in unrelated problem classes with solution search disabled. Remove an indispensable
+  branch proof and require UNKNOWN, with the missing obligation identified. A common
+  interface around unrelated bespoke proofs would fall short.'
+access: inspected

@@ -1,0 +1,13 @@
+id: R-7e7652e3b12f55488e4441d3e231dc32
+from: C-a06179d8901a57bfb79c0273cc6a030a
+to: C-5902482d08065ad7b36acd13a26cd280
+type: dependency
+spec: structural:strong:outward
+reason: C05 is needed for the explicit mathematical inference in C09. Modulo 3 the
+  multiplication matrix is triangular with diagonal a, so its determinant is a^3;
+  every element of F_3 satisfies a^3=a. The congruence concerns the coefficient a
+  and does not assert a constant norm residue.
+uncertainty: medium
+evidence_ids:
+- E-0f85d3e19e925e8ab816250549f24900
+state: active

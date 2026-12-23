@@ -1,0 +1,19 @@
+id: S-2b72a18c3c245aff8adad766d2764421
+kind: model
+title: Move 18 recorded · Regression results pending
+uri: null
+date: '2026-12-21'
+locator: sha256:631bd497a718edd080145758fbcd630d938cafc9b03f770f5d4ec8dd64224f0a
+excerpt: 'The synchronized regression has restarted. Its outcome, fresh proof replay
+  and actual rule selection remain unreported.
+
+  Adynatos move 18, 2026-12-21. Both decision records are indexed separately in adynatos/evidence-18.md.
+  PR 28 reportedly moved to fddb3c1 after PR 27 merged at db2ec95, preserving cubic-rule
+  priority. The preliminary run stopped after 56 completed tests. All 142 tests across
+  23 modules restarted on the synchronized revision. Signed-target reruns are planned.
+  Results remain pending. Earlier provenance evidence applies to d29a61d. All seven
+  denominator-one goals remain open. Gödel remains the selected heading.
+
+  Three distinct evidentiary claims require different records. Move 18 supplies testing
+  decisions, with outcomes still pending.'
+access: inspected

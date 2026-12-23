@@ -1,0 +1,44 @@
+id: C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+class: derived_inference
+statement: For a separable degree-n Eisenstein extension over a local field K with
+  residue field of q elements, reducing the multiplication determinant modulo p_K^m
+  defines N_L/K on the finite set O_L/p_K^m O_L, of cardinality q^(n m), for every
+  integer m>=1.
+uncertainty: medium
+evidence_ids:
+- E-499cfc0fb7425235bf5398f63f759f97
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a separable degree-n Eisenstein extension over a local field K with
+        residue field of q elements, reducing the multiplication determinant modulo
+        p_K^m defines N_L/K on the finite set O_L/p_K^m O_L, of cardinality q^(n m),
+        for every integer m>=1.
+  provenance:
+    evidence_ids:
+    - E-499cfc0fb7425235bf5398f63f759f97
+    source_ids:
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    - S-48230045b41e5aceacff18b41ec0e3db
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

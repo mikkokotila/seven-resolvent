@@ -1,0 +1,15 @@
+id: E-9a0ca188d1405c1e95a6a3a5f3c40c8b
+kind: derivation
+summary: Finite 599 table compiled using Lean kernel. Replaced an expensive full Fin
+  type enumeration by List.range and natural root tests with a checked conversion
+  from ZMod. Stopped the redundant runs of the superseded version. Corrected larger
+  paired export running.
+source_ids:
+- S-9c7790e05834505fa54b9e86c9d12703
+independent: false
+limitations:
+- No independent full-table Nanoda result until replay completes. No formal class-group
+  coverage theorem.
+premise_claim_ids: []
+claim_ids:
+- C-b4c22e2cf98b50a69585acb9732aebc3

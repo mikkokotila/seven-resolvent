@@ -1,0 +1,38 @@
+id: C-8178676d5efe591daa801f3d8943ffde
+statement: Milfoil guidance at move 176 — Give the filtration the predicate P(X) that
+  every admissible marking of (X) has character sum zero. Product closure then supplies
+  the backward implications using a single zero marking for each correction.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-45eb81438a605bbe8500a51b29c42603
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 176. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: One paired character relation suffices
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 176 — Give the filtration the predicate P(X)
+        that every admissible marking of (X) has character sum zero. Product closure
+        then supplies the backward implications using a single zero marking for each
+        correction.
+  provenance:
+    evidence_ids:
+    - E-45eb81438a605bbe8500a51b29c42603
+    source_ids:
+    - S-d68bf86377c458229bb2af55d01779c4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2bdf3aab193e05d16844697186d9fef884979a72a3d410ff0faeb058a68a9c31
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

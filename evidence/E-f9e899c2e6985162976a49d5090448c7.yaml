@@ -1,0 +1,19 @@
+id: E-f9e899c2e6985162976a49d5090448c7
+kind: external
+summary: Compactness of the profinite ring, and hence its finite powers, turns the
+  finite intersection property of closed congruence cylinders into a common point.
+source_ids:
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L05 correctly uses C02''s compactness
+  for C07''s nonempty intersection in the finite power. The row reuses the named source
+  construction/example rather than adding an independent investigation. Its source-bound
+  reason, prerequisite direction, structural:strong:outward specification and low
+  ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-a301141db0f55c87896328095561ed62
+claim_ids: []

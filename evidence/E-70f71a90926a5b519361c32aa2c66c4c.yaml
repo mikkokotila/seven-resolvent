@@ -1,0 +1,21 @@
+id: E-70f71a90926a5b519361c32aa2c66c4c
+kind: statement
+summary: 'Source fidelity: the original PDF prints exactly the displayed map and target
+  equation. Substitution gives 125u^3+2v^3+5qw^3+4q, not the source equation; over
+  an algebraic closure, u=v=0 and w^3=1/(2q) yield nonzero target residual 5/2+4q.
+  Thus it fails as a morphism for the stated primes. Standalone scope names the edition
+  and both surfaces. E25/L41 correctly use C02 for the source equation, without assuming
+  the nonrepresentation theorem true; L42 records the verification limit in C18. This
+  is an algebraic defect in the printed map, not a disproof of the theorem. Freshness:
+  historical policy, source as_of 2026-06-01, null review_after, correction trigger
+  and rationale are consistent with the inspected edition; no reassessment date has
+  passed.'
+source_ids:
+- S-4a48f31b8e685c9395bd2946f450751b
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-7ca543f46b4656a3a6c17caabd12d5a2

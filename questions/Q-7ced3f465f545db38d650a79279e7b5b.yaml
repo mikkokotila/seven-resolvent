@@ -1,0 +1,10 @@
+id: Q-7ced3f465f545db38d650a79279e7b5b
+question: Record the exact open obligation after this release, without treating any
+  search failure as a proof.
+claim_ids:
+- C-ef25bb9af03b59bc89893cad4044b3bf
+- C-5dd38ed6f994592ba23c6d73ebcbc076
+- C-0ee01976c2ec59b3bfe2a74dbee41646
+- C-66c2eba5a27852e0b9150c6d24aed0ae
+- C-9a07d011415c58d0aea9d21edd102b91
+state: open

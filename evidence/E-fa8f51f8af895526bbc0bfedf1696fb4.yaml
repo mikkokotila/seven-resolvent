@@ -1,0 +1,19 @@
+id: E-fa8f51f8af895526bbc0bfedf1696fb4
+kind: statement
+summary: 'Source fidelity: Lemma 3.5 expands C_k/alpha^k modulo p as a polynomial
+  of degree at most two and treats the constant case separately. The statement defines
+  the field, generator, fundamental unit, selected i and coefficient. This finite
+  test applies to the globally specified orbit rather than replacing the ideal argument.
+  E10 is direct evidence; C09 is an application context, not a premise needed to prove
+  the expansion. Freshness: historical policy, source as_of 2020-07-15, null review_after,
+  correction trigger and rationale are consistent with the inspected edition; no reassessment
+  date has passed.'
+source_ids:
+- S-6bbf2a60561355e785ac8c816854a5bb
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-c0f4ef0b9fc5520a880abe6dd6eb1d10

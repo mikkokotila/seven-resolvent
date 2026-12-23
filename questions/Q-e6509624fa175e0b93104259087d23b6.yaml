@@ -1,0 +1,7 @@
+id: Q-e6509624fa175e0b93104259087d23b6
+question: Record the delivery status with no further tasks.
+claim_ids:
+- C-245906a4a77b5e32880eea08e5cd03f6
+- C-8575467f0da45995b04d327df0cf9dfb
+- C-6646ce7de09259b581ab7a02609fbb57
+state: open

@@ -1,0 +1,37 @@
+id: C-cc7b3fd51e015664905027d7a4885a8a
+class: observed_fact
+statement: Atserias and Kolaitis (2020, Example 5) exhibit globally consistent bags
+  on the cyclic triangle schema AB, BC, AC.
+uncertainty: medium
+evidence_ids:
+- E-9009d4215cab5bbc9ef48dcd10d4a3db
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C17 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2020, Example 5) exhibit globally consistent bags
+        on the cyclic triangle schema AB, BC, AC.
+  provenance:
+    evidence_ids:
+    - E-9009d4215cab5bbc9ef48dcd10d4a3db
+    source_ids:
+    - S-878c7e321dd955a28db2f5bae17a3272
+    - S-339e6ae983125a2e89479b63e435a7f1
+    - S-c65958d14e9d5f208b304d3836d962c2
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

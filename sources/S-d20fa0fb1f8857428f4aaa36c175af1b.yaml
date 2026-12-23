@@ -1,0 +1,10 @@
+id: S-d20fa0fb1f8857428f4aaa36c175af1b
+kind: reasoning
+title: Tower construction
+uri: null
+date: null
+locator: local-norm/Realize.lean
+excerpt: Choose b=ac, W=(1+b+b²)/3 in F. Map L into F via the chosen image W. With
+  rank three over L, the irreducibility test at 37 certifies powers of t=(1+a)^2/W
+  form the second relative basis.
+access: inspected

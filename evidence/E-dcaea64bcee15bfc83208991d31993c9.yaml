@@ -1,0 +1,11 @@
+id: E-dcaea64bcee15bfc83208991d31993c9
+kind: statement
+summary: Which untested information beyond this family might still matter?
+source_ids:
+- S-9f6f3c556ade5d108bd4fd55b1abeb02
+independent: false
+limitations:
+- Historical response to move 189. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-4a3f9c0f3d525ac89eb111289f84d975

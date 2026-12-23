@@ -1,0 +1,36 @@
+id: C-41d09b5c10ef56af8643b8ff98bcdfc7
+statement: 'Adynatos 5d4ef71 · feat: discover and verify exhaustive arithmetic cases
+  (#10)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-310bb6b10d585c7d8eb7aff714b9dab5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 5d4ef71 · feat: discover and verify exhaustive arithmetic cases
+        (#10)'
+  provenance:
+    evidence_ids:
+    - E-310bb6b10d585c7d8eb7aff714b9dab5
+    source_ids:
+    - S-78c6388485f55ec588f7bc515353822b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 5d4ef71cdb4a994b62e0758111c03aefe561dfb4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

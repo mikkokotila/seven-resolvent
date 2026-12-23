@@ -1,0 +1,11 @@
+id: R-130e612081e25502ab1e8b35a4edf51c
+from: C-ad90b4a4a6805510b8b46852dd82c434
+to: C-250cf4cf0ecf59cea08837b40f739ea2
+type: dependency
+spec: structural:strong:outward
+reason: The chosen cyclic class and its representative g1 determine which local residues
+  the finite calculation must examine.
+uncertainty: medium
+evidence_ids:
+- E-5cec4abebab15109a24cb6de4b17d59a
+state: active

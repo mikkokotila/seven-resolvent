@@ -1,0 +1,27 @@
+id: S-ffe12e4116485d82bbbaec93df44fdea
+kind: model
+title: Gödel · Fixed-width coverage faces a conditional limit
+uri: null
+date: '2026-12-22'
+locator: sha256:f58edba73629ea20e96ce3a91da83974eb444da163dfeae62d0f91f447a9f04d
+excerpt: 'The reported exclusion establishes a necessary distance of at least 6. If
+  the proposed far theorem passes replay, no fixed increase in band width could exhaust
+  the relaxed candidates.
+
+  Gödel · Move 93, 2026-12-22. Reported e93 establishes |h−3un²|≥6 for every integer
+  n on both signed branches through fourteen checked theorems, 202 potentially overlapping
+  divisor cases, 3812 finite prefix entries and tail proofs. Decision d93 seeks arbitrarily
+  large relaxed survivors at distance greater than u from every quadratic translate.
+  Replay is in progress. Conditional on verification, this would obstruct exhaustive
+  coverage of the relaxed domain by fixed-width offset bands. Exact square elimination
+  remains open. All seven denominator-one goals remain UNKNOWN. Both original claim
+  envelopes and limits are preserved by reference in adynatos/evidence-93.md.
+
+  The reported offset exclusion and proposed far-survivor theorem have different scopes.
+  The latter remains pending replay.
+
+  An exact integer argument could still force every genuine witness into an excluded
+  band, or eliminate the remaining candidates directly through their shared quotient
+  and exact square condition. Wider candidate-dependent regions, different parameterizations
+  and descent remain possible.'
+access: inspected

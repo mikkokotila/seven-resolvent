@@ -1,0 +1,12 @@
+id: E-1a673e004e3158eda01bd5637bbd24e7
+kind: statement
+summary: Strengthen the outside survivor to have distance exceeding u from every quadratic
+  translate. This would survive any fixed finite width.
+source_ids:
+- S-d9d1882733ae527981fc7bc422ad6060
+independent: false
+limitations:
+- No all-target claim until replayed.
+premise_claim_ids: []
+claim_ids:
+- C-5c23861d9e3f5ad8b3557e8005e025a2

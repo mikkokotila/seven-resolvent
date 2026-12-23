@@ -1,0 +1,40 @@
+id: C-036b7848a8a15f1289a637cc46299dee
+statement: 'Adynatos recorded PROVED for ∀ (K : Type) [Field K] [CharZero K] (q :
+  ℕ), ¬ 5 ∣ q → ∀ (r : K →+* K) (ω b ε : K), ω^2 + ω + 1 = 0 → r ω = ω → r b = ω^2
+  * b → ∀ x y z : ℚ, ε = OrbitNorm.eval x y z b → ε * r ε * r (r ε) = -(5 * (q : K))
+  → r ε ≠ ε'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-df39e06b455c5d989f6b6b9d8f4c98eb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for orbit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ (K : Type) [Field K] [CharZero K] (q :
+        ℕ), ¬ 5 ∣ q → ∀ (r : K →+* K) (ω b ε : K), ω^2 + ω + 1 = 0 → r ω = ω → r b
+        = ω^2 * b → ∀ x y z : ℚ, ε = OrbitNorm.eval x y z b → ε * r ε * r (r ε) =
+        -(5 * (q : K)) → r ε ≠ ε'
+  provenance:
+    evidence_ids:
+    - E-df39e06b455c5d989f6b6b9d8f4c98eb
+    source_ids:
+    - S-519694f671575f798376d343325c0bee
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4b0dad3af6b1266b6609a1df8c1855e2787dee3637012878f6354500cb09bfd9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

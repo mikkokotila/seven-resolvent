@@ -1,0 +1,38 @@
+id: C-492dc9aa0f4454d59db92f88185bb2d3
+class: derived_inference
+statement: The Russian retrospective on Delone and Faddeev describes effective reduction
+  via special units for a restricted cubic class. It does not supply a completeness
+  principle for these ternary equations.
+uncertainty: medium
+evidence_ids:
+- E-033259c038d95713a9037185bb1a6653
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical perspective on the distinction between effective methods and general
+        coverage.
+    observed: {}
+  outcome:
+    name: Russian retrospective
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Russian retrospective on Delone and Faddeev describes effective reduction
+        via special units for a restricted cubic class. It does not supply a completeness
+        principle for these ternary equations.
+  provenance:
+    evidence_ids:
+    - E-033259c038d95713a9037185bb1a6653
+    source_ids:
+    - S-bb5e4b7a410a597f8df0aad6b673a848
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - p.190
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

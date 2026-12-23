@@ -1,0 +1,34 @@
+id: C-4ef6a223d21353a39df4d3177e1b97a1
+statement: 'Adynatos recorded PROVED for ∀ t y : ℤ, 0<t → y^2+(t^3+2)*y=t^4 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-27608d85f17c530eb5bc97f2daf736ab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for monic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t y : ℤ, 0<t → y^2+(t^3+2)*y=t^4 → False'
+  provenance:
+    evidence_ids:
+    - E-27608d85f17c530eb5bc97f2daf736ab
+    source_ids:
+    - S-6ebc1dcd138550b4bedb533640a1b8f4
+    - S-f378fdf2ea5a56fca7214fdfc993a909
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 160c98fcdd454d8e8b6c53e605f754c39e0149089360c9364c95ee3e811a1dd8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

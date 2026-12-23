@@ -1,0 +1,14 @@
+id: E-47207faee4e0542ea4f22cdee90a1221
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","linear_ok","UNKNOWN",null],["audit51","linear_ok","UNKNOWN",null],["audit185","linear_ok","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-4cf221a94a385531be60c95d41a8e4d5

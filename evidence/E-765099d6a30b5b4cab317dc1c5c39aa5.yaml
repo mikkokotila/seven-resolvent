@@ -1,0 +1,11 @@
+id: E-765099d6a30b5b4cab317dc1c5c39aa5
+kind: statement
+summary: Which small example detects misuse of the root map?
+source_ids:
+- S-fbf45ec4a6375f329662a74b32c25d06
+independent: false
+limitations:
+- Historical response to move 148. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1ffc002ec2a552829fba1d57e555f83a

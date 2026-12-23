@@ -1,0 +1,12 @@
+id: E-90c983001d7057d28f08896ce581f32a
+kind: statement
+summary: Which exact branch is justified next, given the reversed quantifier test?
+  Two sentences maximum.
+source_ids:
+- S-fda694dfd0a7578abf4cb8157f6b3f6d
+independent: false
+limitations:
+- Historical response to move 46. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1454515b20775245b5caab2d6c5a7250

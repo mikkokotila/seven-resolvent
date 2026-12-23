@@ -1,0 +1,11 @@
+id: S-c40c98f43ac359d689556b2b6d353a59
+kind: reasoning
+title: Residual certificate · Exchange-037-0
+uri: null
+date: null
+locator: outputs/independent-audit/results.json / 51c70a035b0c2bc1a77945e7d735137549e51da3016564716103f5f604ffbd35
+excerpt: '{"id":"Exchange-037-0","method":"arithmetic","obligations":20,"enabled_images":20,"rejected_controls":[{"control":"add
+  direct start-to-target rule","reason":"invariant not preserved by a rule"},{"control":"start
+  at excluded target","reason":"initial state outside invariant"},{"control":"target
+  the initial state","reason":"target inside invariant"}]}'
+access: inspected

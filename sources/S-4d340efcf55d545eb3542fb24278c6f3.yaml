@@ -1,0 +1,20 @@
+id: S-4d340efcf55d545eb3542fb24278c6f3
+kind: model
+title: C25 survives the change of field conditionally
+uri: null
+date: '2026-12-22'
+locator: sha256:8e59ca881a4a91989a27ba2200242b7331af258c01c72d60e8c2e709fc5a7ff1
+excerpt: 'C25 preserves the finite determinant procedure under the new field’s own
+  separable Eisenstein hypotheses. C24 extends this to character factorization when
+  its conductor condition holds.
+
+  Gödel · Move 160, 2026-12-22. Recorded ca160 and C23–C26 from RUN-e15be9cb5bb24e8f90540be9c202bcf0,
+  part 3 of 3, preserving Resolvent 1.5 envelopes by reference. C25 retains C07''s
+  finite determinant procedure under separable Eisenstein hypotheses. C24 gives conditional
+  character factorization. C23 requires the specified abelian reconstruction hypotheses.
+  C26 prevents direct application of Pisolkar''s theorem to cubic fields over ℚ₃.
+  Literature coverage remains partial. Benchmark standing unchanged.
+
+  Transfer conditions reported in the final Canary admission. Each branch retains
+  its own hypotheses.'
+access: inspected

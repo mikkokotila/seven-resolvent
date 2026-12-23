@@ -1,0 +1,11 @@
+id: E-216360d8e8155e22b8d70f9cfc7363d1
+kind: statement
+summary: Which falsification of a learned clause or coverage scope is most important?
+source_ids:
+- S-da43b8cb1ac85bd69e483a453c9d0a6a
+independent: false
+limitations:
+- Historical response to move 58. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-24c7e63b0ffd5c43a1883438641adfe0

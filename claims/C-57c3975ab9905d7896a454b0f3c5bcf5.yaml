@@ -1,0 +1,42 @@
+id: C-57c3975ab9905d7896a454b0f3c5bcf5
+class: derived_inference
+statement: A single generic search and finite adapter proposed Lean-elaborated contradiction
+  trees for the Schur three-color condition on 1..14, the 11-vertex Grötzsch graph
+  with three colors, Petersen edge parity with one odd vertex, and domino incidence
+  for a mutilated 4x4 board. Nearby controls remain open. The 6x6 board exhausted
+  the first 100000 probe budget. At 600000 it had a candidate with 16976 splits.
+uncertainty: medium
+evidence_ids:
+- E-b76a03e538a05a75b0638cb5020888d0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Draft finite constraints only. arithmology/Adynatos worktree based on b065d94
+    observed: {}
+  outcome:
+    name: Local Python and Lean runs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A single generic search and finite adapter proposed Lean-elaborated contradiction
+        trees for the Schur three-color condition on 1..14, the 11-vertex Grötzsch
+        graph with three colors, Petersen edge parity with one odd vertex, and domino
+        incidence for a mutilated 4x4 board. Nearby controls remain open. The 6x6
+        board exhausted the first 100000 probe budget. At 600000 it had a candidate
+        with 16976 splits.
+  provenance:
+    evidence_ids:
+    - E-b76a03e538a05a75b0638cb5020888d0
+    source_ids:
+    - S-5a3d95180a7152b3a179a73a8ab2771c
+    derivation:
+      kind: calculated
+      method: Observed search outputs and successful Lean elaboration on smaller cases.
+      inputs:
+      - research/refutation/cases.py and lean/FiniteRules.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

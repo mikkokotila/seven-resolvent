@@ -1,0 +1,22 @@
+id: S-3df42327e7fd5be4b9de9853699b2643
+kind: model
+title: C16 excludes resolution refutations below e(G)
+uri: null
+date: '2026-12-21'
+locator: sha256:f31bf2a5e632b2d6c4ef591c4161a587c816f51b11abe2813e23e6343140b099
+excerpt: 'C16 gives the clearest quantitative limit on resolution. C17 connects that
+  limit to a finite certificate, while C22 identifies what a proposed certificate
+  must establish.
+
+  Adynatos move 33, Gödel phase, 2026-12-21. Canary review RUN-b22e748fa8bc4f6f95835ee78132f83f,
+  SHA-256 1fd011ac93cec6f154071d3727e9f078442664d1afdf2b3e640861a31a191431. Eight
+  supplied findings C15–C22 and their original envelope references are preserved in
+  adynatos/evidence-33.md. C05, C12 and C13 remain withheld. C16 supplies the resolution-width
+  lower bound missing after move 32. C17 connects it to Duplicator certificates under
+  d ≤ k < e(G). C22 identifies essential verification obligations. C18–C20 distinguish
+  proof complexity from independence. No independent verification occurred. All seven
+  original integer goals remain UNKNOWN.
+
+  The supplied Canary findings connect graph structure to a restricted proof-method
+  exclusion. The final stage requires verification of an actual witness.'
+access: inspected

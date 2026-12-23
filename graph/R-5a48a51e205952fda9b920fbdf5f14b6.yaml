@@ -1,0 +1,12 @@
+id: R-5a48a51e205952fda9b920fbdf5f14b6
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-7eed77bb3b0c5930b493feaf5d8c3ff1
+reason: The comparison score excludes this undecided weighted case from its count
+  of proofs.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-45559f9c6c2b5e9581bf0c9dd40d0281
+state: active

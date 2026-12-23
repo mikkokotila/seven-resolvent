@@ -1,0 +1,21 @@
+id: S-c96769adde9154859eef9d581d09b738
+kind: model
+title: A separate Brauer–Manin argument supports exclusion
+uri: null
+date: '2026-12-22'
+locator: sha256:7dcc6835d5efdc8649ffc35239f0f3b48077f9bc1287e8fbecb634f21a7d713b
+excerpt: 'Kresch and Tschinkel’s reported invariant sum of 2/3 supports projective
+  rational-point exclusion independently of the ideal-class proof. The proposed norm-character
+  argument retains unresolved verification obligations.
+
+  Gödel · Move 195, 2026-12-22. Outer claim ca195. Canary RUN-4725a5275a4d4f6095be774c15807fbc,
+  part 3 of 3, records C21, C22, C02a, C02b and C22a–C22d in supplied order. Kresch
+  and Tschinkel''s reported Brauer–Manin obstruction independently supports projective
+  rational-point exclusion. The reviewed literature leaves the proposed principal-ideal
+  character argument incompletely verified. Preserve move 188''s separate affine verification,
+  13/17 automatic and 16/17 including verified assisted proofs. q=71 and the seven
+  original denominator-one goals remain UNKNOWN. Literature coverage remains partial.
+
+  Proof routes and their evidentiary standing in the supplied Cassels–Guy review,
+  moves 193–195.'
+access: inspected

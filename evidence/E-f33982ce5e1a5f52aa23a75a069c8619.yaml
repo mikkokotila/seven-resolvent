@@ -1,0 +1,22 @@
+id: E-f33982ce5e1a5f52aa23a75a069c8619
+kind: external
+summary: The Cassels–Guy calculation occurs in the excluded residue characteristic,
+  establishing the mismatch with the supporting theorem.
+source_ids:
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. L18 supplies the source-bound C13 ->
+  C20 relationship. Its direction, stated reason, structural:strong:outward specification
+  and ordinal uncertainty were checked against the cited source construction and the
+  current propositions. This packet combines the named mathematical investigations.
+  Their different constructions are addressable, but the inspected introductions and
+  historical attributions show common Cassels–Guy/CKS ancestry; the packet does not
+  establish independent corroboration of its endpoint or a new independently verified
+  arithmetic character proof.'
+premise_claim_ids:
+- C-29333502832f5a209de13006f8aea777
+- C-a60edda92bab5cbbb76849bd5c2178bf
+claim_ids: []

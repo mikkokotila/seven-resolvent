@@ -1,0 +1,11 @@
+id: R-a1d170e67fa25f6d873d42898872ba8f
+from: C-4ec21903382c54ad95c3ef4f6b6f1911
+to: C-e0b4359a13205afca11ffb378da09367
+type: dependency
+spec: structural:strong:outward
+reason: The proof of Lemma 5.1 combines B and its conjugate into one quotient symbol
+  by the additive bilinearity and sign rules in equation (4.1).
+uncertainty: medium
+evidence_ids:
+- E-ce89d60592dc5657903a6eae5b51ac42
+state: active

@@ -1,0 +1,25 @@
+id: E-3b51200c21875c8fbd71d5dbbfadfdae
+kind: external
+summary: If an original witness existed, the forward implication would contradict
+  checked unsatisfiability; a decoding implication in the reverse direction alone
+  supplies no such contradiction.
+source_ids:
+- S-8ac14493c3a85cc58d5cc78e12e0248d
+- S-e069f495ef475ef595f3c03faa2a30ce
+- S-2520bb236b2656d99137ac4efb636e05
+- S-332d4236dcfc5dd1ab1e5a1d18419262
+- S-3d1a660dee075a96b486ce082f310119
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a source-bound synthesis
+  of already retained results from the identified families, not a new independent
+  study or replication. The underlying original-source family identities were checked,
+  rather than inferred from URLs, author counts or this audit session. Source support
+  and premise correctness are assessed separately in the associated claim check.'
+- 'Original evidence premises excluded: C13, C14. Export independence requires a separate
+  premise-free basis.'
+premise_claim_ids:
+- C-72116541712152099b8d16a8775c2b3f
+claim_ids:
+- C-3137a4c9f99e56e887a28366b88a9809

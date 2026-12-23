@@ -1,0 +1,12 @@
+id: S-d99f2888551c558ea616fa4ba2ecdbdf
+kind: reasoning
+title: Remote and regression
+uri: https://github.com/Arithmology/Adynatos/pull/53
+date: null
+locator: transfer/tests53.log, tpair2.log, fresh53.recheck and PR 53
+excerpt: All four distributed proof exports replayed independently. All 39 distinct
+  targeted tests passed. Earlier paired, validation and tower runs replayed 18722,15516
+  and 72128 declarations. Reviewed source, obtained disclosed bit-mis self-approval
+  and merged PR 53 into e9b51d448f5186fa89c468f1128411a0f82896a8. Clean main matches
+  reviewed tree. No remote CI configured.
+access: inspected

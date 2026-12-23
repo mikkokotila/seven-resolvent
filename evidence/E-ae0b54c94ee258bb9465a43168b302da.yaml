@@ -1,0 +1,18 @@
+id: E-ae0b54c94ee258bb9465a43168b302da
+kind: external
+summary: The linked canonical passages state the attributed mathematical proposition,
+  with its field and scope conditions.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-45228520c31a5b1ab6897e354d4f8f9f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C07; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-a06615cfc08f5294ba399c13430e96fb

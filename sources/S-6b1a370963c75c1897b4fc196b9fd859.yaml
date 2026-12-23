@@ -1,0 +1,22 @@
+id: S-6b1a370963c75c1897b4fc196b9fd859
+kind: model
+title: Gödel · All seven remain UNKNOWN at both depths
+uri: null
+date: '2026-12-23'
+locator: sha256:61e4ef34fe4ae593ae38a160530f1643652dc120d2832b6bdae87ad4ffabdc6a
+excerpt: 'The reported three- and six-round retests refuted only controls 4 and 5,
+  leaving all seven originals, their equivalent products and every signed branch UNKNOWN.
+  The coefficient obstruction limits the current two-column rule and establishes neither
+  existence nor impossibility of signed integer solutions for any of the seven targets.
+
+  Gödel · Move 218 · 2026-12-23. Supplied Adynatos reports s_e218 and s_d218, individual
+  dates and public URIs unspecified. Retest complete at e9b51d448f5186fa89c468f1128411a0f82896a8.
+  Only controls 4 and 5 refuted. All 56 signed probes completed without proof. Targets
+  114, 390, 627, 633, 732, 921 and 975 remain UNKNOWN at both depths. The coefficient
+  obstruction concerns the current reduction alone. Archive verification and replay
+  reported, with no implementation changes. Broader research and Canary review remain
+  paused.
+
+  Adynatos admission e218, 23 December 2026. Both search limits reached the same target
+  verdicts, with separate signed probes completed throughout.'
+access: inspected

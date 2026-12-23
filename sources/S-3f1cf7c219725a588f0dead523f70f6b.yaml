@@ -1,0 +1,14 @@
+id: S-3f1cf7c219725a588f0dead523f70f6b
+kind: reasoning
+title: Definitive replay
+uri: null
+date: null
+locator: local-norm/{automatic,signed}/audit.json, signed.rechecked, exact_claims.py,
+  compare48.py
+excerpt: Both exact signed-integer statements for 17 and 53 passed Lean and independent
+  Nanoda rechecks on the final sources. The core export contains 10 roots and 72121
+  declarations including all dependencies. The fixed automatic archive had 13 exclusions
+  of 17 and zero of seven represented controls. The assisted total is 15 of 17, seven
+  of the earlier nine misses, including five of seven weighted and both Selmer and
+  Fermat.
+access: inspected

@@ -1,0 +1,11 @@
+id: S-40a5cd0caeb15de69d8d4d68e3757321
+kind: reasoning
+title: Root generator criterion
+uri: null
+date: null
+locator: cassels/FullPrincipal.lean
+excerpt: For full pure cubic orders it suffices to check norm-p lifts at all roots
+  up to the field bound whenever every possible small higher degree prime divides
+  the radicand. The reduction of the generator is then zero at that prime. This avoids
+  separately handling the norm 25 ideal when the cutoff is 8.
+access: inspected

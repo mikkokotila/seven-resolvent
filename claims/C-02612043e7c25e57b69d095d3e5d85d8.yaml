@@ -1,0 +1,46 @@
+id: C-02612043e7c25e57b69d095d3e5d85d8
+statement: The first corrected audit flagged C02 for a missing qualification dependency.
+  The following attribution remains under review. Lyczak, Mitankin and Uppal (2026,
+  acquired arXiv v4, Proposition 8.11) state an integral Hasse failure for 125 u^3+5q
+  v^3+4q w^3=2, meaning real and p-adic integral solubility everywhere but no integral
+  solution, for every prime q congruent to 8 modulo 9; this is retained as a reported
+  theorem with its printed coordinate-map proof unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-45606542bb385d67a25414bd006068cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit flagged C02 for a missing qualification dependency.
+        The following attribution remains under review. Lyczak, Mitankin and Uppal
+        (2026, acquired arXiv v4, Proposition 8.11) state an integral Hasse failure
+        for 125 u^3+5q v^3+4q w^3=2, meaning real and p-adic integral solubility everywhere
+        but no integral solution, for every prime q congruent to 8 modulo 9; this
+        is retained as a reported theorem with its printed coordinate-map proof unresolved.
+  provenance:
+    evidence_ids:
+    - E-45606542bb385d67a25414bd006068cb
+    source_ids:
+    - S-921fc26f05385e218a0e2a03a1b95ca1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C02 / W4388788894-p0009,
+        W4388788894-p0012, W4388788894-p0048, W4388788894-p0050, W4388788894-p0334,
+        W4388788894-p0354, W4388788894-p0355, W4388788894-p0356
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

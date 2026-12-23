@@ -1,0 +1,12 @@
+id: R-e397d57f8f7e58fd9be37884d754c8d2
+from: C-c11a3b1636e8563a827c9e6b76aafd5b
+to: C-9b375308f92359bd9973e04f54285fb6
+reason: The report combines both original-input runs with the signed probes. The latter
+  are subordinate goals.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-371f937efa3c51c5b3861c86e66b8d2f
+- E-2f7f86b314de55189ec4837dda278528
+state: active

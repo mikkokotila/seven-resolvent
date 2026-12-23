@@ -1,0 +1,37 @@
+id: C-965aa11e05b755a2bcd919205ebb405f
+statement: Milfoil guidance at move 138 — Separate denominator cancellation from character
+  vanishing. The first can be a general Eisenstein theorem. The second requires a
+  certified description of each local norm image.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-26642f24deaa52bab99e5c5259758f5d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 138. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The local cancellation rule needs stronger premises
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 138 — Separate denominator cancellation from
+        character vanishing. The first can be a general Eisenstein theorem. The second
+        requires a certified description of each local norm image.
+  provenance:
+    evidence_ids:
+    - E-26642f24deaa52bab99e5c5259758f5d
+    source_ids:
+    - S-c5daf482bbe45718bed9fb064607eb10
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:97118aca0933d1afe5ace366c355f20a74c95de5b6866dcfafdad95f96dd7523
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

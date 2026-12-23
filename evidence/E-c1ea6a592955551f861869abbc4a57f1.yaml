@@ -1,0 +1,12 @@
+id: E-c1ea6a592955551f861869abbc4a57f1
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-5b288efc46cc5b7aba82ec53812b21ec
+summary: Existing methods can close the same original goals within the fixed budget,
+  while the new proposals change which proof is selected.
+claim_ids:
+- C-d9a061e6f31d5335b6e743b93db92511

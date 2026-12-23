@@ -1,0 +1,14 @@
+id: E-fa8bb5078a7c50cbbe9bc5281e8811ca
+kind: derivation
+summary: Frozen depth-three run replayed 8 original proofs among 17 known impossibilities.
+  Three direct modular, three dedicated descent, two reduction and growth. None of
+  seven weighted affine cases closed. No Selmer or Fermat closure. Zero false closures
+  on seven controls. No intermediate step proposed on the seven weighted inputs.
+source_ids:
+- S-c2c9a1e7c8d952a69563e93d96a9f1aa
+independent: false
+limitations:
+- A negative result concerns this version and budget only.
+premise_claim_ids: []
+claim_ids:
+- C-3fd9b15b107958a88574e3d7f09539e6

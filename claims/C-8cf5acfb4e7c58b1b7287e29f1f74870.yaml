@@ -1,0 +1,45 @@
+id: C-8cf5acfb4e7c58b1b7287e29f1f74870
+class: derived_inference
+statement: The parity experiment accepts keeping t exactly for even q and shifting
+  t exactly for odd q. Z3 supported the odd-modulus witness and both parity implications
+  for the proposed quotient increment. The polynomial identity and induction require
+  the separate mathematical derivation.
+uncertainty: medium
+evidence_ids:
+- E-8bf62da3fed351fd9993c6f02771d326
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":1,"modulus":2,"symbols":2,"width":1}
+      - controls={"word":[0,1]}
+      - hypotheses={"keep":{"multiplier":0},"shift":{"multiplier":3}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The parity experiment accepts keeping t exactly for even q and shifting
+        t exactly for odd q. Z3 supported the odd-modulus witness and both parity
+        implications for the proposed quotient increment. The polynomial identity
+        and induction require the separate mathematical derivation.
+  provenance:
+    evidence_ids:
+    - E-8bf62da3fed351fd9993c6f02771d326
+    source_ids:
+    - S-f12749d4425d51bb9e2c0ef90c9520f7
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":1,"modulus":2,"symbols":2,"width":1}
+      - controls = {"word":[0,1]}
+      - hypotheses = {"keep":{"multiplier":0},"shift":{"multiplier":3}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

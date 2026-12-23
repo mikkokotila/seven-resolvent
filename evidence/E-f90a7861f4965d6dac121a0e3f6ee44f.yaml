@@ -1,0 +1,18 @@
+id: E-f90a7861f4965d6dac121a0e3f6ee44f
+kind: external
+summary: The section 6 nonzero invariant sum excludes global integral points through
+  the reciprocity inclusion of section 2.
+source_ids:
+- S-8f146a3da3595414b0811112196d708d
+- S-fbe859a0b1175c03b49d3d10a64f5e7e
+- S-8c4a51218a6257f1b0b0335714fb6fe9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L01, C01 -> C06. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-e76051e90965580b906b5ddf0e82d955
+claim_ids: []

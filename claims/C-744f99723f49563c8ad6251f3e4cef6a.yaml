@@ -1,0 +1,41 @@
+id: C-744f99723f49563c8ad6251f3e4cef6a
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 5*x^3+9*y^3+10*z^3=2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-33eabc38552e5304886ed60b32266238
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for weightedLocal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 5*x^3+9*y^3+10*z^3=2 → False'
+  provenance:
+    evidence_ids:
+    - E-33eabc38552e5304886ed60b32266238
+    source_ids:
+    - S-c9842357e31150b995393e4a5dc26ff6
+    - S-24136422e0405e8b8f475ece12a11238
+    - S-51a35ebbf6aa551db9037560684d8393
+    - S-755c865908bc5051a8021509200c1d81
+    - S-905abd517fd65e1789c31f62a34f7fbe
+    - S-2bc74c67afee574eb309ed0a200b00c2
+    - S-851c4b87efb2525daad1f458d58f8cd3
+    - S-df27d7aa40445d25b2c93f35d399568d
+    - S-ddcf5722dd2b5c818e59bffbe5796f24
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cb0e76bdf5f1c50f22e6738dd9755593371437c3ee67077a8ab47679a5f9e0a1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

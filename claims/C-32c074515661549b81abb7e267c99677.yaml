@@ -1,0 +1,37 @@
+id: C-32c074515661549b81abb7e267c99677
+class: derived_inference
+statement: For the Cassels–Guy cyclic extension k(cuberoot(2/3))/k with k = Q(zeta_3),
+  Kresch and Tschinkel (2008; inspected 2006 preprint), §9, find that cuberoot(2/3)
+  already belongs to k_5, making the local Brauer computation at 5 trivial.
+uncertainty: medium
+evidence_ids:
+- E-24e7192a9af252bfbe6206a0593f2d9b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C15 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy cyclic extension k(cuberoot(2/3))/k with k = Q(zeta_3),
+        Kresch and Tschinkel (2008; inspected 2006 preprint), §9, find that cuberoot(2/3)
+        already belongs to k_5, making the local Brauer computation at 5 trivial.
+  provenance:
+    evidence_ids:
+    - E-24e7192a9af252bfbe6206a0593f2d9b
+    source_ids:
+    - S-63c4ad09228157be85280ccf83c33c81
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C15
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

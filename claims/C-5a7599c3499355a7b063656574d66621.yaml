@@ -1,0 +1,34 @@
+id: C-5a7599c3499355a7b063656574d66621
+statement: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+2*t*y=3*t^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c3fb04f28953517391f35775e26d1c01
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_linear
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+2*t*y=3*t^2 → False'
+  provenance:
+    evidence_ids:
+    - E-c3fb04f28953517391f35775e26d1c01
+    source_ids:
+    - S-7793f2e48e565ca49f09a226e412c24a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 739e2f71fedec451cb98a27e43c7ac8d8c7715dd083014008c4affe04f5306d4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

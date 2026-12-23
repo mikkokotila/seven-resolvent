@@ -1,0 +1,12 @@
+id: R-7acb04e17e0f56b995291df161ffea47
+from: C-4cf785b1732c56818cea5d843c7f26a4
+to: C-af0a83ce6e8453d5beec8773f3212d3b
+reason: The recorded negative quotient case supplies this component of the result
+  for 114. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-312edbf4a29556ac95baa15d7cf1996a
+- E-2ce8e456408956cdbba7830ccbf59dd7
+state: active

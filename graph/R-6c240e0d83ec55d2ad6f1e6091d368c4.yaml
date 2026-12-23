@@ -1,0 +1,12 @@
+id: R-6c240e0d83ec55d2ad6f1e6091d368c4
+from: C-bfb92760f91058c19683132239999d7d
+to: C-0f3e51c612ef5627b9c601a9f1ac23a9
+reason: The recorded positive quotient case supplies this component of the result
+  for 732. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-0198a0d5feb450fb8e7df578be670ea7
+- E-3d860d35d5915729ab5708eb4c08efd9
+state: active

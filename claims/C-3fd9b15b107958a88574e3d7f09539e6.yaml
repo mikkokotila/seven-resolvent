@@ -1,0 +1,40 @@
+id: C-3fd9b15b107958a88574e3d7f09539e6
+class: derived_inference
+statement: Frozen depth-three run replayed 8 original proofs among 17 known impossibilities.
+  Three direct modular, three dedicated descent, two reduction and growth. None of
+  seven weighted affine cases closed. No Selmer or Fermat closure. Zero false closures
+  on seven controls. No intermediate step proposed on the seven weighted inputs.
+uncertainty: medium
+evidence_ids:
+- E-fa8bb5078a7c50cbbe9bc5281e8811ca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 24 original claims at depth three
+    observed: {}
+  outcome:
+    name: Search replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Frozen depth-three run replayed 8 original proofs among 17 known impossibilities.
+        Three direct modular, three dedicated descent, two reduction and growth. None
+        of seven weighted affine cases closed. No Selmer or Fermat closure. Zero false
+        closures on seven controls. No intermediate step proposed on the seven weighted
+        inputs.
+  provenance:
+    evidence_ids:
+    - E-fa8bb5078a7c50cbbe9bc5281e8811ca
+    source_ids:
+    - S-c2c9a1e7c8d952a69563e93d96a9f1aa
+    derivation:
+      kind: calculated
+      method: Match exact statements, inspect used terms and replay Nanoda
+      inputs:
+      - known-cubics/score.txt and benchmark/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

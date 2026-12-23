@@ -1,0 +1,18 @@
+id: E-4cdb2e7510f75bf4baee63f25b81a4a8
+kind: external
+summary: The introduction defines intersectivity by existence of an integer value
+  divisible by every prescribed modulus. Section 6.1 supplies this exact quadratic-product
+  example and its sufficient prime-parameter conditions; the finite-modulus property
+  is source-stated, not extrapolated from tested moduli.
+source_ids:
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-9ddd9d40f3b956beb5328a568f6642ec
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is the same exact quadratic-product
+  example repeated in the introduction, Section 6.1, E12, E13 and EL12-EL13. These
+  reuse one mathematical example family.'
+premise_claim_ids: []
+claim_ids:
+- C-59d8893c5d0c58558255ac9b5a35a211

@@ -1,0 +1,22 @@
+id: E-02273e0f24cf5c8dae8dd5982a7862b1
+kind: external
+summary: The paper defines p-primary by unramifiedness after adjoining a p-th root.
+  The proof reduces to a cyclotomic tower and explicitly requires this unit condition.
+source_ids:
+- S-3cc8bb89603d5f5a858e4031deb0fb39
+- S-bb339871beb35837bf40de9684579e08
+- S-c4d62f004cf755ca966ac94c4059fd4c
+- S-1f04725408cd5762bb7264ef30f9bd7e
+- S-d8ca193253025c02a9dc4c224ba6d03b
+- S-5271aeb2a79b529a8ce38bec4b79baa7
+- S-affb2cce1b12550194661ba26b770734
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-6ebcf33447d75333b333d90a927f18e9

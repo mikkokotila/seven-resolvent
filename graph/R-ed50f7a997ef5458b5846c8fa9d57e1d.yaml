@@ -1,0 +1,14 @@
+id: R-ed50f7a997ef5458b5846c8fa9d57e1d
+from: C-f11f777fb10d5e7dbbea44f562d29f32
+to: C-bc4c8286b93c5379b03009659974a32b
+type: dependency
+spec: structural:strong:outward
+reason: C02 is needed for the explicit mathematical inference in C07. The norm-integrality
+  equivalence makes the domain exactly O_L; the determinant reduction makes every
+  element and its coordinate representative have the same norm residue. Consequently
+  full finite image containment is both sufficient and necessary for this specified
+  modular assertion.
+uncertainty: medium
+evidence_ids:
+- E-579882c220c25aaf84e81f75294c23dc
+state: active

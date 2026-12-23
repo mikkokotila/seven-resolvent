@@ -1,0 +1,15 @@
+id: Q-983c854dc3305a85a41154673fbae55d
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/local-norm/closed/audit.json?
+claim_ids:
+- C-9f729934dc7a50b98466a1d4dc5e49fe
+- C-4fbecebc9d8958cf8ef209977f3922fe
+- C-059ea0deba735543ace8d0c8a06ef06c
+- C-39d71c70e29f5bff958ab646d05ef98e
+- C-6a32ae745b10550ba5790e1b73a105af
+- C-f31e79cc2b7e5c7da8ad1fd814853daf
+- C-7908eab6bf3455008f8ffaaae9b0c9d8
+- C-8eef3f5381d6550f8ffdd1839636fe4e
+- C-acb32fa5bd6e59969bd57ad368969568
+- C-de0232017c7b5729b242d3566f82d722
+- C-de690d76614956df8d78c75087638646
+state: open

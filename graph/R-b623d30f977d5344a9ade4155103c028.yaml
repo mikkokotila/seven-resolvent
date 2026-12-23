@@ -1,0 +1,11 @@
+id: R-b623d30f977d5344a9ade4155103c028
+from: C-1ab52e8f77b957869d896d9c389376c1
+to: C-fb3e5acb4f0951e485a2fb2419c72a51
+type: dependency
+spec: structural:strong:outward
+reason: Theorem 2’s direction from Duplicator survival to absence of a width-k refutation
+  is Lemma 3.
+uncertainty: medium
+evidence_ids:
+- E-62aadfdf23dd5f47a343445a12c0fc28
+state: active

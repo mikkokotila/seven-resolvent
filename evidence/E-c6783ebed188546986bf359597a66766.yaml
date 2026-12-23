@@ -1,0 +1,14 @@
+id: E-c6783ebed188546986bf359597a66766
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-b022f97091f05b929607cfa9301e33f2
+source_ids:
+- S-58b178b9424b54b995f61ad183af6540
+summary: At least one original goal changes from UNKNOWN to PROVED, its checked proof
+  uses a newly discovered reduction, and the normal release repeat reproduces that
+  closure.
+claim_ids:
+- C-163d502dd8ed5875be52c1513d6b3cbe

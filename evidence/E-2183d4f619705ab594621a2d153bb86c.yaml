@@ -1,0 +1,19 @@
+id: E-2183d4f619705ab594621a2d153bb86c
+kind: external
+summary: The re-encoding certificate establishes the existence-preservation direction
+  required before using a refutation of R^5_161.
+source_ids:
+- S-2c3b04bcdc1f5469887bb93f9a098105
+- S-189a6d17d885553887a8ddab070d94b7
+- S-69d2dc1c11405d4fb68de806da7099d1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-d7556c352d245462a0cd96a829dfbd9e

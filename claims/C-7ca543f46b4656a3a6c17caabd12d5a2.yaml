@@ -1,0 +1,42 @@
+id: C-7ca543f46b4656a3a6c17caabd12d5a2
+statement: 'The first corrected audit marked C25 supported within its stated scope.
+  In Lyczak, Mitankin and Uppal (2026, acquired arXiv v4), the map i(u,v,w)=[5u:v:w:1]
+  printed for 125 u^3+5q v^3+4q w^3=2 in Proposition 8.11 does not map that surface
+  into X: x0^3+2x1^3+5q x2^3+4q x3^3=0 for prime q congruent to 8 modulo 9.'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-70f71a90926a5b519361c32aa2c66c4c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C25
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'The first corrected audit marked C25 supported within its stated scope.
+        In Lyczak, Mitankin and Uppal (2026, acquired arXiv v4), the map i(u,v,w)=[5u:v:w:1]
+        printed for 125 u^3+5q v^3+4q w^3=2 in Proposition 8.11 does not map that
+        surface into X: x0^3+2x1^3+5q x2^3+4q x3^3=0 for prime q congruent to 8 modulo
+        9.'
+  provenance:
+    evidence_ids:
+    - E-70f71a90926a5b519361c32aa2c66c4c
+    source_ids:
+    - S-4a48f31b8e685c9395bd2946f450751b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C25 / W4388788894-p0009,
+        W4388788894-p0334, W4388788894-p0354, W4388788894-p0355
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: E-6aa8421dc8a55b1ba4b00fb483066d48
+kind: external
+summary: Bilinearity and the source tame/wild formulas justify combining supplied
+  data. For a=p^r*u, b=p^s*v away from 3 the index is s*H(u)−r*H(v); at 3 it is r*L(c)−s*L(b)+D(b,c).
+  The formulas do not supply valid charts, local expansions or the global/local norm
+  data, and the complete generic procedure remains unvalidated.
+source_ids:
+- S-e02d4fca9ce653deae0f882164ac6f20
+- S-294a5fee624358a9adb76118ece61a70
+- S-ff6af32af37d5cabb30add2fec43fe39
+- S-6f1f3a6d30b05c19878ca24a74d079e3
+- S-bca2d56646af5d47a9f951b939b0aad7
+- S-705439614884590a9e88b79d785d30c2
+- S-491ad04c76035f0c859cfcf423a5e322
+- S-6753899215c05895a2d24a9f12c67b69
+- S-71c5e4b649665adb9bab0ff2dee525b3
+- S-c00f63e641875c8b9d587f5f48c1e843
+- S-ea3041396bd1562a82ddb31e05827e82
+- S-29f56e890c855180aac4ffe210991c3f
+- S-ef6385d28e935f59afff782d69575df7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected a recommendation
+  combining the manuscript’s elementary symbol rules and corestriction. This evidence
+  reuses the mathematical source family LMU2026 represented by E17–E21 and EL11–EL15;
+  it is not an independently observed or independently acquired confirmation of the
+  associated claim. Source-bound arithmetic or logical recombination is a verification/derivation
+  using those equations and does not create an external evidence source.'
+premise_claim_ids:
+- C-4ec21903382c54ad95c3ef4f6b6f1911
+- C-e0b4359a13205afca11ffb378da09367
+- C-ad0ce442b3cc50c5a2094ffb00f36dae
+- C-3cc42c8af031540385442d8a0d697bd2
+- C-04906b02169b52dda972ae26c76fe3c0
+claim_ids:
+- C-78010aeeb336590d8da3f395c8a6b499

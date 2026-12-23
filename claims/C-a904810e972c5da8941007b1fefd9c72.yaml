@@ -1,0 +1,43 @@
+id: C-a904810e972c5da8941007b1fefd9c72
+class: observed_fact
+statement: The four exported stages all replayed independently from the first zip.
+  Updated five-stage package matched 16 exact statements to 17 targets, with three
+  assisted, seven controls unknown and no new exclusion at 71. A second package replay
+  has started. Canary RUN-4725a5275a4d4f6095be774c15807fbc delivered 28 supported
+  claims into this world exactly once. Its original-source coverage is partial.
+uncertainty: medium
+evidence_ids:
+- E-12e0ddf28a15568e8b4475fd89590a9d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current comparison set and literature coverage
+    observed: {}
+  outcome:
+    name: Evidence boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The four exported stages all replayed independently from the first zip.
+        Updated five-stage package matched 16 exact statements to 17 targets, with
+        three assisted, seven controls unknown and no new exclusion at 71. A second
+        package replay has started. Canary RUN-4725a5275a4d4f6095be774c15807fbc delivered
+        28 supported claims into this world exactly once. Its original-source coverage
+        is partial.
+  provenance:
+    evidence_ids:
+    - E-12e0ddf28a15568e8b4475fd89590a9d
+    source_ids:
+    - S-76b30ea99ee85e18bccb1f9874972558
+    derivation:
+      kind: calculated
+      method: Verify five manifests, compare exact strings, check ledger, inspect
+        gaps
+      inputs:
+      - cassels/verified/ProofRecord.md, World.json, canary/cassels.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

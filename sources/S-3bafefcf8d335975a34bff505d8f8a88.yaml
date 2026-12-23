@@ -1,0 +1,12 @@
+id: S-3bafefcf8d335975a34bff505d8f8a88
+kind: conversation
+title: Matched ablation
+uri: null
+date: null
+locator: reductions/combined/inputs.json and reductions/native/inputs.json
+excerpt: Compare the same nine previous native inputs at be1e17a with and without
+  just the two new proposal hooks. Keep all existing engines including the upstream
+  conic method, Lean kernel checks, theorem library and search depth fixed. Run on
+  a separate temporary copy for the disabled condition. Repeat the normal release
+  run on the identical batch.
+access: inspected

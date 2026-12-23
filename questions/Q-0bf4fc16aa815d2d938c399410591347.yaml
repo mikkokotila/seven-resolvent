@@ -1,0 +1,16 @@
+id: Q-0bf4fc16aa815d2d938c399410591347
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Quotient_Descent.zip!tangents/audit.json?
+claim_ids:
+- C-62677f58ebed5b1fb8d80ce2d09e73c0
+- C-5f2915a162115821ad34e6ce2080b28f
+- C-5b55628fe84f5f5f9a80a6256a4e1139
+- C-80882b9f8f0a51c981fb000bab9594b5
+- C-73f96f18b9245054bdd5c8337f39c4f2
+- C-68d886e05ec65fff9c1989044d20800b
+- C-1fe6963545eb54bfae2851fd60d3e212
+- C-9e52e580d4f95e26895ad4b93a61049c
+- C-1f8e93dbc5655a47ad360f971b24881e
+- C-d992e99ab0be5d7794f44bc668d67467
+- C-e01781a9b890550c841c4c9946b4d259
+- C-b7e15d0f05c15377800372962edd7265
+state: open

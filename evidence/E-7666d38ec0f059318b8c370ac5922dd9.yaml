@@ -1,0 +1,13 @@
+id: E-7666d38ec0f059318b8c370ac5922dd9
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-25329989742754e493e3eeda5df355d4
+source_ids:
+- S-d71343a83e405b8687d6e068fa4a742a
+summary: The trace exhausts familiar substitutions without generating an applicable
+  new map, despite independent confirmation that an eligible reduction exists.
+claim_ids:
+- C-5c0d6a57f1255da385ce8da716192c20

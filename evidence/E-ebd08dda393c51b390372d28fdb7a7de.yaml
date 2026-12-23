@@ -1,0 +1,11 @@
+id: E-ebd08dda393c51b390372d28fdb7a7de
+kind: statement
+summary: Results by export, case, status and theorem · [["audit77","four","PROVED","AdynatosClaim_four"]]
+source_ids:
+- S-bcb7ecfaf9b750b38a7e489a3f4ed579
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-3932e9dcd1bb5c46b839731d1c3d023f

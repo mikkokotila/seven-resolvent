@@ -1,0 +1,12 @@
+id: E-4b512e7290bc521894d1cb2ca864f482
+kind: statement
+summary: Results by export, case, status and theorem · [["audit41","shared_divisor","IMPOSSIBLE","Certified.result3"],["audit176","rays_shared_divisor","IMPOSSIBLE","Certified.result8"]]
+source_ids:
+- S-c4976212484254449be70a74633dbd95
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-688068c3ed225e0f97db1e842dc44961

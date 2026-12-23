@@ -1,0 +1,34 @@
+id: C-529809a720115a748a56556902f0be15
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^2=x^4+2*x+46 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-500f3c57223a5f8eab2884038a391256
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_negative
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, y^2=x^4+2*x+46 → False'
+  provenance:
+    evidence_ids:
+    - E-500f3c57223a5f8eab2884038a391256
+    source_ids:
+    - S-47656e828759547d818d520a39762f00
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9970689e0b28c736a86d0ac8d363218865263adec5f6718d62c098929dead3d6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

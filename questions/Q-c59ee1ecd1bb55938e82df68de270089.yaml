@@ -1,0 +1,14 @@
+id: Q-c59ee1ecd1bb55938e82df68de270089
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Factor_Obstructions.zip!windows/audit.json?
+claim_ids:
+- C-b59d88b626815ed4bf03649bce884f19
+- C-d357dc97fc50517996e1df31c0309c8d
+- C-99bba1099ad4519e866fb5f9d6df2ccf
+- C-d9033b7cfb715115832dcef69521b516
+- C-585fc5bee57d5251b53b5c4ac976d17c
+- C-73a087144f48542caa055e942404e248
+- C-3d380319e65c53699ff280244d299801
+- C-d8547d29469a5792b4830026b5e014d7
+- C-7e576feabbab53e085263645383d1de5
+- C-abdd862ffd095a7db70f0826ae4543e3
+state: open

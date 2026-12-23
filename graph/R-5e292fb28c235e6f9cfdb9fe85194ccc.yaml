@@ -1,0 +1,11 @@
+id: R-5e292fb28c235e6f9cfdb9fe85194ccc
+from: C-8c668e5529f35c97b873977e5d9f03a4
+to: C-1aa2665c81bd5eceaa5a944f25440691
+type: dependency
+spec: structural:strong:outward
+reason: The profinite coordinate projections and integer embedding identify the closed
+  congruence cylinders used in the least-common-multiple finite-intersection argument.
+uncertainty: medium
+evidence_ids:
+- E-bfafb2d97f2c52b29a8b301c8fdc79c7
+state: active

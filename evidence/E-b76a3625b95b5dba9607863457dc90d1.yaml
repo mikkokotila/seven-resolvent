@@ -1,0 +1,20 @@
+id: E-b76a3625b95b5dba9607863457dc90d1
+kind: statement
+summary: 'Source fidelity: Sections 4.3 and 8 identify the corestricted generator,
+  integral norm choice, eta=1 normalization and reported 2/3 sum. Standalone scope
+  retains the exact Z-model, prime restriction and uncertainty in the pullback. L28
+  correctly records C12. Dependency defect: the qualification that the printed pullback
+  is unverified uses the separately established C25, but neither an incoming C25 relationship
+  nor an E03 premise records that use. Add the scoped dependency or coupling; the
+  author-reported sum itself remains direct documentary evidence. Freshness: historical
+  policy, source as_of 2026-06-01, null review_after, correction trigger and rationale
+  are consistent with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-5992599ca62a572eabe88eb81a78fd7f
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-7546d55b839258b9aa00146ea060634f

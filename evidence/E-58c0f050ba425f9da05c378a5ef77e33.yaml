@@ -1,0 +1,11 @@
+id: E-58c0f050ba425f9da05c378a5ef77e33
+kind: statement
+summary: Results by export, case, status and theorem · [["audit33","gap_390","PROVED","SignedCubes.gap_390"]]
+source_ids:
+- S-8af8c956db4a58c290c511ecb5a234ab
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-f8b70b4ad9ea5424ad3841ce54f35fcd

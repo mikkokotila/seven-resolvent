@@ -1,0 +1,12 @@
+id: R-184e02a41bed59738e77a970aa38e153
+from: C-1bf1a612c2e65eb299b474b2fc0a5e24
+to: C-8d11930bc1885c86bcc32ffd8b3f9130
+type: dependency
+spec: structural:strong:outward
+reason: The inspected mechanism distinction limits the claimed verification of an
+  arithmetic local-to-global bridge rather than treating a comparator proof as that
+  bridge.
+uncertainty: medium
+evidence_ids:
+- E-ede5f85ad3a05de1b01ba96523171686
+state: active

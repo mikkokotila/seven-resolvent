@@ -1,0 +1,41 @@
+id: C-2edafa97da53589b82458848351d482a
+class: observed_fact
+statement: Lean and Nanoda verified 72388 declarations in the new coefficient run.
+  Every theorem uses paired_forms. q=431 and a=23,41,59,131,149 are excluded. Six
+  other changed inputs and both represented controls UNKNOWN. Three equivalent rewrites
+  excluded. Including both frozen UNKNOWN trials six of fourteen changed coefficients
+  closed.
+uncertainty: medium
+evidence_ids:
+- E-49ceeb21f37651c4973903f991f8c20d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Within two supplied field laws
+    observed: {}
+  outcome:
+    name: Transfer run
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda verified 72388 declarations in the new coefficient run.
+        Every theorem uses paired_forms. q=431 and a=23,41,59,131,149 are excluded.
+        Six other changed inputs and both represented controls UNKNOWN. Three equivalent
+        rewrites excluded. Including both frozen UNKNOWN trials six of fourteen changed
+        coefficients closed.
+  provenance:
+    evidence_ids:
+    - E-49ceeb21f37651c4973903f991f8c20d
+    source_ids:
+    - S-c2fbeb856ab657048e739dd6bf3e525f
+    derivation:
+      kind: calculated
+      method: Compared all exact statements, seed routes and controls
+      inputs:
+      - transfer/fresh53/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

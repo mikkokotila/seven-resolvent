@@ -1,0 +1,10 @@
+id: S-3cec49a47b935693ba2634040bd0a8ac
+kind: conversation
+title: Same-divisor overlap
+uri: null
+date: null
+locator: canary/round-zero.json and research/coupled/Windows.lean
+excerpt: Test both inside and outside the detected square gap using the same exact
+  quotient and unbounded coordinates. Save the first Canary audit and withhold the
+  correction until re-audit.
+access: inspected

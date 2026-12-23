@@ -1,0 +1,10 @@
+id: S-e26dafb4955e509ca32375bf68533ab2
+kind: reasoning
+title: Adversarial check
+uri: null
+date: null
+locator: test_norm_shadow.py
+excerpt: Check a negative control by deleting a row while maintaining all remaining
+  equal norms. The compilation must fail on image coverage. A deterministic coordinate
+  search should be a separate follow-up from the method limitation.
+access: inspected

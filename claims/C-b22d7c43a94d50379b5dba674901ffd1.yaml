@@ -1,0 +1,35 @@
+id: C-b22d7c43a94d50379b5dba674901ffd1
+class: decision
+statement: Fixed indentation of the generated nested dilation proof after the initial
+  replay failed. Added a checked converse via specialization.
+uncertainty: medium
+evidence_ids:
+- E-9bf7aef66b6f54a88bcdec7ea13ddba5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Branch feat/scale-witnesses based on d08686c.
+    observed: {}
+  outcome:
+    name: Build record
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fixed indentation of the generated nested dilation proof after the initial
+        replay failed. Added a checked converse via specialization.
+  provenance:
+    evidence_ids:
+    - E-9bf7aef66b6f54a88bcdec7ea13ddba5
+    source_ids:
+    - S-ca7ce8d7380c511e99e63567bfda5daa
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - work/ScaleSearch/proj1.log,proj2.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

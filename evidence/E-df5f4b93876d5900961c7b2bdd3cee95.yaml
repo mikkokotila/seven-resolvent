@@ -1,0 +1,11 @@
+id: E-df5f4b93876d5900961c7b2bdd3cee95
+kind: statement
+summary: Which result actually survives the change of field?
+source_ids:
+- S-bbe6d031275754a7a4df10fcaa456a60
+independent: false
+limitations:
+- Historical response to move 158. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-6da5bcd5df5551f98d889ff69dc44af4

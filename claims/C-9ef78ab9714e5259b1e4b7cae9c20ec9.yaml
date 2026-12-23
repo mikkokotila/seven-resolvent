@@ -1,0 +1,40 @@
+id: C-9ef78ab9714e5259b1e4b7cae9c20ec9
+class: observed_fact
+statement: For a*u1^3+a*u2^3+c*u3^3=d over Q, Lyczak, Mitankin and Uppal (2026, section
+  5) use the algebraic class B′=Cor_{Q(ω)/Q}(d/c,(u1+ω*u2)/(u1+u2))_ω, where a,c,d
+  are nonzero and ω^2+ω+1=0.
+uncertainty: medium
+evidence_ids:
+- E-ba976d307c6b55758f601ebec6914242
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a*u1^3+a*u2^3+c*u3^3=d over Q, Lyczak, Mitankin and Uppal (2026, section
+        5) use the algebraic class B′=Cor_{Q(ω)/Q}(d/c,(u1+ω*u2)/(u1+u2))_ω, where
+        a,c,d are nonzero and ω^2+ω+1=0.
+  provenance:
+    evidence_ids:
+    - E-ba976d307c6b55758f601ebec6914242
+    source_ids:
+    - S-a5f1b2be9cf755a098d78787635d1f30
+    - S-0c7148bb49fb508d8a786f459c848331
+    - S-6753899215c05895a2d24a9f12c67b69
+    - S-7df069fbf6da589e8bbdb64f421c0e68
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

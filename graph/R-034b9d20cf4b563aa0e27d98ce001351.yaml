@@ -1,0 +1,12 @@
+id: R-034b9d20cf4b563aa0e27d98ce001351
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-024823461fd95d76b496e8ee518aa603
+reason: The formal local construction at 3 is narrower than the external reciprocity
+  argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-64777c0a81e15033871dfdef7ff682b3
+state: active

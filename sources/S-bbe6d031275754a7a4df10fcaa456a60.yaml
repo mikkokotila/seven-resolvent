@@ -1,0 +1,20 @@
+id: S-bbe6d031275754a7a4df10fcaa456a60
+kind: model
+title: C07 survives the change of field conditionally
+uri: null
+date: '2026-12-22'
+locator: sha256:ebfce480491a0a518c6daed603dc21275ab069dfff71cc463d6cdcc1d9f29d8a
+excerpt: 'C07 carries over to another local field satisfying its Eisenstein hypotheses.
+  C11 also survives under its stated cubic ramification conditions, using the new
+  extension’s own inseparability index.
+
+  Gödel · Move 158, 2026-12-22. Recorded ca158 and C01–C11 from RUN-e15be9cb5bb24e8f90540be9c202bcf0,
+  part 1 of 3, retaining Resolvent 1.5 envelopes by reference. C07 supplies a conditional
+  finite norm test across separable Eisenstein extensions of local fields. C11 retains
+  its residue-characteristic-three and ramification hypotheses. C08–C09 concern ℚ₃
+  specifically. Literature coverage remains partial. Move 157''s field and class coverage
+  obligations and benchmark standing remain unchanged.
+
+  Transfer boundaries reported in Canary part 1. Each application retains its own
+  hypotheses.'
+access: inspected

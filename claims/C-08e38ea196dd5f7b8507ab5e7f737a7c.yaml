@@ -1,0 +1,41 @@
+id: C-08e38ea196dd5f7b8507ab5e7f737a7c
+class: observed_fact
+statement: For a1*u1^3+a2*u2^3+a3*u3^3=a0 over Q with nonzero coefficients, Lyczak,
+  Mitankin and Uppal (2026, Theorem 1.1) identify an additional transcendental Z/2Z
+  factor in Br(U) precisely when a1*a2*a3 is 2 modulo Q*^3, bounding the applicability
+  of a computation restricted to the algebraic cubic class.
+uncertainty: medium
+evidence_ids:
+- E-c94135c5fc7a5ec39df136554434ed35
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C23 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a1*u1^3+a2*u2^3+a3*u3^3=a0 over Q with nonzero coefficients, Lyczak,
+        Mitankin and Uppal (2026, Theorem 1.1) identify an additional transcendental
+        Z/2Z factor in Br(U) precisely when a1*a2*a3 is 2 modulo Q*^3, bounding the
+        applicability of a computation restricted to the algebraic cubic class.
+  provenance:
+    evidence_ids:
+    - E-c94135c5fc7a5ec39df136554434ed35
+    source_ids:
+    - S-a8dd28cd9323587f8fa30a06e06aba60
+    - S-71cd20082e7253a1bcc5531b7eea9733
+    - S-f228b16c40c153ccb0ef65dbcb022fee
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

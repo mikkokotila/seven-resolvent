@@ -1,0 +1,37 @@
+id: C-9871a1c833515ece8c6c01091de779d5
+statement: Milfoil guidance at move 42 — Yes, provided those same residues satisfy
+  the prescribed signed sum for d and all three cubic-symbol tests at the fixed z.
+  The congruence at 81k supplies the remaining condition.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-4f54be24d6395149a5795b09b111befd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 42. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Fixing x and y modulo 27k suffices conditionally
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 42 — Yes, provided those same residues satisfy
+        the prescribed signed sum for d and all three cubic-symbol tests at the fixed
+        z. The congruence at 81k supplies the remaining condition.
+  provenance:
+    evidence_ids:
+    - E-4f54be24d6395149a5795b09b111befd
+    source_ids:
+    - S-40a1df4149b15ed783e1a4919f8cfa61
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2fc8103f2715d78a1b483a63ebc2cbf42cd670f555f3f5f11e682ce583cacdb6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

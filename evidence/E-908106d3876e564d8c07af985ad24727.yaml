@@ -1,0 +1,12 @@
+id: E-908106d3876e564d8c07af985ad24727
+kind: derivation
+summary: Lean 4.37 and Nanoda verified 12 roots for the unrestricted theorem, with
+  4940 declarations and only propext, Classical.choice, Quot.sound allowed.
+source_ids:
+- S-4ebf82d59ec45863896e7bfb7f333e5b
+independent: false
+limitations:
+- Counts of declarations across exports are not additive.
+premise_claim_ids: []
+claim_ids:
+- C-cbc1c827549d595aa71239bc77af5892

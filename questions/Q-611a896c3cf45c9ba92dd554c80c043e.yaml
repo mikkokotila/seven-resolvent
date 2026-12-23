@@ -1,0 +1,11 @@
+id: Q-611a896c3cf45c9ba92dd554c80c043e
+question: How should the selector distinguish disproving one proposed lift, proving
+  an infinite family of nonlifts, and excluding all lifts?
+claim_ids:
+- C-28e32408b669525ab0d6b94703a6e3c0
+- C-2813c0e1c50853d3934ee1cb115bfee6
+- C-2b345cc8a7265f5da7c3dd0834773175
+- C-e21589e4dda057fba773a97fbe79b74d
+- C-a217467365995562ab8492afa48ea277
+- C-4295201acb315493962c5edb0d477eff
+state: open

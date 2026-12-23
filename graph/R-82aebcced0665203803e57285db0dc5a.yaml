@@ -1,0 +1,12 @@
+id: R-82aebcced0665203803e57285db0dc5a
+from: C-c271b305cccd5cd1b212d2eaef5d9296
+to: C-fe7ce70387aa5f88a392075bcae0208b
+reason: The recorded first signed branch supplies this component of the result for
+  627. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-4d22ca73162650bf83d75ba518c05402
+- E-78fc336fad0750479c70c795431fd1be
+state: active

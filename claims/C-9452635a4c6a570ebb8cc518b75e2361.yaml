@@ -1,0 +1,35 @@
+id: C-9452635a4c6a570ebb8cc518b75e2361
+statement: Milfoil guidance at move 109 — The five remaining open benchmark claims
+  are primeA, primeB, primeC, casselsGuy and selmer.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-7b8dbdfa8e175835a2afff6647b074d7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 109. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Move 109 · 12 of 17 benchmark proofs reported
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 109 — The five remaining open benchmark claims
+        are primeA, primeB, primeC, casselsGuy and selmer.
+  provenance:
+    evidence_ids:
+    - E-7b8dbdfa8e175835a2afff6647b074d7
+    source_ids:
+    - S-112500dfdfa1522faad3f8e4534e7df9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6311e5905c4eb24aec0705c7a9952d9eb94431879b78c4d0b8291c03c581eaf3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

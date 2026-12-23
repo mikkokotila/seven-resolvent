@@ -1,0 +1,13 @@
+id: E-47b6dd32954c5f95ad9bf9fd7dc0ad63
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","fermat_three","UNKNOWN",null],["audit156","fermat_three","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-29c5be7619ae5572859d296c4644d0de

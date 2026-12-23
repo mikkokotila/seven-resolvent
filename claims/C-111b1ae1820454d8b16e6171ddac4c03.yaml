@@ -1,0 +1,38 @@
+id: C-111b1ae1820454d8b16e6171ddac4c03
+statement: Milfoil guidance at move 65 — C24 matters most. A checked contradiction
+  transfers to the original problem only when original witness existence implies satisfiability
+  of the checked encoding. C25 permits coverage restricted to models of that encoding.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-488a34c2b6b4548ab4050ef6870c1dae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 65. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Refutation requires a verified link to the original problem
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 65 — C24 matters most. A checked contradiction
+        transfers to the original problem only when original witness existence implies
+        satisfiability of the checked encoding. C25 permits coverage restricted to
+        models of that encoding.
+  provenance:
+    evidence_ids:
+    - E-488a34c2b6b4548ab4050ef6870c1dae
+    source_ids:
+    - S-bafd372bfa725a999a5f374a2c268d48
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:779a323a413175ff5f6f0b8faa5feb6f2852e73005dc3cc21f0cee1db411e8fa
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

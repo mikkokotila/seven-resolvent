@@ -1,0 +1,39 @@
+id: C-250cf4cf0ecf59cea08837b40f739ea2
+class: derived_inference
+statement: 'Kresch and Tschinkel (2008; inspected 2006 preprint), §§6–9, construct
+  a generator A of Br(X)/Br(k) for the Cassels–Guy surface X: 5x^3 + 9y^3 + 10z^3
+  + 12t^3 = 0 over k = Q(zeta_3), using the cyclic cubic extension k(cuberoot(2/3))/k.'
+uncertainty: medium
+evidence_ids:
+- E-0f67369c43475004a525c28504e1f58e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Kresch and Tschinkel (2008; inspected 2006 preprint), §§6–9, construct
+        a generator A of Br(X)/Br(k) for the Cassels–Guy surface X: 5x^3 + 9y^3 +
+        10z^3 + 12t^3 = 0 over k = Q(zeta_3), using the cyclic cubic extension k(cuberoot(2/3))/k.'
+  provenance:
+    evidence_ids:
+    - E-0f67369c43475004a525c28504e1f58e
+    source_ids:
+    - S-bf4b6c6c98345b64b925e3872fdf703f
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

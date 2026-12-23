@@ -1,0 +1,39 @@
+id: C-3a34f024117751f688e1b2a2384e6d43
+statement: Milfoil guidance at move 82 — The reported ablation supports additional
+  proof discovery within this development corpus. Four gains span three mathematical
+  cases, with limited evidence of reuse across different contradiction methods. Transfer
+  to unseen families remains untested.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2d80449dd3b054f580ec5c640d03a369
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 82. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Discovery adds four reported closures on familiar inputs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 82 — The reported ablation supports additional
+        proof discovery within this development corpus. Four gains span three mathematical
+        cases, with limited evidence of reuse across different contradiction methods.
+        Transfer to unseen families remains untested.
+  provenance:
+    evidence_ids:
+    - E-2d80449dd3b054f580ec5c640d03a369
+    source_ids:
+    - S-3f97411c779e5b8b82418ecb21e77d96
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

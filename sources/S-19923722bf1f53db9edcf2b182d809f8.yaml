@@ -1,0 +1,11 @@
+id: S-19923722bf1f53db9edcf2b182d809f8
+kind: reasoning
+title: Independent audit
+uri: null
+date: null
+locator: known-cubics/audit.py, score.txt and deeper/audit.json
+excerpt: Increasing from three to six rounds yielded the same eight named roots and
+  proof methods among the identical 24 claims. Zero of seven weighted global cases
+  closed, neither Selmer nor Fermat closed, seven represented controls stayed open.
+  Three success types were direct mod 9, built-in descent, and growth.
+access: inspected

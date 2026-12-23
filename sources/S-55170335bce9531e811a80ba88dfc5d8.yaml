@@ -1,0 +1,10 @@
+id: S-55170335bce9531e811a80ba88dfc5d8
+kind: reasoning
+title: Transfer correction
+uri: null
+date: null
+locator: global-cubics/ptest2.log, test_pure_order.py
+excerpt: 'Two failed transfer tests exposed earlier proofs: X^3+3Y^3=7Z^3 closed via
+  dilation, affine 3x^3+4y^3=5 via mod 7 despite a pure_order seed. Kept both controls
+  with explicit route checks and added new transfers with m=13 and affine RHS 1715.'
+access: inspected

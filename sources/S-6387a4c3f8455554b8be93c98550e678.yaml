@@ -1,0 +1,12 @@
+id: S-6387a4c3f8455554b8be93c98550e678
+kind: reasoning
+title: Proof-method separation
+uri: null
+date: null
+locator: research/known_cubics/paired.py and compatibility.md
+excerpt: For q=71 test a stronger method limitation. Search for equal-norm primitive
+  pairs occupying every projected residue class at 5 on the first side and 9 on the
+  second. If successful, any test valid on all primitive norm pairs and reading just
+  those residues accepts the projected classes. Order-three characters at all higher
+  powers might then reduce to these precisions by the unit filtration.
+access: inspected

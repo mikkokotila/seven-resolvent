@@ -1,0 +1,10 @@
+id: S-db3a86847e145b548e1fb45422babb78
+kind: reasoning
+title: Consequence of dense26
+uri: null
+date: null
+locator: Godel.DenseFailure, godel/Density.lean
+excerpt: No procedure that sees only finitely many residue answers on a particular
+  compatible family can soundly certify that this family lifts, even with adaptive
+  choice of the queried moduli.
+access: inspected

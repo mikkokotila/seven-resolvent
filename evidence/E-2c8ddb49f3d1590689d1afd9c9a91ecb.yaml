@@ -1,0 +1,11 @@
+id: E-2c8ddb49f3d1590689d1afd9c9a91ecb
+kind: derivation
+summary: Lean 4.37 and Nanoda · family
+source_ids:
+- S-2e02911b76f8531ea5a90a436728f8f7
+independent: false
+limitations:
+- The proof is global. It does not formalize local points.
+premise_claim_ids: []
+claim_ids:
+- C-8b4670dbed325d83adc85656e6d35815

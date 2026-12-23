@@ -1,0 +1,11 @@
+id: Q-129c9c073c895ffb9ee2c1d354f82d42
+question: Compare the four reported presentations with symbolic offset recovery fixed
+  and parameter centering disabled versus enabled. Preserve direction bounds and budgets.
+  Inspect generated offsets, reconstruction and full identity checks separately. Missing
+  directions or resource exhaustion leave attribution unresolved.
+claim_ids:
+- C-5163bb7ec74f57eb84ef39e1f2723b86
+- C-040097d2d5ec588da681f4b6751824fb
+- C-f9066954ca7c59da97416b25f0eb823c
+- C-c55f0a5d95065e72b46fe06bbe51319e
+state: open

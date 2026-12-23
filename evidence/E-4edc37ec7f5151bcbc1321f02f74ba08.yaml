@@ -1,0 +1,12 @@
+id: E-4edc37ec7f5151bcbc1321f02f74ba08
+kind: statement
+summary: Results by export, case, status and theorem · [["audit61","disjunction","IMPOSSIBLE","Certified.result5"],["audit176","controls_disjunction","IMPOSSIBLE","Certified.result17"]]
+source_ids:
+- S-74018334488e58e2b13b8c605f901c99
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-1ae435079cf054eda71fa5918e7a4f50

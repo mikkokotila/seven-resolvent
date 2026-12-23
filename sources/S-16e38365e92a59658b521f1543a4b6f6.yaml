@@ -1,0 +1,21 @@
+id: S-16e38365e92a59658b521f1543a4b6f6
+kind: model
+title: Yes, the degree argument suffices for class coverage at 7
+uri: null
+date: '2026-12-22'
+locator: sha256:4a0b44c573c7d882e261588e89b6f54299196593feb77f642adee0c58d958c82
+excerpt: 'The norm-343 counterexample defeats unrestricted equal-norm transfer. The
+  main remaining risk is proving paired character cancellation at 3 for projections
+  of the same principal ideal.
+
+  Gödel · Move 168, 2026-12-22. Preserve e168, e168b and d168 through admissions/168.json.
+  The reported intermediate replay covers 72036 declarations. The depth-three archive
+  retains 13 of 17 automatic proofs and seven UNKNOWN controls. Final linked replays
+  remain pending. The norm-343 counterexample defeats unrestricted element transfer.
+  The proposed degree argument suffices conditionally for class coverage above 7.
+  The principal Cassels–Guy risk is universal paired cancellation at 3. All seven
+  original denominator-one goals remain UNKNOWN.
+
+  The conditional argument supplied in d168 explains why the counterexample in e168b
+  leaves ideal-class coverage possible.'
+access: inspected

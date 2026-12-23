@@ -1,0 +1,11 @@
+id: E-9afec7bcf1ca5e7ca340b2019dd092bf
+kind: statement
+summary: Results by export, case, status and theorem · [["audit49","sextic","PROVED","AdynatosClaim_sextic"]]
+source_ids:
+- S-47656e828759547d818d520a39762f00
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-49c7ceb7d79d524e9d4bb09d7a50a9e7

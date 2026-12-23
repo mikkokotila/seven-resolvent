@@ -1,0 +1,35 @@
+id: E-de8ed55a1b5657cb9356e284c247dccc
+kind: external
+summary: For a*u1^3+a*u2^3−2*b*u3^3=b with a,b are positive coprime integers, a≡17
+  (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak, Mitankin
+  and Uppal (2026, Lemmas 5.2–5.7 and section 6) report inv_3(B′)=2/3, inv_2(B′)∈{0,2/3},
+  and inv_v(B′)=0 at every other place on integral local points for B′=Cor_{Q(ω)/Q}(−1/2,(u1+ω*u2)/(u1+u2))_ω,
+  where ω is a fixed primitive cube root of unity; the additive symbol index i modulo
+  3 denotes the invariant i/3 in Q/Z.
+source_ids:
+- S-9ebb6377b4ea5e39b33b55933b6d9cbc
+- S-ffbaee64ea5259ceb64c132566e60176
+- S-ce70735c0fa25c26bb0c28a749f5c28d
+- S-3df3fb6a54295f709b7b2fd0c666031e
+- S-351346d5d65b54d594e8b3b208990c90
+- S-c4a28947a20f5ff5868e81e17fdaf602
+- S-cd3e5b512ea65cc88148dd432551270f
+- S-0b26ac8e98045e3d9c20ff12b2dee7c5
+- S-60e4563d2f335efd904a174fde74d46d
+- S-2a3fea85a446566099f1c4d6b0c8bcf0
+- S-af7ada23a962523a915e5c7e1a2b0804
+- S-8c4a51218a6257f1b0b0335714fb6fe9
+- S-71c5e4b649665adb9bab0ff2dee525b3
+- S-0c7148bb49fb508d8a786f459c848331
+- S-6753899215c05895a2d24a9f12c67b69
+- S-de5bc992d7985879940f6caf1d0ae014
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the section 5 local
+  maps used for equation (6.1). This evidence reuses the mathematical source family
+  LMU2026 represented by E06, EL03 and EL16–EL18; it is not an independently observed
+  or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-39ae7e1b8de651febd876f59f32c819d

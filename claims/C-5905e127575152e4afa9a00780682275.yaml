@@ -1,0 +1,36 @@
+id: C-5905e127575152e4afa9a00780682275
+statement: 'Adynatos ef8cfa8 · feat: characterize eventual periodic separation of
+  integer images (#52)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-04e60b42c2bd54bdacd120dcc4b5100b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos ef8cfa8 · feat: characterize eventual periodic separation of
+        integer images (#52)'
+  provenance:
+    evidence_ids:
+    - E-04e60b42c2bd54bdacd120dcc4b5100b
+    source_ids:
+    - S-ee2ef5bfa38c5626a258f930d38a3541
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - ef8cfa8250d99d733d4dec0439f2d554deb288c6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

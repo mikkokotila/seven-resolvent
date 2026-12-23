@@ -1,0 +1,40 @@
+id: C-556180865fd751c4bd9c34f720c89937
+class: observed_fact
+statement: For X:x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0 with prime q≡8 (mod 9), Lyczak, Mitankin
+  and Uppal (2026, Lemma 8.7) choose an integral ε in Q(β), β^3=4/5, of norm −5*q
+  that is a unit away from 5 and q, using degree-one prime ideals and the trivial
+  class group of Q(β).
+uncertainty: medium
+evidence_ids:
+- E-0bfcf1d99f3f5ce69c9f10cfd13fb0fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C08 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C08
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For X:x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0 with prime q≡8 (mod 9), Lyczak,
+        Mitankin and Uppal (2026, Lemma 8.7) choose an integral ε in Q(β), β^3=4/5,
+        of norm −5*q that is a unit away from 5 and q, using degree-one prime ideals
+        and the trivial class group of Q(β).
+  provenance:
+    evidence_ids:
+    - E-0bfcf1d99f3f5ce69c9f10cfd13fb0fd
+    source_ids:
+    - S-384ce112633359e6996032f06415e85e
+    - S-cc3377bd3e845e10b4456c2282310c5d
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

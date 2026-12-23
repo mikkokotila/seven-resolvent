@@ -1,0 +1,41 @@
+id: C-07a0016bf0165206acf1f728613580f2
+class: observed_fact
+statement: In the two-color Pythagorean proof on integers 1 through 7825, Cruz-Filipe
+  and Schneider-Kamp (LPAR-21 proceedings, 2017) report certified comparisons linking
+  newly generated formulas to the concrete inputs whose refutations had already been
+  checked.
+uncertainty: medium
+evidence_ids:
+- E-88751bbe42755b858704d73138254bca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C16 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In the two-color Pythagorean proof on integers 1 through 7825, Cruz-Filipe
+        and Schneider-Kamp (LPAR-21 proceedings, 2017) report certified comparisons
+        linking newly generated formulas to the concrete inputs whose refutations
+        had already been checked.
+  provenance:
+    evidence_ids:
+    - E-88751bbe42755b858704d73138254bca
+    source_ids:
+    - S-332d4236dcfc5dd1ab1e5a1d18419262
+    - S-0f020185d4075bb79ce2f882ea34c843
+    - S-b671b86743d25900bdc5de94e5b67a8a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C16
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

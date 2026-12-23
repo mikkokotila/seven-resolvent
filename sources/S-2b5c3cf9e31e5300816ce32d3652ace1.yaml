@@ -1,0 +1,23 @@
+id: S-2b5c3cf9e31e5300816ce32d3652ace1
+kind: model
+title: Gödel · 16/17 automatic exclusions under two supplied laws
+uri: null
+date: '2026-12-22'
+locator: sha256:7d1d9f7abc7cfa845c3edc0df166119f9a23e99778e8b62346ce0c62df82a4d8
+excerpt: 'Avoid claiming fully autonomous impossibility discovery or general transfer
+  beyond the tested families, since the 16/17 automatic exclusions relied on two supplied
+  field laws. At q=71 the Brauer–Manin argument remains conditional, the reference
+  disputed and the integer verdict UNKNOWN.
+
+  Gödel · Move 210, 2026-12-22. e210 reports all four distributed exports independently
+  replayed, 39 targeted tests passed and PR 53 merged as e9b51d448f5186fa89c468f1128411a0f82896a8
+  with disclosed self-approval and no remote CI. GitHub, Arithmology/Adynatos, https://github.com/Arithmology/Adynatos/pull/53
+  . d210 reports archive verification of 237 members, four replayable directories
+  and one UNKNOWN-only follow-up. Pending replay and merge from move 209 are reported
+  complete. Retain 16/17 automatic benchmark exclusions under two supplied field laws
+  and 6/14 changed-coefficient exclusions separately. Independent discovery and broader
+  transfer remain unestablished. q=71 retains disputed-reference status and UNKNOWN
+  integer verdict. Both frozen follow-ups and seven unweighted originals remain UNKNOWN.
+
+  Scope of the supplied replay and archive reports in e210 and d210.'
+access: inspected

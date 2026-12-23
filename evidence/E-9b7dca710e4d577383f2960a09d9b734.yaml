@@ -1,0 +1,18 @@
+id: E-9b7dca710e4d577383f2960a09d9b734
+kind: external
+summary: The support measure is the minimum number of parity constraints implying
+  the clause; it is subadditive under resolution, axioms have measure at most one,
+  and the empty clause needs all n vertex constraints because every proper subset
+  is satisfiable.
+source_ids:
+- S-e47a9eb8dfdf56009fbb37cdaf82e1fc
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The medium-support argument
+  is a component of S-BW’s single Tseitin width proof, reused in E16. The parity criterion
+  in Section 6.1 is attributed background, not independent corroboration.'
+premise_claim_ids: []
+claim_ids:
+- C-6ca58d1814705550b81bcae4f149ce47

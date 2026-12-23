@@ -1,0 +1,128 @@
+id: S-4463884d8b1454c2bc817aacb084775f
+kind: conversation
+title: Adynatos research history · a22
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T22:05:16.235Z / a22
+excerpt: 'Assistant report a22
+
+  **The biggest opportunity is making Adynatos’s different reasoning capabilities
+  work together continuously.** We already have many of the individual components.
+
+
+  I tested one immediate improvement locally.
+
+
+  | Configuration | Problems proved |
+
+  |---|---:|
+
+  | Adynatos | 14/16 |
+
+  | Grind | 8/16 |
+
+  | Adynatos followed by Grind | **16/16** |
+
+
+  All four false controls remained unproved. Lean and Nanoda verified the combined
+  proofs. This is a small benchmark, but it demonstrates genuine complementary capability.
+
+
+  [Download the combined Lean proofs]
+
+
+  ## What I would adopt, in priority order
+
+
+  | Priority | Source | Missing capability | Expected impact |
+
+  |---|---|---|---|
+
+  | 1 | [Grind](https://lean-lang.org/doc/reference/latest/The--grind--tactic/) |
+  Shared knowledge between reasoning engines, with continuous propagation of discoveries
+  | Very high |
+
+  | 2 | [Lean-Loris](https://github.com/siddhartha-gadgil/lean-loris) | Discover useful
+  intermediate lemmas even when they are not explicitly requested by the goal | Very
+  high |
+
+  | 3 | [Duper](https://github.com/leanprover-community/duper) | Systematic deduction
+  through superposition, simplification and saturation | Very high |
+
+  | 4 | [Aesop](https://github.com/leanprover-community/aesop) | Prioritized branching,
+  alternative proof paths and backtracking | High |
+
+  | 5 | [LeanHammer](https://cmu-l3.github.io/lean-hammer/) | Context-sensitive theorem
+  selection and orchestration of complementary provers | High |
+
+  | 6 | [Lean-SMT](https://github.com/ufmg-smite/lean-smt) | Specialized constraint
+  solving with independently reconstructed proofs | Medium |
+
+
+  ## Where I think the breakthrough lies
+
+
+  Today, Adynatos can discover a divisibility restriction, derive an inequality and
+  establish a modular obstruction. Its ability to combine those discoveries autonomously
+  remains limited.
+
+
+  Imagine instead that it can:
+
+
+  1. Discover a necessary condition.
+
+  2. Feed it into every applicable reasoning engine.
+
+  3. Generate new mathematical consequences.
+
+  4. Identify promising intermediate lemmas.
+
+  5. Branch on unresolved alternatives.
+
+  6. Repeat until every alternative is eliminated or the search budget is exhausted.
+
+
+  Every deduction carries its Lean proof.
+
+
+  **That is the architecture I would pursue.**
+
+
+  I would also add something particularly important for Adynatos''s mission — the
+  ability to discover and prove **why an attempted impossibility argument is insufficient**,
+  then direct subsequent exploration toward mathematically different arguments. Our
+  seven-cubes experiment demonstrated the value of precisely this capability.
+
+
+  ## My recommendation
+
+
+  Start with three developments:
+
+
+  - **Shared reasoning state** across all existing engines.
+
+  - **Autonomous intermediate lemma discovery.**
+
+  - **Systematic saturation with redundancy elimination.**
+
+
+  Integrate Grind immediately as a local complementary prover. Borrow the architectural
+  ideas from the remaining systems while preserving our model-free, locally executable,
+  Lean-and-Nanoda-verified pipeline.
+
+
+  I would prioritize these capabilities ahead of expanding the 15,627-theorem inventory.
+  We have considerably more mathematical knowledge available than we currently know
+  how to exploit.
+
+  Earlier observations in this exchange
+
+  p112 · I’ll check the six tools against Adynatos’s current code and rank the gaps
+  by how much they could improve universal proof discovery.
+
+  p113 · The latest Adynatos benchmark shows `grind` solved both cases Adynatos missed.
+  I’ll test whether those two proofs also pass the existing Lean and Nanoda pipeline,
+  using a local run with no repository changes.'
+access: inspected

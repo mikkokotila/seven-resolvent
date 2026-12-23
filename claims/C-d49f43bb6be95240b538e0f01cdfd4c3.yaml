@@ -1,0 +1,35 @@
+id: C-d49f43bb6be95240b538e0f01cdfd4c3
+class: observed_fact
+statement: Tseitin uses labelled graph vertices, incident edge variables and total
+  charge modulo two.
+uncertainty: medium
+evidence_ids:
+- E-0f360578afef5e81b3ed854e6daebd5f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Propositional graph constraints.
+    observed: {}
+  outcome:
+    name: Г. С. Цейтин, О сложности вывода в исчислении высказываний (1968)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin uses labelled graph vertices, incident edge variables and total
+        charge modulo two.
+  provenance:
+    evidence_ids:
+    - E-0f360578afef5e81b3ed854e6daebd5f
+    source_ids:
+    - S-4da05134d455597b8952ffd5e911ea00
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - §2 graph construction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

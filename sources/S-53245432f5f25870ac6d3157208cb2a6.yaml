@@ -1,0 +1,84 @@
+id: S-53245432f5f25870ac6d3157208cb2a6
+kind: conversation
+title: Adynatos research history · a39
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T09:33:55.674Z / a39
+excerpt: 'Assistant report a39
+
+  The four original problems were proving that the following equations have no integer
+  solutions.
+
+
+  | Equation | Difficulty |
+
+  |---|---|
+
+  | \(y^2=(x^2+3)^3-399\) | Moderate |
+
+  | \(2y^2=(8x^2-3)^3-387\) | Moderate |
+
+  | \(12y^2=(3x^2+5)^3-293\) | Moderate |
+
+  | \(7y^2=(7x^2+1)^3-386\) | Moderate |
+
+
+  All four survive every individual modular test from 2 through 2,400. However, they
+  share one mathematical technique, and I overstated their independence. They are
+  substantially easier than the seven open problems.
+
+
+  **The latest development is more significant.** Adynatos now discovers polynomial
+  approximations to perfect powers automatically. It successfully excluded all seven
+  previously surviving constructed families, with Lean and Nanoda verification.
+
+
+  The seven unrestricted problems remain open. Other admissible factorizations still
+  require coverage.
+
+
+  All 88 tests passed. [PR #15](https://github.com/Arithmology/Adynatos/pull/15) was
+  self-approved through bit-mis and merged.
+
+
+  [Download the verified proofs]
+
+  Earlier observations in this exchange
+
+  p231 · I’ll look for a general proof rule that covers the surviving families, then
+  test it on unrelated equations and solvable controls. I’ll keep the cube-specific
+  work in the pilot.
+
+  p232 · The earlier proof used a size bound that missed some near-squares. I’ll have
+  Adynatos derive a nearby perfect power from a polynomial’s coefficients, then prove
+  whether the gap is too small to contain another integer power. That method can apply
+  to squares, cubes, and higher powers.
+
+  p233 · I’ll check the four exact statements and their proofs so I can give you a
+  fair assessment of the difficulty.
+
+  p234 · The new search can now propose a nearby power from the coefficients alone.
+  I’m testing whether it also knows when to stop, including cases where a genuine
+  solution sits exactly on a boundary.
+
+  p235 · The search found a candidate gap for every previously constructed family,
+  including the ones that passed the earlier test. I’m now checking the algebra in
+  Lean to confirm the proof covers every index in those families.
+
+  p236 · Lean checked all seven targets and the solvable control, 282. Nanoda is checking
+  the exported proofs. I’ve also added a separate test about products of four terms
+  in arithmetic progression, so the engine has to find a useful polynomial from a
+  factored expression.
+
+  p237 · Lean and Nanoda verified the exclusion for every index in both constructed
+  families. The same proof works for 282, which has a known solution. That confirms
+  the limit of the result. Other factorizations still matter for all seven targets.
+
+  p238 · All 88 tests passed. I also checked the 16 examples saved from the previous
+  run. Every one falls inside the new proof’s range, and Lean rejected a deliberately
+  altered coefficient in the proof for 114.
+
+  p240 · The proof archive passed replay after extraction. PR #15 is current with
+  main, has no unresolved review threads, and has the authorized self-approval from
+  bit-mis. I’ll merge it and verify the resulting commit.'
+access: inspected

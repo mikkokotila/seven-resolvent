@@ -1,0 +1,11 @@
+id: R-dc7f1ed8cee55e46b6174cd52d004a04
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-4849406de0115be48d42a5f0509ec3b4
+type: dependency
+spec: structural:strong:outward
+reason: The source local norm calculation is for one cyclic extension, distinguishing
+  it from an unverified joint arithmetic character construction.
+uncertainty: medium
+evidence_ids:
+- E-83762d31c424536fae468ee9c73bf484
+state: active

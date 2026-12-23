@@ -1,0 +1,41 @@
+id: C-4d806cd707665f24b3a6b5d5ad84b3e4
+class: decision
+statement: Use one branch constructor and search policy over source-level constraints.
+  Test graph noncolorability, monochromatic sums, a parity contradiction and unbounded
+  product-sum equations. On signed cubes split on the total and the smallest pair
+  sum. Preserve an explicit open branch for the unbounded tail. Check whether certificates
+  also transfer to other integer product problems.
+uncertainty: medium
+evidence_ids:
+- E-a54f41bffe6e5208b085c5ccaff7c015
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed applications
+    observed: {}
+  outcome:
+    name: Current plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use one branch constructor and search policy over source-level constraints.
+        Test graph noncolorability, monochromatic sums, a parity contradiction and
+        unbounded product-sum equations. On signed cubes split on the total and the
+        smallest pair sum. Preserve an explicit open branch for the unbounded tail.
+        Check whether certificates also transfer to other integer product problems.
+  provenance:
+    evidence_ids:
+    - E-a54f41bffe6e5208b085c5ccaff7c015
+    source_ids:
+    - S-20d9872adc9c58e1bd1c097794ee6ab6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - engine/refutation.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

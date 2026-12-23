@@ -1,0 +1,37 @@
+id: C-b5ca3052d02e575083ecb1659ebb9ddd
+class: decision
+statement: Include a target having a known exact integer solution so the implications
+  of the quantified obstruction cannot be overstated. Reuse hypothesis only in the
+  research dossier.
+uncertainty: medium
+evidence_ids:
+- E-16c6afa6b17d59b1a819eb0a7cf3dbe5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Research phase under Gödel.
+    observed: {}
+  outcome:
+    name: Control design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Include a target having a known exact integer solution so the implications
+        of the quantified obstruction cannot be overstated. Reuse hypothesis only
+        in the research dossier.
+  provenance:
+    evidence_ids:
+    - E-16c6afa6b17d59b1a819eb0a7cf3dbe5
+    source_ids:
+    - S-6a1862240f35547182cb7c139fecc3a5
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Use a small soluble cube example
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-794ada9962b85f81b6c3df96b7d5a1d7
+kind: statement
+summary: Investigate a genuine global constraint for ordinary integer solutions of
+  the seven, using virtual solutions and known soluble siblings to separate it from
+  previous limitations. Canary review which-necessary-constraints-from-cubic-r-202612212054
+  on cubic reciprocity has begun.
+source_ids:
+- S-662f6fc174f25a50990ab3f60deb85d0
+independent: false
+limitations:
+- Literature launch supplies no finding.
+premise_claim_ids: []
+claim_ids:
+- C-cc0b8b6d34b5553e81e3260320f1981b

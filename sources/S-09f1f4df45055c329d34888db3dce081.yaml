@@ -1,0 +1,11 @@
+id: S-09f1f4df45055c329d34888db3dce081
+kind: reasoning
+title: Corrected source trace
+uri: null
+date: null
+locator: transfer/audit1.json C02,C03,C25
+excerpt: Canary first corrected audit now marks 24 of 26 records supported. Two documentary
+  statements C02 and C03 still require dependency links for scope caveats. C25 verifies
+  by substitution the mismatch of the printed map. Waiting for the final supported
+  bundle to keep the chain of premises intact.
+access: inspected

@@ -1,0 +1,19 @@
+id: S-34059fcccc8b5f578a4bb728d6465d65
+kind: model
+title: Preserve every open engine verdict as UNKNOWN
+uri: null
+date: '2026-12-22'
+locator: sha256:bfeae7ffa6759be56ea73328a1fa3da55ce8fc4350953b31f31b5e4fa836b7e5
+excerpt: 'Yes. The reported Lean proof rules out the fixedness premise under the stated
+  assumptions. The Hilbert symbol remains unevaluated, and no original integer exclusion
+  follows.
+
+  Gödel · Move 134, 2026-12-22. Preserve e134 through admissions/134.json. PR 43 at
+  82aad4a reportedly formalizes the orbit-norm contradiction from move 133, including
+  specialization at 5. Lean compilation reported, Nanoda pending. The omitted Hilbert
+  symbol and actual invariant remain unevaluated. Preserve the independent q=71 projective
+  discrepancy. All open engine verdicts remain UNKNOWN.
+
+  The supplied e134 report distinguishes the formalized objection from the remaining
+  mathematical obligations.'
+access: inspected

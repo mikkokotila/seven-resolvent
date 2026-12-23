@@ -1,0 +1,9 @@
+id: S-c9dd8e7665ed52cb82540dad640a0ec0
+kind: conversation
+title: Remote integration
+uri: https://github.com/Arithmology/Adynatos/pull/28
+date: null
+locator: Commit fddb3c1
+excerpt: Updated PR 28 to fddb3c1 following remote merge of PR 27 db2ec95, preserving
+  the existing cubic rule ahead of the new integrality check.
+access: inspected

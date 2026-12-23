@@ -1,0 +1,12 @@
+id: R-133a4c61ddc95b089b253eaba9de8c0e
+from: C-7a8173e692ab5148b87550f1b29d7c6a
+to: C-856a06b13de6564db6b1f7743c86559b
+reason: The hypotheses of the checked exports determine the meaning of the fixed-pair
+  claim.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-188f53743a1d5ee09e2812cd582bc4fb
+- E-22306ceb9301563ea903cd368ef25f4f
+state: active

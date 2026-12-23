@@ -1,0 +1,12 @@
+id: E-4becec5c5e8d5ae1924b0ca07ba6d93f
+kind: statement
+summary: Canary literature review launched for Tseitin and certified exhaustive case
+  proofs after reconnecting Canary. Preserve the supported audited claims only.
+source_ids:
+- S-cf3f4694a4bc51dda9761602c9b73243
+independent: false
+limitations:
+- No findings yet.
+premise_claim_ids: []
+claim_ids:
+- C-4a8f4d76e5b55dd89c5f3c7fcf1f1cc0

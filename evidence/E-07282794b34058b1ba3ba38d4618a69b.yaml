@@ -1,0 +1,24 @@
+id: E-07282794b34058b1ba3ba38d4618a69b
+kind: external
+summary: Vavilov’s three-cube discussion attributes a polynomial family for 2 to A.
+  S. Verebryusov (1908), and the bibliography identifies the Russian article and Manin’s
+  1972 book Cubic Forms. These are bibliographic and secondary historical leads only.
+  The original 1908 article and 1972 book were not acquired, so neither provides inspected
+  evidence for priority or the exact quotient/discriminant criterion in this run.
+  Vavilov also explicitly warns that the displayed family for 2 does not exhaust its
+  representations.
+source_ids:
+- S-1223a050c4ca5286b533422a45621358
+- S-a3813b44de2b5b37b82d6825a4d15ae2
+- S-9177469209115d8bad8abb976d216353
+- S-4494bd8979f855c4b5a4ed2a1eaab2de
+- S-b8725a48a3cc5501b24b54359c8dc516
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. These historical qualifications
+  share Vavilov’s exposition family with E5. Bibliography entries are not inspected
+  independent evidence from the named original works.'
+premise_claim_ids: []
+claim_ids:
+- C-448cffb230a75dac915d5a171eee3c6d

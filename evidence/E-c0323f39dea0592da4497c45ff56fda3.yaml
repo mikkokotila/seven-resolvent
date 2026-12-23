@@ -1,0 +1,13 @@
+id: E-c0323f39dea0592da4497c45ff56fda3
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-99ffdd9fb99057cb9f5698ba28341937
+source_ids:
+- S-d310d4eaf45153e58c7bf4172a501ce4
+summary: Every baseline remainder stays open, while at least one matched run closes
+  through a checked dependency on the added separation lemma.
+claim_ids:
+- C-aaa6aa8debd05a56b852020879f2d6bd

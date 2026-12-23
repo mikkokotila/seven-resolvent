@@ -1,0 +1,14 @@
+id: E-8d45db04f8ae578fbd6756a4d8caf1ce
+kind: derivation
+summary: A new generic Lean theorem refute elaborated. For arbitrary P and view, a
+  split must cover the observed value of every surviving hypothetical witness. A checked
+  leaf eliminates all witnesses matching that path. Missing children or an explicit
+  gap cannot close a root.
+source_ids:
+- S-ada0b073fc2c56c6bb89e21c053805ad
+independent: false
+limitations:
+- Independent export and integration still pending.
+premise_claim_ids: []
+claim_ids:
+- C-d94b20c9dff95606b8441d85a4c2f744

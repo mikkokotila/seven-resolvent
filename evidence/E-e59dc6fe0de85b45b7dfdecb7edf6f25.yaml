@@ -1,0 +1,13 @@
+id: E-e59dc6fe0de85b45b7dfdecb7edf6f25
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-f863972d197054bcbf34d97782e6eeb1
+source_ids:
+- S-3f17fd74c3b05d9c8e6d7beb3b6e8593
+summary: Previously unused pairings produce complete checked theorems on concealed
+  eligible inputs, with both generated stages present in the proof dependencies.
+claim_ids:
+- C-77e5201e5bd659489a475549be0a1063

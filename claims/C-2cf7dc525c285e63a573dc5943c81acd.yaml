@@ -1,0 +1,37 @@
+id: C-2cf7dc525c285e63a573dc5943c81acd
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-1) + (-13)*a^3 + (-39)*a^2*b
+  + (-39)*a^2*c + (-39)*a*b^2 + (-65)*a*b*c + (-39)*a*c^2 + (-13)*b^3 + (-39)*b^2*c
+  + (-39)*b*c^2 + (-13)*c^3 = 0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0173bc6e934f5ea39395c59ee46c972d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for chain
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-1) + (-13)*a^3 + (-39)*a^2*b
+        + (-39)*a^2*c + (-39)*a*b^2 + (-65)*a*b*c + (-39)*a*c^2 + (-13)*b^3 + (-39)*b^2*c
+        + (-39)*b*c^2 + (-13)*c^3 = 0 → False'
+  provenance:
+    evidence_ids:
+    - E-0173bc6e934f5ea39395c59ee46c972d
+    source_ids:
+    - S-8a80a562fe4554799c595f5048388ce8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ca2e0d799087d1071741a2405f78fad15e21d6720ba190cdc3245c8c260b48eb
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

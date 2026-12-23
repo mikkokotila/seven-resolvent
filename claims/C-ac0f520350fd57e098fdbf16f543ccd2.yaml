@@ -1,0 +1,36 @@
+id: C-ac0f520350fd57e098fdbf16f543ccd2
+class: derived_inference
+statement: Of 3375 nonempty Boolean relation triples per shape, 711 paths and 405
+  triangles agree on overlaps. Zero such paths and four such triangles have no assignment.
+  240 such triangles fail exact projection extension including those four.
+uncertainty: medium
+evidence_ids:
+- E-2b34a084d8b15dcd9f1005efd65b5abe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three binary edges.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Of 3375 nonempty Boolean relation triples per shape, 711 paths and 405
+        triangles agree on overlaps. Zero such paths and four such triangles have
+        no assignment. 240 such triangles fail exact projection extension including
+        those four.
+  provenance:
+    evidence_ids:
+    - E-2b34a084d8b15dcd9f1005efd65b5abe
+    source_ids:
+    - S-43159fc83b5f5f339b4459980da5e03d
+    derivation:
+      kind: calculated
+      method: Exhaustive enumeration
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

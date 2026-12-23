@@ -1,0 +1,11 @@
+id: E-1c20cc01141d54d59077f8d3bd9fbb09
+kind: assumption
+summary: A soluble target may support an equally strong excluded chart.
+source_ids:
+- S-a1214ad35299532895441a581000ebc8
+independent: false
+limitations:
+- This would refute any inference from existence of such a chart to a global obstruction.
+premise_claim_ids: []
+claim_ids:
+- C-04ace6fe389c53698e2584200856e439

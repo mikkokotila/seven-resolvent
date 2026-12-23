@@ -1,0 +1,13 @@
+id: E-38f3e39973a95092843ee926fb4fdc07
+kind: statement
+summary: The retest excluded all 1,376 sampled infinite families. Coverage of the
+  full domain remained open.
+source_ids:
+- S-71f704db4b33567d8137521641e0f7cf
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-837f24ea978a548abc1ad328340404bc

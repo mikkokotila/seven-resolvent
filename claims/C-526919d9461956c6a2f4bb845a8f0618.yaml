@@ -1,0 +1,37 @@
+id: C-526919d9461956c6a2f4bb845a8f0618
+statement: Milfoil guidance at move 9 — Give Adynatos one universal rule that demands
+  a certified contradiction between integer bounds. The scaled witnesses make the
+  exact use of denominator one a decisive part of every proposed proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a13f3cef42c456249eb4b8ad44b0497f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 9. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Make integer gaps the next universal discovery rule
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 9 — Give Adynatos one universal rule that demands
+        a certified contradiction between integer bounds. The scaled witnesses make
+        the exact use of denominator one a decisive part of every proposed proof.
+  provenance:
+    evidence_ids:
+    - E-a13f3cef42c456249eb4b8ad44b0497f
+    source_ids:
+    - S-e7039f84445d53ae8ff279f272cdee42
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b9414e1c3783c67b71bbcf39b7d661f6a9f5b083b924a6ddb8017fe42b37ab9e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

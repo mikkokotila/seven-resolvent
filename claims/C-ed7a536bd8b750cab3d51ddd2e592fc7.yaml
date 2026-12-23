@@ -1,0 +1,36 @@
+id: C-ed7a536bd8b750cab3d51ddd2e592fc7
+statement: 'Adynatos recorded PROVED for Adynatos.RootSpacing.Spaced1 (fun t : ℤ =>
+  ∃ y : ℤ, (-1) + (-2)*t^2 + 1*y^2=0) 1 54'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-36f55b10927b5e95af21b8095b511b84
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for pell
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for Adynatos.RootSpacing.Spaced1 (fun t : ℤ
+        => ∃ y : ℤ, (-1) + (-2)*t^2 + 1*y^2=0) 1 54'
+  provenance:
+    evidence_ids:
+    - E-36f55b10927b5e95af21b8095b511b84
+    source_ids:
+    - S-682cae4ae1685094921b3382275d9089
+    - S-95a7932b32c756a8bdedf35a8de4fc02
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 23ac743c4d7a7c1bd181f89a77a9e0c17a0e38df62d860b8734ca498ca8a36e5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

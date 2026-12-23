@@ -1,0 +1,17 @@
+id: E-8f4a01caac2452ec9d2a0202cc7a181b
+kind: external
+summary: This is an additional condition on actual solutions, not the assertion that
+  the a=3 surface lacks solutions. The original Cassels paper was not independently
+  reviewed.
+source_ids:
+- S-dfefd1c349995d278f4b2d0cb6253767
+- S-0e1eb03a3d345ef186da1dd681d99cf4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The introduction, Remark 5.7
+  and E_L22 all repeat the one Cassels congruence. Their different locations do not
+  make independent supporting studies.'
+premise_claim_ids: []
+claim_ids:
+- C-900160c36a1d572cabfa3099a35dd699

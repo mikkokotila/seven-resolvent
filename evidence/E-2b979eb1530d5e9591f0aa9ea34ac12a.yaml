@@ -1,0 +1,19 @@
+id: E-2b979eb1530d5e9591f0aa9ea34ac12a
+kind: statement
+summary: 'Source fidelity: the second binary substitution yields N(ax+eta z)=a^3x^3+a^2cz^3
+  and the displayed surface residual. The coefficient domain and noncube field generator
+  are explicit. It is a distinct necessary identity, not an assertion that the fields
+  are automatically different. E21 and L21/L22 correctly record C06 and C22. Citation
+  presentation only: clarify Hirakawa as acquired 2021 arXiv v3 associated with the
+  2023 publication; the exact linked edition was inspected and supports the algebra.
+  Freshness: historical policy and null composite source date are defensible for this
+  fixed deduction; no scheduled horizon is asserted.'
+source_ids:
+- S-a8182ef32f5f5e379137223ed6777a35
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-04430976eb225c6796d3305604eb7d7d

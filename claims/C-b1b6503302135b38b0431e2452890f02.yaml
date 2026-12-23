@@ -1,0 +1,48 @@
+id: C-b1b6503302135b38b0431e2452890f02
+statement: "Adynatos recorded PROVED for \n    ∀ P Q : Adynatos.Pure.T (ZMod 5) →\
+  \ Adynatos.Pure.T (ZMod 9) → Prop,\n      (∀ a b, Adynatos.Pure.NormShadow.Admissible\
+  \ 2 10 15 a b → (∃ x, a = Check.Limit.first x) → P (Adynatos.Pure.red 5 a) (Adynatos.Pure.red\
+  \ 9 b)) →\n      (∀ a b, Adynatos.Pure.NormShadow.Admissible 2 10 15 a b → (∃ y\
+  \ z, b = Check.Limit.second y z) → Q (Adynatos.Pure.red 5 a) (Adynatos.Pure.red\
+  \ 9 b)) →\n      ∀ x y z : ℤ, y%3=2 → z%3=1 → P (Adynatos.Pure.red 5 (Check.Limit.first\
+  \ x)) (Adynatos.Pure.red 9 (Check.Limit.second y z)) ∧ Q (Adynatos.Pure.red 5 (Check.Limit.first\
+  \ x)) (Adynatos.Pure.red 9 (Check.Limit.second y z))"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3dded3ccf48e57a796650b195d4a83c3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for separate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for \n    ∀ P Q : Adynatos.Pure.T (ZMod 5) →\
+        \ Adynatos.Pure.T (ZMod 9) → Prop,\n      (∀ a b, Adynatos.Pure.NormShadow.Admissible\
+        \ 2 10 15 a b → (∃ x, a = Check.Limit.first x) → P (Adynatos.Pure.red 5 a)\
+        \ (Adynatos.Pure.red 9 b)) →\n      (∀ a b, Adynatos.Pure.NormShadow.Admissible\
+        \ 2 10 15 a b → (∃ y z, b = Check.Limit.second y z) → Q (Adynatos.Pure.red\
+        \ 5 a) (Adynatos.Pure.red 9 b)) →\n      ∀ x y z : ℤ, y%3=2 → z%3=1 → P (Adynatos.Pure.red\
+        \ 5 (Check.Limit.first x)) (Adynatos.Pure.red 9 (Check.Limit.second y z))\
+        \ ∧ Q (Adynatos.Pure.red 5 (Check.Limit.first x)) (Adynatos.Pure.red 9 (Check.Limit.second\
+        \ y z))"
+  provenance:
+    evidence_ids:
+    - E-3dded3ccf48e57a796650b195d4a83c3
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5954b45effda0c25bdc17b2eda8a5fb838e6392d44bf4ad3419eccd4498f7b37
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

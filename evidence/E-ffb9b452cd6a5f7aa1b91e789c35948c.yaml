@@ -1,0 +1,12 @@
+id: E-ffb9b452cd6a5f7aa1b91e789c35948c
+kind: statement
+summary: Which exact identity, test of strictness against compatible prior models,
+  and fail-fast soluble controls should we use? Prioritize an actual proof over reformulations.
+source_ids:
+- S-2aae3009c881588bacaa84819907a0c4
+independent: false
+limitations:
+- Historical response to move 37. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-bddabbde0dba55619b65c0ee76c74528

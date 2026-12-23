@@ -1,0 +1,37 @@
+id: C-4708370164aa5811b56eaa067e37080f
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x*y*(x^2+y^2+z^2)=12 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8b7dc16e6d3c596d909f43445d575396
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_nested_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x*y*(x^2+y^2+z^2)=12 → False'
+  provenance:
+    evidence_ids:
+    - E-8b7dc16e6d3c596d909f43445d575396
+    source_ids:
+    - S-1c412aff4c9057679bbd1f70127fef82
+    - S-116c2959c80056f28e5ea6a0372b5d6e
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-4a7c7fd9beb35021a986558723270945
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3283f25947d635636a741b42b1da00bca3f13bf1436d0299a9f50b4c81acced6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

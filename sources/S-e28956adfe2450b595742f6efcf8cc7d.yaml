@@ -1,0 +1,12 @@
+id: S-e28956adfe2450b595742f6efcf8cc7d
+kind: reasoning
+title: Independent reading and admission audit
+uri: null
+date: null
+locator: canary/round-zero.json and World.json for moves 29 30 32 33
+excerpt: Both Canary first-round audits were complete. Compactness had 14 supported
+  findings out of 14. Proof width had 19 out of 22. Correction stopped after the first
+  audit and C05 C12 C13 remain excluded. Source checks agree with the profinite compactness
+  statement in Cégielski et al. Prop. 36, and the intersective example of Bergelson
+  et al. p. 2.
+access: inspected

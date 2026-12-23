@@ -1,0 +1,12 @@
+id: E-5bd40a36f15659049bcc92ec6d9db7b7
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-7d4daec1f33556bfab38c1664a5f8388
+summary: The two proposal hooks enable additional original goals to close within the
+  fixed budget through reductions that the checked proofs actually use.
+claim_ids:
+- C-b022f97091f05b929607cfa9301e33f2

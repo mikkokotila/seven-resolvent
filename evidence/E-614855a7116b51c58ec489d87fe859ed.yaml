@@ -1,0 +1,12 @@
+id: E-614855a7116b51c58ec489d87fe859ed
+kind: statement
+summary: Results by export, case, status and theorem · [["audit61","graph","IMPOSSIBLE","Certified.result0"],["audit176","controls_graph","IMPOSSIBLE","Certified.result12"]]
+source_ids:
+- S-74018334488e58e2b13b8c605f901c99
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-ea30609b231a55b4863e50c53f1714b9

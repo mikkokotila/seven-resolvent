@@ -1,0 +1,16 @@
+id: E-4f88837b67a450dca1d9d15b99c4001a
+kind: external
+summary: Equation (4.1) supplies bilinearity and antisymmetry, which justify reducing
+  valuation/unit decompositions to the displayed elementary symbol formulas.
+source_ids:
+- S-e02d4fca9ce653deae0f882164ac6f20
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L12, C18 -> C22. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-e0b4359a13205afca11ffb378da09367
+claim_ids: []

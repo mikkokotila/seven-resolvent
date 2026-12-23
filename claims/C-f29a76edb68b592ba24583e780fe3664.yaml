@@ -1,0 +1,37 @@
+id: C-f29a76edb68b592ba24583e780fe3664
+class: derived_inference
+statement: Choose b=2/β, b³=10, r(b)=ω b. Set P=−(5+2b+b²)u with u=3−b,−3+2b,−9+2b².
+  Then r(P)/P≡1−λP′(1)/P(1) mod λ². The digits P′(1)/P(1) are 0,0,1. Retaining other
+  local terms −2 and +1 in thirds yields totals 2,2,0 for q=17,53,71 respectively.
+uncertainty: medium
+evidence_ids:
+- E-4dd0b40d451b56f58f4cd2b80f8835bd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Computing the selected class with the paper’s other formulae in force
+    observed: {}
+  outcome:
+    name: Restored term at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Choose b=2/β, b³=10, r(b)=ω b. Set P=−(5+2b+b²)u with u=3−b,−3+2b,−9+2b².
+        Then r(P)/P≡1−λP′(1)/P(1) mod λ². The digits P′(1)/P(1) are 0,0,1. Retaining
+        other local terms −2 and +1 in thirds yields totals 2,2,0 for q=17,53,71 respectively.
+  provenance:
+    evidence_ids:
+    - E-4dd0b40d451b56f58f4cd2b80f8835bd
+    source_ids:
+    - S-e3e40866fa1b545385d0b3dadc7de94b
+    derivation:
+      kind: calculated
+      method: First-order expansion in λ
+      inputs:
+      - source-audit/v4.txt equations (4.5), (4.6), Table 2, Proposition 8.8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

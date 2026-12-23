@@ -1,0 +1,39 @@
+id: C-3b0c7438b99053a48554bd9cb03bb5ed
+class: observed_fact
+statement: Python search finds index 3, depth 18 and 17 paired constraints from the
+  two input cubics. With no prime lifts this reduces the character kernel candidates
+  from 104 to 4, including the verified pair. The prior through-31 sample also had
+  four. Principal replay and old-certificate regression underway.
+uncertainty: medium
+evidence_ids:
+- E-edbb3f291e3f5467bef6e83ec00992f7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Finite character search modulo 9 and 3 up to sign
+    observed: {}
+  outcome:
+    name: Constraint discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Python search finds index 3, depth 18 and 17 paired constraints from the
+        two input cubics. With no prime lifts this reduces the character kernel candidates
+        from 104 to 4, including the verified pair. The prior through-31 sample also
+        had four. Principal replay and old-certificate regression underway.
+  provenance:
+    evidence_ids:
+    - E-edbb3f291e3f5467bef6e83ec00992f7
+    source_ids:
+    - S-0d16d198ff58574fa143f630c663b2b2
+    derivation:
+      kind: calculated
+      method: Compare discover on empty lifts with and without local constraints
+      inputs:
+      - engine/local_filtration.py and research/known_cubics/filtration.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

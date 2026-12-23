@@ -1,0 +1,36 @@
+id: C-763e8bc1d766593f81e30efae6c5d91e
+class: derived_inference
+statement: On the combined tree the direct signed equations remain UNKNOWN for all
+  seven targets, and both soluble controls remain UNKNOWN for their proposed contradictions.
+uncertainty: medium
+evidence_ids:
+- E-c79eb7b9a4b15ece881d0e15181dccdf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three rounds.
+    observed: {}
+  outcome:
+    name: Rerun
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: On the combined tree the direct signed equations remain UNKNOWN for all
+        seven targets, and both soluble controls remain UNKNOWN for their proposed
+        contradictions.
+  provenance:
+    evidence_ids:
+    - E-c79eb7b9a4b15ece881d0e15181dccdf
+    source_ids:
+    - S-0ecfa7946b1e5e4886b50d1444fd23ec
+    derivation:
+      kind: calculated
+      method: theorems.py default depth
+      inputs:
+      - integrality/originals/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,9 @@
+id: Q-1396de07aa8558de831c672f1f820cf1
+question: Would the observer theorem justify any statement about general algorithms
+  or only algorithms with the exact specified observation interface?
+claim_ids:
+- C-62af03dc788d5f89a848cca292993dc5
+- C-51e0f8dae0b05ac4b2ddd704a8ac42b7
+- C-5c71897312d55433883b2db20a61da82
+- C-4295201acb315493962c5edb0d477eff
+state: open

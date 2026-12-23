@@ -1,0 +1,19 @@
+id: S-94c5ca43bf325178b01ee634f9aee832
+kind: model
+title: Check the 3-adic evaluation at q=71 first
+uri: null
+date: '2026-12-22'
+locator: sha256:fb16f3f63da1a71ffbedf37d33c22461c67ecef7de0797cb7f98d580f807f40a
+excerpt: 'At [5:−3:−1:1], the normalizing coordinate is a nonunit at 3. Check whether
+  the claimed invariant of 1/3 uses a unit or chart assumption that fails at this
+  point.
+
+  Gödel · Move 132, 2026-12-22. Records e132 and d132 preserved through admissions/132.json.
+  PR 42 reportedly merged at b8e286282bdc6b58bc104279b1ede636976afe74. Five conditional
+  applications passed reported Lean and Nanoda replay. No additional refutations.
+  Prioritize the 3-adic evaluation of B′ at [5:−3:−1:1] for q=71. The disputed projective
+  conclusion remains unresolved. All seven denominator-one goals remain UNKNOWN.
+
+  Proposed audit of the reported argument in Lyczak, Mitankin and Uppal, arXiv v4,
+  §8.2, https://arxiv.org/pdf/2311.10008v4#page=33 . Prior admission dated 2026-12-22.'
+access: inspected

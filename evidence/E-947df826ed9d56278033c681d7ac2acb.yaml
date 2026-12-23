@@ -1,0 +1,19 @@
+id: E-947df826ed9d56278033c681d7ac2acb
+kind: external
+summary: 'C01 supplies the retained prerequisite for C02: Keating fixes a complete
+  discretely valued base with perfect residue field of characteristic p and a finite
+  separable totally ramified extension. For nonzero x, C01 equates the normalized
+  valuations of N(x) and x, so either is nonnegative exactly when the other is. Zero
+  and its norm are both integral.'
+source_ids:
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C02. It documents
+  a logical prerequisite, not a second study or independent corroboration of C02.'
+premise_claim_ids:
+- C-ca98c8865fa75468bfa4bcdc3b96905a
+claim_ids: []

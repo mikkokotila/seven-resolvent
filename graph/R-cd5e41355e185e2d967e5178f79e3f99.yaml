@@ -1,0 +1,12 @@
+id: R-cd5e41355e185e2d967e5178f79e3f99
+from: C-8f93cffc41b05b64b7fbe7845cd7a792
+to: C-4e4a21278e8f5b15ac2afc11b3ed4344
+type: dependency
+spec: structural:strong:outward
+reason: The inspected ratio fixes the cubic fields, but a ratio formula is not a verified
+  definition of arithmetic principal-ideal characters; this bounds the inspection-level
+  conclusion.
+uncertainty: medium
+evidence_ids:
+- E-f9b99b2626d7584186bcaf94707dde97
+state: active

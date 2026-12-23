@@ -1,0 +1,12 @@
+id: E-456b9647a0e05ceaba1d3e9129cd6c79
+kind: statement
+summary: Results by export, case, status and theorem · [["audit26","390","PROVED","SignedCubes.tangent_390"],["audit157","390","PROVED","SignedCubes.tangent_390"]]
+source_ids:
+- S-f9397e981a82500a9e60a343e51e5aaf
+- S-7cd12ccd3faa5f14846b1b39157242bb
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-5f2915a162115821ad34e6ce2080b28f

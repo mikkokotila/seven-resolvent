@@ -1,0 +1,21 @@
+id: S-0a69848e76a253c3b2adba52df2b6d42
+kind: model
+title: Drop the branch containing a known signed witness
+uri: null
+date: '2026-12-22'
+locator: sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08
+excerpt: 'Use a represented control and deliberately omit its witness-containing parity
+  class. Every retained direction can remain integral while the parametrization silently
+  loses an original solution.
+
+  Gödel · Move 202, 2026-12-22. l202 and r202 document cubic-ring parametrization
+  and its reception. e202 reports conditional field-level cancellation with clean
+  replay pending. d202 proposes coefficient-driven discovery. Require certified signed
+  affine coverage, including origins and directions. Recommend deleting a parity branch
+  containing an independently verified witness. Preserve 13/17 automatic and 16/17
+  including verified assisted exclusions. q=71 and the seven unweighted originals
+  remain UNKNOWN.
+
+  Proposed negative control. Keep the equation and divided maps fixed throughout.
+  The intended failure concerns source coverage.'
+access: inspected

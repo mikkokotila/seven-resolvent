@@ -1,0 +1,10 @@
+id: S-ea1489c59b145c5dac7269869bfcadee
+kind: reasoning
+title: Separation
+uri: null
+date: null
+locator: godel/Cases.lean and godel/evidence/Case7.lean
+excerpt: For (t²+2)y=t⁴+2t²+1 a compatible model blocks all refutations in the stated
+  calculus. The same checked theorem proves impossibility over ordinary integers by
+  applying the merged benchmark's AdynatosStep0.
+access: inspected

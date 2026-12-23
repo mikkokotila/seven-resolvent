@@ -1,0 +1,39 @@
+id: C-18922ad6c73b545ca4dcfbcb1b9ee073
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b : ℤ, (a^4+b^4=7 ∨ a^3-b^3=4)
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-28217368fb6957118132a60eb4a0301e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for both_branches
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b : ℤ, (a^4+b^4=7 ∨ a^3-b^3=4)
+        → False'
+  provenance:
+    evidence_ids:
+    - E-28217368fb6957118132a60eb4a0301e
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cdf96159876c240ad743201b7340f2f8aee97a49051945728c8dff1410db00fc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

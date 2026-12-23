@@ -1,0 +1,41 @@
+id: C-fef0ef01b88658df9c7848bdb2a45f15
+class: observed_fact
+statement: Development Lean accepts SurfaceFields.realize, constructing K,L,F and
+  the same integral T over both fields. The supplied residue maps are a=4 at 31 and
+  b=6 at 7. SurfaceLocal.annihilate and SurfaceFields.principal hold on these towers
+  with full-basis precision, exact norm index and no assumed integral basis of the
+  compositum.
+uncertainty: medium
+evidence_ids:
+- E-c884113d48de53bfa8c1a675153c9f80
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Admissible joint markings of principal ideals in a realized tower.
+    observed: {}
+  outcome:
+    name: Realized joint marking
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts SurfaceFields.realize, constructing K,L,F and
+        the same integral T over both fields. The supplied residue maps are a=4 at
+        31 and b=6 at 7. SurfaceLocal.annihilate and SurfaceFields.principal hold
+        on these towers with full-basis precision, exact norm index and no assumed
+        integral basis of the compositum.
+  provenance:
+    evidence_ids:
+    - E-c884113d48de53bfa8c1a675153c9f80
+    source_ids:
+    - S-c389dc4778685939baba17f8621d20fb
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/{OrderBasis,SurfaceLocal,SurfaceFields}.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

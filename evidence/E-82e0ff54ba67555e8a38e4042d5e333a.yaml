@@ -1,0 +1,15 @@
+id: E-82e0ff54ba67555e8a38e4042d5e333a
+kind: statement
+summary: Automatically detect two integral sections on which a polynomial becomes
+  affine with coprime nonunit slopes. Prove simultaneous modular admissibility in
+  Lean by combining those two sections. Pair this with a discovered global impossibility
+  for the same input.
+source_ids:
+- S-a47e04bbcf8f50e68306ffd848bd1707
+independent: false
+limitations:
+- The section test is sufficient only. It never gives an exact integer witness for
+  the target.
+premise_claim_ids: []
+claim_ids:
+- C-3366c232f1af5aa1b528ae0509263e29

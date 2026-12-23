@@ -1,0 +1,40 @@
+id: C-78964cea85845acaaa121bb253e00fd9
+statement: "Adynatos recorded PROVED for \n    ∀ (side : Bool) (x y z : ℤ), y%3=2\
+  \ → z%3=1 →\n    ∃ a b, Adynatos.Pure.NormShadow.Admissible 2 10 15 a b ∧ Check.Limit.apart\
+  \ side a b ∧\n      Adynatos.Pure.red 5 a = Adynatos.Pure.red 5 (Check.Limit.first\
+  \ x) ∧ Adynatos.Pure.red 9 b = Adynatos.Pure.red 9 (Check.Limit.second y z)"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a41af76416595ffa9ea1e3478e2d9bb4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for independent
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for \n    ∀ (side : Bool) (x y z : ℤ), y%3=2\
+        \ → z%3=1 →\n    ∃ a b, Adynatos.Pure.NormShadow.Admissible 2 10 15 a b ∧\
+        \ Check.Limit.apart side a b ∧\n      Adynatos.Pure.red 5 a = Adynatos.Pure.red\
+        \ 5 (Check.Limit.first x) ∧ Adynatos.Pure.red 9 b = Adynatos.Pure.red 9 (Check.Limit.second\
+        \ y z)"
+  provenance:
+    evidence_ids:
+    - E-a41af76416595ffa9ea1e3478e2d9bb4
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fffb55ce77173ce0b164e86c453654ba86a97e82c6bf082af37a19292245cc25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

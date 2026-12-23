@@ -1,0 +1,18 @@
+id: E-8e923feffb1354afad0f793ca4ee5bf2
+kind: external
+summary: The introduction displays all four positive coefficients, and reference [3]
+  identifies Cassels and Guy, Mathematika 13 (1966), 111–120. Variables x, y, z, t
+  rename x_1, x_2, x_3, x_4 in their displayed order.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+- S-ffb8374e31675b8fb568908720fc6cf7
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The coefficient and attribution
+  evidence is Sato''s historical report of the Cassels–Guy construction, reused by
+  the other coefficient-specific rows; it is not an inspected original 1966 construction
+  or an independent confirmation.'
+premise_claim_ids: []
+claim_ids:
+- C-d232b10963345e27bba648b8ef376416

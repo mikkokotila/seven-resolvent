@@ -1,0 +1,19 @@
+id: E-ee067ce9f0405378882c540c728e321a
+kind: external
+summary: The transportation formulation supplies an integral witness, preserving multiplicities.
+source_ids:
+- S-46067c2ff3885e0faad0b9a7209766d8
+- S-ec8bcb74075d5c84a8ee8e3905b51e3b
+- S-85d62da1e8bc51ebbd59d22d31df491d
+- S-1161dfa4d82952bc8c19423aaf226c27
+- S-d5e4074b69025c65a02d32aa3fa1066c
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-7a8b07675e695cc0adb0b6a3a21d36a8

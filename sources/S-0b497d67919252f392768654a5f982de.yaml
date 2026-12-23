@@ -1,0 +1,10 @@
+id: S-0b497d67919252f392768654a5f982de
+kind: conversation
+title: Test design
+uri: null
+date: null
+locator: work/ScaleSearch/pick{,2,3,4,5}.py, benchmarks/integrality.json
+excerpt: Select (t^4+t^2+3)y^3=t^2+1 to exercise division without an earlier factor
+  split. Keep the trace assertions. Selection searched for examples passing small
+  fixed modular tests.
+access: inspected

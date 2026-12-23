@@ -1,0 +1,11 @@
+id: R-4a77a0b8fc6951eea2ccbfd0084f406b
+from: C-d78ec17040705cf1a5d9b779986c332f
+to: C-250cf4cf0ecf59cea08837b40f739ea2
+type: dependency
+spec: structural:strong:outward
+reason: Global reciprocity is applied to an actual Brauer class on X over the specified
+  number field.
+uncertainty: medium
+evidence_ids:
+- E-88e42ab2e9ac5ad3b96a974d02db0191
+state: active

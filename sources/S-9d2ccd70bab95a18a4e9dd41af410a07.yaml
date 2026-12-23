@@ -1,0 +1,10 @@
+id: S-9d2ccd70bab95a18a4e9dd41af410a07
+kind: reasoning
+title: Norm restriction
+uri: null
+date: null
+locator: lean/CubeSymbol.lean norm_of_cube and lean/SplitNorm.lean parity, obstruction
+excerpt: Every norm u²-uv+v² prime to 3 with v divisible by 3 has even v whenever
+  all of its prime factors congruent to 1 modulo 3 admit 2 as a cube. The certificate
+  uses Jacobi sums and descent removing split and common factors.
+access: inspected

@@ -1,0 +1,11 @@
+id: R-d30156cc1b205917a630cf19b47ddec1
+from: C-369d6d003a1057cca2e8853562048d32
+to: C-4849406de0115be48d42a5f0509ec3b4
+type: dependency
+spec: structural:strong:outward
+reason: The directly inspected norm coset concerns a single cyclic local extension,
+  which does not establish a joint image for the proposed two arithmetic characters.
+uncertainty: medium
+evidence_ids:
+- E-aeaec8af8bd55f25ba590d681dbccc4e
+state: active

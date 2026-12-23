@@ -1,0 +1,9 @@
+id: S-82a04de27ffa5aaf97ec924818192ed4
+kind: reasoning
+title: Exact replay comparison
+uri: null
+date: null
+locator: reductions/final
+excerpt: All 21 full theorem statements, proof bodies, original inputs, plans and
+  all open obligations in the primary pilot regenerated identically from the PR.
+access: inspected

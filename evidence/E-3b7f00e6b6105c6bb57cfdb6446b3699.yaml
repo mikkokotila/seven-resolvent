@@ -1,0 +1,13 @@
+id: E-3b7f00e6b6105c6bb57cfdb6446b3699
+kind: derivation
+summary: Split the six-round run into the completed 19-statement core and 28 separate
+  signed probes and stopped the duplicate six-round serial job after comparing identical
+  core requests, Steps.lean and probe code. Three-round serial check continues.
+source_ids:
+- S-3454a07281cf5209b997b88e6761ad6f
+independent: false
+limitations:
+- Record each remaining sign only after its own probe exits successfully.
+premise_claim_ids: []
+claim_ids:
+- C-14895c3d8d2358cfa0353d4014759afe

@@ -1,0 +1,13 @@
+id: Q-863b7f9bee695b968d672a1f44555710
+question: The next proof must explicitly depend on an integrality condition lost on
+  rational scaling. Keep other mechanisms open.
+claim_ids:
+- C-d4faf2c86a6650e48e0ad9241ff3a4da
+- C-fc1e81279c915d56ae59883831c691ff
+- C-4d9b2f4ea6b15e889e566bf1dc6359bc
+- C-e3b165667378521f8775aed609326d81
+- C-cbc1c827549d595aa71239bc77af5892
+- C-f7649cd2c8975945bbc4d5ee20a9be81
+- C-b819b657c6c259f7980753b0b5127247
+- C-22eb52b44f2350b9aa376432faf1dc63
+state: open

@@ -1,0 +1,12 @@
+id: R-5ffad90da5305e02967ad4f5caaa68ed
+from: C-443d068c6c8850cf89103a253c81f08d
+to: C-2ef4afa8217d5ed688ca2dc26b88591f
+reason: The solution-dependent partition changes the coverage mechanism after the
+  fixed families proved insufficient.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-cd9ff55a32b353ca8adbf8d960afeeda
+- E-3f6dbaaacd8356f6ac013952a1555dd1
+state: active

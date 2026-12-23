@@ -1,0 +1,13 @@
+id: E-43014fd280f55cb2a5de308dd5c1b0dc
+kind: external
+summary: Orevkov constructs first-order formulas with linear-length proofs using cuts
+  but no elementary upper bound in the family parameter on cut-free lengths.
+source_ids:
+- S-1d7c4e27821b51e7b78c5f85d62ec98a
+independent: false
+limitations:
+- A length lower bound does not imply absence of proofs. Read through indexed PDF
+  text, local PDF retrieval returned 403.
+premise_claim_ids: []
+claim_ids:
+- C-2a634a3352ee51e69688d4711c5e8178

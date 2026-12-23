@@ -1,0 +1,35 @@
+id: C-998d43ab5e755a08ba6de4ffb21636bc
+class: decision
+statement: Published PR 28 as mikkokotila. At fbfd8c3 change the power case to (t²+6)y³=t²+7
+  and require all four traces to use the generated lemmas. Rerun tests and replays.
+uncertainty: medium
+evidence_ids:
+- E-7d3b80bf58535914b13e89aff1274653
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 'Arithmology/Adynatos #28'
+    observed: {}
+  outcome:
+    name: Implementation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Published PR 28 as mikkokotila. At fbfd8c3 change the power case to (t²+6)y³=t²+7
+        and require all four traces to use the generated lemmas. Rerun tests and replays.
+  provenance:
+    evidence_ids:
+    - E-7d3b80bf58535914b13e89aff1274653
+    source_ids:
+    - S-47d35e413cfd540fa7f494b7788f3354
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - PR 28
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

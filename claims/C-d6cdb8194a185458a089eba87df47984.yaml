@@ -1,0 +1,35 @@
+id: C-d6cdb8194a185458a089eba87df47984
+class: derived_inference
+statement: After the indentation correction the real Lean type mismatch mutation test
+  passed, as did the other 13 tests on this pass.
+uncertainty: medium
+evidence_ids:
+- E-1d994c5a20f556b9af05cfbef835afb6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - test_reductions replay after integration of PR 35
+    observed: {}
+  outcome:
+    name: Mutation replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: After the indentation correction the real Lean type mismatch mutation
+        test passed, as did the other 13 tests on this pass.
+  provenance:
+    evidence_ids:
+    - E-1d994c5a20f556b9af05cfbef835afb6
+    source_ids:
+    - S-a58422431175550ba5c95df6fbe66a5d
+    derivation:
+      kind: calculated
+      method: Read the successful rebased unittest shard.
+      inputs:
+      - test_reductions.py::test_unrelated_branch
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

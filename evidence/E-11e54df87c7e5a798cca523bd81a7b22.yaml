@@ -1,0 +1,19 @@
+id: E-11e54df87c7e5a798cca523bd81a7b22
+kind: external
+summary: 'C14 supplies a prerequisite used in the deduction of C15: Substitute p=3
+  into the source formula: (p-1)p=6, p+k p^2=3+9k, (1+p)^p=64 and the nontrivial second
+  root of unity is -1.'
+source_ids:
+- S-8843aaf71e3850328978b521f8a9531a
+- S-ac2c466708265b74be9045704656308f
+- S-49435e20225f5553b017f31936beba66
+- S-0f44e1bc2ad45ff2b0596f600387ce8b
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C15. It documents
+  a logical prerequisite, not a second study or independent corroboration of C15.'
+premise_claim_ids:
+- C-32f03380e00553798b376651a3be0adf
+claim_ids: []

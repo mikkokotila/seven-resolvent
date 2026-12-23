@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-952e62ed9cc75fa9b5f6f042447e4f64
+id: C-b6f02751425c52659aaee54e93bd9f67
+statement: The apparent improvement comes from presenting the same constraint in a
+  form that existing proof rules already handle.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:e6f8f19d80627202da63001080109260963ee9e365bfaa0ac4ef93bbbb9593ae#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The apparent improvement comes from presenting the same constraint in
+        a form that existing proof rules already handle.
+  provenance:
+    evidence_ids:
+    - E-952e62ed9cc75fa9b5f6f042447e4f64
+    source_ids:
+    - S-5abbebb86a435b68a212c6d4eb77f148
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:e6f8f19d80627202da63001080109260963ee9e365bfaa0ac4ef93bbbb9593ae#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

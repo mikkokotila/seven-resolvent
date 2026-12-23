@@ -1,0 +1,37 @@
+id: C-9c855872afa959ecaf6df2d69beae3ca
+statement: Milfoil guidance at move 48 — One missing fixed-sum solution at a required
+  prime power would refute a claimed split. The reported seeds leave coherent lifting
+  and unbounded survival unverified.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-7b25e523e20251c5a5c1da10529bfda0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 48. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · One failed prime power can reject a split
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 48 — One missing fixed-sum solution at a required
+        prime power would refute a claimed split. The reported seeds leave coherent
+        lifting and unbounded survival unverified.
+  provenance:
+    evidence_ids:
+    - E-7b25e523e20251c5a5c1da10529bfda0
+    source_ids:
+    - S-8edb8e6682a45b8693bf1d17519eb978
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1a8b6caf1aebb1fb66068abd65763c4b5b4ae41c425f2a2acbe9e2c7f72a962d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

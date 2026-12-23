@@ -1,0 +1,12 @@
+id: R-0d362c1d34b45025945ad5523b634991
+from: C-d162f142e9d55e80a41391712018d355
+to: C-3c9f48b1985c56998868a0e011ea23cc
+type: dependency
+spec: structural:strong:outward
+reason: C22 is needed for the explicit mathematical inference in C23. The source establishes
+  residue dependence and F_p-linearity before replacing all residue representatives
+  by a basis; co-occurrence alone would not justify that reduction.
+uncertainty: medium
+evidence_ids:
+- E-7902e385ee54580584209c53b9818b0f
+state: active

@@ -1,0 +1,12 @@
+id: E-e54fcdf2237d5aa781aed0726b4f0d29
+kind: external
+summary: Sergeev gives a triangular integral basis using maximal divisibility constraints
+  on denominators.
+source_ids:
+- S-68d8ec47f0b754f49fa5e7096b108ad6
+independent: false
+limitations:
+- No application to the specific tower or evidence of western neglect.
+premise_claim_ids: []
+claim_ids:
+- C-5192a08d490c53289d9232056c6b237f

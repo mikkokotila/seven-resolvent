@@ -1,0 +1,42 @@
+id: C-40941c24b91b55caa56724b890a7388f
+class: hypothesis
+statement: For a primitive A=X+Yα in a cubic order α³=d with N(A)=m Z³ and Y coprime
+  to Z, seek B of least positive norm subject to AB=ZD. Pigeonhole bounds this norm
+  by 6d Z². If Z² divides N(B) and every root at primes up to 6d has a norm-p lift,
+  try to prove N(B)=Z² by simultaneous common factor removal. Then C=A B³/Z³ should
+  be integral with norm m.
+uncertainty: medium
+evidence_ids:
+- E-ee07e3cc34465e07b8cd3db07baac9e3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Testing a reusable cubic order lift beyond class group tables.
+    observed: {}
+  outcome:
+    name: Proposed cubic descent
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a primitive A=X+Yα in a cubic order α³=d with N(A)=m Z³ and Y coprime
+        to Z, seek B of least positive norm subject to AB=ZD. Pigeonhole bounds this
+        norm by 6d Z². If Z² divides N(B) and every root at primes up to 6d has a
+        norm-p lift, try to prove N(B)=Z² by simultaneous common factor removal. Then
+        C=A B³/Z³ should be integral with norm m.
+  provenance:
+    evidence_ids:
+    - E-ee07e3cc34465e07b8cd3db07baac9e3
+    source_ids:
+    - S-ef366e17b36250b18b6fbfd40ceb4181
+    derivation:
+      kind: calculated
+      method: Check mixed adjugate products and a finite table of primes. Include
+        singular factors.
+      inputs:
+      - global-cubics/PureRing.lean, PureCommon.lean, PureFactor.lean and pure.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,33 @@
+id: C-7e95860d4c015d26ae17890cf4a12f27
+statement: Adynatos recorded PROVED for Godel.Refutes (Godel.cubicTest 4) Godel.coords
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9e05f4cc51625bf5821fa2df5ab07e4d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for detectable
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Refutes (Godel.cubicTest 4) Godel.coords
+  provenance:
+    evidence_ids:
+    - E-9e05f4cc51625bf5821fa2df5ab07e4d
+    source_ids:
+    - S-f8dd787786715456b7c287bce4f9a8d3
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4862be1bbc9161dd5ec9a6cbc4a70e78e01d4073d6686b79fe29f8128a0bd0e2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

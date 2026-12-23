@@ -1,0 +1,39 @@
+id: C-97aef855fdcf5bb79787e6d2e9bfbf80
+class: derived_inference
+statement: The map (u1,u2,u3)↦[5*u1:u2:u3:1] printed in Lyczak, Mitankin and Uppal
+  (2026, Proposition 8.11) does not generally map 125*u1^3+5*q*u2^3+4*q*u3^3=2 into
+  x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0.
+uncertainty: medium
+evidence_ids:
+- E-7f6433a166415a0c83fadaf5ef60d536
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C15 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The map (u1,u2,u3)↦[5*u1:u2:u3:1] printed in Lyczak, Mitankin and Uppal
+        (2026, Proposition 8.11) does not generally map 125*u1^3+5*q*u2^3+4*q*u3^3=2
+        into x0^3+2*x1^3+5*q*x2^3+4*q*x3^3=0.
+  provenance:
+    evidence_ids:
+    - E-7f6433a166415a0c83fadaf5ef60d536
+    source_ids:
+    - S-384ce112633359e6996032f06415e85e
+    - S-89c60d91bb84586594a475685052c103
+    - S-fc47046b812552d39d3b72ba47f04e94
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C15
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

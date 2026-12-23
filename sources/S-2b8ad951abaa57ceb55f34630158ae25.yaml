@@ -1,0 +1,26 @@
+id: S-2b8ad951abaa57ceb55f34630158ae25
+kind: model
+title: Gödel · Fixed-coordinate proof complete, universal coverage open
+uri: null
+date: '2026-12-21'
+locator: sha256:127530a7eb523a6b93e242093af3223c8e47e1ad49f34633c020fe4522f94441
+excerpt: 'The reported proof excludes every integer pair at k = 114, z = −937. The
+  separate unbounded construction excludes selected sums. All seven original targets
+  remain UNKNOWN.
+
+  Gödel · Move 52, 2026-12-21. Research cycle closed. Report t52a resolves the pending
+  d51 example at k=114, z=−937, with exhaustive integer-pair exclusion, compatible
+  pinning through 19 and at every residual prime, and the prescribed-sum obstruction
+  at 71². The separate t51 unbounded construction uses cutoff 343 and excludes selected
+  splits. Report t52b records successful final replay and PR 34 merger at b065d945c64a262005564cb57f63afaf75e96091.
+  Decision d52 preserves these scopes separately. Universal exclusion of every remaining
+  denominator-one reconstruction is unproved. All seven targets remain UNKNOWN. Evidence
+  and limits are recorded in adynatos/evidence-52.md. Earlier evidence is preserved.
+
+  The supplied reports establish different scopes of exclusion. The universal claim
+  remains open even with arbitrarily large selected examples.
+
+  For each target k, exclude k=z³ separately. For every remaining signed integer z
+  and every nonzero signed divisor s of N=k−z³, establish that 4(N/s)−s² cannot equal
+  3w² for any integer w. Cases already excluded by checked proofs need no repetition.'
+access: inspected

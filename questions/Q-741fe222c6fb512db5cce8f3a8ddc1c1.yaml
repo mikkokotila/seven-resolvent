@@ -1,0 +1,10 @@
+id: Q-741fe222c6fb512db5cce8f3a8ddc1c1
+question: What test should a universal selector require before pruning any branch
+  if an additional exact premise is proposed?
+claim_ids:
+- C-9c9a9fdeceff527eb6c2b32f68d8973e
+- C-78353f4febb750f1bc3f69645e8be81b
+- C-8623aaf3783d564b8f3419cb7dba78c8
+- C-4b8ac8bcf2d25361a25805b072d70a5b
+- C-4295201acb315493962c5edb0d477eff
+state: open

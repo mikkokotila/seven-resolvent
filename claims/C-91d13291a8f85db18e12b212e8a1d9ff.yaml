@@ -1,0 +1,39 @@
+id: C-91d13291a8f85db18e12b212e8a1d9ff
+class: observed_fact
+statement: Frozen cases match full/inputs.json. Depth 3 search now proves 13 of 17
+  target claims, 7 represented controls unknown. Three split norm terms, one power
+  transport and Selmer via pure_order are new compared with baseline 8. Lean and Nanoda
+  passed. Independent replay checked 72026 declarations.
+uncertainty: medium
+evidence_ids:
+- E-f9cea64a9f965cbb93021d56574f596e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 24 frozen inputs at depth 3
+    observed: {}
+  outcome:
+    name: Known cubics replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Frozen cases match full/inputs.json. Depth 3 search now proves 13 of 17
+        target claims, 7 represented controls unknown. Three split norm terms, one
+        power transport and Selmer via pure_order are new compared with baseline 8.
+        Lean and Nanoda passed. Independent replay checked 72026 declarations.
+  provenance:
+    evidence_ids:
+    - E-f9cea64a9f965cbb93021d56574f596e
+    source_ids:
+    - S-cdfebf1ccc085d219fab7da66620b3f2
+    derivation:
+      kind: calculated
+      method: exact audit inspection
+      inputs:
+      - global-cubics/full/audit.json, full.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

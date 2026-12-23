@@ -1,0 +1,14 @@
+id: E-f2e7c3a54e6b52f0905e9b6152a979b1
+kind: derivation
+summary: A monic quadratic with an exact right-hand quotient can be reduced to the
+  same divisor and a square identity. A usable obstruction should exclude an entire
+  unbounded set of divisors, or certify precisely the remaining ones.
+source_ids:
+- S-b14d2b8554fa5886a2b55bed5f4824db
+independent: false
+limitations:
+- The discriminant alone, independent divisors and replacing both tests by fixed residues
+  are insufficient grounds for a theorem.
+premise_claim_ids: []
+claim_ids:
+- C-88774290c2885b45838215c33d796f7c

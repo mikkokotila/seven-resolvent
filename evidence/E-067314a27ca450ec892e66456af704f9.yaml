@@ -1,0 +1,19 @@
+id: E-067314a27ca450ec892e66456af704f9
+kind: external
+summary: The local computations in Lemmas 5.6 and 5.7 evaluate the equal-coefficient
+  cyclic class defined at the start of section 5.
+source_ids:
+- S-0c7148bb49fb508d8a786f459c848331
+- S-c4a28947a20f5ff5868e81e17fdaf602
+- S-de5bc992d7985879940f6caf1d0ae014
+- S-8c4a51218a6257f1b0b0335714fb6fe9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L04, C02 -> C05. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-9ef78ab9714e5259b1e4b7cae9c20ec9
+claim_ids: []

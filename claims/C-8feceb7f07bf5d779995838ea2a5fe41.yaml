@@ -1,0 +1,36 @@
+id: C-8feceb7f07bf5d779995838ea2a5fe41
+statement: 'Adynatos e18f3d1 · feat: certify shifted divisors of sums of two squares
+  (#25)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-179881529b3853b5b25909f6d5c5c2d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos e18f3d1 · feat: certify shifted divisors of sums of two squares
+        (#25)'
+  provenance:
+    evidence_ids:
+    - E-179881529b3853b5b25909f6d5c5c2d2
+    source_ids:
+    - S-659a2d1d87415265a235d210dcba42f0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - e18f3d1379104f2465ddf4d7f67808381d4adf85
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

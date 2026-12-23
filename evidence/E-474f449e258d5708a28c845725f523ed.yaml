@@ -1,0 +1,15 @@
+id: E-474f449e258d5708a28c845725f523ed
+kind: derivation
+summary: Both uncached 19-claim core batches completed at 3 and 6 rounds. All seven
+  original and all seven equivalent products stayed UNKNOWN. 3, 6, 42 likewise. Exactly
+  4 and 5 refuted, with identical proof sources. Independent replay passed 2808 declarations
+  per batch. For each of the seven, the full reduction plans agree with the prior
+  recorded plans.
+source_ids:
+- S-d4aaa9b908635bfab7bc47703668e5bc
+independent: false
+limitations:
+- UNKNOWN is inconclusive. The separate branch tests are still running.
+premise_claim_ids: []
+claim_ids:
+- C-c39d667ecb1158feabea9840732587ac

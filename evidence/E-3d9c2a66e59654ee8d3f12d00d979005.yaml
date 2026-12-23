@@ -1,0 +1,13 @@
+id: E-3d9c2a66e59654ee8d3f12d00d979005
+kind: derivation
+summary: If 5x³+9y³+10z³=12 then x,z=2 mod 3, y=2 mod 5 and y odd. Let B=(b²-3y)/(27+15b+8b²),
+  A=(x+az)/(1+a). B is integral and adj(B) primitive since adj(b²-3y)=(9y²,6,3y) and
+  N(B) prime to 3. N(A)=N(B). The new character sum is 2 on every such residue class.
+source_ids:
+- S-b53160764756566399fa47aa578bc968
+independent: false
+limitations:
+- Projection and local check need independent verification
+premise_claim_ids: []
+claim_ids:
+- C-8f1232c2330e58f992698088d9d8cb5e

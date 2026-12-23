@@ -1,0 +1,36 @@
+id: C-e57de0ed729355868f077e6eb8ca48f4
+statement: Research report a63 · Coupled division and square tests used the same divisor
+  to eliminate 202 cases in the development experiment.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7629c81ee31d55a59543d2972528d1b3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a63
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a63 · Coupled division and square tests used the same
+        divisor to eliminate 202 cases in the development experiment.
+  provenance:
+    evidence_ids:
+    - E-7629c81ee31d55a59543d2972528d1b3
+    source_ids:
+    - S-713e724d5a4157538995e83a647b57f4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T13:03:33.560Z / a63
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

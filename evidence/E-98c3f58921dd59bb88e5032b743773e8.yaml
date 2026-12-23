@@ -1,0 +1,13 @@
+id: E-98c3f58921dd59bb88e5032b743773e8
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-3a2697cc14a8501ea111b347354742e9
+source_ids:
+- S-1f9e8286c139594d9bc5e0123dabcc04
+summary: The baseline or rewrite-only configuration reproduces the claimed exclusions
+  on the same original candidate domain.
+claim_ids:
+- C-d531965c8b47504c85f6f10acfe57788

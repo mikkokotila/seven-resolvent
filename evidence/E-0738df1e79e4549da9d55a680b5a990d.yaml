@@ -1,0 +1,17 @@
+id: E-0738df1e79e4549da9d55a680b5a990d
+kind: derivation
+summary: Both exact signed-integer statements for 17 and 53 passed Lean and independent
+  Nanoda rechecks on the final sources. The core export contains 10 roots and 72121
+  declarations including all dependencies. The fixed automatic archive had 13 exclusions
+  of 17 and zero of seven represented controls. The assisted total is 15 of 17, seven
+  of the earlier nine misses, including five of seven weighted and both Selmer and
+  Fermat.
+source_ids:
+- S-3f1cf7c219725a588f0dead523f70f6b
+independent: false
+limitations:
+- 71 and Cassels–Guy have no complete Adynatos proof. The seven unweighted sums remain
+  separate. The proof strategy and four lattice changes were assisted.
+premise_claim_ids: []
+claim_ids:
+- C-bed3cff03f225624835da12c2605a41a

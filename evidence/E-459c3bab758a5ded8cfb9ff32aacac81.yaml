@@ -1,0 +1,19 @@
+id: E-459c3bab758a5ded8cfb9ff32aacac81
+kind: statement
+summary: 'Source fidelity: Definition 8.1 with x1=-1 gives exactly x^3+355y^3+284z^3=2.
+  The p=5 instance of Proposition 8.3 is affirmed by the original Hilbert-symbol formula
+  and an exact residue/lift check, independently of its unrestricted p=2 assertion.
+  Standalone scope identifies the original chart, prime and evaluation image. E05
+  and L19 correctly specialize C20; the shared R_L_B_ORIGINAL retains the source assertion
+  without certifying the entire range. Freshness: historical policy, source as_of
+  2026-06-01, null review_after, correction trigger and rationale are consistent with
+  the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-68332620183050f785300aad52b8bd37
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-16781a59e0275dffb31d100860bea73a

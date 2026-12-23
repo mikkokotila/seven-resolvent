@@ -1,0 +1,11 @@
+id: S-38f075b991b65211806767e05760cbdc
+kind: reasoning
+title: Prime power character induction
+uri: null
+date: null
+locator: local-norm/powers.inc, PairedNorm.log, Alignment.log
+excerpt: Lean accepted generic simpleOfPrime, onPowers, powerTransfer and alignedOfRoots.
+  An eligible lift at each root with character u suffices for character r times u
+  on all elements of norm p to power r. The proof consumes one, two or three powers
+  and terminates on units. Empty root lists use the scalar branch and units.
+access: inspected

@@ -1,0 +1,11 @@
+id: E-fcf58a57e63951a79831814eaa18b3fd
+kind: derivation
+summary: Lean 4.37 and Nanoda · allmod
+source_ids:
+- S-16780241c10557269b4607782c4c2b07
+independent: false
+limitations:
+- Splitting an integer zero is sound. Splitting a modular zero this way can fail.
+premise_claim_ids: []
+claim_ids:
+- C-104dfe7bd04f549081fb3cd5a2c7916b

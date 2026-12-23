@@ -1,0 +1,38 @@
+id: C-187ea888617254939c5dfbb348d2e19a
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+1)=t^3+8*t-1
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5b82b0f760c75c6fb1fe3dec0adc30b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for variable
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ t v : ℤ, 4*(t^2+1)*v*(v+1)=t^3+8*t-1
+        → False'
+  provenance:
+    evidence_ids:
+    - E-5b82b0f760c75c6fb1fe3dec0adc30b8
+    source_ids:
+    - S-2f132b44e861519d816aa78afd8a6097
+    - S-faa4edc14492539a8ddea1330630fc57
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f05a72deb40e40fb26d2e458071bfe18f2ff4fc2d984aa8758e337ed374a0741
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

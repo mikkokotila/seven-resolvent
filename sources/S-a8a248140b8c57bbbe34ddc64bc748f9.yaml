@@ -1,0 +1,9 @@
+id: S-a8a248140b8c57bbbe34ddc64bc748f9
+kind: reasoning
+title: Relative precision
+uri: null
+date: null
+locator: cassels/LocalFiltration.lean and local-norm/Cassels-precision.md
+excerpt: For q=2r+1 and cubic norm M, interpolate M(x+qy)-M(x)=q*((r+1)*M(x+y)+r*M(x-y)-q*M(x)+(q²-1)*M(y)).
+  Evaluate at integral x,y in both projections separately, with the same x,y.
+access: inspected

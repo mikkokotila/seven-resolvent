@@ -1,0 +1,10 @@
+id: S-f0f4abc52a575c11ade25d36e0066159
+kind: reasoning
+title: Exact offset exclusion
+uri: null
+date: null
+locator: coupled/offsets/audit.json and inputs.json
+excerpt: Fourteen checked theorems force |h-3u n²|≥6 for every integer n. Exact divisibility
+  leaves offsets -3,0,3. There were 202 divisor cases and 3812 finite prefix entries
+  plus proofs of all tails.
+access: inspected

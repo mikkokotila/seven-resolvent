@@ -1,0 +1,14 @@
+id: E-cc2caeab74fc5291a1a44e1d8aa1d3cd
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","odd_product","PROVED","AdynatosClaim_odd_product"],["audit166","odd_product","PROVED","AdynatosClaim_odd_product"],["audit168","odd_product","PROVED","AdynatosClaim_odd_product"],["audit186","odd_product","PROVED","AdynatosClaim_odd_product"]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-b3e70fd404c45392ac90b9f9a8708057
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-4a3ed6bc60bd5d1abb89429f071f4ac2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-1ab960557ef55d13be78f146a0ccd87a

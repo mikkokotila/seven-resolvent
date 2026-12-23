@@ -1,0 +1,45 @@
+id: C-3c14f836d023563a9ad715f720592cd3
+class: derived_inference
+statement: For integer lifts x=u+6a and y=v+6b with u,v between −1 and 1, Z3 supports
+  x≡y modulo three implying x−y=6(a−b). Removing that congruence permits x=−5,y=6
+  with odd difference. The check assumes the representative bounds.
+uncertainty: medium
+evidence_ids:
+- E-947c476d849054798d6a032f398bdfb3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"multiplier":1,"symbols":10,"width":1}
+      - controls={"u":[-1,0,1],"v":[-1,0,1]}
+      - hypotheses={"joint":{"modulus":6},"parity":{"modulus":2},"primary":{"modulus":3}}
+      - projections={"word":{"offset":6,"terms":{"u":1,"v":-1}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For integer lifts x=u+6a and y=v+6b with u,v between −1 and 1, Z3 supports
+        x≡y modulo three implying x−y=6(a−b). Removing that congruence permits x=−5,y=6
+        with odd difference. The check assumes the representative bounds.
+  provenance:
+    evidence_ids:
+    - E-947c476d849054798d6a032f398bdfb3
+    source_ids:
+    - S-a9a31d7d9ccd50ddad20066c37b404fb
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"multiplier":1,"symbols":10,"width":1}
+      - controls = {"u":[-1,0,1],"v":[-1,0,1]}
+      - hypotheses = {"joint":{"modulus":6},"parity":{"modulus":2},"primary":{"modulus":3}}
+      - projections = {"word":{"offset":6,"terms":{"u":1,"v":-1}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

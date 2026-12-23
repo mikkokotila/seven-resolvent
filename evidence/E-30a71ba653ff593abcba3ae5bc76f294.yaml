@@ -1,0 +1,17 @@
+id: E-30a71ba653ff593abcba3ae5bc76f294
+kind: derivation
+summary: Choose a denominator d of minimal valuation at λ=1+a in the relative basis
+  over K. The existing cancelStep yields divisibility of all coefficients by λ if
+  λ divides d, contradicting minimality by canceling inside the same element equality.
+  Then N(d) is prime to 3 by reduction at a=-1. Multiplying by the adjugate of d puts
+  N(d)X in the common order without altering either character. The 19683 representative
+  check would suffice without proving group generation.
+source_ids:
+- S-25d4a083234b51f3a44473eee6a4c70e
+independent: false
+limitations:
+- The existing cancel theorem only preserves the norm relation. The common element
+  must be carried explicitly to both projections.
+premise_claim_ids: []
+claim_ids:
+- C-4ac3c3f817205863b26037c6280d8523

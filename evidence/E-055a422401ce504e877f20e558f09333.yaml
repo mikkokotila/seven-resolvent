@@ -1,0 +1,12 @@
+id: E-055a422401ce504e877f20e558f09333
+kind: statement
+summary: Run a second focused Canary review on compatible reductions, compactness
+  and intersective polynomial examples.
+source_ids:
+- S-d4030795a2f45cb397f58fdac0a2a160
+independent: false
+limitations:
+- Earlier search errors were followed by paper acquisition. Await full audit.
+premise_claim_ids: []
+claim_ids:
+- C-3f6cd9ca7da250eb8a7d7553a6d79008

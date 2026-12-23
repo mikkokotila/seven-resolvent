@@ -1,0 +1,14 @@
+id: E-af8c8e6ef8ea595c9b8864f322320533
+kind: derivation
+summary: The class coverage proof and general strict cutoff now compile under Lean
+  for arbitrary number fields. The cutoff takes degree n, number of complex pairs
+  r and an upper bound d on absolute discriminant and checks (400^r n!)² d < ((B+1)314^r
+  n^n)². It uses pi > 3.14.
+source_ids:
+- S-69c6cea15dd15b7eb166577b60a0365b
+independent: false
+limitations:
+- No end-to-end verification or field instance yet
+premise_claim_ids: []
+claim_ids:
+- C-83d9e3e15c8654f9b4673d1514c24f51

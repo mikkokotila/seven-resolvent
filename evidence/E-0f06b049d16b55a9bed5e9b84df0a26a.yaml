@@ -1,0 +1,12 @@
+id: E-0f06b049d16b55a9bed5e9b84df0a26a
+kind: derivation
+summary: PR 37 authored by mikkokotila merged to Arithmology/Adynatos at 917616b3d08ff8f82fbdccd13776e6e18b060611.
+  Tree identical to be1e17a. Clean primary main fast-forwarded. No open review comments.
+source_ids:
+- S-42ba850a56785a459da55c6c25985eee
+independent: false
+limitations:
+- Authorized self-approval by bit-mis, no independent human review.
+premise_claim_ids: []
+claim_ids:
+- C-0ee01976c2ec59b3bfe2a74dbee41646

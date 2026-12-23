@@ -1,0 +1,17 @@
+id: E-648c7114937e5dbeb5d936ecf32d86b6
+kind: derivation
+summary: The general image generator produced six checked exact image claims from
+  supplied maps. Check.simultaneousImages proves norm equality with both exact conditions
+  equivalent to the original 71 equation. Check.independentImages and Check.separateTests
+  prove that every projected input passes both one-sided tests of the two indicated
+  residues. All nine roots were independently replayed in Nanoda with 5466 declarations.
+  Replacing the first table with the opposite table fails despite retaining coverage.
+source_ids:
+- S-41f2afb9716c572283b2f382ae90ee73
+independent: false
+limitations:
+- Supplied matrices and eighteen witness pairs. No search in the joint solution set.
+  No impossibility conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-e582f40d969c57de9ab7c639a2eb8d85

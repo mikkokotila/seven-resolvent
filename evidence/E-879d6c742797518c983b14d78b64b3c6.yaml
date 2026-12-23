@@ -1,0 +1,24 @@
+id: E-879d6c742797518c983b14d78b64b3c6
+kind: external
+summary: Factorization supplies the divisor condition and reconstruction formula;
+  the search then checks an exact square. These are algebraic/local search conditions,
+  distinct from the Eisenstein cubic reciprocity step. Booker–Sutherland separately
+  handles equal-coordinate and small-coordinate cases outside Algorithm 3.5.
+source_ids:
+- S-3fb737e2202a504192ff8cc4bf14147c
+- S-d1f70067012e584cba4ca23ed2ea3ab9
+- S-7098cad8d15f545c8872f6986d0b5836
+- S-1cf0cb00fe965a9ab3344a71b15d6cc2
+- S-25ea5d82dffa5c9ca7fd89c9da971cbd
+- S-538b21eb0fd6524cb1814761a405e086
+- S-b371b2a162795792ab6d7f4e93a958da
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The later report expressly
+  develops the earlier divisor/square method. This context reuses the same two method
+  contributions as E6/E7 rather than independently validating either implementation.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

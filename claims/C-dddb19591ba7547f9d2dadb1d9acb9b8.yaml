@@ -1,0 +1,38 @@
+id: C-dddb19591ba7547f9d2dadb1d9acb9b8
+statement: Milfoil guidance at move 195 — Kresch and Tschinkel’s reported invariant
+  sum of 2/3 supports projective rational-point exclusion independently of the ideal-class
+  proof. The proposed norm-character argument retains unresolved verification obligations.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-89f4bcfa93f557608f042298287a8b66
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 195. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A separate Brauer–Manin argument supports exclusion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 195 — Kresch and Tschinkel’s reported invariant
+        sum of 2/3 supports projective rational-point exclusion independently of the
+        ideal-class proof. The proposed norm-character argument retains unresolved
+        verification obligations.
+  provenance:
+    evidence_ids:
+    - E-89f4bcfa93f557608f042298287a8b66
+    source_ids:
+    - S-c96769adde9154859eef9d581d09b738
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7dcc6835d5efdc8649ffc35239f0f3b48077f9bc1287e8fbecb634f21a7d713b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

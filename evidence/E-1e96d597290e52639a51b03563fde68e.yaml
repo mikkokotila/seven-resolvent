@@ -1,0 +1,12 @@
+id: E-1e96d597290e52639a51b03563fde68e
+kind: external
+summary: 'feat: combine divisor obstructions across residue classes (#38)'
+source_ids:
+- S-3c9e5cc5b3a55d71b4ae3e28739f0a93
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-7c03f255d995532cb3e538d6efa24994

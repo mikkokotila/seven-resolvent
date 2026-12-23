@@ -1,0 +1,41 @@
+id: C-936fb2c080d05bb2ba54f73c390cd179
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α β : Type) (g : β → α) (f
+  : α → β), Function.LeftInverse g f → ¬ Function.Surjective (Set.preimage f) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b26e457b541f5c9796a4910169acfe6c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for preimage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α β : Type) (g : β → α) (f
+        : α → β), Function.LeftInverse g f → ¬ Function.Surjective (Set.preimage f)
+        → False'
+  provenance:
+    evidence_ids:
+    - E-b26e457b541f5c9796a4910169acfe6c
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 476d2623ec546da9d2cf4af056c80b485178e0893922dcd73b82ed1c32477d8e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,15 @@
+id: Q-c1435b7b54bf5963a31c113692e761bf
+question: Should a selector prune modular-only expansions after this theorem, while
+  retaining mixed integer reasoning? Distinguish the specific proof system from all
+  methods using moduli.
+claim_ids:
+- C-9eb530f6bfac5c779d30bb990f099bec
+- C-ad8a16fc117a5900b1d1757ce45bf4d8
+- C-97619bd7b279577aa7e86887f83a63fa
+- C-f11a48170b06527fae645115ab689fe2
+- C-44110b189f4257ae998bf43662aa500c
+- C-ef69331a391b5319a14700b095bcc959
+- C-f9b4950cdb4251dfb78732676fd5e66d
+- C-ae5587bdf5725773a2898b1d5cb81848
+- C-4295201acb315493962c5edb0d477eff
+state: open

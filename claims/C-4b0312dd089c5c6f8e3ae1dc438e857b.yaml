@@ -1,0 +1,44 @@
+id: C-4b0312dd089c5c6f8e3ae1dc438e857b
+class: derived_inference
+statement: When presenting a pebble-game certificate for a Tseitin graph-parity formula,
+  verify restriction closure and extension to every requested edge below capacity
+  using Atserias and Dalmau’s 2005 definition; Urquhart’s 1987 existence of critical
+  extensions for nonseparating partial assignments alone does not establish those
+  game obligations.
+uncertainty: medium
+evidence_ids:
+- E-620a410485c55aeca575539256d55cb2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When presenting a pebble-game certificate for a Tseitin graph-parity formula,
+        verify restriction closure and extension to every requested edge below capacity
+        using Atserias and Dalmau’s 2005 definition; Urquhart’s 1987 existence of
+        critical extensions for nonseparating partial assignments alone does not establish
+        those game obligations.
+  provenance:
+    evidence_ids:
+    - E-620a410485c55aeca575539256d55cb2
+    source_ids:
+    - S-d6fdad9c779c5f2790351bad0656b1f0
+    - S-2aaed135642158de9b990dfd7c7fcccb
+    - S-723aa1ca73715f1e9e3349a29000ee2f
+    - S-f4e5adeb5fd250888a0ed56e8060961a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

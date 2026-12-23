@@ -1,0 +1,13 @@
+id: E-7f8b3bf12b575f5a9ada105f161081c3
+kind: derivation
+summary: Lean checked the generic relation on projected ideal generators, its principal-ideal
+  vanishing for the two specified cubic extensions and the resulting disjunction for
+  conflicting parameters.
+source_ids:
+- S-90a14a7ecab05431807a82d82b5f2365
+independent: false
+limitations:
+- No explicit tower, coverage, or simultaneous lifting proof. Independent replay pending.
+premise_claim_ids: []
+claim_ids:
+- C-043f56bb6edc5004b7f8ff14dad00ae5

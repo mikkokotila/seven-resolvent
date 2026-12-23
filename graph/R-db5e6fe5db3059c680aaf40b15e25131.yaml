@@ -1,0 +1,12 @@
+id: R-db5e6fe5db3059c680aaf40b15e25131
+from: C-bc4c8286b93c5379b03009659974a32b
+to: C-ca98c8865fa75468bfa4bcdc3b96905a
+type: dependency
+spec: structural:strong:outward
+reason: C01 is needed for the explicit mathematical inference in C02. For nonzero
+  x, integrality is valuation >=0 on each side of the norm identity; zero and its
+  norm are both integral.
+uncertainty: medium
+evidence_ids:
+- E-947df826ed9d56278033c681d7ac2acb
+state: active

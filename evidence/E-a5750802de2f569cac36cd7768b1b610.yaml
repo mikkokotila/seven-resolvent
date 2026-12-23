@@ -1,0 +1,18 @@
+id: E-a5750802de2f569cac36cd7768b1b610
+kind: external
+summary: This records Urquhart’s historical attribution and bibliography, not a direct
+  review of Tseitin’s original publication or a transfer of its regular-resolution
+  result to unrestricted resolution.
+source_ids:
+- S-778786906c87520b9970244cee2547bc
+- S-f79b13cae43e5c05a2d859c2c9ba044f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The addressable original evidence
+  is Urquhart’s 1987 historical account and bibliography, within S-U. Tseitin’s 1968
+  original was not acquired, so this row cannot represent independently inspected
+  evidence from a second historical family.'
+premise_claim_ids: []
+claim_ids:
+- C-700d8ec36755561c9a084eb2afd60022

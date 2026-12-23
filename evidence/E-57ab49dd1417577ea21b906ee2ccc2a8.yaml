@@ -1,0 +1,12 @@
+id: E-57ab49dd1417577ea21b906ee2ccc2a8
+kind: statement
+summary: Results by export, case, status and theorem · [["audit85","blind8","UNKNOWN",null]]
+source_ids:
+- S-00c095ddc3a35856be3a139ba477f530
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-39947080b55c5e2a9380ebbf1c2fb3a9

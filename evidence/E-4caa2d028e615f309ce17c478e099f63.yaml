@@ -1,0 +1,12 @@
+id: E-4caa2d028e615f309ce17c478e099f63
+kind: statement
+summary: Results by export, case, status and theorem · [["audit124","criterion","PROVED","Checked.criterion"],["audit128","criterion","PROVED","Checked.criterion"]]
+source_ids:
+- S-f2ca77b124e05cd2bb28580f0800587e
+- S-75fbd33c8af857799343bde32eb4baa8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-ee597d1ea68e5ef79aed790dc2413294

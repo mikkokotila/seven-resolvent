@@ -1,0 +1,12 @@
+id: R-c95bd54c1a1a5303afff7a4faaf46804
+from: C-e808464d494a54b588086bb0ef89397e
+to: C-aa0a1b9af43f5d238ea5eacea7c3f052
+reason: Three simultaneous pair sums constrain the branch left by the single-pair
+  square test.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3788e28cb7815d228e9de5ad75603660
+- E-7c761c81f88e5c0db329e61652c6522e
+state: active

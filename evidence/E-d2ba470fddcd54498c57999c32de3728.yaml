@@ -1,0 +1,14 @@
+id: E-d2ba470fddcd54498c57999c32de3728
+kind: external
+summary: Wrote source comparison and proof boundaries for the affine conflict at 71
+  in arguments.md, discovery in transfer.md and independent transfer checks. Source
+  review confirms the text of 8.3 and 8.11 in v4 and Poonen section 3.1. A direct
+  keyword search yielded no further usable resolution.
+source_ids:
+- S-13382ea5ac9a5719a14e511ee07aae77
+independent: false
+limitations:
+- Absence of a search hit says nothing about insolubility. Canary audit ongoing.
+premise_claim_ids: []
+claim_ids:
+- C-0dee102f84d754f8bc88eb88b0334fde

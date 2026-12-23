@@ -1,0 +1,16 @@
+id: E-22812bcfdc3b5b5282ed9caf7e8471b5
+kind: external
+summary: The introduction distinguishes known rational solubility from the integer
+  problem. This is a secondary historical attribution to Ryley, whose original 1825
+  publication was not acquired.
+source_ids:
+- S-740cf201e4e258babe55f45fb264a0cf
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. The rational-solubility statement is
+  a secondary attribution. Ryley’s original was not acquired, and this single retained
+  attribution does not establish a comparison of independent supporting families.'
+premise_claim_ids: []
+claim_ids:
+- C-07b590740c8c5542858c4b5208f7468a

@@ -1,0 +1,36 @@
+class: forecast
+evidence_ids:
+- E-023f2941950d5dc4bee4997157de5092
+id: C-49ec76e7e2015ebdbb8b88e717407812
+statement: Both growth proofs instantiate previously available family reductions after
+  normalization, with no additional synthesized reduction entering either proof.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both growth proofs instantiate previously available family reductions
+        after normalization, with no additional synthesized reduction entering either
+        proof.
+  provenance:
+    evidence_ids:
+    - E-023f2941950d5dc4bee4997157de5092
+    source_ids:
+    - S-8f1b338032c155e5ac9feb5c592e41e0
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:a79b270501264651dfaa004753e8a1d13b8549bb05e1ca392387e0110b1a578e#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

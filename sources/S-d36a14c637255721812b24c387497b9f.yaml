@@ -1,0 +1,10 @@
+id: S-d36a14c637255721812b24c387497b9f
+kind: reasoning
+title: Search regression
+uri: null
+date: null
+locator: test_local_norm.py
+excerpt: Tests check candidate changes by matrix inversion up to determinant and discriminant
+  scaling, and search against represented inputs from five polynomials including denominators
+  divisible by 3 or 7.
+access: inspected

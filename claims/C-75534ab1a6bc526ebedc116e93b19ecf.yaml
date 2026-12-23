@@ -1,0 +1,37 @@
+id: C-75534ab1a6bc526ebedc116e93b19ecf
+class: derived_inference
+statement: Lean elaborated the generic cofactor proof for every n>1 and surjective
+  powers. For coprime s,q and a square residue modulo 12V, a primitive seed pair with
+  x+y=s and y a unit modulo V also elaborated.
+uncertainty: medium
+evidence_ids:
+- E-ccb3a24aa85351c0870e4e20a664ee21
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scratch Lean check, not yet exported
+    observed: {}
+  outcome:
+    name: Local scratch proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean elaborated the generic cofactor proof for every n>1 and surjective
+        powers. For coprime s,q and a square residue modulo 12V, a primitive seed
+        pair with x+y=s and y a unit modulo V also elaborated.
+  provenance:
+    evidence_ids:
+    - E-ccb3a24aa85351c0870e4e20a664ee21
+    source_ids:
+    - S-86098d3320555b41bed15f36eae11fd9
+    derivation:
+      kind: calculated
+      method: Finite field exponent argument and CRT swaps.
+      inputs:
+      - Adaptive.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

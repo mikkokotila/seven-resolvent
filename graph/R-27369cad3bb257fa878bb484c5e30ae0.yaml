@@ -1,0 +1,11 @@
+id: R-27369cad3bb257fa878bb484c5e30ae0
+from: C-2bfd389a352c5a6b9e6a7762ca04ea7e
+to: C-39ae7e1b8de651febd876f59f32c819d
+type: dependency
+spec: structural:strong:outward
+reason: Section 6 concludes its obstruction proof by adding exactly the displayed
+  2-adic and 3-adic invariant possibilities.
+uncertainty: medium
+evidence_ids:
+- E-8959e8c686aa56f2ac7c70a3ee4d4a72
+state: active

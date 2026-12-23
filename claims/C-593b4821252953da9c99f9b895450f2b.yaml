@@ -1,0 +1,43 @@
+id: C-593b4821252953da9c99f9b895450f2b
+class: observed_fact
+statement: Atserias and Kolaitis (2020, Corollary 2) prove that a finite hypergraph
+  is Vorobev regular if and only if it is acyclic.
+uncertainty: medium
+evidence_ids:
+- E-57d9701f547e5eb2906faa5b534cf3a4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2020, Corollary 2) prove that a finite hypergraph
+        is Vorobev regular if and only if it is acyclic.
+  provenance:
+    evidence_ids:
+    - E-57d9701f547e5eb2906faa5b534cf3a4
+    source_ids:
+    - S-eee4725fcd51597ca1b13772ebdb7439
+    - S-f9776473ed0d5d0ba168302b4c21e86e
+    - S-28546d3dd56d5433954e0de0c71862ce
+    - S-fbc853f8854a5e609ab62321e96cbfb9
+    - S-b5c54484156955648338a16839668f58
+    - S-4b19995b6fc05a69bddb48a628a7623f
+    - S-bbcf274925c753d782daeaeb8684fde8
+    - S-ddcd6de23b2f53439d99f100e684c85c
+    - S-119242c1aded562b9855c96d5aa6fc86
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-3e4942251b1053c68f61954c64eb7101
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+265*y^3+212*z^3=2 →
+  ∃ p : ℕ, p.Prime ∧ 599 < p ∧ (p:ℤ) ∣ 125*x^3-2 ∧ ¬ Adynatos.Pure.Compatible 2 10
+  Adynatos.Pure.left Adynatos.Pure.right p'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-78a47c01976d5fcca03f833f7cdd077c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeBExceptionalPrime
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, 125*x^3+265*y^3+212*z^3=2 →
+        ∃ p : ℕ, p.Prime ∧ 599 < p ∧ (p:ℤ) ∣ 125*x^3-2 ∧ ¬ Adynatos.Pure.Compatible
+        2 10 Adynatos.Pure.left Adynatos.Pure.right p'
+  provenance:
+    evidence_ids:
+    - E-78a47c01976d5fcca03f833f7cdd077c
+    source_ids:
+    - S-f8abc34db64057cf846de8b52e7d7da3
+    - S-f849f52ff84f53139dcaa9c8bf07bbbd
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fe728de65310d745a4e38b4ffdbbe5f78cd4814dd8bc2e5e5fa4760fb1a85f42
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

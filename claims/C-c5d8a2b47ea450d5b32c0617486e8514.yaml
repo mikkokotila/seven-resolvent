@@ -1,0 +1,35 @@
+id: C-c5d8a2b47ea450d5b32c0617486e8514
+class: observed_fact
+statement: The current depth six benchmark also yields 13 of 17 proved, 7 controls
+  unknown, identical to depth three on the frozen inputs. Lean and Nanoda passed.
+uncertainty: medium
+evidence_ids:
+- E-d15d06ca34b05b4a8ebd44297c8ab391
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Search audit for a3f0fd0
+    observed: {}
+  outcome:
+    name: Deep replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The current depth six benchmark also yields 13 of 17 proved, 7 controls
+        unknown, identical to depth three on the frozen inputs. Lean and Nanoda passed.
+  provenance:
+    evidence_ids:
+    - E-d15d06ca34b05b4a8ebd44297c8ab391
+    source_ids:
+    - S-0957a5524e28509dae7bc34d10f3aa61
+    derivation:
+      kind: calculated
+      method: audit comparison
+      inputs:
+      - global-cubics/final6/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

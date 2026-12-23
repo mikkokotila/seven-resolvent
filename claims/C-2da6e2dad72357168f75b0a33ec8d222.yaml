@@ -1,0 +1,36 @@
+id: C-2da6e2dad72357168f75b0a33ec8d222
+class: derived_inference
+statement: All 21 full theorem statements, proof bodies, original inputs, plans and
+  all open obligations in the primary pilot regenerated identically from the PR.
+uncertainty: medium
+evidence_ids:
+- E-d1ff839d85645e9aa927bd0119d8a29e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 19 inputs on be1e17a.
+    observed: {}
+  outcome:
+    name: Exact replay comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 21 full theorem statements, proof bodies, original inputs, plans and
+        all open obligations in the primary pilot regenerated identically from the
+        PR.
+  provenance:
+    evidence_ids:
+    - E-d1ff839d85645e9aa927bd0119d8a29e
+    source_ids:
+    - S-82a04de27ffa5aaf97ec924818192ed4
+    derivation:
+      kind: calculated
+      method: String comparison of source and proof and parsed map equality.
+      inputs:
+      - reductions/final
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

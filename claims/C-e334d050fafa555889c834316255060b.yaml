@@ -1,0 +1,37 @@
+id: C-e334d050fafa555889c834316255060b
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 3*x^3+4*y^3+7*z^3=0 → ¬ (x=0
+  ∧ y=0 ∧ z=0) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6550f0886306546ba44abc3d6e93b965
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_selmer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 3*x^3+4*y^3+7*z^3=0 → ¬ (x=0
+        ∧ y=0 ∧ z=0) → False'
+  provenance:
+    evidence_ids:
+    - E-6550f0886306546ba44abc3d6e93b965
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6ce12d92941a2b29e15960a8952114afd780a4911858b15d7928e7df6369e259
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-114d2ff0eb795f67820a745fe15830cd
+kind: derivation
+summary: 'Canary compact supported claims in this batch: C13, C14. Withheld identifiers,
+  excluded from evidence: none.'
+source_ids:
+- S-c6d887c364b155efb9cf2c69018e6bb3
+independent: false
+limitations:
+- Reports about the reviewed sources only. No independence or proof of a target.
+premise_claim_ids: []
+claim_ids:
+- C-4f34258306ef51f3b85094cfdf1d6cf4

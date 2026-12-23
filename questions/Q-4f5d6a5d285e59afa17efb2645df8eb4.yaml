@@ -1,0 +1,11 @@
+id: Q-4f5d6a5d285e59afa17efb2645df8eb4
+question: When discovery traces become available, compare the failed development case
+  and large signed translations with the same linear part. Inspect offset generation,
+  parameter reconstruction and full identity verification separately. A missing eligible
+  direction or resource exhaustion leaves the comparison inconclusive.
+claim_ids:
+- C-f8025adaed0c538eac67be16081927df
+- C-14c317495020561593ece877a60490ec
+- C-4e521b6a2c3250df84b4af29747db367
+- C-77e78a793ad950c599dcde208448b1e9
+state: open

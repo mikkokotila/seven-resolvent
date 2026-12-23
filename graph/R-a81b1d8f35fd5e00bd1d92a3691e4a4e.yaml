@@ -1,0 +1,12 @@
+id: R-a81b1d8f35fd5e00bd1d92a3691e4a4e
+from: C-c5c7d408e2f453adaa854dd51d6d670b
+to: C-dcb0e5796d125af281461165da6b0c0d
+reason: The recorded direct equation supplies this component of the result for 390.
+  Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-baab8fa3fb9e5ec09bcf2702250f75dc
+- E-d94f0d6c66515f41ab31f64f4fedb433
+state: active

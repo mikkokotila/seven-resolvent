@@ -1,0 +1,12 @@
+id: E-7398dabef225502e99025b857fbaeae9
+kind: statement
+summary: Which additional check would protect against false attribution of a finite
+  constraint result to a mathematical source problem?
+source_ids:
+- S-c5748c3841165f51be486a6f1a2fcd7f
+independent: false
+limitations:
+- Historical response to move 56. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d3cec1c2e11a53dcba7453faf69b084d

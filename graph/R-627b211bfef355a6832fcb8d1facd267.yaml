@@ -1,0 +1,11 @@
+id: R-627b211bfef355a6832fcb8d1facd267
+from: C-593b4821252953da9c99f9b895450f2b
+to: C-58b0ae0a6da65828b37d22d865245753
+type: coupling
+spec: structural:strong:balanced
+reason: Theorem 4 explicitly equates Vorobev regularity and join-tree existence as
+  characterizations of the same hypergraph acyclicity property.
+uncertainty: medium
+evidence_ids:
+- E-ead9c26d99ff540c8f4ac1a966225268
+state: active

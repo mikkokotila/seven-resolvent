@@ -1,0 +1,12 @@
+id: E-0888650cc1565106b2bb4dad3dec6997
+kind: external
+summary: A rational solution of 5x³+9y³+10z³=12 would give a projective point of the
+  Cassels and Guy example by adjoining -1.
+source_ids:
+- S-6cdd9817cec8500785609b23b5f66eae
+independent: false
+limitations:
+- Projective local points alone do not ensure local integral points in this chart.
+premise_claim_ids: []
+claim_ids:
+- C-9b20b1ca0ed550068d62c929578a8d2e

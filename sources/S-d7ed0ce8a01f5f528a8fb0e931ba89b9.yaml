@@ -1,0 +1,23 @@
+id: S-d7ed0ce8a01f5f528a8fb0e931ba89b9
+kind: model
+title: A simple root alone is insufficient
+uri: null
+date: '2026-12-22'
+locator: sha256:9419cb8c75de1c1817a25ad5e5fb6a1339bf6f8fc9cec2ab6f9c9c815e3f06db
+excerpt: 'The selected root must annihilate the actual relative minimal polynomial.
+  A simple root of a larger monic annihilator can fail this requirement, as the exact
+  check over 𝔽₂ demonstrates.
+
+  Gödel · Move 147, 2026-12-22. Preserve e147 and r147 through admissions/147.json.
+  PR 44 and final auxiliary replay are reported complete. The scratch denominator
+  extension assumes an order evaluation and a unit relative discriminant. Two exact
+  Milfoil checks over 𝔽₂ expose an extraneous simple root of T(T³−5) and support the
+  cofactor guard in this instance. Require evaluation to annihilate the actual relative
+  minimal polynomial. Full ideal lifting, admissible generators and class coverage
+  remain separate. Retain 13 reported engine proofs among 17 frozen targets, q=71
+  as the obstruction control and all seven original denominator-one goals as UNKNOWN.
+
+  For integral θ over 𝒪_K, let m be its monic minimal polynomial over K. The prescribed
+  image s defines an evaluation of 𝒪_K[θ] exactly when m̄(s)=0. A monic annihilator
+  of verified degree [K(θ):K] supplies this defining polynomial.'
+access: inspected

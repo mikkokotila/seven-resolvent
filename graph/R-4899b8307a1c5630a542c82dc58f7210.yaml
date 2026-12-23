@@ -1,0 +1,11 @@
+id: R-4899b8307a1c5630a542c82dc58f7210
+from: C-40716806cf365472b22aef8e3bba6561
+to: C-408233c9e2595fd59ae8e6bc69cf2cec
+reason: Fixed-modulus escape is an instance of a certified limit of a specified argument.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-878ad468f61e580aac3204a14a33b7cc
+- E-008e0a0a7c9c57079699d4ea139dca89
+state: active

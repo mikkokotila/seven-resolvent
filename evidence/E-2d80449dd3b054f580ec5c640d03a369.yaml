@@ -1,0 +1,11 @@
+id: E-2d80449dd3b054f580ec5c640d03a369
+kind: statement
+summary: How much generalization, if any, is supported beyond this measured difference?
+source_ids:
+- S-3f97411c779e5b8b82418ecb21e77d96
+independent: false
+limitations:
+- Historical response to move 82. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-3a34f024117751f688e1b2a2384e6d43

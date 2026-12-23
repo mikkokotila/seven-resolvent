@@ -1,0 +1,15 @@
+id: E-49e01567ab1651a385dd3b3ac23cfd04
+kind: derivation
+summary: No finite collection of eventually periodic predicates of the signed norm
+  alone can separate these two norm sets in any such branch, even with arbitrary finite
+  exceptions. Take the product of their periods as M and exceed all thresholds. This
+  includes all fixed residue and cutoff tests.
+source_ids:
+- S-8d9d9ae4d2655f26a44483b317762a3b
+independent: false
+limitations:
+- No claim about arbitrary prime factorizations, joint pair predicates or undecidability.
+premise_claim_ids:
+- C-e6ab0abf7b0b5f66b19e6989f960601f
+claim_ids:
+- C-fae5cda45c2d56e1b8d300ada55704da

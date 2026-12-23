@@ -1,0 +1,13 @@
+id: E-0f637a81702b565da87a1059ae29e0c3
+kind: assumption
+summary: A model for ordered representatives weakens to the plain cube congruences.
+  A compatible family of plain solutions comes from an integer solution exactly when
+  there is a single ordinary integer triple agreeing modulo every positive modulus.
+source_ids:
+- S-ffc566d027815e08b4122491c956b9c1
+independent: false
+limitations:
+- No inference that any of the seven families lift or that none lift.
+premise_claim_ids: []
+claim_ids:
+- C-73d286c147415f53b3b88f14fd2e385d

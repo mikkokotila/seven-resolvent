@@ -1,0 +1,11 @@
+id: S-89d5798bf8fa5be2948845cc4a61683d
+kind: reasoning
+title: Regression suite
+uri: null
+date: null
+locator: integrality/regression.txt, work/ScaleSearch/audit_suite.py and suite-fddb3c1
+excerpt: All 142 tests in 23 modules passed on fddb3c1, none skipped. The wrapper
+  initially marked three green modules failed because proof-tool output followed the
+  unittest OK line. A corrected audit checked each expected test ID and each complete
+  unittest summary.
+access: inspected

@@ -1,0 +1,40 @@
+id: C-11a391e3c62052199e6520e0eab5538b
+class: decision
+statement: Take the abstention direction suggested at 28. Generalize the adaptive
+  observer from triples to arbitrary observation maps. Test that dense nonlifting
+  completions force any sound finite lift acceptance rule never to accept, and that
+  existence of an exact recognizer is then equivalent to absence of liftable families.
+uncertainty: medium
+evidence_ids:
+- E-92c0848532375b48b59a3cfab1fb4855
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arbitrary level tests and coordinate maps, branching only on reduced residues.
+    observed: {}
+  outcome:
+    name: Universal research scope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Take the abstention direction suggested at 28. Generalize the adaptive
+        observer from triples to arbitrary observation maps. Test that dense nonlifting
+        completions force any sound finite lift acceptance rule never to accept, and
+        that existence of an exact recognizer is then equivalent to absence of liftable
+        families.
+  provenance:
+    evidence_ids:
+    - E-92c0848532375b48b59a3cfab1fb4855
+    source_ids:
+    - S-7c14c9433c6550bfacad3708f4ee84e6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/28.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

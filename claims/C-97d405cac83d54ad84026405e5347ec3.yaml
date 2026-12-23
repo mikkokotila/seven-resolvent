@@ -1,0 +1,35 @@
+id: C-97d405cac83d54ad84026405e5347ec3
+class: derived_inference
+statement: PR 33 merged as 481d2f0dd206dcdf917c1e137123c077cfe43410 with same checked
+  tree, 143 tests completed, self-approval bit-mis.
+uncertainty: medium
+evidence_ids:
+- E-7fd43df31ad7546788f88bec2514df97
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - GitHub Arithmology/Adynatos, local main
+    observed: {}
+  outcome:
+    name: GitHub API and local replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 33 merged as 481d2f0dd206dcdf917c1e137123c077cfe43410 with same checked
+        tree, 143 tests completed, self-approval bit-mis.
+  provenance:
+    evidence_ids:
+    - E-7fd43df31ad7546788f88bec2514df97
+    source_ids:
+    - S-7258e9f1d95d5746abb66e626ccf4d02
+    derivation:
+      kind: calculated
+      method: Observed squash tree equals tested source tree.
+      inputs:
+      - offsets/regression.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,19 @@
+id: E-d56d1b0f460f5c09aba04589ac04066e
+kind: external
+summary: The boundary-variable argument chooses an assignment satisfying all but one
+  supporting constraint and falsifying the clause; flipping an absent boundary variable
+  would satisfy the whole supporting set without changing the clause, contradicting
+  implication.
+source_ids:
+- S-863ab6ef59185c5b9ce4bcc4cf7fcf18
+- S-18090a9ce1ed5ccc8a7179c3b6bae6c4
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The minimal-support boundary
+  argument is another component of S-BW’s proof of Theorem 4.4. E16 reuses it; a different
+  proof step or passage is not an independent study.'
+premise_claim_ids: []
+claim_ids:
+- C-485ea2d1cef35a0e868bf785ce9fb51c

@@ -1,0 +1,41 @@
+id: C-f0522b8bc0bf53d58530503a3c83f702
+class: observed_fact
+statement: For the two-color Pythagorean proof on integers 1 through 7825, Cruz-Filipe
+  and Schneider-Kamp (LPAR-21 proceedings, 2017) leave exhaustive processing of the
+  cube list to unverified parallel orchestration rather than one proved extracted
+  iteration over every cube.
+uncertainty: medium
+evidence_ids:
+- E-7b9a3659a2ee5cd6960fa511de584f40
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C18 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C18
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the two-color Pythagorean proof on integers 1 through 7825, Cruz-Filipe
+        and Schneider-Kamp (LPAR-21 proceedings, 2017) leave exhaustive processing
+        of the cube list to unverified parallel orchestration rather than one proved
+        extracted iteration over every cube.
+  provenance:
+    evidence_ids:
+    - E-7b9a3659a2ee5cd6960fa511de584f40
+    source_ids:
+    - S-b671b86743d25900bdc5de94e5b67a8a
+    - S-eaafb59544ef58bc9ac91b30fad66c43
+    - S-7329d2c920215cf5a0a24ebab83518f4
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C18
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

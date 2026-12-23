@@ -1,0 +1,47 @@
+id: C-953dbb91e0a85d7eb4291ec7b97e6181
+statement: "Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (A\
+  \ : Type) [AddMonoid A]\n    (D : Submonoid ↥(nonZeroDivisors (Ideal (NumberField.RingOfIntegers\
+  \ K)))) (χ : ↥(nonZeroDivisors (Ideal (NumberField.RingOfIntegers K))) → A),\n \
+  \   Module.finrank ℚ K = 9 →\n    NumberField.InfinitePlace.nrComplexPlaces K =\
+  \ 4 →\n    (NumberField.discr K).natAbs ≤ 59049000000 →\n    (∀ I ∈ D, ∀ J ∈ D,\
+  \ χ (I*J) = χ I + χ J) →\n    (∀ I ∈ D, ClassGroup.mk0 I = 1 → χ I = 0) →\n    Adynatos.ClassCoverage.Covers\
+  \ D χ 599 → ∀ I ∈ D, χ I = 0"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-11e34c2de50259a1839fd7720a0ae1a4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for pair2_10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (A\
+        \ : Type) [AddMonoid A]\n    (D : Submonoid ↥(nonZeroDivisors (Ideal (NumberField.RingOfIntegers\
+        \ K)))) (χ : ↥(nonZeroDivisors (Ideal (NumberField.RingOfIntegers K))) → A),\n\
+        \    Module.finrank ℚ K = 9 →\n    NumberField.InfinitePlace.nrComplexPlaces\
+        \ K = 4 →\n    (NumberField.discr K).natAbs ≤ 59049000000 →\n    (∀ I ∈ D,\
+        \ ∀ J ∈ D, χ (I*J) = χ I + χ J) →\n    (∀ I ∈ D, ClassGroup.mk0 I = 1 → χ\
+        \ I = 0) →\n    Adynatos.ClassCoverage.Covers D χ 599 → ∀ I ∈ D, χ I = 0"
+  provenance:
+    evidence_ids:
+    - E-11e34c2de50259a1839fd7720a0ae1a4
+    source_ids:
+    - S-56bf02b8aa4952c99b801ef98c2f82d5
+    - S-7d3e934fb78654cd938a5e460e308781
+    - S-ea03b6a04b0151419f026e577a88b863
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7dd747a637e1806de0d0cd0abdd4da826f1fcfc79aadebc6a016595de85d3da2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

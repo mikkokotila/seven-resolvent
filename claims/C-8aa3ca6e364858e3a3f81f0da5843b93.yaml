@@ -1,0 +1,40 @@
+id: C-8aa3ca6e364858e3a3f81f0da5843b93
+statement: Adynatos recorded PROVED for SignedCubes.IsolatedTrial.Result 921 ∧ SignedCubes.IsolatedTrial.Family
+  (921) 1 1 1 44172 5 ∧ SignedCubes.IsolatedTrial.Family (921) 2 1 2 44172 5 ∧ SignedCubes.IsolatedTrial.Family
+  (921) 5 2 3 87840 7 ∧ SignedCubes.IsolatedTrial.Family (-921) 1 1 1 44244 11 ∧ SignedCubes.IsolatedTrial.Family
+  (-921) 2 1 2 44244 11 ∧ SignedCubes.IsolatedTrial.Family (-921) 5 2 3 88992 5
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-eafbb5830a5351a082abb7c240c1a5e4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.IsolatedTrial.Result 921 ∧ SignedCubes.IsolatedTrial.Family
+        (921) 1 1 1 44172 5 ∧ SignedCubes.IsolatedTrial.Family (921) 2 1 2 44172 5
+        ∧ SignedCubes.IsolatedTrial.Family (921) 5 2 3 87840 7 ∧ SignedCubes.IsolatedTrial.Family
+        (-921) 1 1 1 44244 11 ∧ SignedCubes.IsolatedTrial.Family (-921) 2 1 2 44244
+        11 ∧ SignedCubes.IsolatedTrial.Family (-921) 5 2 3 88992 5
+  provenance:
+    evidence_ids:
+    - E-eafbb5830a5351a082abb7c240c1a5e4
+    source_ids:
+    - S-ace6ff05dbca5c6abd16a50df9cb73fa
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - eaf463a9880d87c898ff1ab2c2564c935901c8779fa94ae55c2437b3a2e9c223
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-4e4a21278e8f5b15ac2afc11b3ed4344
+class: derived_inference
+statement: 'Elsenhans and Jahnel (2012; inspected 8 November 2011 preprint), Remark
+  1.10, give the Cassels–Guy rational function f = (x + cuberoot(90^2)y/15)/(z + cuberoot(30)w/3)
+  on the base extension S_E of S: 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 to E = Q(cuberoot(90),
+  cuberoot(30)).'
+uncertainty: medium
+evidence_ids:
+- E-346c84ea328057aeb64f7218e4cbf816
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Elsenhans and Jahnel (2012; inspected 8 November 2011 preprint), Remark
+        1.10, give the Cassels–Guy rational function f = (x + cuberoot(90^2)y/15)/(z
+        + cuberoot(30)w/3) on the base extension S_E of S: 5x^3 + 12y^3 + 9z^3 + 10w^3
+        = 0 to E = Q(cuberoot(90), cuberoot(30)).'
+  provenance:
+    evidence_ids:
+    - E-346c84ea328057aeb64f7218e4cbf816
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

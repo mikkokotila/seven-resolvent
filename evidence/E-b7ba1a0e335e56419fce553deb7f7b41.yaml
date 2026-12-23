@@ -1,0 +1,13 @@
+id: E-b7ba1a0e335e56419fce553deb7f7b41
+kind: external
+summary: Atserias and Dalmau connect resolution refutation width k to the Boolean
+  existential k+1 pebble game. An appropriate counterstrategy can certify a method
+  limitation.
+source_ids:
+- S-e1311d24b15c5ec99eb1a95c5d2a4e99
+independent: false
+limitations:
+- Not a bound on Lean or the integer problem.
+premise_claim_ids: []
+claim_ids:
+- C-ebd715813d2d5b0dbc1bd7b4baea2322

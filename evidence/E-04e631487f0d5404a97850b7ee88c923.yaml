@@ -1,0 +1,11 @@
+id: E-04e631487f0d5404a97850b7ee88c923
+kind: statement
+summary: Summarize the precise scope to preserve in the benchmark record and no experiments.
+source_ids:
+- S-d2dc164c4cb2510fb6af9b3b47fa7002
+independent: false
+limitations:
+- Historical response to move 190. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-69ffed55b07b5b00a48b0cab02827c09

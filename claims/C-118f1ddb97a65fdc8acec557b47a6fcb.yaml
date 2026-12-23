@@ -1,0 +1,46 @@
+id: C-118f1ddb97a65fdc8acec557b47a6fcb
+statement: Canary export arithmetic carried 13 supported claims and withheld 8 candidates.
+  The source ledger retains 2 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-39423249481b53a9bc11126b54986b50
+- E-429fe3ed43e35aeb83049b57397b04f0
+- E-790e5e371d5454559fcf170d988fdf90
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · arithmetic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export arithmetic carried 13 supported claims and withheld 8 candidates.
+        The source ledger retains 2 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-429fe3ed43e35aeb83049b57397b04f0
+    source_ids:
+    - S-dfc02ca683c55b968db3ff1a084a5121
+    - S-5c1e5a392bae5357addcaa2c3d425de0
+    - S-f02565c7ed155eacb90cae823424a657
+    - S-76c9451542a3535e83d755ba57bbaf00
+    - S-00f755b7b4ce5240ae93a250e49c915e
+    - S-900ac4e857b5529c93b49307cf71d696
+    - S-ae9b4a86a31255ed9e094f3e9e81ccc2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-5fb645e08f7b40fbb63b07675e5d2f27 / 0d3a7e7db1d7cd072da41be7f5512f677e83d95cf3421fc8cea40f5837cbd6c9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,9 @@
+id: Q-cf43d8579dfe5906abd9e8fe853f74d7
+question: Given the conditional class bound, check which exceptional prime can be
+  removed entirely by its principal witness.
+claim_ids:
+- C-3b0c7438b99053a48554bd9cb03bb5ed
+- C-791d9f0e798b5b629dc5e2dfc0897ffc
+- C-fe9da585a32e53eca08381f4bb65768f
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

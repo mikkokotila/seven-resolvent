@@ -1,0 +1,38 @@
+id: C-e1df110f9c2258f8a84181fa00489c97
+statement: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 3, ∃ e ∈ Trials.graph, f e.1=f
+  e.2'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a37414a9c983500cb82f0c2e73af0c1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for groetzsch3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 3, ∃ e ∈ Trials.graph, f e.1=f
+        e.2'
+  provenance:
+    evidence_ids:
+    - E-a37414a9c983500cb82f0c2e73af0c1a
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    - S-f1cf6c026a2b5be0b03ef49f0c4d0cb6
+    - S-1c42aca4968b5f90a62a0e71ec3f2cc7
+    - S-da3eb71dd142584ab696a92d3c2e1b49
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3cc1afe462d23d5add81ba367e930c755fd077c130b8ae2d7caa7ac9ab92e816
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

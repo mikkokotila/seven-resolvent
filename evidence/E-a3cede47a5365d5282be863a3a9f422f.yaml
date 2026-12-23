@@ -1,0 +1,13 @@
+id: E-a3cede47a5365d5282be863a3a9f422f
+kind: statement
+summary: Strengthen the forced divisor using the exact exponent e−2 floor(e/3) at
+  any selected inert prime. Look for an infinite family with compatible local answers
+  yet excluded by these global tests, and first test 114 at z=2 versus 6.
+source_ids:
+- S-783372fd5f585ec790662adf3e8da88a
+independent: false
+limitations:
+- No coverage claim.
+premise_claim_ids: []
+claim_ids:
+- C-b0edeac9176d577fb1ca010b7dc277e9

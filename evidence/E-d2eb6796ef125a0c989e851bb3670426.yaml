@@ -1,0 +1,27 @@
+id: E-d2eb6796ef125a0c989e851bb3670426
+kind: external
+summary: 'Booker explicitly handles N = k − z³ = 0 before dividing: y = −x and arbitrary
+  integer x gives a solution, so the d = 0 branch is outside C2. The streamlined §2
+  system specializes to k ≡ ±3 (mod 9), |x| ≥ |y| ≥ |z| > √k, y ≠ z and |z| ≤ B. Small
+  |z| belongs to the preceding basic treatment; y = z gives x³ + 2y³ = k and is separately
+  considered. The claimed absence of that equal-coordinate branch is restricted to
+  the listed targets in equation (2). The lemma derives z ≡ k + d (mod 2), inside
+  the stronger congruence modulo 18; its prime-adic parity statements are distinct
+  from the root-integrality parity argument in E2. These bounds qualify the specialized
+  search system, rather than being additional assumptions needed for the elementary
+  identity in equation (3).'
+source_ids:
+- S-33616737f869500a84f5f16497fe7162
+- S-c56c4188f08f5a33b92f83f544686c88
+- S-2d86060fe35458c580b3d2160de18ae2
+- S-f037986bf8fb54f6aa32d453a12062e4
+- S-35a4305b183d5be5bdeb7b4853c74433
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. The exceptions and congruences
+  qualify the same Booker reduction as E1/E2. They add conditions, not independent
+  corroboration.'
+premise_claim_ids: []
+claim_ids:
+- C-9e7c873b2ed45c97ad0a387caceb1f5b

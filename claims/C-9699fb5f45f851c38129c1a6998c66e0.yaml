@@ -1,0 +1,40 @@
+id: C-9699fb5f45f851c38129c1a6998c66e0
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α : Type) (f : α → α), Function.Involutive
+  f → ¬ Function.Surjective (Set.preimage f) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f9519d2959a555078b59dddc6cf4ce92
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for involution
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α : Type) (f : α → α), Function.Involutive
+        f → ¬ Function.Surjective (Set.preimage f) → False'
+  provenance:
+    evidence_ids:
+    - E-f9519d2959a555078b59dddc6cf4ce92
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 807a3df30833d0b5470590ffd997504b16aea28786db10bb5fff48f4609ac1ca
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

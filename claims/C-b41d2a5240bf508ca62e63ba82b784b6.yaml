@@ -1,0 +1,44 @@
+id: C-b41d2a5240bf508ca62e63ba82b784b6
+class: derived_inference
+statement: Among fiber counts modulo six, only residue zero passes both divisibility
+  tests. Given the stated fiber-size and total-count assumptions, Z3 supports Jacobi
+  coordinates n₀−n₂≡5 and n₁−n₂≡0 modulo six. The check assumes the orbit properties.
+uncertainty: medium
+evidence_ids:
+- E-f06bd73013b25cec84439b54b699c69e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"multiplier":1,"symbols":6,"width":1}
+      - controls={"word":{"count":6,"start":0,"step":1}}
+      - hypotheses={"pairs":{"modulus":2},"triples":{"modulus":3}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Among fiber counts modulo six, only residue zero passes both divisibility
+        tests. Given the stated fiber-size and total-count assumptions, Z3 supports
+        Jacobi coordinates n₀−n₂≡5 and n₁−n₂≡0 modulo six. The check assumes the orbit
+        properties.
+  provenance:
+    evidence_ids:
+    - E-f06bd73013b25cec84439b54b699c69e
+    source_ids:
+    - S-a8600f5088205f5c946e641023d60a03
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"multiplier":1,"symbols":6,"width":1}
+      - controls = {"word":{"count":6,"start":0,"step":1}}
+      - hypotheses = {"pairs":{"modulus":2},"triples":{"modulus":3}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

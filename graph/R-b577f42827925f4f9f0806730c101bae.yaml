@@ -1,0 +1,12 @@
+id: R-b577f42827925f4f9f0806730c101bae
+from: C-369d6d003a1057cca2e8853562048d32
+to: C-8d11930bc1885c86bcc32ffd8b3f9130
+type: dependency
+spec: structural:strong:outward
+reason: The inspected mechanisms are the attributed idèle argument and a distinct
+  cyclic invariant proof, delimiting the scope of what was verified about the requested
+  joint image.
+uncertainty: medium
+evidence_ids:
+- E-a8fd05ae962554918666eea16ac3709b
+state: active

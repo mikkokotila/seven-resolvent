@@ -1,0 +1,12 @@
+id: E-f9090fdec73b5ede986f75aeb8782c0c
+kind: statement
+summary: Which theorem is absent before counting any new global result as an engine
+  proof?
+source_ids:
+- S-f36ad9af19235d40be22cf9f861a0536
+independent: false
+limitations:
+- Historical response to move 124. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b8b3d0885c11529cb27c21b3d7b13182

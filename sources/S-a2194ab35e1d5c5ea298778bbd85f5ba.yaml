@@ -1,0 +1,10 @@
+id: S-a2194ab35e1d5c5ea298778bbd85f5ba
+kind: reasoning
+title: Residual limitation
+uri: null
+date: null
+locator: lean/FactorBand.lean
+excerpt: A generic ordered product reduction with a positive growing lower slope and
+  modular witnesses may admit arbitrarily large common modular survivors on both signs
+  even after enforcing every exact inequality of its two generated branches.
+access: inspected

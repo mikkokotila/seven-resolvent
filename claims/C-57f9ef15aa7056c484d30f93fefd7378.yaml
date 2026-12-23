@@ -1,0 +1,35 @@
+id: C-57f9ef15aa7056c484d30f93fefd7378
+statement: 'Adynatos recorded PROVED for let f := fun x : ZMod 2 => x*(x-1); f 0 =
+  0 ∧ f 1 = 0 ∧ (2*1-1:ZMod 2) ≠ 0 ∧ (1:ZMod 2) ≠ 0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b3e5802f9e305091bf59b35f187a4f07
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for extraRoot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for let f := fun x : ZMod 2 => x*(x-1); f 0
+        = 0 ∧ f 1 = 0 ∧ (2*1-1:ZMod 2) ≠ 0 ∧ (1:ZMod 2) ≠ 0'
+  provenance:
+    evidence_ids:
+    - E-b3e5802f9e305091bf59b35f187a4f07
+    source_ids:
+    - S-27b0ebf92ecc5c3f99b3baca313098ed
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fea19c5ece57bae241ca84f4afada1f8fff2160f17dcf0e7e4de659abe9d9e95
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

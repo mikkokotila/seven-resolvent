@@ -1,0 +1,13 @@
+id: E-819e603aeb765cf59a2346df11c48b33
+kind: derivation
+summary: 3 existing ideal class tests passed, including absent representative and
+  cutoff tests. Five conditional coverage statements replayed in Lean and Nanoda with
+  no errors.
+source_ids:
+- S-a7b5266f9eeb5ab4aa3fb3b8bdbccf0c
+independent: false
+limitations:
+- These are implications with explicit assumptions.
+premise_claim_ids: []
+claim_ids:
+- C-1efdbcd4ae80517da7d007f15216e259

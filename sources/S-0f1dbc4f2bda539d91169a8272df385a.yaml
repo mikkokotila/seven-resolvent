@@ -1,0 +1,12 @@
+id: S-0f1dbc4f2bda539d91169a8272df385a
+kind: reasoning
+title: Initial frame proof
+uri: null
+date: null
+locator: engine/reductions.py and lean/FrameBounds.lean
+excerpt: Standalone Lean accepted proposed frames for 114, 4, 6 and 5abc=2(a+b+c)+3.
+  It proves an ordered positive parameter reduction on both tails for 114 outside
+  |T|≤10. It closed the last equation exactly, after the growth inequality needed
+  nonzero branches separately. Small-modulus screening up to 80 guided selection of
+  that example.
+access: inspected

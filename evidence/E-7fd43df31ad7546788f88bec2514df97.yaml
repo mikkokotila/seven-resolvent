@@ -1,0 +1,12 @@
+id: E-7fd43df31ad7546788f88bec2514df97
+kind: derivation
+summary: PR 33 merged as 481d2f0dd206dcdf917c1e137123c077cfe43410 with same checked
+  tree, 143 tests completed, self-approval bit-mis.
+source_ids:
+- S-7258e9f1d95d5746abb66e626ccf4d02
+independent: false
+limitations:
+- No unrestricted equation settled. No remote CI configured.
+premise_claim_ids: []
+claim_ids:
+- C-97d405cac83d54ad84026405e5347ec3

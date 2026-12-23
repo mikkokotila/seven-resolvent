@@ -1,0 +1,14 @@
+id: E-9daff8dd968e515a8ba448b6a42a4cc5
+kind: derivation
+summary: Lean compiled the universal ideal coverage rule and five generated conditional
+  applications with cutoffs 2,4,8,599,388. Also compiled missing-representative implication
+  and two control instantiations. Test inputs include degree 2 one complex pair and
+  d=157² where the rational bound equals 100 exactly.
+source_ids:
+- S-bd060bb0d995555bb03ef79286ea6e68
+independent: false
+limitations:
+- Nanoda still running at time of record, none of these claims alone is a refutation
+premise_claim_ids: []
+claim_ids:
+- C-c1f6215f8cfe5a719b1c734ed477c21b

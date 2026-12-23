@@ -1,0 +1,36 @@
+id: C-a1f9607f1e6852708ed5ef7979b300b9
+statement: Research report a7 · The pilot retained 972,324 of 2,916,972 locally viable
+  residue classes after eliminating 1,944,648. No unrestricted case closed.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7af4d84e943754f9a507a7213af865f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a7
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a7 · The pilot retained 972,324 of 2,916,972 locally viable
+        residue classes after eliminating 1,944,648. No unrestricted case closed.
+  provenance:
+    evidence_ids:
+    - E-7af4d84e943754f9a507a7213af865f6
+    source_ids:
+    - S-4353fb09249b507bae886eaff3d5fbf3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:52:02.312Z / a7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

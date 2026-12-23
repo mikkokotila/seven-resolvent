@@ -1,0 +1,13 @@
+id: E-457498262cdf5f2a962abe3254fa9562
+kind: statement
+summary: External Petri nets could test transfer beyond the original benchmark. They
+  were optional.
+source_ids:
+- S-277aa38931c05573af6e4bc509711275
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-cdead1bfef8a58779a1d0048b1341be3

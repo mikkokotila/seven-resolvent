@@ -1,0 +1,15 @@
+id: E-9adee5d40e775c688e3e4a83308613d3
+kind: derivation
+summary: PR 43 with the orbit and digit checks merged as 21056c69e4ba32e2c36216eb7bcbdf86d3076e5c,
+  approved explicitly as self-approval by bit-mis. All 23 source claims passed Lean,
+  Nanoda and independent replay with 15516 declarations. The previous 21 remain unchanged.
+  Direct arithmetic in F3[ω]/(1+ω+ω²) also gives omitted digits 0,0,1.
+source_ids:
+- S-9f68d1e27d2157c3874c6770708f7490
+independent: false
+limitations:
+- Uses the stated local formula and other invariants, not a formalization of local
+  reciprocity or the integer refutations
+premise_claim_ids: []
+claim_ids:
+- C-6e832480d90a5e9581aede695439e867

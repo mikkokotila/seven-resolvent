@@ -1,0 +1,38 @@
+id: C-b0edeac9176d577fb1ca010b7dc277e9
+class: decision
+statement: Strengthen the forced divisor using the exact exponent e−2 floor(e/3) at
+  any selected inert prime. Look for an infinite family with compatible local answers
+  yet excluded by these global tests, and first test 114 at z=2 versus 6.
+uncertainty: medium
+evidence_ids:
+- E-a3cede47a5365d5282be863a3a9f422f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All signed solutions, no ordering presumed.
+    observed: {}
+  outcome:
+    name: First global discriminator
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Strengthen the forced divisor using the exact exponent e−2 floor(e/3)
+        at any selected inert prime. Look for an infinite family with compatible local
+        answers yet excluded by these global tests, and first test 114 at z=2 versus
+        6.
+  provenance:
+    evidence_ids:
+    - E-a3cede47a5365d5282be863a3a9f422f
+    source_ids:
+    - S-783372fd5f585ec790662adf3e8da88a
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/37.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

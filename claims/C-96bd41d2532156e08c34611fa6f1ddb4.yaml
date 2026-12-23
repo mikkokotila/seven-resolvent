@@ -1,0 +1,37 @@
+id: C-96bd41d2532156e08c34611fa6f1ddb4
+class: observed_fact
+statement: Drozd introduces a multiplication table associated to a nondegenerate binary
+  cubic and describes the effect of replacing an integral basis via unimodular equivalence,
+  crediting Delone and Faddeev.
+uncertainty: medium
+evidence_ids:
+- E-007e0122628751a9a4ed00ab4c706347
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Russian original, 1967, §1 formula (1)
+    observed: {}
+  outcome:
+    name: Ю. А. Дрозд, О представлениях кубических Z-колец
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Drozd introduces a multiplication table associated to a nondegenerate
+        binary cubic and describes the effect of replacing an integral basis via unimodular
+        equivalence, crediting Delone and Faddeev.
+  provenance:
+    evidence_ids:
+    - E-007e0122628751a9a4ed00ab4c706347
+    source_ids:
+    - S-33b050db7bea56468db0e1af6b681ed9
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Доклады Академии наук СССР 174 (1967) no. 1, §1, formula (1)
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

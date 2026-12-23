@@ -1,0 +1,43 @@
+id: C-2d26b007836350909f18bf689213814a
+class: derived_inference
+statement: For X:x0^3+ℓ*x1^3+p*q*x2^3+q*ℓ^2*x3^3=0 with distinct primes ℓ,p,q, q≡8
+  (mod 9) and {ℓ mod 9,p mod 9}={2,5}, Lyczak, Mitankin and Uppal (2026, Remark 8.4)
+  invoke a conjecture of Colliot-Thélène to infer rational-point existence for the
+  general family.
+uncertainty: medium
+evidence_ids:
+- E-d9929a919b8d51129ee238a10b8b734d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For X:x0^3+ℓ*x1^3+p*q*x2^3+q*ℓ^2*x3^3=0 with distinct primes ℓ,p,q, q≡8
+        (mod 9) and {ℓ mod 9,p mod 9}={2,5}, Lyczak, Mitankin and Uppal (2026, Remark
+        8.4) invoke a conjecture of Colliot-Thélène to infer rational-point existence
+        for the general family.
+  provenance:
+    evidence_ids:
+    - E-d9929a919b8d51129ee238a10b8b734d
+    source_ids:
+    - S-d9868bbdcb365761ba48431733893336
+    - S-59dbdfff059a5c1180fc794254efe7d7
+    - S-ed816e468eef52de94f4a4bd35c4826f
+    - S-ddd787936d0b5298bc8a610ff17ed7dd
+    - S-3ef52320547e5903a0e66625e6bf5e6a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

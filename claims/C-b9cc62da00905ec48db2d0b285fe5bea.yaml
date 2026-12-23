@@ -1,0 +1,36 @@
+id: C-b9cc62da00905ec48db2d0b285fe5bea
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2+17=221*y^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6dcf8269777850e3981c2216404be3ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for norm_221
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2+17=221*y^2 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-6dcf8269777850e3981c2216404be3ec
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5407c397660027bef2c673f5d63c723607c81aef5d3075ee3641e5d16557044d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

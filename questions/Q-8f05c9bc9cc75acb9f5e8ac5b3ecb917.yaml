@@ -1,0 +1,16 @@
+id: Q-8f05c9bc9cc75acb9f5e8ac5b3ecb917
+question: Which exact inputs, check results and undecided cases occur in work/Adynatos_Additive/regression/audit.json?
+claim_ids:
+- C-a9c39f1e95d350b783af93c8820c8e7a
+- C-3975773a814f56fa9a1fd1117541e59b
+- C-be632aac9f22589fbdfc129a167089ef
+- C-976fd2ea57635799a433993742d33076
+- C-b55a01e9d9e55d2093810df4e6426a78
+- C-a17ba5b0bec9571fab2aeabb2cda5974
+- C-688068c3ed225e0f97db1e842dc44961
+- C-ea30609b231a55b4863e50c53f1714b9
+- C-e25f6495dd6b5e22b8c2d78b553179d1
+- C-ec7e19909e22594a88f57cbf8caa8dd6
+- C-1ae435079cf054eda71fa5918e7a4f50
+- C-a0acfa2aa3aa525485e05c25c53b6335
+state: open

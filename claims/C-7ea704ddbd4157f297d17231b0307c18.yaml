@@ -1,0 +1,36 @@
+id: C-7ea704ddbd4157f297d17231b0307c18
+statement: Adynatos recorded PROVED for Godel.Boundary 921 ∧ Godel.DenseFailure 921
+  ∧ Godel.ObserverResult 921
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6e2c98a44825593c9b52d35cedf7aea0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Boundary 921 ∧ Godel.DenseFailure 921
+        ∧ Godel.ObserverResult 921
+  provenance:
+    evidence_ids:
+    - E-6e2c98a44825593c9b52d35cedf7aea0
+    source_ids:
+    - S-52012761a29d53cea6225c8d09967100
+    - S-a0276c2eff815d73af0686ed6c22967d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3db93efd5086095d66d6f0ea6e27ae6bb197439db2aae1cf14c05a180e1fa637
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

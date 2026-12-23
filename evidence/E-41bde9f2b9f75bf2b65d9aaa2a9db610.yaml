@@ -1,0 +1,13 @@
+id: E-41bde9f2b9f75bf2b65d9aaa2a9db610
+kind: derivation
+summary: Lean checks a nonempty relaxation at q=71. x=95, v=(-307,81,27) gives 125x^3-2=-71N(v)
+  with all projected mod 3 conditions and zero character sum. But v.b is not 2v.c
+  so v is outside the actual image.
+source_ids:
+- S-435999ff3e0756499182c466c66d6a35
+independent: false
+limitations:
+- No integer triple for the original problem follows
+premise_claim_ids: []
+claim_ids:
+- C-e8c1f069bc24532b9f16837a8b211f05

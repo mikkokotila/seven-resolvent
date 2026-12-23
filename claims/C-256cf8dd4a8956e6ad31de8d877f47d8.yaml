@@ -1,0 +1,41 @@
+id: C-256cf8dd4a8956e6ad31de8d877f47d8
+statement: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 20<h → 0<u → 32*u<12*h →
+  3*u*Q=h^3-(390) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+  → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+  ∧ 390≤u*n^2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f8318ebe8d535941b5efebfb960d5cc7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for pos390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 20<h → 0<u → 32*u<12*h →
+        3*u*Q=h^3-(390) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+        → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+        ∧ 390≤u*n^2) → False'
+  provenance:
+    evidence_ids:
+    - E-f8318ebe8d535941b5efebfb960d5cc7
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f9dd51a51ece72c187592de112ab1fbd52f08c89b6d6367f5ba5f4cf89a4d96b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

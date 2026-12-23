@@ -1,0 +1,39 @@
+id: C-6998a242a78c535d9423f8407868f4ff
+class: derived_inference
+statement: De la Bretèche and Browning (2013), citing Colliot-Thélène, Sansuc and
+  Swinnerton-Dyer, state that the Brauer–Manin obstruction accounts for all failures
+  of the Hasse principle on smooth proper Châtelet surfaces over number fields.
+uncertainty: medium
+evidence_ids:
+- E-23cf5f03fefa5b77b4ba418e02069bd9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: De la Bretèche and Browning (2013), citing Colliot-Thélène, Sansuc and
+        Swinnerton-Dyer, state that the Brauer–Manin obstruction accounts for all
+        failures of the Hasse principle on smooth proper Châtelet surfaces over number
+        fields.
+  provenance:
+    evidence_ids:
+    - E-23cf5f03fefa5b77b4ba418e02069bd9
+    source_ids:
+    - S-22cd3a3417ce51ed9c687d38366a2efb
+    - S-b9f4933ebbb157dfa5da1fb89929d5e7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

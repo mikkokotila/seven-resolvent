@@ -1,0 +1,13 @@
+id: E-e79040244d2e5f56ac48761cdcee98b8
+kind: derivation
+summary: Current Nietslov documentation includes discovery of representations, solving
+  and certificates including some exclusions. Distinguish the engines by the goal
+  and proof obligation, not by whether either ever proves an exclusion.
+source_ids:
+- S-4b704c5cc26058de9109dcc035d62eda
+independent: false
+limitations:
+- Documentation read, no claims about comparative performance or unique extent.
+premise_claim_ids: []
+claim_ids:
+- C-0310e25aaa545c57a03eecba6d8e2ee2

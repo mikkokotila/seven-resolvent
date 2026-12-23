@@ -1,0 +1,37 @@
+id: C-07856f76033150779ff70f0fce62ae93
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 0<x → 0<y → 0<z → x^4+y^4=z^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-75c4ec87c6cd5feb8fa59c158e20cf0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for fermat_four
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 0<x → 0<y → 0<z → x^4+y^4=z^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-75c4ec87c6cd5feb8fa59c158e20cf0c
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 98a89e8afa4d3779873ce02180f462517807e3aae54f08b5e9597437e17d6402
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

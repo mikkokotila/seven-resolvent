@@ -1,0 +1,34 @@
+id: C-ce175e3a78255dcdab1e7585f37d00d7
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y : ℤ, x^2*y^2-x^2-y^2=104 → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c4a00e103cb552be9395d6a82632eaab
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_shifted_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y : ℤ, x^2*y^2-x^2-y^2=104 → False)'
+  provenance:
+    evidence_ids:
+    - E-c4a00e103cb552be9395d6a82632eaab
+    source_ids:
+    - S-8afc84785b7d57d2b8c2f6bb36fddd69
+    - S-3b9cdbd3799b5550bf3eb2c40aefab7d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8881188afe904aea98c6deb768ddda8c373d070b030868e83457f96f5c6484fa
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

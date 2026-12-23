@@ -1,0 +1,13 @@
+id: Q-776dfd7853f756649fe1cb963124bb94
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Cubic_Descent.zip!limits/audit.json?
+claim_ids:
+- C-096965e5a2615e7ea5f5d9bb6d9db7ff
+- C-a250eb10eeba564a8a8d45925690e003
+- C-bb4540bf71e35d67bf31dddfb90b5325
+- C-3571dcddc8ff59eb954b92dbe3c7ea8d
+- C-c980ac2da63f5d49a0e8889c282e7d15
+- C-2429debdc4895f0184fea69dc047b7e5
+- C-f7b252852a3d511ca7a7096eb597a515
+- C-6cde6ce7aebe5791af52dec9092b1ae9
+- C-92268828e5615c9e8904237c7680f906
+state: open

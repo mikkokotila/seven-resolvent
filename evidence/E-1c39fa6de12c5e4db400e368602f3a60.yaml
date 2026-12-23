@@ -1,0 +1,19 @@
+id: E-1c39fa6de12c5e4db400e368602f3a60
+kind: external
+summary: Booker is an author of both accessible publications, and Booker–Sutherland
+  explicitly improves the earlier Booker method. These are two publications in a continuing
+  mathematical research lineage, not independent replications of Cassels’s proof.
+source_ids:
+- S-fa021504187a59ae86c178b2029e1739
+- S-3681dc49b9b75350b51054a2cd57bd72
+- S-3a63db69251e51feac354350c68d1406
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. This is evidence about ancestry itself,
+  not a separate replication or an independently sampled research result. Shared authorship
+  alone is not used to equate every result in the two papers.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

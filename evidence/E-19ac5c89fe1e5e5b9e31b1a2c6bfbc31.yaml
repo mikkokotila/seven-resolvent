@@ -1,0 +1,18 @@
+id: E-19ac5c89fe1e5e5b9e31b1a2c6bfbc31
+kind: external
+summary: The separate tautology proof certifies assignment-space coverage, which leaf
+  refutations alone do not establish.
+source_ids:
+- S-9cf784a7d5c156eca01291272cabd059
+- S-e2673297ba7a52c49cad2e42b497f1e2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-824cde152fe85aa39ea560fd371c97af

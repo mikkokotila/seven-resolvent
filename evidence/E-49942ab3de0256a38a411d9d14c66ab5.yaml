@@ -1,0 +1,13 @@
+id: E-49942ab3de0256a38a411d9d14c66ab5
+kind: statement
+summary: Some unbounded families passing square tests through 256 fail exact squareness.
+  The reported exclusions leave other families.
+source_ids:
+- S-c549b132ad7f5ef188c85ec5b9b36eac
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-7fd240a23fbf5845b199304e94cb2331

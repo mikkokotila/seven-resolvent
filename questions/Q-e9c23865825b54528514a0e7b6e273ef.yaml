@@ -1,0 +1,9 @@
+id: Q-e9c23865825b54528514a0e7b6e273ef
+question: Identify any missing residual assumptions or domain changes to test in the
+  final proof.
+claim_ids:
+- C-e8c28086ff6c5752abca5b8df6fb99de
+- C-46faa9e3749053d9895d30625a46e947
+- C-8b2f8c4bebb25d44bb68b4d79a2fa785
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

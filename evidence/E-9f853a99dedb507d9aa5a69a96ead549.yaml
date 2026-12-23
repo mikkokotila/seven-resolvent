@@ -1,0 +1,13 @@
+id: E-9f853a99dedb507d9aa5a69a96ead549
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","negative_pell","PROVED","AdynatosClaim_negative_pell"],["audit156","negative_pell","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-38f800b5cc765725955b9fec84b1762b

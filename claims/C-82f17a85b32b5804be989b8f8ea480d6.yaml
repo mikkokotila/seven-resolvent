@@ -1,0 +1,39 @@
+id: C-82f17a85b32b5804be989b8f8ea480d6
+class: derived_inference
+statement: Native search closed 5xyz=2(x+y+z)+3 and the version on pair sums, with
+  Nanoda replay checking 4781 declarations. A represented control and 114 stayed UNKNOWN.
+  Coefficient-only combinations also proposed steps with variable multipliers into
+  binary norm and integral gap rules.
+uncertainty: medium
+evidence_ids:
+- E-2d2de54d4aa3539fa322719e9b78d150
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Initial native search, separate multi-equation proposals
+    observed: {}
+  outcome:
+    name: Native search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Native search closed 5xyz=2(x+y+z)+3 and the version on pair sums, with
+        Nanoda replay checking 4781 declarations. A represented control and 114 stayed
+        UNKNOWN. Coefficient-only combinations also proposed steps with variable multipliers
+        into binary norm and integral gap rules.
+  provenance:
+    evidence_ids:
+    - E-2d2de54d4aa3539fa322719e9b78d150
+    source_ids:
+    - S-9156414bffac5b65b843dce98e0d7a89
+    derivation:
+      kind: calculated
+      method: Compared original claims, proof seed and replay
+      inputs:
+      - reductions/native/audit.json and engine/eliminate.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

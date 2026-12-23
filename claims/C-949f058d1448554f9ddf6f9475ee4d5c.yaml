@@ -1,0 +1,36 @@
+id: C-949f058d1448554f9ddf6f9475ee4d5c
+statement: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Windows.Inside (-390) h
+  u → Adynatos.Coupled.Joint (3*u) (2*h+u) (h^3-(-390)) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-affbad8f890350979c28606e51b95fd2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for gapneg390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ h u : ℤ, 0<u → Windows.Inside (-390) h
+        u → Adynatos.Coupled.Joint (3*u) (2*h+u) (h^3-(-390)) → False'
+  provenance:
+    evidence_ids:
+    - E-affbad8f890350979c28606e51b95fd2
+    source_ids:
+    - S-024cfe167bf753c59ff311f72b81c6d3
+    - S-b62f9d710615578eb246a7ddf5434b36
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d1092b32db5b08463306f610092520240f97b8c512d0759f14330bc76a5321e0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

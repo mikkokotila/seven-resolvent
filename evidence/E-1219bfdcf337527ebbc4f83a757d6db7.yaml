@@ -1,0 +1,13 @@
+id: E-1219bfdcf337527ebbc4f83a757d6db7
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-062d662ced1a5c52ac243e59763937d6
+source_ids:
+- S-3eadfde3be5c59d092b61ee167d9cd92
+summary: The rewrite-only configuration reproduces the closures, or the successful
+  proofs contain no dependency on the proposed joint exclusion.
+claim_ids:
+- C-dced685676e25fdcb13b18f0e772f8ab

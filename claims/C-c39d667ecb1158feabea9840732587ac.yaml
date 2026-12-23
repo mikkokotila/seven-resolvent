@@ -1,0 +1,42 @@
+id: C-c39d667ecb1158feabea9840732587ac
+class: observed_fact
+statement: Both uncached 19-claim core batches completed at 3 and 6 rounds. All seven
+  original and all seven equivalent products stayed UNKNOWN. 3, 6, 42 likewise. Exactly
+  4 and 5 refuted, with identical proof sources. Independent replay passed 2808 declarations
+  per batch. For each of the seven, the full reduction plans agree with the prior
+  recorded plans.
+uncertainty: medium
+evidence_ids:
+- E-474f449e258d5708a28c845725f523ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 19-claim core per depth
+    observed: {}
+  outcome:
+    name: Results and prior plans
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both uncached 19-claim core batches completed at 3 and 6 rounds. All seven
+        original and all seven equivalent products stayed UNKNOWN. 3, 6, 42 likewise.
+        Exactly 4 and 5 refuted, with identical proof sources. Independent replay
+        passed 2808 declarations per batch. For each of the seven, the full reduction
+        plans agree with the prior recorded plans.
+  provenance:
+    evidence_ids:
+    - E-474f449e258d5708a28c845725f523ed
+    source_ids:
+    - S-d4aaa9b908635bfab7bc47703668e5bc
+    derivation:
+      kind: calculated
+      method: Compared original statements and proofs, prior reductions, manifests,
+        roots, expected controls and replay logs
+      inputs:
+      - seven-e9b51d4/core3 and core6 plus reductions/fresh/reductions.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

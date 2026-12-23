@@ -1,0 +1,33 @@
+id: C-af90d37fd1915c7f850a605f69282d96
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, (x^2+8)^4 - x^4 - 1 = y^4 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ca8f9070cf0d569e9448ddd305f41f5d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for fourth
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, (x^2+8)^4 - x^4 - 1 = y^4 → False'
+  provenance:
+    evidence_ids:
+    - E-ca8f9070cf0d569e9448ddd305f41f5d
+    source_ids:
+    - S-57baf6ddbf375fe384b6f3de5b180c77
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 56fd135025fe74bee3a2f63d4cce8dee9417f17b450078094f29d555d9485d8e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

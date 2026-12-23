@@ -1,0 +1,37 @@
+id: C-d2207e86103c57bcbcfc56ce5fb76e27
+statement: Milfoil guidance at move 161 — The quadratic complement is the most economical
+  reusable test. It could extend the existing linear-root certificates to degree-two
+  projections through one general ideal-norm argument.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-bc195579891f5b299e11fec9d6c30133
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 161. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Test degree-two projections first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 161 — The quadratic complement is the most economical
+        reusable test. It could extend the existing linear-root certificates to degree-two
+        projections through one general ideal-norm argument.
+  provenance:
+    evidence_ids:
+    - E-bc195579891f5b299e11fec9d6c30133
+    source_ids:
+    - S-67115ceccc6f50f298095fd4cf5b283e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c2e034d0fcb5322166ac009fd8801fe91e91d4640307f9159c8374eec0cd9607
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,52 @@
+id: C-bc10854cded952869bd49919debbbba5
+statement: Canary export godel carried 19 supported claims and withheld 3 candidates.
+  The source ledger retains 3 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-15871d7010cf5ab2a1fce283898a442f
+- E-3de4b802e9e456cb9cadb414a150ad05
+- E-b31d9f9c999e5eb8bac9b331ffbf2daf
+- E-cb4b4371354a5763b844c380e67b8e56
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · godel
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export godel carried 19 supported claims and withheld 3 candidates.
+        The source ledger retains 3 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-3de4b802e9e456cb9cadb414a150ad05
+    source_ids:
+    - S-75d24a8260b95cd88ecef8a3fa3cf02b
+    - S-3c564f75d7e45d95a15c9edec1035bf0
+    - S-ff5c87d8d7ba5484a37c2bfc24272f39
+    - S-1aa1504fa79f5a9c96df00b53a70b795
+    - S-59b6199c2aa95a25825a5ae10f857e44
+    - S-78dfe78092d8510eb671ac627e4ad5ba
+    - S-9291d72cca3e54babba40d60cf764bf4
+    - S-e5611755639f525a9a04a80b818a438a
+    - S-770c08068b3851fda405a214dcba2601
+    - S-33699a56d67e5dab8ac8f21c01791458
+    - S-d7b0e4bf14815f88a97364d4fcb24541
+    - S-4d28c8ba8b465e838ba77c8c5d84abc1
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-b22e748fa8bc4f6f95835ee78132f83f / 1fd011ac93cec6f154071d3727e9f078442664d1afdf2b3e640861a31a191431
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

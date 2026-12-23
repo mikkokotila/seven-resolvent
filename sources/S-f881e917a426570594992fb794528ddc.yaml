@@ -1,0 +1,11 @@
+id: S-f881e917a426570594992fb794528ddc
+kind: reasoning
+title: Reviewed merge and archive
+uri: https://github.com/Arithmology/Adynatos/pull/42
+date: null
+locator: global-cubics/Adynatos-cubic-certificates.zip, ideals/pr42-confirmed.json
+excerpt: PR 42 merged into main b8e286282bdc6b58bc104279b1ede636976afe74 after explicit
+  bit-mis self-approval and no outstanding comments, checks or conflicts. Local tree
+  equals reviewed head. Bundled both searches, validation, prime-pair and conditional
+  class certificates with verified file digests into a local replay zip.
+access: inspected

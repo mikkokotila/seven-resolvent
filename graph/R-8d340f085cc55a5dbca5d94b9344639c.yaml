@@ -1,0 +1,11 @@
+id: R-8d340f085cc55a5dbca5d94b9344639c
+from: C-2890d14aa4615852b26369560788466b
+to: C-840f0547cc77519180b30face36cc43b
+type: dependency
+spec: structural:strong:outward
+reason: The finite-system compactness equivalence is the second bridge, from profinite
+  solvability to solvability at every ordinary modulus.
+uncertainty: medium
+evidence_ids:
+- E-ed97c6c62bec53bf8d3398ca5f830ddb
+state: active

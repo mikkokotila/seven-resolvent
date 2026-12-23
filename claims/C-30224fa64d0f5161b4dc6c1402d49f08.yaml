@@ -1,0 +1,39 @@
+id: C-30224fa64d0f5161b4dc6c1402d49f08
+statement: 'Adynatos recorded PROVED for ∀ (α : Type) (l r : List α), (l ++ r).Nodup
+  → ¬ l.Nodup → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bed2c6afb783508493dda829a89c4141
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for list_left
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ (α : Type) (l r : List α), (l ++ r).Nodup
+        → ¬ l.Nodup → False'
+  provenance:
+    evidence_ids:
+    - E-bed2c6afb783508493dda829a89c4141
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4b5fe076c5ebd4fbf0a551290f84c4d800f7bf49a55b3de8c542d4e23402aebb
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

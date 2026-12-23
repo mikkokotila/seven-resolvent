@@ -1,0 +1,19 @@
+id: S-d68bf86377c458229bb2af55d01779c4
+kind: model
+title: One paired character relation suffices
+uri: null
+date: '2026-12-22'
+locator: sha256:2bdf3aab193e05d16844697186d9fef884979a72a3d410ff0faeb058a68a9c31
+excerpt: 'Give the filtration the predicate P(X) that every admissible marking of
+  (X) has character sum zero. Product closure then supplies the backward implications
+  using a single zero marking for each correction.
+
+  Gödel · Move 176, 2026-12-22. Preserve e176 and d176 through admissions/176.json.
+  Generic full-ring filtration reportedly elaborated in development Lean. Odd-modulus
+  cubic interpolation remains proposed. Recommend applying filtration directly to
+  universal vanishing of principal markings. Retain 13 reported automatic exclusions
+  among 17 frozen targets and 15 including assisted proofs. No new exclusion.
+
+  The proposed interface needs one zero witness per correction and universal vanishing
+  at the reduction kernel.'
+access: inspected

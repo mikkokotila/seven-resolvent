@@ -1,0 +1,11 @@
+id: S-a20ebdb91c725e3f90fc1ea1bb1154e3
+kind: reasoning
+title: Seven test population
+uri: null
+date: null
+locator: seven-e9b51d4/cases.json and trace.py
+excerpt: Started clean CLI search at depths 3 and 6 on 47 statements. Seven originals,
+  seven equivalent products, fourteen signed bands, fourteen coupled exact-division
+  and square branches and five standard controls. Diagnostic traced paired_forms on/off
+  using the current source, with existing field modules reused only if byte-identical.
+access: inspected

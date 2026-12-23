@@ -1,0 +1,37 @@
+id: C-8adbf978ae7e5632abea903a0ed7b19d
+class: decision
+statement: Test both inside and outside the detected square gap using the same exact
+  quotient and unbounded coordinates. Save the first Canary audit and withhold the
+  correction until re-audit.
+uncertainty: medium
+evidence_ids:
+- E-b5a8c0697ebb56ee993060912ae1035a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Protocol
+    observed: {}
+  outcome:
+    name: Same-divisor overlap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test both inside and outside the detected square gap using the same exact
+        quotient and unbounded coordinates. Save the first Canary audit and withhold
+        the correction until re-audit.
+  provenance:
+    evidence_ids:
+    - E-b5a8c0697ebb56ee993060912ae1035a
+    source_ids:
+    - S-3cec49a47b935693ba2634040bd0a8ac
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/round-zero.json and research/coupled/Windows.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

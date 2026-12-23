@@ -1,0 +1,17 @@
+id: E-039342da2fad5d4ab6ec672d03b03db8
+kind: derivation
+summary: The affine chart U-prime is Q-isomorphic to U via [5x:-1:y:z]. Take R=(1,-1,1)/3
+  at all places except 3. At 3 take (u/5,-1,1) where u^3=73 in Z_3, since 73=1 mod
+  9. This changes exactly one evaluation, at a constant place, hence no reciprocity
+  sum changes for any class by Prop. 8.3. Thus the integral Brauer–Manin set at 71
+  is nonempty assuming that earlier proposition, contradicting the empty-set assertion
+  in Prop. 8.11 without any normalisation computation.
+source_ids:
+- S-e9e2d4d5f7b25b578505623d373077bb
+independent: false
+limitations:
+- Not an integral point, not an unconditional formal proof about the Brauer group.
+premise_claim_ids:
+- C-fb237b78b2fe5d59b13fb92951c0499b
+claim_ids:
+- C-8bc346273489508eb652e6497e8c3aaa

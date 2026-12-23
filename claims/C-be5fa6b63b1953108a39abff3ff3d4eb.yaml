@@ -1,0 +1,37 @@
+id: C-be5fa6b63b1953108a39abff3ff3d4eb
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 732 2 []
+  ∧ (Adynatos.Tangent.PlaneCover 732 2 ↔ ∀ x, Adynatos.Tangent.form (1,1,1) x=732
+  → False)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e63022a2bfe456cba895caffcfdd34bb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for gap_732
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Cover.Remaining 732 2 []
+        ∧ (Adynatos.Tangent.PlaneCover 732 2 ↔ ∀ x, Adynatos.Tangent.form (1,1,1)
+        x=732 → False)
+  provenance:
+    evidence_ids:
+    - E-e63022a2bfe456cba895caffcfdd34bb
+    source_ids:
+    - S-8af8c956db4a58c290c511ecb5a234ab
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 2ae9365b7ce5a74f229f0f9b44373fe1c455a0ea60b3d639eeec0e2b80b51685
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

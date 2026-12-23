@@ -1,0 +1,36 @@
+id: C-443d068c6c8850cf89103a253c81f08d
+statement: Research report a42 · A finite collection of the tested quadratic families
+  cannot cover the remaining admissible space.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cd9ff55a32b353ca8adbf8d960afeeda
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a42
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a42 · A finite collection of the tested quadratic families
+        cannot cover the remaining admissible space.
+  provenance:
+    evidence_ids:
+    - E-cd9ff55a32b353ca8adbf8d960afeeda
+    source_ids:
+    - S-ed0b31c59d405b0cbfb87356a1487c46
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-21T10:36:21.483Z / a42
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

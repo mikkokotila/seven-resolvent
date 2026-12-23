@@ -1,0 +1,16 @@
+id: E-e173492cfc865b4f93a82f8d81abd6e7
+kind: derivation
+summary: The checked roots local_growth and exclude_growth prove that 5abc=2(a+b+c)+3
+  admits arbitrarily large common modular triples for any finite list of positive
+  moduli, and has no integer solution. local_mixed and exclude_mixed repeat this on
+  a transformed version. The control at target −1 receives the local certificate only
+  and an open equation.
+source_ids:
+- S-4131f13096a4538793426c0de78b729f
+independent: false
+limitations:
+- The transformed version is a transfer control. Selection used small-modulus screening.
+  These are not new open-problem resolutions.
+premise_claim_ids: []
+claim_ids:
+- C-03f89cd3bcec5481a54d86324084c2da

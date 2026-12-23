@@ -1,0 +1,11 @@
+id: S-f98c35ddf99e5b61868dfacbf0ed983a
+kind: reasoning
+title: Method barrier
+uri: null
+date: null
+locator: lean/NormShadow.lean and research/known_cubics/ProjectionLimit.lean
+excerpt: 'Development Lean accepts NormShadow.check and ProjectionLimit.reached: for
+  every x and every y,z in the necessary classes modulo 3, some primitive equal-norm
+  pair prime to 15 shares both residue projections. This implies allPredicates and
+  allPowers for any relation on local additive characters on the full p-unit domains.'
+access: inspected

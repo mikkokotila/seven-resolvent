@@ -1,0 +1,12 @@
+id: S-6429870c26b856119684b1f86d23b646
+kind: reasoning
+title: Orbit norm source audit
+uri: https://github.com/Arithmology/Adynatos/pull/43
+date: null
+locator: research/known_cubics/OrbitNorm.lean and global-cubics/source-audit/v43.log
+excerpt: PR 43 at 82aad4a contains a general proof for a ring endomorphism fixing
+  ω, sending b to ω²b, and ε=x+yb+zb² with rational coefficients. If the three orbit
+  terms have product −pq and prime p does not divide q then ε cannot be fixed. Lean
+  checked the proof and 22 source validation claims including its specialization at
+  5.
+access: inspected

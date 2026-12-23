@@ -1,0 +1,39 @@
+id: C-047c17ef218751fc82ee99f46b0d81ac
+class: derived_inference
+statement: For the finite case refutations formalized by Cruz-Filipe and Schneider-Kamp
+  (LPAR-21 proceedings, 2017), model-relative coverage F ⊨ ∨ᵢCᵢ suffices to combine
+  refutations of every F∧Cᵢ.
+uncertainty: medium
+evidence_ids:
+- E-3097be8ae5b4580981d2b1cad8829356
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C25 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C25
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the finite case refutations formalized by Cruz-Filipe and Schneider-Kamp
+        (LPAR-21 proceedings, 2017), model-relative coverage F ⊨ ∨ᵢCᵢ suffices to
+        combine refutations of every F∧Cᵢ.
+  provenance:
+    evidence_ids:
+    - E-3097be8ae5b4580981d2b1cad8829356
+    source_ids:
+    - S-001a45d69b21592d82b64ed6df1b0e5c
+    - S-b671b86743d25900bdc5de94e5b67a8a
+    - S-e2673297ba7a52c49cad2e42b497f1e2
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C25
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

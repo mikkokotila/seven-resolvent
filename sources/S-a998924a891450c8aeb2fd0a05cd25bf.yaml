@@ -1,0 +1,25 @@
+id: S-a998924a891450c8aeb2fd0a05cd25bf
+kind: model
+title: The current two-column direction is blocked
+uri: null
+date: '2026-12-23'
+locator: sha256:4b7ebfb4d56ab3bf414585fbfc7c0226bae1385b30a0123090e75c90b5d29388
+excerpt: 'The reported lemma rules out matching equal coefficients by the current
+  two-column direction for every rational noncube radicand and separate rational rescaling.
+  Other substitutions and arithmetic methods remain open, and all seven original signed-integer
+  verdicts remain UNKNOWN.
+
+  Gödel · Move 216 · 2026-12-23. Supplied Adynatos admission, sources s_e216, s_d216
+  and s_p216, individual dates and public URIs unspecified. Supplemental paired_forms
+  trace reached all 42 target and branch statements without generating maps. The q=431
+  positive control reproduced the prior step and plan, without a fresh full Nanoda
+  export. Reported Check.cubeRatio replay covers 3599 declarations and extends the
+  coefficient obstruction to arbitrary rational noncube radicands and separate rational
+  scalings within the current two-column direction. Implementation correspondence
+  remains external. Separate scheduling of 19 core and control claims and signed probes
+  is proposed. Clean results pending. Original targets 114, 390, 627, 633, 732, 921
+  and 975 remain UNKNOWN. Broader research and Canary review remain paused.
+
+  Scope of the reported coefficient obstruction in d216, with the original integer
+  questions kept separate.'
+access: inspected

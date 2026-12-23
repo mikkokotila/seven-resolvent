@@ -1,0 +1,11 @@
+id: R-616f6c7e802e50af8a1abee131655bc5
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-250cf4cf0ecf59cea08837b40f739ea2
+type: dependency
+spec: structural:strong:outward
+reason: The separately constructed cyclic extension and global Brauer class identify
+  the comparator mechanism over Q(zeta_3).
+uncertainty: medium
+evidence_ids:
+- E-d3aa025edbd85050b2f3a285b4d94d2d
+state: active

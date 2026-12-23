@@ -1,0 +1,21 @@
+id: S-080577cc94bc50e9b1038e01f78a4646
+kind: model
+title: Vary the relative coefficients while keeping the field law fixed
+uri: null
+date: '2026-12-22'
+locator: sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f
+excerpt: 'Use fresh primes q≡8 modulo 9 and replace Cassels–Guy’s (5,10) by (a,2a),
+  initially with odd a≡5 modulo 9 and 5∤a. Independently select eligible cases with
+  both conflicting and vanishing character sums.
+
+  Gödel · Move 203, 2026-12-22. e203 reports development acceptance of two packaged
+  cancellation laws with clean replay pending. f203 reports coefficient-only candidate
+  recovery at 17, 53 and Cassels–Guy, using scale 3 for the latter, and no proving
+  map at 71. d203 specifies certificate obligations. Recommend concealed relative-weight
+  changes with independently classified conflict and silent cases. Preserve 13/17
+  automatic and 16/17 including verified assisted exclusions. q=71 and the seven unweighted
+  originals remain UNKNOWN.
+
+  Proposed acceptance criteria for concealed coefficient changes. Each outcome requires
+  its own evidence.'
+access: inspected

@@ -1,0 +1,19 @@
+id: Q-1c8723cae5745cba8054339f1740564b
+question: Does the audited evidence exclude x³ + y³ + z³ = 114 for arbitrary signed
+  integers?
+claim_ids:
+- C-4cf785b1732c56818cea5d843c7f26a4
+- C-fbe4f2639d3c57caa448dc9a8e8bbe7b
+- C-bafa65b24b605dd1bd522e2d0f03a86a
+- C-7361a0effd2d5197871467343fa2a3bf
+- C-a8a6e5323de9577ebe4387c463b71e40
+- C-8fa41b9ccfd05a788af0b8c602e3da2a
+- C-af0a83ce6e8453d5beec8773f3212d3b
+- C-8bf7fa70084f5d46ba79947c591560f7
+- C-40716806cf365472b22aef8e3bba6561
+- C-61801460257c597b8f56c8b535f652fe
+- C-c39d667ecb1158feabea9840732587ac
+- C-9b375308f92359bd9973e04f54285fb6
+- C-33e3df9f686d5d9386b2d6afb0b980d1
+- C-082f4b19adaf5a76b46176ceaa48327b
+state: open

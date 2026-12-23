@@ -1,0 +1,36 @@
+id: C-86db14618dc65728b56da72395ce5dfb
+statement: 'Adynatos b7835f2 · feat: certify integrality gaps and test global projection
+  bounds (#28)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-58cf05aad5a7556d8cfdc3cc1d2f15d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos b7835f2 · feat: certify integrality gaps and test global projection
+        bounds (#28)'
+  provenance:
+    evidence_ids:
+    - E-58cf05aad5a7556d8cfdc3cc1d2f15d5
+    source_ids:
+    - S-fcc4bc7cd52b5e75ad2ce71e7a1dc0e9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - b7835f230ee2021d2c20dbe7facb09bf83034726
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

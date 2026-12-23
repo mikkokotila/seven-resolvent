@@ -1,0 +1,11 @@
+id: R-2a77afddbfd75ae484473f13401afb5b
+from: C-9a55e3080989561a846c8905124ea0da
+to: C-7ff7faf8bdcc5230984416efdb13de70
+type: dependency
+spec: structural:strong:outward
+reason: The displayed surface equation is the zero relation used after computing the
+  two norms.
+uncertainty: medium
+evidence_ids:
+- E-144b587e01b6509ca7e971b216885b22
+state: active

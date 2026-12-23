@@ -1,0 +1,11 @@
+id: R-bba6ade37b305a16accbb96cb15c9b88
+from: C-8d11930bc1885c86bcc32ffd8b3f9130
+to: C-8fb3093bf50e52b98f05ad7f5079ac5a
+type: dependency
+spec: structural:strong:outward
+reason: The nonzero invariant sum is the endpoint of the explicit cyclic proof compared
+  with the original idèle lemma.
+uncertainty: medium
+evidence_ids:
+- E-ea536c5718ea575e82a24d804284167d
+state: active

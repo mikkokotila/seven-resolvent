@@ -1,0 +1,41 @@
+id: C-71340ff737255dba82c9601dca5a6ca2
+class: derived_inference
+statement: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q, identified
+  by Sato (2014), the reported absence of a Q-point despite points over R and every
+  Q_p is a failure of the Hasse principle in the all-places sense defined by Bright
+  (2010).
+uncertainty: medium
+evidence_ids:
+- E-4fea113a484051fab64a56174aa03d67
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C5 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q,
+        identified by Sato (2014), the reported absence of a Q-point despite points
+        over R and every Q_p is a failure of the Hasse principle in the all-places
+        sense defined by Bright (2010).
+  provenance:
+    evidence_ids:
+    - E-4fea113a484051fab64a56174aa03d67
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    - S-5eff9b00752c504ea6bbe8fb381a77f2
+    - S-7fbe97a19dae524f8a394950fce73214
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

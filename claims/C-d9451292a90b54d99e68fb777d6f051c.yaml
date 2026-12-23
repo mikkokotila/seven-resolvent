@@ -1,0 +1,39 @@
+id: C-d9451292a90b54d99e68fb777d6f051c
+class: decision
+statement: Integrate the signed fixed sum-product adapter in default proof search.
+  Add explicit partial coverage checking, learn reusable local exclusions where sufficient
+  observations are available and reject incomplete trees in negative tests. Re-run
+  the public path and all source-level proofs.
+uncertainty: medium
+evidence_ids:
+- E-29dbaf3b500152dbaf8e3dd8195d616f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Implementation target
+    observed: {}
+  outcome:
+    name: Development direction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Integrate the signed fixed sum-product adapter in default proof search.
+        Add explicit partial coverage checking, learn reusable local exclusions where
+        sufficient observations are available and reject incomplete trees in negative
+        tests. Re-run the public path and all source-level proofs.
+  provenance:
+    evidence_ids:
+    - E-29dbaf3b500152dbaf8e3dd8195d616f
+    source_ids:
+    - S-473c0c0723eb5c9aa0818332fcce6a15
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - engine/refutation.py and theorems.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

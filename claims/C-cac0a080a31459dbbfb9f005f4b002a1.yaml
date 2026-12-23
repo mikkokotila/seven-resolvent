@@ -1,0 +1,43 @@
+id: C-cac0a080a31459dbbfb9f005f4b002a1
+class: observed_fact
+statement: Lean accepted projectedGenerator, projectedPower, outside and coverExcept
+  in the prototype. For a Tower, all eligible ideals of norm p^r at most 599 outside
+  3,5 have marked zero. A prime ideal of any nonzero norm is over one rational prime.
+  Only classes above 3 or 5 still require a representative, in addition to constructing
+  a linked tower.
+uncertainty: medium
+evidence_ids:
+- E-c3e8770c9d5a5be4a7ec8d8040f6a169
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Conditional Lean proofs for 17 and 53, integrated export and regression checks
+        running.
+    observed: {}
+  outcome:
+    name: Nonexceptional class reduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted projectedGenerator, projectedPower, outside and coverExcept
+        in the prototype. For a Tower, all eligible ideals of norm p^r at most 599
+        outside 3,5 have marked zero. A prime ideal of any nonzero norm is over one
+        rational prime. Only classes above 3 or 5 still require a representative,
+        in addition to constructing a linked tower.
+  provenance:
+    evidence_ids:
+    - E-c3e8770c9d5a5be4a7ec8d8040f6a169
+    source_ids:
+    - S-f0ea52cb816a561c83dacc1a20a11380
+    derivation:
+      kind: calculated
+      method: Recheck finite pairs, adjust principal generators with conserved norm
+        and use the generalized power transfer.
+      inputs:
+      - local-norm/{Small,Projected,Outside}.lean and compiler logs
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

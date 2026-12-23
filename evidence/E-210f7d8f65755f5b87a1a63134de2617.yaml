@@ -1,0 +1,13 @@
+id: E-210f7d8f65755f5b87a1a63134de2617
+kind: statement
+summary: Is this a universal impossibility capability? Remember, Adynatos must not
+  become a solver, that is Nietslov, Adynatos must go deeper and deeper in doing the
+  part Nietslov doesn't do, which is to say if a problem is impossible or not.
+source_ids:
+- S-3d2cd7e0982d509787690f01a6fe3ad2
+independent: false
+limitations:
+- Role constraint. It does not claim that every problem can be decided.
+premise_claim_ids: []
+claim_ids:
+- C-58853df6e83a576c86f747233c070adc

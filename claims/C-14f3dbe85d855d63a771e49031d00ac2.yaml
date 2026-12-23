@@ -1,0 +1,37 @@
+id: C-14f3dbe85d855d63a771e49031d00ac2
+statement: Milfoil guidance at move 89 — Every unresolved candidate must retain dQ=R
+  and w²=A²+4Q with the same integer Q. Only a certified exclusion may remove a candidate
+  from the original witness domain.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-9d428718087e55bfa08f17b22b4f5ac6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 89. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Preserve the exact shared quotient and square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 89 — Every unresolved candidate must retain dQ=R
+        and w²=A²+4Q with the same integer Q. Only a certified exclusion may remove
+        a candidate from the original witness domain.
+  provenance:
+    evidence_ids:
+    - E-9d428718087e55bfa08f17b22b4f5ac6
+    source_ids:
+    - S-72dc3097acfe5d13b17267c9ff6f8835
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:02457af5ae13e3a4c86f981c787c4a3d83e663202ae08c81f6c4a7fbd9470abc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

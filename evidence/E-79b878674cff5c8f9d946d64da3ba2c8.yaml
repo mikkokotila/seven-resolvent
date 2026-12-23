@@ -1,0 +1,12 @@
+id: E-79b878674cff5c8f9d946d64da3ba2c8
+kind: statement
+summary: Can a compatible modular strategy be exhibited at all levels simultaneously,
+  and does exact integrality break the invariant on the same input?
+source_ids:
+- S-42edbd046f1852f4bc00c36093106d5d
+independent: false
+limitations:
+- Historical response to move 21. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8baaaff5209b57b4a65b7f53defbf2a8

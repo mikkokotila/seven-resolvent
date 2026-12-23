@@ -1,0 +1,13 @@
+id: E-e98fe3667e875897a3e2132966eb6668
+kind: derivation
+summary: All 142 local regression tests in 23 modules passed with zero skips, verified
+  by matching test names to discovery. PR 31 provided no remote CI checks. The module-specific
+  replay, independent Nanoda recheck and mutation test are separate.
+source_ids:
+- S-e2629196e61355a694b9bb6251049dd7
+independent: false
+limitations:
+- The suite tests code. Claims require their own proofs.
+premise_claim_ids: []
+claim_ids:
+- C-9c9a9fdeceff527eb6c2b32f68d8973e

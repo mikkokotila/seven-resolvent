@@ -1,0 +1,22 @@
+id: S-5710111d26ab51fdab64ee54370c869f
+kind: model
+title: Gödel · Use q=431 as the positive control
+uri: null
+date: '2026-12-23'
+locator: sha256:32460794042ac1c4a6c379655a8d4c3b45aa090e5589c3040573550e983d54d3
+excerpt: 'Run the known q=431 success through the same uncached depth-three driver
+  with paired_forms enabled and disabled, requiring a freshly generated map in the
+  enabled proof’s independently replayed dependencies. Log rule entry, arithmetic
+  eligibility and attempted maps for both presentations of each of the seven to distinguish
+  bypass from rejection or unsuccessful search.
+
+  Gödel · Move 214, 2026-12-23. Reported main e9b51d448f5186fa89c468f1128411a0f82896a8.
+  Prior depth-three results UNKNOWN for all seven unweighted targets 114, 390, 627,
+  633, 732, 921 and 975 in both presentations. Retest pending. Recommended matched
+  q=431 control based on e209. Sources s_e214 and s_d214, supplied admission dated
+  2026-12-23, and s_e209, transfer/fresh53/audit.json, admission dated 2026-12-22.
+  Public URIs unspecified. Broader research and Canary review remain paused.
+
+  Proposed interpretation of fresh search traces for the seven targets and the known
+  positive control. No retest results have been reported.'
+access: inspected

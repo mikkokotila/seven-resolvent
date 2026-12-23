@@ -1,0 +1,37 @@
+id: C-4a3f9c0f3d525ac89eb111289f84d975
+statement: Milfoil guidance at move 189 — The reported coverage limits the specified
+  character method at q=71. The strongest remaining question is whether the same relaxed
+  pair satisfies all exact coordinate and norm requirements simultaneously.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-dcaea64bcee15bfc83208991d31993c9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 189. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The q=71 character barrier leaves exact coordinates open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 189 — The reported coverage limits the specified
+        character method at q=71. The strongest remaining question is whether the
+        same relaxed pair satisfies all exact coordinate and norm requirements simultaneously.
+  provenance:
+    evidence_ids:
+    - E-dcaea64bcee15bfc83208991d31993c9
+    source_ids:
+    - S-9f6f3c556ade5d108bd4fd55b1abeb02
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:a04fccbe46a1200147ebb607ad8445716ea5967b15be6af6817583530de756a7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

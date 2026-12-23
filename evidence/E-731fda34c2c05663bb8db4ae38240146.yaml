@@ -1,0 +1,15 @@
+id: E-731fda34c2c05663bb8db4ae38240146
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","control_branch","UNKNOWN",null],["audit167","control_branch","UNKNOWN",null],["audit168","survive","UNKNOWN",null],["audit169","control_branch","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-1e6acd8996ca5e648f0ed7704c55135f
+- S-044f997951e3503f8ee4b1c0d86f7ecb
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-0aa99493aaca5854af54e32570b74059

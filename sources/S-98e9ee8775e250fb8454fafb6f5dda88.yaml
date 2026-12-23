@@ -1,0 +1,18 @@
+id: S-98e9ee8775e250fb8454fafb6f5dda88
+kind: model
+title: Gödel · Adaptive exclusion remains open
+uri: null
+date: '2026-12-21'
+locator: sha256:4eae3090b9084aeb46a2eceb7de55ed83ab4e5b12c6a3d54e5ed25f2c53f3a00
+excerpt: 'If r or the auxiliary modulus may be chosen after seeing z, the stronger
+  limitation requires arbitrarily large z that each survive every admissible choice,
+  since different fixed tests may have different survivors.
+
+  Gödel · Move 45, 2026-12-21. mixed45 reports successful intermediate joint replay
+  before stricter parity screening. Revised replay remains pending. limits45 proposes
+  unbounded survivors for each eligible fixed r and registered moduli. Adaptive exclusion
+  remains open. All seven original integer goals remain UNKNOWN. Separate envelopes
+  retained in adynatos/evidence-45.md.
+
+  The order of choices determines which limitation the proposed argument could establish.'
+access: inspected

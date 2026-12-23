@@ -1,0 +1,12 @@
+id: S-0c5acb7be11a5e87b0a45be3f6256be5
+kind: reasoning
+title: Guard and transfer tests
+uri: null
+date: null
+locator: local-norm/Invalid71.log, Expanded.log and extended.py
+excerpt: For q=71 Lean refuted the nonzero character premise itself with u=(-9,0,2).
+  Applying the assisted rule to seven additional primes between 72 and 299 congruent
+  to 8 mod 9 exposed a typing issue when all generator entries are nonnegative, and
+  an insufficient lift search box for 251. Explicit integer typing and a larger general
+  search box give six proposed exclusions and a zero sum for 179.
+access: inspected

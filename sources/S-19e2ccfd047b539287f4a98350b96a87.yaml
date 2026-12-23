@@ -1,0 +1,24 @@
+id: S-19e2ccfd047b539287f4a98350b96a87
+kind: model
+title: Gödel · All seven remain UNKNOWN at both depths
+uri: null
+date: '2026-12-23'
+locator: sha256:7d4fb4ab3ead7523470718d421fc6b6d82f34747530923daa60ee459236b5aeb
+excerpt: 'Both uncached core runs reportedly reproduced the prior reduction plans
+  and left all seven targets and their equivalent products UNKNOWN, refuting only
+  controls 4 and 5. If every signed check completes successfully and again returns
+  UNKNOWN, neither the update nor the increase from three to six rounds adds an exclusion
+  on these seven, whose integer solvability remains unresolved.
+
+  Gödel · Move 217 · 2026-12-23. Supplied Adynatos admission, sources s_e217 and s_d217,
+  individual dates and public URIs unspecified. Both uncached 19-claim core batches
+  completed at 3 and 6 rounds with identical verdicts and prior reduction plans. Only
+  controls 4 and 5 refuted, with identical proof sources and reported independent
+  replay of 2808 declarations per batch. Three-round serial check continues. Six-round
+  signed probes remain pending after duplicate serial execution stopped following
+  input equality checks. Original targets 114, 390, 627, 633, 732, 921 and 975 remain
+  UNKNOWN. Broader research and Canary review remain paused.
+
+  Reported coverage of the retest in Adynatos admission 217, dated 2026-12-23, from
+  s_e217 and s_d217. Signed outcomes remain pending.'
+access: inspected

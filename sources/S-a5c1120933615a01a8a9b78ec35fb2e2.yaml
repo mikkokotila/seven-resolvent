@@ -1,0 +1,21 @@
+id: S-a5c1120933615a01a8a9b78ec35fb2e2
+kind: model
+title: The reported projections add no exclusions beyond divisibility
+uri: null
+date: '2026-12-21'
+locator: sha256:1393c6557b2c21d4c98b665793e6e570a1983ccf1ea05b10ad84028dde643bd9
+excerpt: 'Fix the complete prior conditions B for each target. Require Lean and Nanoda
+  to certify that every integer solution satisfies a proposed condition C and that
+  some triple passes B but fails C under every permitted auxiliary choice. Audit (−91,−79,74)
+  for 114 first.
+
+  Adynatos move 14, 2026-12-21. Five supplied records indexed in adynatos/evidence-14.md
+  with separate Resolvent 1.5 envelope references. Reported Lean and Nanoda verification
+  establishes necessary projection bounds, confirms limit13 and certifies simultaneous
+  projection false positives for all seven targets. Their survival under other prior
+  conditions remains unknown. The revised scaled benchmark awaits replay. All seven
+  denominator-one questions remain open.
+
+  A proposed condition must preserve genuine solutions before its additional exclusion
+  power can be assessed against the same prior baseline.'
+access: inspected

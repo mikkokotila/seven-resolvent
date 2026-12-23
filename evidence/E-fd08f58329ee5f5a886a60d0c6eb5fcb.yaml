@@ -1,0 +1,19 @@
+id: E-fd08f58329ee5f5a886a60d0c6eb5fcb
+kind: statement
+summary: 'Source fidelity: Lemma 2.3 and its proof establish the intermediate gcd
+  assertion for exactly (n-3)/2 quadratic factors under conditions (1)–(3) and primitivity.
+  The additional forced-divisibility assumption is needed only for the final contradiction
+  in C24. Standalone wording retains the factor count, domains, prime support and
+  valuation bounds. E07 is direct proof evidence; L26 correctly uses C07 as a prerequisite
+  of C24. Freshness: historical policy, source as_of 2020-07-15, null review_after,
+  correction trigger and rationale are consistent with the inspected edition; no reassessment
+  date has passed.'
+source_ids:
+- S-87d4a32bdc7e5ab3b5944bc5fda637e1
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-a5658ed4155e530c9bd29a24d2894feb

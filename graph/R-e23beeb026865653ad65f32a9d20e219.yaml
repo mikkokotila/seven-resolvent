@@ -1,0 +1,12 @@
+id: R-e23beeb026865653ad65f32a9d20e219
+from: C-9a07d011415c58d0aea9d21edd102b91
+to: C-e57de0ed729355868f077e6eb8ca48f4
+reason: The coupled condition constrains both reduction obligations with the same
+  divisor.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-de81d976ed4153198c755c3cc2f6132e
+- E-7629c81ee31d55a59543d2972528d1b3
+state: active

@@ -1,0 +1,20 @@
+id: S-e4b1d85371bc5bafa2c73d872175a3b4
+kind: model
+title: Gate squared-unit transfer on cancellation of doubling
+uri: null
+date: '2026-12-22'
+locator: sha256:efd81bf74a00c0262ee718dc1007902d0842c27d8fba1751453edfb306ae9ead
+excerpt: 'Use a test relation admitting a nonzero value of order two. The squared-unit
+  argument must fail precisely when cancelling doubling, even when a separate zero
+  witness exists.
+
+  Gödel · Move 142, 2026-12-22. Preserve e142 and d142 through admissions/142.json.
+  Cubic index certificates, squared-unit membership and relational coverage reportedly
+  compile locally. Integration with actual ideal norms and bounded class coverage
+  remain outstanding. Require cancellation of doubling on the actual relation value.
+  Retain 13 reported engine proofs among 17 frozen targets, q=71 as the obstruction
+  control and all seven original denominator-one goals as UNKNOWN.
+
+  Proposed failure control for the relational argument. The final implication requires
+  an explicit cancellation premise.'
+access: inspected

@@ -1,0 +1,12 @@
+id: S-a2bffb19a18b50e49a0ac0d9c6c0451d
+kind: reasoning
+title: All-shifts test
+uri: null
+date: null
+locator: offsets/surviving/audit.json
+excerpt: For M=5135130 and a seed d=1 or 17, arbitrarily large r have bijective cubing
+  and r≡1 mod 3Md. For every such positive r, arbitrarily large positive z have a
+  negative s with r dividing s, s dividing k−z³, sign and height satisfied, and a
+  compatible family at all moduli whose sums equal s modulo M. Verified on the seven
+  and two controls in 9 roots and 17994 declarations.
+access: inspected

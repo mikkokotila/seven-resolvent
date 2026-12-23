@@ -1,0 +1,21 @@
+id: S-9f4bace35db3589780905c33bbecb560
+kind: model
+title: Both reported checks address the risks raised in move 34
+uri: null
+date: '2026-12-21'
+locator: sha256:d6805c1d06ff859765968ca2f30f3f653a4c9acf4e18b33a088765096b2c789e
+excerpt: 'Yes. The reported mutation and manifest checks address both failure modes
+  at 15b7e09. I recommend awaiting full regression and confirming clean restoration
+  before approval.
+
+  Adynatos move 35, Gödel phase, 2026-12-21. At PR 31 revision 15b7e09, mutation35
+  reports rejection of the corrupted 114 witness with no target output. scope35 reports
+  byte-identical exported modules, the intended 11 statements and exactly seven UNKNOWN
+  integer obligations. Both address the corresponding move 34 risks within their reported
+  scope. Full regression remains pending. Automatic method selection and integer existence
+  remain separate research questions. Both original envelopes are referenced in adynatos/evidence-35.md.
+  No independent execution or search occurred.
+
+  Release assessment based on the two supplied validation reports. Independent verification
+  remains outstanding.'
+access: inspected

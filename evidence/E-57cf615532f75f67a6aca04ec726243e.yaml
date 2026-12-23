@@ -1,0 +1,15 @@
+id: E-57cf615532f75f67a6aca04ec726243e
+kind: derivation
+summary: For k=114 and z=-937 the only eligible sum is 1. N=822657067, T=(4N-1)/3=1096876089
+  is divisible by 71 but not its square. No integer pair exists. The same candidate
+  sum has one compatible family to all powers of every prime through 19 and every
+  prime dividing N.
+source_ids:
+- S-02940c75accd543fa5afd67634f9ac71
+independent: false
+limitations:
+- The 343 cutoff belongs to separate selected unbounded families. The other seven
+  small rows are exploratory arithmetic, not formal exclusions.
+premise_claim_ids: []
+claim_ids:
+- C-06f7cd135fcf5f51a2ef4ea4f5bc73e3

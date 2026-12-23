@@ -1,0 +1,37 @@
+id: C-f3cf0f80b98f5b7bbab590b54eaebe58
+class: observed_fact
+statement: Section 4.3 defines r=st and rβ=ω²β. Table 2 retains a term involving r(ε)/ε
+  at 3. Lemma 8.7 takes ε in Q(β) with norm −5q, while the proof of Proposition 8.8
+  says r fixes ε. This fixedness is independent of the chosen local point.
+uncertainty: medium
+evidence_ids:
+- E-ed8a9d6b8f9f501a9c3bc357e1cbd548
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Lyczak, Mitankin and Uppal v4, pp.18–19, 32–33, the same source as 113
+    observed: {}
+  outcome:
+    name: Source audit of the invariant at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Section 4.3 defines r=st and rβ=ω²β. Table 2 retains a term involving
+        r(ε)/ε at 3. Lemma 8.7 takes ε in Q(β) with norm −5q, while the proof of Proposition
+        8.8 says r fixes ε. This fixedness is independent of the chosen local point.
+  provenance:
+    evidence_ids:
+    - E-ed8a9d6b8f9f501a9c3bc357e1cbd548
+    source_ids:
+    - S-31b2946f3ce85a5cb4bc6f81781abaf3
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - pp.18,19,32,33, local PDF SHA256 bc7012275722abdc1b417b681e0de2a28142d5f6ddf4248f4872ef889d15cbcc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

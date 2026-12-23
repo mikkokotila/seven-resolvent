@@ -1,0 +1,11 @@
+id: E-044394ebd1875d0ab2617e84191426e6
+kind: derivation
+summary: Lean 4.37 and Nanoda · pilot
+source_ids:
+- S-c377de4a5e205d1cad31c91cc7d4266b
+independent: false
+limitations:
+- This blocks arguments valid at every such scale. It does not yield t=1.
+premise_claim_ids: []
+claim_ids:
+- C-20e750b43e8152cd8b652b35cdb40ee2

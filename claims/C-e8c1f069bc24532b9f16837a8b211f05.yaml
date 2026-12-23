@@ -1,0 +1,37 @@
+id: C-e8c1f069bc24532b9f16837a8b211f05
+class: observed_fact
+statement: Lean checks a nonempty relaxation at q=71. x=95, v=(-307,81,27) gives 125x^3-2=-71N(v)
+  with all projected mod 3 conditions and zero character sum. But v.b is not 2v.c
+  so v is outside the actual image.
+uncertainty: medium
+evidence_ids:
+- E-41bde9f2b9f75bf2b65d9aaa2a9db610
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the relaxed system
+    observed: {}
+  outcome:
+    name: Lost coordinate
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean checks a nonempty relaxation at q=71. x=95, v=(-307,81,27) gives
+        125x^3-2=-71N(v) with all projected mod 3 conditions and zero character sum.
+        But v.b is not 2v.c so v is outside the actual image.
+  provenance:
+    evidence_ids:
+    - E-41bde9f2b9f75bf2b65d9aaa2a9db610
+    source_ids:
+    - S-435999ff3e0756499182c466c66d6a35
+    derivation:
+      kind: calculated
+      method: exact identities
+      inputs:
+      - global-cubics/pair/Checked.lean:lostCoordinate
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

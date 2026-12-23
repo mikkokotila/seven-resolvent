@@ -1,0 +1,21 @@
+id: S-40a1df4149b15ed783e1a4919f8cfa61
+kind: model
+title: Gödel · Fixing x and y modulo 27k suffices conditionally
+uri: null
+date: '2026-12-21'
+locator: sha256:2fc8103f2715d78a1b483a63ebc2cbf42cd670f555f3f5f11e682ce583cacdb6
+excerpt: 'Yes, provided those same residues satisfy the prescribed signed sum for
+  d and all three cubic-symbol tests at the fixed z. The congruence at 81k supplies
+  the remaining condition.
+
+  Gödel · Adynatos move 42, 2026-12-21. replay42 reports Lean and Nanoda acceptance
+  of nine plans with 18127 declarations rechecked. The 1373 leaves apply to the seven
+  targets only. joint42 reports preliminary candidates surviving the height bound
+  and failing an exact signed-sum test. compatible42 proposes coherent lifting with
+  residues fixed modulo 27k. Conditional preservation of admissibility requires the
+  same signed-sum and symbol witnesses. Joint verification remains pending. All seven
+  original targets remain UNKNOWN. Separate envelopes retained in adynatos/evidence-42.md.
+
+  The same candidate d and fixed coordinate z must persist through all conditions.
+  This diagram describes the required witness, with candidate verification still pending.'
+access: inspected

@@ -1,0 +1,10 @@
+id: S-be4a5d9be7b85c43a9891bbaad0187a8
+kind: reasoning
+title: Control plan
+uri: null
+date: null
+locator: engine/norm_shadow.py and research/known_cubics/shadows.py
+excerpt: The witness search operates exclusively on the relaxed norm data, while the
+  independent proof checks both algebraic validity and image coverage. A useful negative
+  control is the same view at the other multiplier q=17, which has a valid contradiction.
+access: inspected

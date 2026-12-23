@@ -1,0 +1,20 @@
+id: S-d28203de7ec5568288140b0b8d18868c
+kind: model
+title: One adjusting unit covers both nonzero residue cases
+uri: null
+date: '2026-12-22'
+locator: sha256:b79aaa1b7f3c2083cc63d3ec24e20d29f07e4a571b1e7257ee48bd4a2315aa1e
+excerpt: 'Keep the generator when its two residues agree. Otherwise multiply by the
+  proposed norm-one unit that flips exactly one residue, then choose the overall sign
+  for norm +p.
+
+  Gödel · Move 152, 2026-12-22. Preserve e152, e_e152 and s_e152 through admissions/152.json.
+  Reported scratch Lean compilation establishes principality in both base fields under
+  the displayed basis hypotheses, with inclusive cutoffs 2 and 4. Independent verification
+  remains pending. The proposed adjustment from move 119 uses a norm-one unit to equalize
+  the two nonzero residues above 3, followed by signed norm normalization and prescribed-root
+  contraction. Tower and composite-field coverage remain separate. No benchmark change.
+
+  Proposed adjustment from move 119 for a generator γ of the prescribed prime above
+  p≠3. Both branches retain the same ideal and permit final sign normalization.'
+access: inspected

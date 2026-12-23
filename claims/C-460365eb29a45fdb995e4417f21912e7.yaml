@@ -1,0 +1,36 @@
+id: C-460365eb29a45fdb995e4417f21912e7
+statement: Research report a30 · Exhausting 49 candidate transformations at 114 rules
+  out a method of descent without exhausting solutions.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-47339fe17b175bafa49b7b0d013de116
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a30
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a30 · Exhausting 49 candidate transformations at 114 rules
+        out a method of descent without exhausting solutions.
+  provenance:
+    evidence_ids:
+    - E-47339fe17b175bafa49b7b0d013de116
+    source_ids:
+    - S-f503ee36ddc1521fa72063647362af19
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T20:54:38.299Z / a30
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

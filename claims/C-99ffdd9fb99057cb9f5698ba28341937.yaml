@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-d72f3c6a6f0557a1957a8eb311d8e749
+id: C-99ffdd9fb99057cb9f5698ba28341937
+statement: The search needs the proposed rational separation as an additional premise
+  to close an ordered remainder within the fixed budget.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The search needs the proposed rational separation as an additional premise
+        to close an ordered remainder within the fixed budget.
+  provenance:
+    evidence_ids:
+    - E-d72f3c6a6f0557a1957a8eb311d8e749
+    source_ids:
+    - S-5f1e20a6688b5c1f955610f4d886985d
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:4f6346bb66b468296a89558f36773f9a556dbdcc2bab9e0397d7a4ffa543624f#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

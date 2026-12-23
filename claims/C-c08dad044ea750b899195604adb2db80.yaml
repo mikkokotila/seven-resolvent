@@ -1,0 +1,41 @@
+id: C-c08dad044ea750b899195604adb2db80
+class: observed_fact
+statement: Lean and Nanoda passed the five named auxiliary statements through 599
+  in 18722 declarations at the revised paired-table implementation. Independent saved-export
+  recheck still running. Roots Check.smallPrimes, Check.primeAExceptionalPrime, Check.primeBExceptionalPrime,
+  Check.primeCCancellation, Check.lostCoordinate. The source adjudications 17 and
+  53 remain UNKNOWN in engine search.
+uncertainty: medium
+evidence_ids:
+- E-2cd00b70454a5620a3873cb0be342bef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General paired reduction and exact projections only
+    observed: {}
+  outcome:
+    name: Kernel support
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda passed the five named auxiliary statements through 599
+        in 18722 declarations at the revised paired-table implementation. Independent
+        saved-export recheck still running. Roots Check.smallPrimes, Check.primeAExceptionalPrime,
+        Check.primeBExceptionalPrime, Check.primeCCancellation, Check.lostCoordinate.
+        The source adjudications 17 and 53 remain UNKNOWN in engine search.
+  provenance:
+    evidence_ids:
+    - E-2cd00b70454a5620a3873cb0be342bef
+    source_ids:
+    - S-b0f547a4a6985519bb5716b40d3c483c
+    derivation:
+      kind: calculated
+      method: audit readback
+      inputs:
+      - global-cubics/small599/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

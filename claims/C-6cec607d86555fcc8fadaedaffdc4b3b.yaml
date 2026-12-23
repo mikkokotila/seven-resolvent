@@ -1,0 +1,37 @@
+id: C-6cec607d86555fcc8fadaedaffdc4b3b
+class: derived_inference
+statement: Lean and Nanoda certified a non-solution satisfying all three projections
+  simultaneously and the target modulo 9 for each of the seven, including (-91,-79,74)
+  for 114.
+uncertainty: medium
+evidence_ids:
+- E-e5d4f10c6eca54af973a9628869a4274
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Explicit existential witnesses in each projection theorem.
+    observed: {}
+  outcome:
+    name: SignedCubes.ProjectionTrial.projection_k
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda certified a non-solution satisfying all three projections
+        simultaneously and the target modulo 9 for each of the seven, including (-91,-79,74)
+        for 114.
+  provenance:
+    evidence_ids:
+    - E-e5d4f10c6eca54af973a9628869a4274
+    source_ids:
+    - S-4cdf6b390dfe5adbbd491e09d1e9e02c
+    derivation:
+      kind: calculated
+      method: Check all seven roots with Lean and Nanoda
+      inputs:
+      - work/ScaleSearch/proj2/inputs.json, audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

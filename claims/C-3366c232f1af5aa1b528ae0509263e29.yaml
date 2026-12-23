@@ -1,0 +1,39 @@
+id: C-3366c232f1af5aa1b528ae0509263e29
+class: decision
+statement: Automatically detect two integral sections on which a polynomial becomes
+  affine with coprime nonunit slopes. Prove simultaneous modular admissibility in
+  Lean by combining those two sections. Pair this with a discovered global impossibility
+  for the same input.
+uncertainty: medium
+evidence_ids:
+- E-82e0ff54ba67555e8a38e4042d5e333a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Method test independent of the frame proof
+    observed: {}
+  outcome:
+    name: Modular control plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Automatically detect two integral sections on which a polynomial becomes
+        affine with coprime nonunit slopes. Prove simultaneous modular admissibility
+        in Lean by combining those two sections. Pair this with a discovered global
+        impossibility for the same input.
+  provenance:
+    evidence_ids:
+    - E-82e0ff54ba67555e8a38e4042d5e333a
+    source_ids:
+    - S-a47e04bbcf8f50e68306ffd848bd1707
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Reuse existing LocalForms partition and combination proofs
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-4d372db03d495de48c3aaa75f851c222
+kind: statement
+summary: can we find similar problems to the three cubes one, where we know they are
+  impossible, and see if adynatos can handle it
+source_ids:
+- S-22bddf850bda547dabe366fa0921dc92
+independent: false
+limitations:
+- Only original equations with known outcomes count.
+premise_claim_ids: []
+claim_ids:
+- C-251f5969e9925a7d8dcb6fb5cd8b4f76

@@ -1,0 +1,17 @@
+id: E-c7e0340dfaf65e54a4c68d962b9c84cb
+kind: external
+summary: This is a documentary attribution in an acquired source, not direct review
+  of the original Soviet publication.
+source_ids:
+- S-67fbbe3426505191b533e2cb3b24b3fe
+- S-0e1611f253f552cd9da337bd00dbaddf
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-f89f445789f656168fa875be7f844ff1

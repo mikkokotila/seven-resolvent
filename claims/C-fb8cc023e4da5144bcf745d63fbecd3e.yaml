@@ -1,0 +1,37 @@
+id: C-fb8cc023e4da5144bcf745d63fbecd3e
+statement: Milfoil guidance at move 117 — The reported character sum at 71 agrees
+  with the transfer theorem’s required zero. Certifying cancellation on a nonempty
+  projected domain would establish why this obstruction must abstain.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-9a8b84356b395d589bd27c866982f206
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 117. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: q=71 should pass the same character test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 117 — The reported character sum at 71 agrees
+        with the transfer theorem’s required zero. Certifying cancellation on a nonempty
+        projected domain would establish why this obstruction must abstain.
+  provenance:
+    evidence_ids:
+    - E-9a8b84356b395d589bd27c866982f206
+    source_ids:
+    - S-b88a5dc528d95f42a5d03f148e1b205c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:59f7d277ac8ffdea1b0349035810c5527f91da9bf7129608663d9cebc673311e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

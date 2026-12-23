@@ -1,0 +1,13 @@
+id: E-b4fb78021805597bb1f815cd2bf17aae
+kind: statement
+summary: The initial Adynatos repository collected the engine, proof catalogue and
+  pilot.
+source_ids:
+- S-64f0aec162dc55b8b4524828cf6bb84a
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-aa49ec1b652a5a098ea452996672b524

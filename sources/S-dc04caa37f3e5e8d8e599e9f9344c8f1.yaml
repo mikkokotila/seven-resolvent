@@ -1,0 +1,10 @@
+id: S-dc04caa37f3e5e8d8e599e9f9344c8f1
+kind: reasoning
+title: Projection witness audit
+uri: null
+date: null
+locator: work/ScaleSearch/proj2/inputs.json
+excerpt: All seven explicit non-solutions certified in survive14 fail a simple mod
+  7 comparison. For 114 the error is -841500, not divisible by 7. With s=-170 and
+  z=74 the required 4q-s² is -19368, negative.
+access: inspected

@@ -1,0 +1,26 @@
+id: E-9d3d321307f35e9f860f33e5d8983965
+kind: external
+summary: Using only the integral basis C04 and multiplication determinant C05, reduce
+  the relation pi^3=-A pi^2-B pi-C modulo 3. Multiplication by x=a+b pi+c pi^2 is
+  then triangular with diagonal a, giving N(x)=a^3=a in F_3. No finite enumeration
+  count is needed.
+source_ids:
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C04, C05. The cited theoretical reports are reused for those premises
+  and in the associated link-evidence records; they do not supply independent replications
+  of this derived proposition. Multiple reports here supply complementary algebraic
+  prerequisites or context. Their explicit shared classical ancestry precludes treating
+  the source count alone as independent support.'
+premise_claim_ids:
+- C-e149a929bc4b56fb8441d4156ba58fac
+- C-5902482d08065ad7b36acd13a26cd280
+claim_ids:
+- C-a06179d8901a57bfb79c0273cc6a030a

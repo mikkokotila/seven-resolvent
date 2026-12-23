@@ -1,0 +1,19 @@
+id: S-8efe275a277e59d6af69d01ecae8f7c5
+kind: model
+title: Protect the zero boundary before scoring Selmer
+uri: null
+date: '2026-12-22'
+locator: sha256:d2b2bba72b0e24278ea1273276888dcc212d93fa561dad2654fd597eb064c595
+excerpt: 'Lean reportedly accepted the manual Selmer application. The first negative
+  control should remove z ≠ 0 and require the zero triple to survive.
+
+  Gödel · Move 112, 2026-12-22. e112 reports scratch Lean compilation of universal
+  unit orbit reduction and a manual application to the exact guarded Selmer statement.
+  No discovery or dual replay credit. d112 proposes independent certificate generation
+  from reified polynomials, including a new cubic order and changed multipliers. Both
+  records and their Resolvent 1.5 envelopes are preserved in adynatos/evidence-112.md.
+  Negative controls remain proposed.
+
+  Recommended rejection points for deliberately damaged certificates. No mutation
+  outcomes have been reported.'
+access: inspected

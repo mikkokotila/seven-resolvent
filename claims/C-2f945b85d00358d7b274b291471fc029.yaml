@@ -1,0 +1,37 @@
+id: C-2f945b85d00358d7b274b291471fc029
+class: derived_inference
+statement: The Russian-language survey by Manin and Panchishkin explicitly warns that
+  the local-global principle can fail for cubic forms. Use this to separate local
+  from global tests.
+uncertainty: medium
+evidence_ids:
+- E-b95390d65d7f5efbb7e7b50dddbe3146
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Soviet VINITI 1990 survey, indexed passage on cubic forms
+    observed: {}
+  outcome:
+    name: Введение в теорию чисел
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Russian-language survey by Manin and Panchishkin explicitly warns
+        that the local-global principle can fail for cubic forms. Use this to separate
+        local from global tests.
+  provenance:
+    evidence_ids:
+    - E-b95390d65d7f5efbb7e7b50dddbe3146
+    source_ids:
+    - S-22a433b93d4552a7a3b945296a94fe4d
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - PDF page 39, passage on принцип Минковского—Хассе
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

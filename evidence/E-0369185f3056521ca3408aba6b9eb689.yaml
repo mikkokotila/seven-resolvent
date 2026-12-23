@@ -1,0 +1,20 @@
+id: E-0369185f3056521ca3408aba6b9eb689
+kind: external
+summary: A medium-size minimum support must expose at least e(G) crossing edges, and
+  each crossing edge variable must occur in the clause. e(G) counts edges in a balanced
+  cut; it is not an expansion ratio.
+source_ids:
+- S-e5611755639f525a9a04a80b818a438a
+- S-2958d374e3c251bba156d924e5d42e07
+- S-e47a9eb8dfdf56009fbb37cdaf82e1fc
+- S-18090a9ce1ed5ccc8a7179c3b6bae6c4
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The graph lower bound is the
+  S-BW theorem assembled from the support and boundary components represented by E14
+  and E15. E17 applies the same theorem rather than independently testing it.'
+premise_claim_ids: []
+claim_ids:
+- C-c0a0ce3e4bb5520e8fa34bcde54596f9

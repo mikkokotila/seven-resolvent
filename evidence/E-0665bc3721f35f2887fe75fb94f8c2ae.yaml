@@ -1,0 +1,13 @@
+id: E-0665bc3721f35f2887fe75fb94f8c2ae
+kind: statement
+summary: The factorization stage reported that every absolute coordinate must exceed
+  1,000 for any of the seven targets.
+source_ids:
+- S-3ede7b5899045d60a1e5322798fd1d9b
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-abdd862ffd095a7db70f0826ae4543e3

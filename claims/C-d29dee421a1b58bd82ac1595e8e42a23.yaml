@@ -1,0 +1,45 @@
+id: C-d29dee421a1b58bd82ac1595e8e42a23
+class: derived_inference
+statement: In Sharipov’s (2012, arXiv:1207.4081v1) perfect-cuboid reduction, the complete
+  printed right-hand side of (5.2) for E12 = x1d2d3 + x2d3d1 + x3d1d2 is the negative
+  of the expression obtained by solving (4.10)–(4.11) wherever D = E10² + E01² ≠ 0,
+  with xi denoting edges, di face diagonals, E10 = ∑xi and E01 = ∑di.
+uncertainty: medium
+evidence_ids:
+- E-4608a43ed3625f8c99ba2190cf44114e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C4 of RUN-0466761dda574020bf5a94dccecd5ba1
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C4
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In Sharipov’s (2012, arXiv:1207.4081v1) perfect-cuboid reduction, the
+        complete printed right-hand side of (5.2) for E12 = x1d2d3 + x2d3d1 + x3d1d2
+        is the negative of the expression obtained by solving (4.10)–(4.11) wherever
+        D = E10² + E01² ≠ 0, with xi denoting edges, di face diagonals, E10 = ∑xi
+        and E01 = ∑di.
+  provenance:
+    evidence_ids:
+    - E-4608a43ed3625f8c99ba2190cf44114e
+    source_ids:
+    - S-ca923e041b0e5bff86f14695cf3f9cd1
+    - S-8347f027957557c5ab1f3e3014766742
+    - S-04ded54b60a852159087749c37f6b609
+    - S-cc5f43ebe5355dd4abeb2561890ac9f1
+    - S-0aead67565f25e278542d49687d85a76
+    - S-5fb11be8d4b0563cbee97d4e32208727
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

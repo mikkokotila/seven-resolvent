@@ -1,0 +1,41 @@
+id: C-9044d4b511c65f9094bf8e9e396a3ff7
+class: derived_inference
+statement: The partial Canary connector edition retained 21 supported statements and
+  withheld nine after a complete initial audit and two dependency rechecks. The two
+  Milfoil admissions 64 and 65 included all supported statements exactly once and
+  none of the withheld ones. Original labels, edition ID and full digest verified
+  against the ledger.
+uncertainty: medium
+evidence_ids:
+- E-7325307e52c25b4baa4827303d79aae2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Protocol closeout
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The partial Canary connector edition retained 21 supported statements
+        and withheld nine after a complete initial audit and two dependency rechecks.
+        The two Milfoil admissions 64 and 65 included all supported statements exactly
+        once and none of the withheld ones. Original labels, edition ID and full digest
+        verified against the ledger.
+  provenance:
+    evidence_ids:
+    - E-7325307e52c25b4baa4827303d79aae2
+    source_ids:
+    - S-8209ac3aa90a52e6802ae091a24759de
+    derivation:
+      kind: calculated
+      method: Inspected recorded connector verdicts and model ledger
+      inputs:
+      - World.json, canary/refutation.index.json and godel/sources/refutation-dependency-audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

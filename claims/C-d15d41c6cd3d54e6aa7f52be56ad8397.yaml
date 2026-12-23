@@ -1,0 +1,37 @@
+id: C-d15d41c6cd3d54e6aa7f52be56ad8397
+class: observed_fact
+statement: Kernel reduction confirmed divisibility of the full coordinate vector at
+  power 18 by 9 and all 17 positive factor pairs before it, including both coprimalities
+  and joint zero.
+uncertainty: medium
+evidence_ids:
+- E-f3fa870f3aa45244a5a0064ea0516a63
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - U=(2,-3,3,a+a²), V=(6,-3,3-b,b), explicit digit formulas
+    observed: {}
+  outcome:
+    name: Full local table
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Kernel reduction confirmed divisibility of the full coordinate vector
+        at power 18 by 9 and all 17 positive factor pairs before it, including both
+        coprimalities and joint zero.
+  provenance:
+    evidence_ids:
+    - E-f3fa870f3aa45244a5a0064ea0516a63
+    source_ids:
+    - S-73e85d3e781c5ec68b35b0ea1ce139ea
+    derivation:
+      kind: calculated
+      method: decide +kernel over Fin 18 with each row reconstructed directly
+      inputs:
+      - cassels/Surface.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

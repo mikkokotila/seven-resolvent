@@ -1,0 +1,11 @@
+id: Q-b5e05945058a589c8085f90a4f2689c0
+question: Which exact inputs, check results and undecided cases occur in work/PowerGaps/bench/audit.json?
+claim_ids:
+- C-f5593919c1b455a4a1fee82f1245afbf
+- C-bf7d548bb82e5589aee67bee09353258
+- C-8ecdf317fc9c5a6fa5291e40a9cfd064
+- C-241d66808a995b8c9be21efaca4b104a
+- C-a3ee98410e4b577190edd3a88dafeef7
+- C-af90d37fd1915c7f850a605f69282d96
+- C-37b8b4821653560087e61401a486b875
+state: open

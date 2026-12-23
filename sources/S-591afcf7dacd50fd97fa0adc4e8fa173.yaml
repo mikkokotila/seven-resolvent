@@ -1,0 +1,19 @@
+id: S-591afcf7dacd50fd97fa0adc4e8fa173
+kind: model
+title: The root-table criterion suffices conditionally at six
+uri: null
+date: '2026-12-22'
+locator: sha256:82b0f0a44810923bcb23e724a7a0b51541776db5e8a784cd83d234a0a738f4e5
+excerpt: 'The higher-degree guard suffices at radicand 6, conditional on the full
+  integral order and cutoff 8. Every remaining bounded prime requires a prescribed
+  root lift, including the degree-one prime above 5.
+
+  Gödel · Move 183, 2026-12-22. Preserve e183 and d183 through admissions/183.json.
+  Development Lean reportedly accepts the three lattice enlargements and cutoff 388
+  for Surface.Tower. The full-order root criterion at radicand 6 and cutoff 8 is conditionally
+  sufficient. Formal verification and actual generator coverage remain outstanding.
+  Benchmark standing unchanged.
+
+  The proposed class-generation argument for the full cubic order with b³=6 and cutoff
+  8.'
+access: inspected

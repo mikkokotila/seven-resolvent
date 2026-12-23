@@ -1,0 +1,40 @@
+id: C-ff4fd9804e065d2a93a78e1a691335e5
+class: decision
+statement: Strengthen each plan to an infinite progression of right-hand sides by
+  allowing k to change modulo 3M, then test all seven and both controls. Include an
+  explicit surviving triple on each represented level. Test a corrupted shift certificate
+  in an isolated copy.
+uncertainty: medium
+evidence_ids:
+- E-874b2aa13b0d526e91169d183892972c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the small-test part of the proof uses the reduced right-hand side. Every
+        height and divisibility estimate must use the true right-hand side.
+    observed: {}
+  outcome:
+    name: Uniformity test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Strengthen each plan to an infinite progression of right-hand sides by
+        allowing k to change modulo 3M, then test all seven and both controls. Include
+        an explicit surviving triple on each represented level. Test a corrupted shift
+        certificate in an isolated copy.
+  provenance:
+    evidence_ids:
+    - E-874b2aa13b0d526e91169d183892972c
+    source_ids:
+    - S-a6bc975bfa3c50828346c401ea8fedff
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/39.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

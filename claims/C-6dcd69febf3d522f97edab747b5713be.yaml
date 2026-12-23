@@ -1,0 +1,37 @@
+id: C-6dcd69febf3d522f97edab747b5713be
+statement: 'Adynatos recorded PROVED for ∀ x z y : ℤ, x^4-17*z^4=2*y^2 → ¬ (x=0 ∧
+  z=0 ∧ y=0) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9800dfea3b925d4d83d6cabb7458604c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for reichardt_lind
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x z y : ℤ, x^4-17*z^4=2*y^2 → ¬ (x=0 ∧
+        z=0 ∧ y=0) → False'
+  provenance:
+    evidence_ids:
+    - E-9800dfea3b925d4d83d6cabb7458604c
+    source_ids:
+    - S-94f4d9714dc15dc6bb52ea3e0a845676
+    - S-815e0cba4f8753398951af31c115606f
+    - S-4f1332dc3df2552cbe96006f807be4c2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0c23924657f0e8a50116f9076aec44e6067b34d0b32bacb638b358c117d459f8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

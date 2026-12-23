@@ -1,0 +1,14 @@
+id: E-ccbf1a57d7775398a641b60a324dba94
+kind: derivation
+summary: For the Cassels–Guy pairing d=2 and 6 the observed equal norm relation space
+  on units modulo 2,5,9 has only the scalar norm relation on the sampled pairs. The
+  alternate pairings also gave one dimension after correcting the coefficient of basis
+  multiplication.
+source_ids:
+- S-bde92fedaf4156809a743de3d7dfddc2
+independent: false
+limitations:
+- Does not exclude other characters or primitive constraints
+premise_claim_ids: []
+claim_ids:
+- C-4c7c49ed6b1c57499a64141d2659e3ee

@@ -1,0 +1,13 @@
+id: E-5b11b1540b2e56e0ae0c4fa2b91c5534
+kind: assumption
+summary: The exact gap on the growing equation rules out an ordinary lift for every
+  compatible family of that equation. A compatible model alone must not prune a branch
+  that adds liftability.
+source_ids:
+- S-0e892038314c559c94f68cbdd295309c
+independent: false
+limitations:
+- A new proof obligation, not a practical selector yet.
+premise_claim_ids: []
+claim_ids:
+- C-14c69d5d604258a39d0ec869916a486f

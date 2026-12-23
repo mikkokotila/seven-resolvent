@@ -1,0 +1,42 @@
+id: C-2e7ecf2af5b3523aa325bca8f7656409
+statement: "Adynatos recorded PROVED for SignedCubes.AdditiveResult 975 325 ∧\n  \
+  \  (∀ x y z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%2 ∈ ([1] : List ℤ)) ∧\n    (∀ x y\
+  \ z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%7 ∈ ([1, 2, 3, 4, 5, 6] : List ℤ)) ∧\n  \
+  \  (∀ x y z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%27 ∈ ([1, 4, 10, 13, 19, 22] : List\
+  \ ℤ)) ∧\n    (∀ x y z j : ℤ, x^3+y^3+z^3=975 → x+y+z ≠ 975*(2*j)^2)"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9a84ebbc53dd5ae7bebdf95e883ce193
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 975
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for SignedCubes.AdditiveResult 975 325 ∧\n \
+        \   (∀ x y z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%2 ∈ ([1] : List ℤ)) ∧\n  \
+        \  (∀ x y z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%7 ∈ ([1, 2, 3, 4, 5, 6] : List\
+        \ ℤ)) ∧\n    (∀ x y z : ℤ, x^3+y^3+z^3=975 → ((x+y+z)/3)%27 ∈ ([1, 4, 10,\
+        \ 13, 19, 22] : List ℤ)) ∧\n    (∀ x y z j : ℤ, x^3+y^3+z^3=975 → x+y+z ≠\
+        \ 975*(2*j)^2)"
+  provenance:
+    evidence_ids:
+    - E-9a84ebbc53dd5ae7bebdf95e883ce193
+    source_ids:
+    - S-2360f1a214b656c6aeb95c40e6dbf24f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 936837f7aeb203b4963c189f6cd9eef65f3a9bb2d0977a4c2bca21106e859eaf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

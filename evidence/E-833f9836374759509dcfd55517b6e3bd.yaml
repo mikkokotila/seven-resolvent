@@ -1,0 +1,16 @@
+id: E-833f9836374759509dcfd55517b6e3bd
+kind: statement
+summary: Use the exact predicate d*Q=r and w^2=s^2+4Q, for integer monic quadratics
+  after extracting the common divisor d. Prove the integer equivalence including parity
+  and d=0. Search both polynomial tails by division or polynomial square approximation,
+  then check every remaining argument with its own quotient. Reject any uncovered
+  point.
+source_ids:
+- S-ac6f7a2ece95531bbb0f55a9df74c477
+independent: false
+limitations:
+- Will require cases admitting each weakened predicate individually. No assumption
+  of discovery completeness.
+premise_claim_ids: []
+claim_ids:
+- C-9bcf1dee082a5e51933af273853258e7

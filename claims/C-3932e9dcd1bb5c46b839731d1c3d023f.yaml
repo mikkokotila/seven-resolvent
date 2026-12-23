@@ -1,0 +1,35 @@
+id: C-3932e9dcd1bb5c46b839731d1c3d023f
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, 81*a^4=16*b^4+c^4 → a≠0 → b≠0
+  → c≠0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ebd08dda393c51b390372d28fdb7a7de
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for four
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, 81*a^4=16*b^4+c^4 → a≠0 → b≠0
+        → c≠0 → False'
+  provenance:
+    evidence_ids:
+    - E-ebd08dda393c51b390372d28fdb7a7de
+    source_ids:
+    - S-bcb7ecfaf9b750b38a7e489a3f4ed579
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b1a302d9325d4893a33db84167504ddadffe8258e2ca5e226a3c30ec829dd9e8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

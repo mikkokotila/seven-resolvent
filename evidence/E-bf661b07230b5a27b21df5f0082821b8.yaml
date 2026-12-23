@@ -1,0 +1,14 @@
+id: E-bf661b07230b5a27b21df5f0082821b8
+kind: derivation
+summary: The actual five Lean modules match the universal export byte for byte. Its
+  11 statement identifiers cover the seven Boundary, DenseFailure and ObserverResult
+  conjunctions plus exactly 3, 6, 4 and growth controls. The original obligation key
+  set is exactly the seven targets and every status is UNKNOWN.
+source_ids:
+- S-18f427a60a595ec3b4af59662b289733
+independent: false
+limitations:
+- Overall regression still running. No claim about another source revision.
+premise_claim_ids: []
+claim_ids:
+- C-de0f34cbe53e50a5a7ac527bc0d532bd

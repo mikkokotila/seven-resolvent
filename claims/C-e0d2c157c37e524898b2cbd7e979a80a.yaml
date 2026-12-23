@@ -1,0 +1,38 @@
+id: C-e0d2c157c37e524898b2cbd7e979a80a
+class: observed_fact
+statement: Vostokov expresses the local norm residue symbol via a trace of a constant
+  coefficient, separating power series data from the operands and the chosen uniformizer
+  and primitive root of unity.
+uncertainty: medium
+evidence_ids:
+- E-056dbc86fd5c5a50bb290d86023f7c40
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Russian original, 1978, p. 1276, theorem 1, local field with the specified
+        root of unity.
+    observed: {}
+  outcome:
+    name: С. В. Востоков, К явной форме закона взаимности
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Vostokov expresses the local norm residue symbol via a trace of a constant
+        coefficient, separating power series data from the operands and the chosen
+        uniformizer and primitive root of unity.
+  provenance:
+    evidence_ids:
+    - E-056dbc86fd5c5a50bb290d86023f7c40
+    source_ids:
+    - S-178336ec466b58c2b331b0af620fd318
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Докл. АН СССР 238:6 (1978), 1276–1278, p.1276, theorem 1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,9 @@
+id: S-7258e9f1d95d5746abb66e626ccf4d02
+kind: reasoning
+title: GitHub API and local replay
+uri: null
+date: null
+locator: offsets/regression.txt
+excerpt: PR 33 merged as 481d2f0dd206dcdf917c1e137123c077cfe43410 with same checked
+  tree, 143 tests completed, self-approval bit-mis.
+access: inspected

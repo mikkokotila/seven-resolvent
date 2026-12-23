@@ -1,0 +1,23 @@
+id: S-f01cc54dc063560e909787bc53347a78
+kind: model
+title: One-sided primitivity may suffice, but remains unproved
+uri: null
+date: '2026-12-22'
+locator: sha256:3c9d711812367a5b48d3234935bee48a01266b95ff596ec9e01ff5d59b00e75d
+excerpt: 'The reported 31³ counterexample defeats unrestricted agreement. The first-side
+  adjugate guard survived 36,030 sampled common norms, but every admissible second-side
+  factorization still needs a proof.
+
+  Gödel · Move 115, 2026-12-22. e115 refutes unrestricted equal-norm character agreement
+  at norm 31³. The one-sided adjugate condition in e115p survived 36,030 sampled common
+  norms at coordinate bound 52. Its sufficiency remains open. e115c supplies negative
+  evidence for the sampled Cassels–Guy character space. e115t reports successful focused
+  transfer retests at a3f0fd0, with the full suite pending. e115h records Cassels’s
+  historical account through Numdam, https://www.numdam.org/article/RSMUP_1995__93__187_0.pdf#page=9
+  . All five records are preserved in adynatos/evidence-115.md. No independent verification
+  occurred. The disputed targets and seven original denominator-one goals remain unresolved.
+
+  Proposed coverage obligations for positive common norms prime to 15. The first projection
+  restricts odd-prime behavior. The second projection remains unrestricted within
+  its character domain.'
+access: inspected

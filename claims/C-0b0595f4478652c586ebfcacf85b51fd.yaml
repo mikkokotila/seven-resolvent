@@ -1,0 +1,40 @@
+id: C-0b0595f4478652c586ebfcacf85b51fd
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, n.Prime → ¬ n < n*n
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c07d5eb4daa95ddeb700bf1eeb0eccec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for prime_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ n : ℕ, n.Prime → ¬ n < n*n
+        → False'
+  provenance:
+    evidence_ids:
+    - E-c07d5eb4daa95ddeb700bf1eeb0eccec
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 38bc5c35d41f0c1a0a1313f9215e7bb81c0a20a98e5b2ec0bb54403ec919e65f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

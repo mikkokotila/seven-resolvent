@@ -1,0 +1,37 @@
+id: C-3dae0dfa53e7560296e261642651f47c
+statement: Milfoil guidance at move 186 — The proposed limitation applies only to
+  necessary tests reading the joint residues of A modulo 5 and B modulo 9. Complete
+  coverage and higher-power character descent remain unverified.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e4119e54dfa7506ba460dc5671e0d294
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 186. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: At q=71, no-separation requires joint coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 186 — The proposed limitation applies only to
+        necessary tests reading the joint residues of A modulo 5 and B modulo 9. Complete
+        coverage and higher-power character descent remain unverified.
+  provenance:
+    evidence_ids:
+    - E-e4119e54dfa7506ba460dc5671e0d294
+    source_ids:
+    - S-f374304ab85a5a00857c12554f04f748
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:174150687b3dff93f3b798c7e2a4d94ce5b76c6f6e93eadd54389c873488add2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

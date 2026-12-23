@@ -1,0 +1,10 @@
+id: S-51513da197d7505f952f0e0f2d17cb91
+kind: reasoning
+title: Tower reduction
+uri: null
+date: null
+locator: local-norm/TowerDiscr.lean
+excerpt: Lean compiled the discriminant of a tower with rational relative trace matrix
+  as a Kronecker determinant. With a cubic base of power discriminant D and pure cubic
+  extension by m this gives (D*(-27m²))³.
+access: inspected

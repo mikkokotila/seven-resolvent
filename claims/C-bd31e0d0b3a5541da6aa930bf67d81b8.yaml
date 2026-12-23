@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-3e60daea18655e2b9655ef94e1b6e575
+id: C-bd31e0d0b3a5541da6aa930bf67d81b8
+statement: The checker accepts an exclusion even when an admissible zero-sum branch
+  survives.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checker accepts an exclusion even when an admissible zero-sum branch
+        survives.
+  provenance:
+    evidence_ids:
+    - E-3e60daea18655e2b9655ef94e1b6e575
+    source_ids:
+    - S-ea3aead0630d5f6fab8a8aaa11021124
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:f58a8ee477a48e42203893be06bd06393f84c6ba03afcb9f632ba2ff7152cb5f#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,44 @@
+id: C-0455758998f45ef09a084b7670e4f474
+class: observed_fact
+statement: The generated statements for (2,10), (2,6) and (-2,-14) compile. They give
+  a common degree-one prime in any linked tower for any prescribed pair of roots outside
+  3dm. Checked a product ambiguity at 2 and a simple root of a larger polynomial that
+  fails the original relation. Conditional reductions retain Linked, size, covered,
+  Single 2 and Single 10. The full independent checks are running.
+uncertainty: medium
+evidence_ids:
+- E-fb2555c94c8c501892b33ab3b80b264c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three parameter specializations and two guards. Python regressions cover linked
+        roots and decline dependent or nonintegral changes.
+    observed: {}
+  outcome:
+    name: Root transfer pilot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The generated statements for (2,10), (2,6) and (-2,-14) compile. They
+        give a common degree-one prime in any linked tower for any prescribed pair
+        of roots outside 3dm. Checked a product ambiguity at 2 and a simple root of
+        a larger polynomial that fails the original relation. Conditional reductions
+        retain Linked, size, covered, Single 2 and Single 10. The full independent
+        checks are running.
+  provenance:
+    evidence_ids:
+    - E-fb2555c94c8c501892b33ab3b80b264c
+    source_ids:
+    - S-ae4d3cb0ec585d40950cd514d7faf940
+    derivation:
+      kind: calculated
+      method: Generate and compile statement-specific proofs, compare prior fourteen
+        claims for exact equality
+      inputs:
+      - engine/prime_transfer.py, local-norm/Mock45.lean, test_prime_transfer.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,41 @@
+id: C-e95193035ac25f55a5856e1ae9cd63d0
+class: decision
+statement: Test the exact local criterion for x³+y³=N. At p=7 and p=3 require representability
+  mod 7 and 9 respectively, then lift. For p=3s+1 and s>1, if a is not represented
+  then (a+t³)^(2s)+(a+t³)^s+1 vanishes for all t. Sum over the field with weights
+  1 and t^(3(s−1)). The coefficients should force 5a^s+4=0 and then 21=0. Other primes
+  use power permutations.
+uncertainty: medium
+evidence_ids:
+- E-9d166bce5f865c3d8c10cc8b9480178f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate proof for Lean over all prime powers and composite moduli.
+    observed: {}
+  outcome:
+    name: Proposed local discriminator
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Test the exact local criterion for x³+y³=N. At p=7 and p=3 require representability
+        mod 7 and 9 respectively, then lift. For p=3s+1 and s>1, if a is not represented
+        then (a+t³)^(2s)+(a+t³)^s+1 vanishes for all t. Sum over the field with weights
+        1 and t^(3(s−1)). The coefficients should force 5a^s+4=0 and then 21=0. Other
+        primes use power permutations.
+  provenance:
+    evidence_ids:
+    - E-9d166bce5f865c3d8c10cc8b9480178f
+    source_ids:
+    - S-02bf67afc21856a78af0e7e65af24165
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - admissions/37.reply.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

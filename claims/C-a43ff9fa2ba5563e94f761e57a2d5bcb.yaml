@@ -1,0 +1,37 @@
+id: C-a43ff9fa2ba5563e94f761e57a2d5bcb
+statement: Milfoil guidance at move 16 — At fbfd8c3, an earlier exhaustive split proved
+  the power benchmark. The replacement at d29a61d still lacks a reported result confirming
+  division across all four proofs.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e041b1b5a58f5ff7aeff80c71781ae97
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 16. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Division remains unconfirmed across all four proofs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 16 — At fbfd8c3, an earlier exhaustive split
+        proved the power benchmark. The replacement at d29a61d still lacks a reported
+        result confirming division across all four proofs.
+  provenance:
+    evidence_ids:
+    - E-e041b1b5a58f5ff7aeff80c71781ae97
+    source_ids:
+    - S-1c03b65e5cdc54e7b6a7a6a5cbed5237
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1a51e9b9124b3d018ddd5e0c2f49ecb77043671636999017c4440d3b747d36bc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

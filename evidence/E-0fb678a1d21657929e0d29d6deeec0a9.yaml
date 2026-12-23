@@ -1,0 +1,12 @@
+id: E-0fb678a1d21657929e0d29d6deeec0a9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit32","control_seventh","UNKNOWN",null]]
+source_ids:
+- S-2d4d006f463053648996da5413eba18e
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-4178e335b75e5cadac883a1dd946bf0a

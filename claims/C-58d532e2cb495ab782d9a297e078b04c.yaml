@@ -1,0 +1,38 @@
+id: C-58d532e2cb495ab782d9a297e078b04c
+class: observed_fact
+statement: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript requires validation
+  of every current clause containing the negated pivot when checking a RAT addition.
+uncertainty: medium
+evidence_ids:
+- E-272529a3b3ee5384a3bd2624d24f497c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cruz-Filipe and colleagues’ inspected 2016 LRAT manuscript requires validation
+        of every current clause containing the negated pivot when checking a RAT addition.
+  provenance:
+    evidence_ids:
+    - E-272529a3b3ee5384a3bd2624d24f497c
+    source_ids:
+    - S-f6e0d0c7c59e566d9bd9d3f625dad2e1
+    - S-33a7a09aaa375a37ae5c237b1013056d
+    - S-6d067691f5b95659ab8a322c5895a6fd
+    - S-bfde094ba7435ac59b34f3162f1cbe39
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

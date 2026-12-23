@@ -1,0 +1,14 @@
+id: E-371262f8f414507ebca499c6f352681a
+kind: statement
+summary: Automatically combine checked branch results when all required sides close
+  and independently verify the resulting source theorem. Exercise this with a designed
+  mod-13 pipeline control where the first stage tries moduli through 9. Missing or
+  partial proof lists must never close a parent.
+source_ids:
+- S-210752b8ff3a5e18b7bc3c51ed421319
+independent: false
+limitations:
+- Selected for proof composition, not mathematical difficulty.
+premise_claim_ids: []
+claim_ids:
+- C-f07b1c2efdab5574816183ac6ec76fe4

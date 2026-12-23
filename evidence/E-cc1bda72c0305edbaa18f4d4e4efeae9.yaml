@@ -1,0 +1,13 @@
+id: E-cc1bda72c0305edbaa18f4d4e4efeae9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit41","sextic","IMPOSSIBLE","Certified.result2"],["audit172","sextic","IMPOSSIBLE","Certified.result2"],["audit176","rays_sextic","IMPOSSIBLE","Certified.result7"]]
+source_ids:
+- S-c4976212484254449be70a74633dbd95
+- S-b93c7cf84d865c41869790762f907f83
+- S-ddb3899f08705227866d3204feab0b2c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a17ba5b0bec9571fab2aeabb2cda5974

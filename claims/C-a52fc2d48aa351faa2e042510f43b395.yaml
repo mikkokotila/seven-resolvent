@@ -1,0 +1,35 @@
+id: C-a52fc2d48aa351faa2e042510f43b395
+statement: 'Adynatos 42b9fb2 · feat: certify prime generators in cubic suborders (#46)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7f827bbdb55a5e16a986077d90bd8b8c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 42b9fb2 · feat: certify prime generators in cubic suborders
+        (#46)'
+  provenance:
+    evidence_ids:
+    - E-7f827bbdb55a5e16a986077d90bd8b8c
+    source_ids:
+    - S-80ebd776a73c54df94e2bf00a93627d2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 42b9fb2000806e39d1e13bd9026170b08809afaf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

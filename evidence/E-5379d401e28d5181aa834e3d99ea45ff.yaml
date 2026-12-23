@@ -1,0 +1,12 @@
+id: E-5379d401e28d5181aa834e3d99ea45ff
+kind: statement
+summary: Fixed the side selected by a positive-product lemma in the initial proof
+  and ran a separate density export, preserving both earlier exports.
+source_ids:
+- S-e251d757c1915024adf36c928f53cdcf
+independent: false
+limitations:
+- No remote code change.
+premise_claim_ids: []
+claim_ids:
+- C-e21589e4dda057fba773a97fbe79b74d

@@ -1,0 +1,35 @@
+id: C-5ff40780a4cf539e95241966802bd6ad
+class: observed_fact
+statement: The equal coefficient family has no integral points by the integral Brauer-Manin
+  obstruction in section 6.
+uncertainty: medium
+evidence_ids:
+- E-e0a582fd1bd15970897426b2796244ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the family under the published assumptions
+    observed: {}
+  outcome:
+    name: Cubic surfaces failing the integral Hasse principle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The equal coefficient family has no integral points by the integral Brauer-Manin
+        obstruction in section 6.
+  provenance:
+    evidence_ids:
+    - E-e0a582fd1bd15970897426b2796244ee
+    source_ids:
+    - S-4df9fc9a4850501c9b355d6f52fad58d
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Section 6 equation (6.1)
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

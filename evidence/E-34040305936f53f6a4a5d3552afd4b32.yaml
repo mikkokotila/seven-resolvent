@@ -1,0 +1,12 @@
+id: E-34040305936f53f6a4a5d3552afd4b32
+kind: external
+summary: 'feat: discover multivariate gaps between integer powers (#15)'
+source_ids:
+- S-4673ff5a5dbb5d6c8e2cba842137198e
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-e70d3b764c325856a0f171f0208014b6

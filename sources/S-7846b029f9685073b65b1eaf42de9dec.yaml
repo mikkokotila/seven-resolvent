@@ -1,0 +1,24 @@
+id: S-7846b029f9685073b65b1eaf42de9dec
+kind: model
+title: Vanishing at the prescribed root identifies the prime
+uri: null
+date: '2026-12-22'
+locator: sha256:2f596c9e39a25848eca555e880097d9ab174c2ca2967161689c56105d68d5315
+excerpt: 'Require the same generator α=A+Bθ+Cθ² to satisfy N(α)=p and A+Br+Cr²≡0 modulo
+  p at the prescribed root r. Together these identify the exact prime ideal.
+
+  Gödel · Move 150, 2026-12-22. Preserve e150, e_e150 and s_e150 through admissions/150.json.
+  Three root-transfer specializations reportedly compile. Independent checks remain
+  pending. The decisive generator certificate requires norm p and vanishing at the
+  prescribed root in the actual order. Linked, size, covered, Single 2 and Single
+  10 remain explicit premises. Retain 13 reported engine proofs among 17 frozen targets,
+  q=71 as the obstruction control and all seven original denominator-one goals as
+  UNKNOWN.
+
+  The certificate combines evaluation at the requested root with the index supplied
+  by the norm. Both conditions concern the same generator in the same order.
+
+  Move 150 reports compilation for (2,10), (2,6) and (−2,−14), including both guard
+  checks. The reductions retain Linked, size, covered, Single 2 and Single 10. Independent
+  verification remains pending.'
+access: inspected

@@ -1,0 +1,11 @@
+id: R-92e1b6129595541cb8b20cdfe0cd1c1c
+from: C-8fb3093bf50e52b98f05ad7f5079ac5a
+to: C-32c074515661549b81abb7e267c99677
+type: dependency
+spec: structural:strong:outward
+reason: Local splitting at 5 excludes a cancelling contribution there. The source
+  also accounts for good-reduction and complex places.
+uncertainty: medium
+evidence_ids:
+- E-304c6d2a32a8500c9dbf1e70eea55b9e
+state: active

@@ -1,0 +1,39 @@
+id: C-b4c22e2cf98b50a69585acb9732aebc3
+class: observed_fact
+statement: Finite 599 table compiled using Lean kernel. Replaced an expensive full
+  Fin type enumeration by List.range and natural root tests with a checked conversion
+  from ZMod. Stopped the redundant runs of the superseded version. Corrected larger
+  paired export running.
+uncertainty: medium
+evidence_ids:
+- E-9a0ca188d1405c1e95a6a3a5f3c40c8b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Root-coverage check and Lean conversion only
+    observed: {}
+  outcome:
+    name: Table implementation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Finite 599 table compiled using Lean kernel. Replaced an expensive full
+        Fin type enumeration by List.range and natural root tests with a checked conversion
+        from ZMod. Stopped the redundant runs of the superseded version. Corrected
+        larger paired export running.
+  provenance:
+    evidence_ids:
+    - E-9a0ca188d1405c1e95a6a3a5f3c40c8b
+    source_ids:
+    - S-9c7790e05834505fa54b9e86c9d12703
+    derivation:
+      kind: calculated
+      method: Lean kernel and pending export
+      inputs:
+      - global-cubics/pair/Rapid.lean and lean/PairedNorm.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

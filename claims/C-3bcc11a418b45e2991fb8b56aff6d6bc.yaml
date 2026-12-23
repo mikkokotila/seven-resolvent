@@ -1,0 +1,35 @@
+id: C-3bcc11a418b45e2991fb8b56aff6d6bc
+class: decision
+statement: Updated PR 28 to fddb3c1 following remote merge of PR 27 db2ec95, preserving
+  the existing cubic rule ahead of the new integrality check.
+uncertainty: medium
+evidence_ids:
+- E-ba07758d502c5566a51c33e98059f343
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmology/Adynatos PR 28.
+    observed: {}
+  outcome:
+    name: Remote integration
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Updated PR 28 to fddb3c1 following remote merge of PR 27 db2ec95, preserving
+        the existing cubic rule ahead of the new integrality check.
+  provenance:
+    evidence_ids:
+    - E-ba07758d502c5566a51c33e98059f343
+    source_ids:
+    - S-c9dd8e7665ed52cb82540dad640a0ec0
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Commit fddb3c1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,10 @@
+id: S-8f6ce2bf6f635666b6625d477fd292e1
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Pencil.lean and Seven.lean, Primitive.Unbounded and Primitive.seven
+excerpt: For every k in 114,390,627,633,732,921,975 and every M>0 and bound B in the
+  naturals, there are a natural d>B and integers x,y,z with gcd(M,d)=gcd(d,|x|)=1
+  and x³+y³+z³=k d³.
+access: inspected

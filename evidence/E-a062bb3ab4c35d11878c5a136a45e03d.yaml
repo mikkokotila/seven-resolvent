@@ -1,0 +1,12 @@
+id: E-a062bb3ab4c35d11878c5a136a45e03d
+kind: statement
+summary: For the source audit at 71, which step of the local-to-global argument deserves
+  a check against the actual formulas?
+source_ids:
+- S-94c5ca43bf325178b01ee634f9aee832
+independent: false
+limitations:
+- Historical response to move 132. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b92acb22bce454248cdeae26f07c26ae

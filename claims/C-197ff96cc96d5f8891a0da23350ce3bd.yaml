@@ -1,0 +1,37 @@
+id: C-197ff96cc96d5f8891a0da23350ce3bd
+statement: Adynatos recorded PROVED for (((-7217):ℤ)^3+(7210)^3+(1030)^3=687 ∧ Adynatos.ExactPartition.Eqn
+  (⟨[-687,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact, SHA-256
+  fd17d825c86bdddb5ecb0fd94104ebd39dec96fe06d1e8f40ae54b8310bea798]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cf8bdbc89de6592492e266449f1fb978
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-7217):ℤ)^3+(7210)^3+(1030)^3=687 ∧ Adynatos.ExactPartition.Eqn
+        (⟨[-687,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact,
+        SHA-256 fd17d825c86bdddb5ecb0fd94104ebd39dec96fe06d1e8f40ae54b8310bea798]
+  provenance:
+    evidence_ids:
+    - E-cf8bdbc89de6592492e266449f1fb978
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fd17d825c86bdddb5ecb0fd94104ebd39dec96fe06d1e8f40ae54b8310bea798
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

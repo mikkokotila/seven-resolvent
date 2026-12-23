@@ -1,0 +1,41 @@
+id: C-01d3619a97e85af9b34b67dfac7da115
+statement: "Adynatos recorded PROVED for ∀ P : Adynatos.Pure.T (ZMod 5) → Adynatos.Pure.T\
+  \ (ZMod 9) → Prop,\n    (∀ a b, Adynatos.Pure.NormShadow.Admissible 2 10 15 a b\
+  \ → P (Adynatos.Pure.red 5 a) (Adynatos.Pure.red 9 b)) →\n    ∀ (x y z : ℤ), y%3=2\
+  \ → z%3=1 → P (Adynatos.Pure.red 5 (Check.Limit.first x)) (Adynatos.Pure.red 9 (Check.Limit.second\
+  \ y z))"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9c0d0ddc7e0d581f9a3786ed972eabca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for predicates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ P : Adynatos.Pure.T (ZMod 5) → Adynatos.Pure.T\
+        \ (ZMod 9) → Prop,\n    (∀ a b, Adynatos.Pure.NormShadow.Admissible 2 10 15\
+        \ a b → P (Adynatos.Pure.red 5 a) (Adynatos.Pure.red 9 b)) →\n    ∀ (x y z\
+        \ : ℤ), y%3=2 → z%3=1 → P (Adynatos.Pure.red 5 (Check.Limit.first x)) (Adynatos.Pure.red\
+        \ 9 (Check.Limit.second y z))"
+  provenance:
+    evidence_ids:
+    - E-9c0d0ddc7e0d581f9a3786ed972eabca
+    source_ids:
+    - S-710c000fa6765dc3a8006902f631cb0b
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b33d988e2f0761363dad1c754345cec12fa912d40c2d8e7622bdb2cf02f54afc
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

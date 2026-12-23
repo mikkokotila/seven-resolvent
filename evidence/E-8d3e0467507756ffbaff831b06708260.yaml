@@ -1,0 +1,19 @@
+id: E-8d3e0467507756ffbaff831b06708260
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","twistA","PROVED","AdynatosClaim_twistA"],["audit69","twistA","PROVED","AdynatosClaim_twistA"],["audit71","twistA","PROVED","AdynatosClaim_twistA"],["audit72","twistA","PROVED","AdynatosClaim_twistA"],["audit76","twistA","PROVED","AdynatosClaim_twistA"],["audit78","twistA","PROVED","AdynatosClaim_twistA"],["audit82","twistA","PROVED","AdynatosClaim_twistA"],["audit83","twistA","PROVED","AdynatosClaim_twistA"],["audit91","twistA","PROVED","AdynatosClaim_twistA"]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a22b130f7f0a5a1781ede2b8bf67dc3c

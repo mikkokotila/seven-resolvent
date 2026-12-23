@@ -1,0 +1,12 @@
+id: E-da453968829c5132a2bef731de79833e
+kind: statement
+summary: How should an implementation keep ordinary liftability as an explicit obligation
+  while retaining exact and mixed methods?
+source_ids:
+- S-1219bc9f4c315231a2e5b9f92d583cb7
+independent: false
+limitations:
+- Historical response to move 24. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1212301ab0af58f29d984fa18a249b78

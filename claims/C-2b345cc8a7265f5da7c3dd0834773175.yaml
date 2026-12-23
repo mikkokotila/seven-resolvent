@@ -1,0 +1,38 @@
+id: C-2b345cc8a7265f5da7c3dd0834773175
+class: derived_inference
+statement: No procedure that sees only finitely many residue answers on a particular
+  compatible family can soundly certify that this family lifts, even with adaptive
+  choice of the queried moduli.
+uncertainty: medium
+evidence_ids:
+- E-a2f7bfa069be5016b2b4b066b47f7982
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Queries observe residues only. Select M as the product of the finitely many
+        queried moduli and apply dense26.
+    observed: {}
+  outcome:
+    name: Consequence of dense26
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No procedure that sees only finitely many residue answers on a particular
+        compatible family can soundly certify that this family lifts, even with adaptive
+        choice of the queried moduli.
+  provenance:
+    evidence_ids:
+    - E-a2f7bfa069be5016b2b4b066b47f7982
+    source_ids:
+    - S-db3a86847e145b548e1fb45422babb78
+    derivation:
+      kind: calculated
+      method: Same residues induce identical deterministic query transcripts.
+      inputs:
+      - Godel.DenseFailure, godel/Density.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

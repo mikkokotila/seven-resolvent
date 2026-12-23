@@ -1,0 +1,39 @@
+id: C-09441b52efcf545f9331c572562ae6ee
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=13
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-86c29ef3878f5fe2a660314bb49f7f74
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for cubic_with_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=13
+        → False'
+  provenance:
+    evidence_ids:
+    - E-86c29ef3878f5fe2a660314bb49f7f74
+    source_ids:
+    - S-1c412aff4c9057679bbd1f70127fef82
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-116c2959c80056f28e5ea6a0372b5d6e
+    - S-4a7c7fd9beb35021a986558723270945
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3c0e682c6274f1621665115bbdccf340d3cb4666a1263def98e79e6f6980e54e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-12b6745c4f9c53d6aa50c0a1fb87a1b8
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b c k : ℤ, 0<a → 0<b → 0<c → 3≤k →
+  a^2+b^2+c^2=k*a*b*c → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d4926f472a8054ff98e59d4b1b05dbc7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_markov
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b c k : ℤ, 0<a → 0<b → 0<c → 3≤k
+        → a^2+b^2+c^2=k*a*b*c → False)'
+  provenance:
+    evidence_ids:
+    - E-d4926f472a8054ff98e59d4b1b05dbc7
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 360df582a56941e492dbe3709423b4b3cf7612ac1b1f3d974475d1420c848287
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

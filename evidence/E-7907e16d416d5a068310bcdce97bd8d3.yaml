@@ -1,0 +1,17 @@
+id: E-7907e16d416d5a068310bcdce97bd8d3
+kind: external
+summary: Definition 2 supplies restriction and extension closure used explicitly in
+  Lemma 3’s induction on a resolution inference.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Definition 2 supplies the restriction
+  and extension conditions used in S-AD’s Lemma 3. The direction C02→C03 is source-supported;
+  the row repeats the definition and proof already represented by E02 and E03.'
+premise_claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13
+claim_ids: []

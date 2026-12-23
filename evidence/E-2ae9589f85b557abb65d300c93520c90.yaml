@@ -1,0 +1,24 @@
+id: E-2ae9589f85b557abb65d300c93520c90
+kind: external
+summary: The nonempty finite intersections established using simultaneous roots modulo
+  a least common multiple are the hypothesis needed for the compactness step.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-6ee0ddf5a1b25df7a7e132e563751bad
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L06 correctly uses C06''s finite-intersection
+  property as the hypothesis of C07''s compactness step. The row reuses the named
+  source construction/example rather than adding an independent investigation. Its
+  source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-8c668e5529f35c97b873977e5d9f03a4
+claim_ids: []

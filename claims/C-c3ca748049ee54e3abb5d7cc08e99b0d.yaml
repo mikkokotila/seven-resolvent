@@ -1,0 +1,41 @@
+id: C-c3ca748049ee54e3abb5d7cc08e99b0d
+class: decision
+statement: Compare seven native cases with and without the new proposal hook. Check
+  whether the split example passes every fixed congruence by lifting at 2 and a separate
+  odd-modulus certificate. For the pilot recover a square centre algorithmically,
+  close unbounded parameter intervals, prove nonvacuity and retain every surviving
+  exact constraint.
+uncertainty: medium
+evidence_ids:
+- E-a28bc50059505a1fbdb7a1257c8b0325
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Search and comparison plan.
+    observed: {}
+  outcome:
+    name: Next tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Compare seven native cases with and without the new proposal hook. Check
+        whether the split example passes every fixed congruence by lifting at 2 and
+        a separate odd-modulus certificate. For the pilot recover a square centre
+        algorithmically, close unbounded parameter intervals, prove nonvacuity and
+        retain every surviving exact constraint.
+  provenance:
+    evidence_ids:
+    - E-a28bc50059505a1fbdb7a1257c8b0325
+    source_ids:
+    - S-4046872c9fb259e687d57ceb69b745dc
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/coupled/cases.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

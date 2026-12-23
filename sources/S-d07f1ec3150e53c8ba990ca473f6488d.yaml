@@ -1,0 +1,65 @@
+id: S-d07f1ec3150e53c8ba990ca473f6488d
+kind: conversation
+title: Adynatos research history · a27
+uri: null
+date: '2026-12-20'
+locator: 2026-12-20T19:43:26.023Z / a27
+excerpt: 'Assistant report a27
+
+  **Adynatos is fully implemented through [PR #6](https://github.com/Arithmology/Adynatos/pull/6),
+  merged and verified.** No outstanding PRs.
+
+
+  ### Current capabilities
+
+
+  - 15,627 mathematical theorems available for reasoning.
+
+  - Autonomous intermediate lemma discovery.
+
+  - Cooperative proof search with Grind.
+
+  - Quadratic and higher-degree infinite descent.
+
+  - Automatic Lean and Nanoda verification.
+
+  - Fully local execution without external AI models.
+
+
+  ### Performance
+
+
+  | Metric | Result |
+
+  |---|---:|
+
+  | Original benchmark | 16/16 |
+
+  | Advanced quadratic descent examples | 4/4 |
+
+  | Higher-degree descent examples | 4/4 |
+
+  | Regression tests | 41/41 |
+
+  | Seven unresolved three-cubes problems | 0/7 |
+
+
+  ### Where the frontier is
+
+
+  We''ve formally eliminated several approaches to proving the seven impossible, including
+  fixed modular obstructions, affine polynomial transformations and a class of rational
+  secant transformations.
+
+
+  **The next recommended development is autonomous discovery of nonlinear transformations
+  that preserve integrality through solution-dependent divisibility.**
+
+
+  This remains unimplemented. All seven original problems remain open.
+
+  Earlier observations in this exchange
+
+  p143 · I’ll check the remote repository and the latest proof reports so the status
+  reflects what’s actually merged and verified.'
+access: inspected

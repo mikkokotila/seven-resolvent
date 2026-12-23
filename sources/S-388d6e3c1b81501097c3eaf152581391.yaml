@@ -1,0 +1,10 @@
+id: S-388d6e3c1b81501097c3eaf152581391
+kind: reasoning
+title: Admission check
+uri: null
+date: null
+locator: World.json and canary/global-cubics.index.json
+excerpt: All 26 final audited Canary claim envelopes were admitted once, recorded
+  in evidence files 120-122, linked to the original archive with SHA256, and checked
+  by verify.py.
+access: inspected

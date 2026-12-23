@@ -1,0 +1,13 @@
+id: E-8cac8b91695d536bacd60444e0c0cf20
+kind: external
+summary: The Mycielski construction duplicates vertices, introduces a neighboring
+  copy at each end of old edges and joins the duplicates to an extra vertex. The graph
+  built from a five-cycle is the Grötzsch graph.
+source_ids:
+- S-1df1c34f3b67553c8d07938d43c9a559
+independent: false
+limitations:
+- The formal statement explicitly defines its graph.
+premise_claim_ids: []
+claim_ids:
+- C-c3fcca03c379575c8ebd019af9a92476

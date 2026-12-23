@@ -1,0 +1,12 @@
+id: E-faf72e245a36575c9f499b13a6c80343
+kind: statement
+summary: Results by export, case, status and theorem · [["audit40","114","PROVED","SignedCubes.condition_114"],["audit171","114","PROVED","SignedCubes.condition_114"]]
+source_ids:
+- S-98807c99283057388d5def9d718cd74d
+- S-22cca73208eb5567a1a946816d643b1d
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-47627136d87e562d93b203ad5e9e7167

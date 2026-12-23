@@ -1,0 +1,11 @@
+id: S-7fad1f463dd053bea2d79b33020d170b
+kind: reasoning
+title: Second pairing
+uri: null
+date: null
+locator: global-cubics/primeOnly.py, cg.py, find2.py
+excerpt: The unrestricted equal-norm test masked an extra relation in the Cassels–Guy
+  case. Restricting to matched norm-prime generators reveals a nontrivial relation
+  on the d=6 and d=2 unit coordinates mod 3 and 9 respectively. A universal F3 linear
+  kernel search recovers candidates from primes up to 31.
+access: inspected

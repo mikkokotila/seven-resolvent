@@ -1,0 +1,37 @@
+id: C-11408ae7feba556c99d71c9ca9cdcee4
+class: derived_inference
+statement: The second power benchmark at fbfd8c3 was solved by an earlier exhaustive
+  split. This failed the trace requirement. The degree two and four projection checks
+  passed; the seven family and projection proofs passed fresh replay.
+uncertainty: medium
+evidence_ids:
+- E-aa4de62d935457fc90b03aa0ded45c5c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local tests in work/ScaleSearch/updatedtest9.log and releaseproofs.log.
+    observed: {}
+  outcome:
+    name: Regression and fresh replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The second power benchmark at fbfd8c3 was solved by an earlier exhaustive
+        split. This failed the trace requirement. The degree two and four projection
+        checks passed; the seven family and projection proofs passed fresh replay.
+  provenance:
+    evidence_ids:
+    - E-aa4de62d935457fc90b03aa0ded45c5c
+    source_ids:
+    - S-1854f29ecc38529bba0960acb2dc0a63
+    derivation:
+      kind: calculated
+      method: Checked proof traces and Nanoda exports
+      inputs:
+      - Adynatos PR 28 fbfd8c3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

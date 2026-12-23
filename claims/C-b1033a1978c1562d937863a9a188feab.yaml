@@ -1,0 +1,37 @@
+id: C-b1033a1978c1562d937863a9a188feab
+statement: Milfoil guidance at move 80 — The reported parent proof genuinely uses
+  both sign branches. Modulo 13 already suffices for this control, so an increase
+  in mathematical reach remains unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-91a0ef67cbd75519b1f836861aed37ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 80. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Composition succeeds on the designed control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 80 — The reported parent proof genuinely uses
+        both sign branches. Modulo 13 already suffices for this control, so an increase
+        in mathematical reach remains unestablished.
+  provenance:
+    evidence_ids:
+    - E-91a0ef67cbd75519b1f836861aed37ea
+    source_ids:
+    - S-6387b6881ff25ea1a9af502d425bf6ae
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7a0f513333f53d852fe511f8170deaae2feaf052280fbe45aea4143722cc1879
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

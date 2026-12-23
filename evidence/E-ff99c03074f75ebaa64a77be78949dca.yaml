@@ -1,0 +1,12 @@
+id: E-ff99c03074f75ebaa64a77be78949dca
+kind: statement
+summary: Is there a test involving exact coefficients which preserves universality
+  without seeking solutions?
+source_ids:
+- S-2f4244ebc1345c87b600a08642f909b3
+independent: false
+limitations:
+- Historical response to move 191. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b26ded4a33bf5657b0609396ee937b10

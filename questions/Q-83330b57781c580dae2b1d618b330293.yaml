@@ -1,0 +1,11 @@
+id: Q-83330b57781c580dae2b1d618b330293
+question: Compare the quadratic-divisor control and its near neighbor under disabled,
+  rewrite-only and joint configurations with identical budgets. Inspect checked proof
+  dependencies and residuals in original coordinates. Group verified translations
+  together. Unresolved cases without certified residual differences remain inconclusive.
+claim_ids:
+- C-8faada3dca205a55bf87bf1f1feb76ec
+- C-49ed0dbad3ba5f10b33ad8f130a96798
+- C-b6f02751425c52659aaee54e93bd9f67
+- C-3bde6075870a5d2fbaeb0033a9a3ca7a
+state: open

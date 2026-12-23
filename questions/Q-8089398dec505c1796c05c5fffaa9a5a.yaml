@@ -1,0 +1,22 @@
+id: Q-8089398dec505c1796c05c5fffaa9a5a
+question: Which limitations are proved for a specified method, and what remains undecided
+  about the seven?
+claim_ids:
+- C-40716806cf365472b22aef8e3bba6561
+- C-460365eb29a45fdb995e4417f21912e7
+- C-443d068c6c8850cf89103a253c81f08d
+- C-408233c9e2595fd59ae8e6bc69cf2cec
+- C-22eb52b44f2350b9aa376432faf1dc63
+- C-4295201acb315493962c5edb0d477eff
+- C-eb63f946302f5ea9a7190b15469a2492
+- C-6e0d8e2271ec5192bd51c4f118851aab
+- C-f7649cd2c8975945bbc4d5ee20a9be81
+- C-61801460257c597b8f56c8b535f652fe
+- C-4cf785b1732c56818cea5d843c7f26a4
+- C-c5c7d408e2f453adaa854dd51d6d670b
+- C-c271b305cccd5cd1b212d2eaef5d9296
+- C-71e176edd67a5a66b33aea3563446a14
+- C-bfb92760f91058c19683132239999d7d
+- C-92a9d4ccf34e5bd79cd4477f2d35d873
+- C-3c77db45c14e58c6b7d5cdc1c795c2f3
+state: open

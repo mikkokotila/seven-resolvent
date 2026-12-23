@@ -1,0 +1,9 @@
+id: S-3405208608465687834bcba29e6b4dfa
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/Boundary.nanoda.log, replay.sh
+excerpt: Controls k=3 and k=6 satisfy the nonzero branch with d=1. Nanoda checked
+  all six guard roots and dependencies, 4991 declarations.
+access: inspected

@@ -1,0 +1,16 @@
+id: E-ba541c3f9fa65edf8432674330d0057d
+kind: external
+summary: Section 2 defines clauses, the resolution rule, refutations and maximum clause
+  width.
+source_ids:
+- S-62452540f25550f4ae62a4b02de1b6af
+- S-efd6f9cfbfb65c949e5606a8bf26d304
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The width convention is directly
+  addressable in Section 2 of S-AD, and is reused with S-AD’s family and proof records.
+  It is not a new independent characterization.'
+premise_claim_ids: []
+claim_ids:
+- C-a930a5fe9e64516695236ffd4a4fecf7

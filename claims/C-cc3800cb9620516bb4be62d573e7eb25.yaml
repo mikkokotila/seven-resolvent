@@ -1,0 +1,39 @@
+id: C-cc3800cb9620516bb4be62d573e7eb25
+class: derived_inference
+statement: Standalone conditional 114 passed. After fixing generated proof indentation,
+  the first batch passed Lean and Nanoda with 16 roots and 4330 declarations. For
+  all seven the rational cuts 11/32 and 12/32 are certified on surviving branches.
+  The 25-claim follow-up is pending.
+uncertainty: medium
+evidence_ids:
+- E-20f63fa5f80a5ef0beea02f2e5735b0a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - First normalized batch
+    observed: {}
+  outcome:
+    name: First replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Standalone conditional 114 passed. After fixing generated proof indentation,
+        the first batch passed Lean and Nanoda with 16 roots and 4330 declarations.
+        For all seven the rational cuts 11/32 and 12/32 are certified on surviving
+        branches. The 25-claim follow-up is pending.
+  provenance:
+    evidence_ids:
+    - E-20f63fa5f80a5ef0beea02f2e5735b0a
+    source_ids:
+    - S-722849be1d955b88980c1e4d8b3ff79a
+    derivation:
+      kind: calculated
+      method: Inspected checked type and proof counts
+      inputs:
+      - reductions/verified/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-863a90b7aeec5f95a79a167d90f49901
+statement: Adynatos recorded PROVED for Godel.Boundary 114 ∧ Godel.DenseFailure 114
+  ∧ Godel.ObserverResult 114
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cca6d89a826c536c9cd52c36754be24c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Boundary 114 ∧ Godel.DenseFailure 114
+        ∧ Godel.ObserverResult 114
+  provenance:
+    evidence_ids:
+    - E-cca6d89a826c536c9cd52c36754be24c
+    source_ids:
+    - S-52012761a29d53cea6225c8d09967100
+    - S-a0276c2eff815d73af0686ed6c22967d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d3a7d2600032d75b224524baf520c10476f740ddb94a00c6e6a0f9e285a0be6d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

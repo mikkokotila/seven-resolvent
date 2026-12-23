@@ -1,0 +1,41 @@
+id: C-81a8cd3962e25a5d9a0936df632716b4
+class: derived_inference
+statement: Starting with either Boolean value, the two disequality edges generate
+  respectively 010 and 101. Equality closure returns the starting value in both cases.
+  Disequality closure returns its complement.
+uncertainty: medium
+evidence_ids:
+- E-89ba0d929ab652978718cbcf9e0469ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":2,"multiplier":1,"symbols":2}
+      - controls={"initial":[0,1]}
+      - hypotheses={"disequality_return":{"width":3,"word":7},"equality_return":{"width":3,"word":6},"first_edge_y":{"width":1,"word":1},"open_chain_z":{"width":2,"word":3}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Starting with either Boolean value, the two disequality edges generate
+        respectively 010 and 101. Equality closure returns the starting value in both
+        cases. Disequality closure returns its complement.
+  provenance:
+    evidence_ids:
+    - E-89ba0d929ab652978718cbcf9e0469ee
+    source_ids:
+    - S-d56c3075b85359a6a1b55401a23fcb12
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":2,"multiplier":1,"symbols":2}
+      - controls = {"initial":[0,1]}
+      - hypotheses = {"disequality_return":{"width":3,"word":7},"equality_return":{"width":3,"word":6},"first_edge_y":{"width":1,"word":1},"open_chain_z":{"width":2,"word":3}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

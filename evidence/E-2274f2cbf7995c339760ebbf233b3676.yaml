@@ -1,0 +1,11 @@
+id: E-2274f2cbf7995c339760ebbf233b3676
+kind: statement
+summary: Results by export, case, status and theorem · [["audit58","witness732_neg_0","PROVED","Trial.witness732_neg_0"]]
+source_ids:
+- S-6d5d92ba6b3359b091d1b1bb223df1a4
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c1304d67506e5b2d9d0744091f5537a9

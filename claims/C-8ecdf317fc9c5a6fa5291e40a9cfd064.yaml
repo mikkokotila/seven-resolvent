@@ -1,0 +1,38 @@
+id: C-8ecdf317fc9c5a6fa5291e40a9cfd064
+statement: 'Adynatos recorded UNKNOWN for ∀ x z y : ℤ, y^3 = (x^2+3*z^2+5)^3 + 2*x^2
+  - 2*z^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ecba5e0e79985bb5a3b181c93141288c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_middle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x z y : ℤ, y^3 = (x^2+3*z^2+5)^3 + 2*x^2
+        - 2*z^2 → False'
+  provenance:
+    evidence_ids:
+    - E-ecba5e0e79985bb5a3b181c93141288c
+    source_ids:
+    - S-4574251ff437508e887e38d633a9dbbc
+    - S-57baf6ddbf375fe384b6f3de5b180c77
+    - S-bd9b65e0e5a252d8bd992be220d06a1a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 78c8a9fd52b5de001bb39a737d0876c4c108fe242ae52c5eeb68a280010b3df8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

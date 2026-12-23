@@ -1,0 +1,11 @@
+id: E-027b292b839c52638371af3beba93cc0
+kind: statement
+summary: Results by export, case, status and theorem · [["audit94","window3","PROVED","Checked.window3"]]
+source_ids:
+- S-1c42aca4968b5f90a62a0e71ec3f2cc7
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-666dd6af7ae45803b79deda5323c9258

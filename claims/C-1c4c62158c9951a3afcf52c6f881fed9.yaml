@@ -1,0 +1,33 @@
+id: C-1c4c62158c9951a3afcf52c6f881fed9
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y : ℤ, x^2-34*y^2 = -9 → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0681efec92bc501f8b6e325990edc5c9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_pell
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y : ℤ, x^2-34*y^2 = -9 → False)'
+  provenance:
+    evidence_ids:
+    - E-0681efec92bc501f8b6e325990edc5c9
+    source_ids:
+    - S-99a49193b5d35754bb8abc1a35a94b5d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f961e4f3696f33dc3c94f002efc7ab9665d0aee4f847720f58cde4b4531a3741
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

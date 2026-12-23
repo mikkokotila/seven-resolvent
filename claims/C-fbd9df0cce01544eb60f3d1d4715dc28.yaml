@@ -1,0 +1,41 @@
+id: C-fbd9df0cce01544eb60f3d1d4715dc28
+statement: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 26<h → 0<u → 32*u<12*h →
+  3*u*Q=h^3-(-921) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+  → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+  ∧ 921≤u*n^2) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e7aeb55e674a51f3a9c0fc4799130db5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for neg921
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ h u Q w : ℤ, 26<h → 0<u → 32*u<12*h →
+        3*u*Q=h^3-(-921) → u*(2*h+2*u)≤Q → w^2=(2*h+u)^2+4*Q → 2*h+3*u≤w → 11*h<16*(w-(2*h+u))
+        → (∀ n : ℤ, 6≤|h-3*u*n^2|) → (¬ ∃ n t : ℤ, 0<n ∧ 0≤t ∧ h=3*u*n^2+t ∧ (t+u)^2≤u*n
+        ∧ 921≤u*n^2) → False'
+  provenance:
+    evidence_ids:
+    - E-e7aeb55e674a51f3a9c0fc4799130db5
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-a0656e137ad152c4882f86b796911b92
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 543fa2d55705426cbf192dd9ce05e3af3f5bd243352d38719cd897c58f2aa9cf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

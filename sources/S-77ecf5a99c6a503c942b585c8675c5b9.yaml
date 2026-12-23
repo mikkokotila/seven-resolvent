@@ -1,0 +1,10 @@
+id: S-77ecf5a99c6a503c942b585c8675c5b9
+kind: reasoning
+title: Adynatos research checks
+uri: null
+date: null
+locator: checks/pencil.py, pencil.json, emit_pencil.py, Seven.lean
+excerpt: The tangent search found homogeneous cubic identities and coprime endpoint
+  values for all seven. SymPy supplied polynomial Bezout coefficients for D and X,
+  normalized to integer coefficients.
+access: inspected

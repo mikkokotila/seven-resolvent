@@ -1,0 +1,39 @@
+id: C-42378a5259fa5cb5aba27cf50ba17d7c
+class: derived_inference
+statement: Standalone Lean accepted a validation rule for all finite lists of moduli.
+  The checker generates the propositions directly from the seven exact frozen statements.
+  Each of seven controls has a witness supplied to a separate verification export
+  only.
+uncertainty: medium
+evidence_ids:
+- E-df6c97743b0d5b45896e6fe1fd294e5c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Independent input validation
+    observed: {}
+  outcome:
+    name: Local validation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Standalone Lean accepted a validation rule for all finite lists of moduli.
+        The checker generates the propositions directly from the seven exact frozen
+        statements. Each of seven controls has a witness supplied to a separate verification
+        export only.
+  provenance:
+    evidence_ids:
+    - E-df6c97743b0d5b45896e6fe1fd294e5c
+    source_ids:
+    - S-8102e6fef7ca57d3b65e5ba048ad0d24
+    derivation:
+      kind: calculated
+      method: Compile rule and sample checks
+      inputs:
+      - research/known_cubics/LocalCubes.lean and validate.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

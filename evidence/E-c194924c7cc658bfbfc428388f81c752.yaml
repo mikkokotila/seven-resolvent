@@ -1,0 +1,15 @@
+id: E-c194924c7cc658bfbfc428388f81c752
+kind: derivation
+summary: The verified result for 17,53 and the six further prime parameters is independent
+  confirmation of specific integer exclusions. It makes no claim to a first solution
+  of the mathematical problem and gives no conclusion for the zero-character instances
+  71 and 179.
+source_ids:
+- S-7416e8d4c5d55b08858818c249488a6a
+independent: false
+limitations:
+- No claim that 71 or 179 have integer solutions or that the published proposition
+  is false for either.
+premise_claim_ids: []
+claim_ids:
+- C-0d61baf6ba6452bdb6df412ea2354ae4

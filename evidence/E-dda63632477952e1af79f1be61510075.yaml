@@ -1,0 +1,22 @@
+id: E-dda63632477952e1af79f1be61510075
+kind: external
+summary: Sonn’s complete proof preserves a distinct explicit D10 counterexample construction.
+  It is not a second report of the quadratic-product family and is not pooled with
+  it.
+source_ids:
+- S-661c00a05ebd5843a69336e7d61c61b5
+- S-83d9a0064ebc524480de5da46cd71ece
+- S-209a557c72f857538734860ee1ccdb6b
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. The inspected D10 polynomial and proof
+  are visibly different from the quadratic-product example. However this row does
+  not independently support C09''s monic-equivalence proposition: its construction
+  uses Sonn (2008) and a quintic from Jensen-Ledet-Yui (2002). Independence of the
+  relevant proof ancestry remains unknown rather than being inferred from a different
+  polynomial or URL.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-9e63ffda9f425c7485fb3d0de58c1435

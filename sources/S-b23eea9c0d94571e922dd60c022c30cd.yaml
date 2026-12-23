@@ -1,0 +1,33 @@
+id: S-b23eea9c0d94571e922dd60c022c30cd
+kind: model
+title: The relative basis follows from a quadratic relation
+uri: null
+date: '2026-12-22'
+locator: sha256:b15d2794d8748e515ea9dbc20738fc39952acfa833615bd260ad8beaa6ea350c
+excerpt: 'Construct both cubic subfields inside one degree-nine field. The defining
+  equation of t then gives a short degree argument establishing its relative power
+  basis.
+
+  Gödel · Move 165, 2026-12-22. Preserve e165 and d165 with their complete Resolvent
+  1.5 envelopes by reference to admissions/165.json. Exceptional inverse representatives
+  reportedly compile in isolation. Integrated build pending. Recommend adjoining c
+  over K, defining L inside F and proving L(t)=F by degree divisibility. Actual tower
+  construction remains open. Retain 13 reported engine proofs among 17 frozen targets,
+  with Cassels–Guy and q=17,53,71 unresolved. All seven original denominator-one goals
+  remain UNKNOWN.
+
+  Proposed field construction and degree argument. Each inclusion requires formal
+  certification in the linked tower.
+
+  Take K=ℚ(a), a³=2. The power polynomial X³−2 is separable modulo 5, so the discriminant
+  criterion gives unramifiedness at 5. At any prime above 5, the valuation of 5 is
+  therefore one. Apply Eisenstein to X³−5 and construct F=K(c).
+
+  Set b=ac and define L=ℚ(b) inside F. The existing identity b=w²−w−2 gives L=ℚ(w).
+  Since b³=10, Eisenstein over ℚ gives the cubic degree of L. The tower law supplies
+  [F:L]=3.
+
+  Put E=L(t). Since c=b/a, F=E(a). But a satisfies the monic quadratic (X+1)²−wt over
+  E. Thus [F:E]≤2 and [F:E] divides 3. Consequently E=F, so 1,t,t² form an L-basis.
+  This avoids a separate irreducibility proof for the polynomial of t.'
+access: inspected

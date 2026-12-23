@@ -1,0 +1,36 @@
+id: C-3be359b180d4527fadffc8d4b4429bbb
+statement: 'Adynatos 4f28770 · feat: certify variable discriminants in quadratic norm
+  obstructions (#35)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-69343ad3a9fa53039ecc34523ae7ce55
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 4f28770 · feat: certify variable discriminants in quadratic
+        norm obstructions (#35)'
+  provenance:
+    evidence_ids:
+    - E-69343ad3a9fa53039ecc34523ae7ce55
+    source_ids:
+    - S-9c4000bbbe0f5d989bcc6db1612d4d42
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 4f28770686e4d50a25473f67ba1fc2dea9319671
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

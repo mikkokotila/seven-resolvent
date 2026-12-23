@@ -1,0 +1,12 @@
+id: E-4aba4addf5825ed0bedd4fc7b11e644a
+kind: statement
+summary: Retain the distinction between the verified exclusions and the exact-method
+  limitations. No further work needed for this admission.
+source_ids:
+- S-08754e8cd02b5ab583fc298352a88130
+independent: false
+limitations:
+- Historical response to move 199. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-fbcf3ccf28305ba78840d683fbb2d86b

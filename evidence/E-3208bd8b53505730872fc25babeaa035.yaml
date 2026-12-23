@@ -1,0 +1,17 @@
+id: E-3208bd8b53505730872fc25babeaa035
+kind: derivation
+summary: The affine lift, the local replacement at 3 and the conditional argument
+  have different premises. C25 documents the map substitution. The next Canary correction
+  is unaudited.
+source_ids:
+- S-917c8794e4275b4c9da6a9cb8eec3626
+independent: false
+limitations:
+- The source attribution and the unverified functorial and constancy assumptions are
+  separate from the formal local calculation.
+premise_claim_ids:
+- C-7ca543f46b4656a3a6c17caabd12d5a2
+- C-024823461fd95d76b496e8ee518aa603
+- C-bb231142e1e756419e10de22e838f46a
+claim_ids:
+- C-2951071103e55631972c6cfcccd0017a

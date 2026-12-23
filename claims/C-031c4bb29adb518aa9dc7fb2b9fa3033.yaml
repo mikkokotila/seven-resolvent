@@ -1,0 +1,39 @@
+id: C-031c4bb29adb518aa9dc7fb2b9fa3033
+class: observed_fact
+statement: Canary exported 28 supported Cassels–Guy literature claims. This part contains
+  10 complete scoped envelopes. Partial coverage. Source coverage is partial. No claim
+  supplies the checked affine proof. No claim exceeds the source hypotheses.
+uncertainty: medium
+evidence_ids:
+- E-989bb0db000e585c892fc6df6072abc0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 'Canary RUN-4725a5275a4d4f6095be774c15807fbc part 2 of 3: c11=C11, c12=C12,
+        c13=C13, c14=C14, c15=C15, c16=C16, c17=C17, c18=C18, c19=C19, c20=C20'
+    observed: {}
+  outcome:
+    name: Cassels–Guy source review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary exported 28 supported Cassels–Guy literature claims. This part
+        contains 10 complete scoped envelopes. Partial coverage. Source coverage is
+        partial. No claim supplies the checked affine proof. No claim exceeds the
+        source hypotheses.
+  provenance:
+    evidence_ids:
+    - E-989bb0db000e585c892fc6df6072abc0
+    source_ids:
+    - S-ddffe6f5a59d5eb2bf29b26588522dae
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/cassels.index.json and canary/cassels.original.json.gz
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

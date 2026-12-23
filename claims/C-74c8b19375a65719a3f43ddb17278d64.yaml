@@ -1,0 +1,37 @@
+id: C-74c8b19375a65719a3f43ddb17278d64
+statement: Milfoil guidance at move 194 — Kresch and Tschinkel report an adelic invariant
+  sum of 2/3 over ℚ(ζ₃). Global reciprocity therefore excludes rational projective
+  points independently of the ideal-class argument.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e182c7a4aead565ea10500653ba8ea2d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 194. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · A separate Brauer–Manin argument excludes rational points
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 194 — Kresch and Tschinkel report an adelic invariant
+        sum of 2/3 over ℚ(ζ₃). Global reciprocity therefore excludes rational projective
+        points independently of the ideal-class argument.
+  provenance:
+    evidence_ids:
+    - E-e182c7a4aead565ea10500653ba8ea2d
+    source_ids:
+    - S-a47fedca10075f019682897826bb16ba
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:801f1a3ecb1638f8af59fa309dd1299770e037279277b7762320de883bb9df30
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

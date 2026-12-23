@@ -1,0 +1,16 @@
+id: E-dbb514a24f035772b6e94970ee4d9379
+kind: derivation
+summary: At PR 37 revision be1e17a6a57a56ba12405c5647ca634e65a7a7a4 the expanded control
+  13abc=13(a+b+c)^3+1 was first reduced to two unbounded sign cases. Both were proved.
+  Checked.close_chain ends by applying the two branch proofs to the certified implication
+  and is a proof of the original impossibility over all integers. Lean and Nanoda
+  independently checked each stage with 3677, 2899 and 4830 declarations.
+source_ids:
+- S-4e5a2ecda241570d99c9db15c76cd46d
+independent: false
+limitations:
+- Modulo 13 alone also suffices on this control. This operational validation does
+  not measure new mathematical reach.
+premise_claim_ids: []
+claim_ids:
+- C-23a4ea92c2fe52409408773e8436e461

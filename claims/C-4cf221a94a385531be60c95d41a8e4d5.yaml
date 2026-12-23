@@ -1,0 +1,36 @@
+id: C-4cf221a94a385531be60c95d41a8e4d5
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, 4*x - 2*y = -2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-47207faee4e0542ea4f22cdee90a1221
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for linear_ok
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, 4*x - 2*y = -2 → False'
+  provenance:
+    evidence_ids:
+    - E-47207faee4e0542ea4f22cdee90a1221
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b00f06e49faa8145508f6ee904a38af5f9b38f1c68ed942397b1d4132dbd933a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

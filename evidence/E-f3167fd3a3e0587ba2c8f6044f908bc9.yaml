@@ -1,0 +1,12 @@
+id: E-f3167fd3a3e0587ba2c8f6044f908bc9
+kind: statement
+summary: What failure would still falsely transfer a fixed-prime test to a global
+  claim?
+source_ids:
+- S-cbd0364a277d560ca06c8b4a9da2a486
+independent: false
+limitations:
+- Historical response to move 144. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-001d345555d95fdc8252120481dd486d

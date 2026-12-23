@@ -1,0 +1,36 @@
+id: C-089fc9d16ca956aa9945e4969dd59b8b
+class: derived_inference
+statement: 'Colliot-Thélène and Wittenberg’s (2012) Proposition 3.1 proves Br(X)→Br(U)
+  is an isomorphism for U: x³+y³+z³=a and X: x³+y³+z³=at³ over Q whenever a≠0.'
+uncertainty: medium
+evidence_ids:
+- E-955a1683fa9a5d3fa11e40fd713955af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C12 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Colliot-Thélène and Wittenberg’s (2012) Proposition 3.1 proves Br(X)→Br(U)
+        is an isomorphism for U: x³+y³+z³=a and X: x³+y³+z³=at³ over Q whenever a≠0.'
+  provenance:
+    evidence_ids:
+    - E-955a1683fa9a5d3fa11e40fd713955af
+    source_ids:
+    - S-5c1e5a392bae5357addcaa2c3d425de0
+    - S-c83dc265c05f5794b520622ff51437ba
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C12
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

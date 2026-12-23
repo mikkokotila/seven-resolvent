@@ -1,0 +1,43 @@
+id: C-dee4823a34a55a4b8f2d73f189740c1c
+statement: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField K]\
+  \ [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F] [Algebra\
+  \ L F] (E : Check.Principal.Tower K L F), NumberField.minkowskiNormBound F < (599:ℝ)+1\
+  \ → ∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=2 → ¬Check.Principal.lifts E ⟨5*x,-1,0⟩ (Adynatos.Pure.mul\
+  \ 10 (Adynatos.Pure.sc (-1) ⟨3,-1,0⟩) (Adynatos.Pure.proj y z)) ∨ ¬Check.Principal.covered\
+  \ E 599"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0ddba9a496a650e9afdd4c9814265ad0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeAConditional
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField\
+        \ K] [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F]\
+        \ [Algebra L F] (E : Check.Principal.Tower K L F), NumberField.minkowskiNormBound\
+        \ F < (599:ℝ)+1 → ∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=2 → ¬Check.Principal.lifts\
+        \ E ⟨5*x,-1,0⟩ (Adynatos.Pure.mul 10 (Adynatos.Pure.sc (-1) ⟨3,-1,0⟩) (Adynatos.Pure.proj\
+        \ y z)) ∨ ¬Check.Principal.covered E 599"
+  provenance:
+    evidence_ids:
+    - E-0ddba9a496a650e9afdd4c9814265ad0
+    source_ids:
+    - S-597a2d77fc4a5efb8c58c65955ae76b6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 2d8087442166388d0bda6f9e60e557b38d4688b42040fcb4e47521a7efa3be65
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

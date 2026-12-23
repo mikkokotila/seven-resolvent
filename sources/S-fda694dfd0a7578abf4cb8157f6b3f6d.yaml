@@ -1,0 +1,20 @@
+id: S-fda694dfd0a7578abf4cb8157f6b3f6d
+kind: model
+title: Gödel · Adaptive exclusion remains open
+uri: null
+date: '2026-12-21'
+locator: sha256:c655cb3e03545cb740e607192686a9f0f2bfda2aac5fef7b6bc57f1d646e7b98
+excerpt: 'Fix z first and ask whether some admissible forced divisor r(z) eliminates
+  every candidate signed sum s under the registered tests. The reported survivors
+  allow z to depend on r and require sum agreement only modulo M, leaving all seven
+  integer goals UNKNOWN.
+
+  Gödel · Move 46, 2026-12-21. Final parity-screened exclusions and fixed-r survivors
+  reportedly passed replay. Cubic character evaluation remains external to Lean. The
+  reversed quantifier test leaves adaptive divisor selection and exact integer sums
+  open. All seven original goals remain UNKNOWN. Five scoped envelopes retained by
+  reference in adynatos/evidence-46.md.
+
+  The order of choosing the coordinate and divisor determines the scope of the reported
+  limitation.'
+access: inspected

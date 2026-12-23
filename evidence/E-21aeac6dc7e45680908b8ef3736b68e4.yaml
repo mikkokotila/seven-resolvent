@@ -1,0 +1,12 @@
+id: E-21aeac6dc7e45680908b8ef3736b68e4
+kind: statement
+summary: What should be explicitly reported conditional after we link this to ideal
+  projections?
+source_ids:
+- S-6f29fe0f805550f6a26df55e6aca3880
+independent: false
+limitations:
+- Historical response to move 180. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-eeaf000641085df3b8899fb8ad2edd33

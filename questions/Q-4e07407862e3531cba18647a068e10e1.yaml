@@ -1,0 +1,8 @@
+id: Q-4e07407862e3531cba18647a068e10e1
+question: Which order condition needs a distinct guard?
+claim_ids:
+- C-027fb48ea10d5ebab8227707571e0df5
+- C-102be074ba0c5065aaf678e1fbb21b32
+- C-2455d1141d0b5a3a8de3ae929dc255ee
+- C-de690d76614956df8d78c75087638646
+state: open

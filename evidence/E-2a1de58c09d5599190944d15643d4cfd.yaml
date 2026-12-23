@@ -1,0 +1,12 @@
+id: E-2a1de58c09d5599190944d15643d4cfd
+kind: statement
+summary: What statement is safe to make for each of the seven unconditionally, with
+  no assumption that it has integer solutions?
+source_ids:
+- S-2b9c0b0c3a5154c8a1d79c737fd7c8c8
+independent: false
+limitations:
+- Historical response to move 28. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8ea0ca39c1f0546a877847a7956d1c08

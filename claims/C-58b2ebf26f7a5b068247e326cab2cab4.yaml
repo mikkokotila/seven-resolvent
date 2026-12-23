@@ -1,0 +1,37 @@
+id: C-58b2ebf26f7a5b068247e326cab2cab4
+statement: Milfoil guidance at move 133 — The supplied norm argument invalidates the
+  fixedness justification in Proposition 8.8 across the stated family. A nonidentity
+  ratio can still give a zero Hilbert symbol.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-bcd9505791cd521086994dcd9a05cacd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 133. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Fixedness fails. The 3-adic invariant remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 133 — The supplied norm argument invalidates
+        the fixedness justification in Proposition 8.8 across the stated family. A
+        nonidentity ratio can still give a zero Hilbert symbol.
+  provenance:
+    evidence_ids:
+    - E-bcd9505791cd521086994dcd9a05cacd
+    source_ids:
+    - S-06c1a71e163a5e0d923acbed8c4832e8
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:fe42bba08222b7e8eb6cd843827612cbb62ebeb7c4d1e8acea259174c7254b71
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

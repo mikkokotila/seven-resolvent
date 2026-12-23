@@ -1,0 +1,11 @@
+id: E-66dc4232cf535600a8abb16f59c2822b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit42","sol0","PROVED","Test.solved0"]]
+source_ids:
+- S-6365833d3efd547996554590de357f2d
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-63a45063381a51bab88dbc5681ebb937

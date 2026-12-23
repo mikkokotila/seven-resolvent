@@ -1,0 +1,11 @@
+id: E-a34caa1e6e9f59509b1900ebaccf8273
+kind: statement
+summary: Results by export, case, status and theorem · [["audit49","octic","PROVED","AdynatosClaim_octic"]]
+source_ids:
+- S-47656e828759547d818d520a39762f00
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-522a8813497850efbc2d37c5922dce38

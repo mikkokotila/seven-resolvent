@@ -1,0 +1,13 @@
+id: E-366be721e2365a84818b2e55ca409805
+kind: derivation
+summary: The unrestricted equal-norm character hypothesis is false. At norm 31^3=29791,
+  (25,-23,10) in d=2 has left character 1 and (31,0,0) in d=10 has right character
+  0.
+source_ids:
+- S-c04d6e37a1185fc5a432bd8211d4b7e7
+independent: false
+limitations:
+- Falsifies proposed universal method, no implication for target impossibility
+premise_claim_ids: []
+claim_ids:
+- C-5ac37cb90bda5a22a39d575d363ef9dc

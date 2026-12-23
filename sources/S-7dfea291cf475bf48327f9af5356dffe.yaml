@@ -1,0 +1,13 @@
+id: S-7dfea291cf475bf48327f9af5356dffe
+kind: reasoning
+title: Index-prime coverage and unit transfer
+uri: null
+date: null
+locator: research/known_cubics/compatibility.md and local-norm/NormBasis.lean
+excerpt: We can prove integral saturation of a cubic power basis by testing each possible
+  index prime p with p² dividing its discriminant. Replacing a basis vector with an
+  integral element of denominator d shows d² divides the square of that coordinate
+  numerator times the discriminant. For p in the list, cancel the norm by shifting
+  to an Eisenstein generator. Then use the existing unit character proofs for the
+  full rings of integers, squaring into the smaller order if necessary.
+access: inspected

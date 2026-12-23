@@ -1,0 +1,16 @@
+id: E-20ef69eb10f250d989efa23cf6f6ce59
+kind: derivation
+summary: Lean and Nanoda verified Godel.finiteRun, imitate, abstain, rejectAll and
+  criterion over arbitrary level tests and observed integer coordinates. Matching
+  nonlifting completions for every finite observation imply no sound positive acceptance
+  and existence of a recognizer iff no model lifts. Constant rejection proves the
+  converse.
+source_ids:
+- S-b3df47605c0a54258c0169be861a05e7
+independent: false
+limitations:
+- This equivalence gives no decision procedure and does not apply to arbitrary integer
+  reasoning.
+premise_claim_ids: []
+claim_ids:
+- C-b8bd10e117cc5c5da3194065954e68a2

@@ -1,0 +1,37 @@
+id: C-4b8ac8bcf2d25361a25805b072d70a5b
+statement: Milfoil guidance at move 36 — Require a checked common model satisfying
+  every existing premise and the proposed exact premise together. If preservation
+  cannot be certified, keep the affected proof route open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-8c2af1f470825fefb2887c6cb48d4547
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 36. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · PR 31 reportedly merged with seven integer goals open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 36 — Require a checked common model satisfying
+        every existing premise and the proposed exact premise together. If preservation
+        cannot be certified, keep the affected proof route open.
+  provenance:
+    evidence_ids:
+    - E-8c2af1f470825fefb2887c6cb48d4547
+    source_ids:
+    - S-7912a55cdbf75ab6bc778f0f276be285
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4c2147794416cc35020d94a13300cfea43542c818a311accbfa51eb4f8c279a8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

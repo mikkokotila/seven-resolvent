@@ -1,0 +1,39 @@
+id: C-0ca3b7fb181e57e485d3b264bcb14102
+class: observed_fact
+statement: Development Lean accepts both cancellation theorems packaged as laws on
+  arbitrary pairs, and the generic exclusion using two explicit integer combinations.
+  Application-specific consequences were physically separated from the dependency
+  graph. Clean replays are in flight.
+uncertainty: medium
+evidence_ids:
+- E-905d132f9fcf5d4baa7c7fe72ce2e883
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local development after ef8cfa8
+    observed: {}
+  outcome:
+    name: Arithmetic library
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts both cancellation theorems packaged as laws on
+        arbitrary pairs, and the generic exclusion using two explicit integer combinations.
+        Application-specific consequences were physically separated from the dependency
+        graph. Clean replays are in flight.
+  provenance:
+    evidence_ids:
+    - E-905d132f9fcf5d4baa7c7fe72ce2e883
+    source_ids:
+    - S-e165e8e8061c554e9e6dccf13a91d327
+    derivation:
+      kind: calculated
+      method: Compile with Lean and inspect imports
+      inputs:
+      - lean/PairLaw.lean and research/known_cubics/PairTen.lean, PairSix.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,9 @@
+id: Q-27fccafaf9925b86980357c8289ebb6f
+question: Distinguish a fresh proof replay, use of a search rule, and failure of a
+  search.
+claim_ids:
+- C-3bcc11a418b45e2991fb8b56aff6d6bc
+- C-3e38a32d5b7858be90908a7a87a3b796
+- C-35d419b5cac95f3296690713e8142e1f
+- C-4295201acb315493962c5edb0d477eff
+state: open

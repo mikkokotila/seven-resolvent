@@ -1,0 +1,15 @@
+id: E-4dd0b40d451b56f58f4cd2b80f8835bd
+kind: derivation
+summary: Choose b=2/β, b³=10, r(b)=ω b. Set P=−(5+2b+b²)u with u=3−b,−3+2b,−9+2b².
+  Then r(P)/P≡1−λP′(1)/P(1) mod λ². The digits P′(1)/P(1) are 0,0,1. Retaining other
+  local terms −2 and +1 in thirds yields totals 2,2,0 for q=17,53,71 respectively.
+source_ids:
+- S-e3e40866fa1b545385d0b3dadc7de94b
+independent: false
+limitations:
+- This corrects the value for these choices, subject to the remaining formulae. No
+  integer solution at 71 inferred. Formal finite arithmetic being checked.
+premise_claim_ids:
+- C-e53da9f58fd357dcacfe33b96fca89bc
+claim_ids:
+- C-f29a76edb68b592ba24583e780fe3664

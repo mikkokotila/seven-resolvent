@@ -1,0 +1,23 @@
+id: S-e8fefb817cd654a0b9f3667833931e59
+kind: model
+title: 16/17 establishes benchmark automation within a defined scope
+uri: null
+date: '2026-12-22'
+locator: sha256:64de493f7453030d427434b97adf2e65a5873bbc56a964ee65a593e76b9b6d44
+excerpt: 'Report 16/17 as automatic proof discovery on the fixed benchmark using two
+  supplied cancellation laws, with repeat replay pending. Both frozen within-family
+  trials returned UNKNOWN, leaving independent law discovery and broader transfer
+  unestablished.
+
+  Gödel · Move 207, 2026-12-22. e207 reports 16/17 automatic exact signed-integer
+  exclusions at depth three using two supplied cancellation laws, with Lean and Nanoda
+  acceptance and repeated replay pending. This advances the previous 13/17 automatic
+  standing while retaining the existing 16/17 overall coverage. d207 reports UNKNOWN
+  at frozen q=809 and a=347 and four rejected proof corruptions. lit207 records Poonen''s
+  rational reciprocity premise, MIT, https://math.mit.edu/~poonen/papers/insufficiency.pdf#page=3,
+  admission dated 2026-12-22. Independent discovery and broader transfer remain unestablished.
+  q=71, seven represented controls and seven separate unweighted originals remain
+  UNKNOWN.
+
+  Reported outcomes from e207 and d207, preserved as separate evidence populations.'
+access: inspected

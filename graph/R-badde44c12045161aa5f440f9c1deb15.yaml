@@ -1,0 +1,12 @@
+id: R-badde44c12045161aa5f440f9c1deb15
+from: C-4cf785b1732c56818cea5d843c7f26a4
+to: C-a8a6e5323de9577ebe4387c463b71e40
+reason: The recorded second signed branch supplies this component of the result for
+  114. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-312edbf4a29556ac95baa15d7cf1996a
+- E-7427e5e2be205c82a970d648f997e070
+state: active

@@ -1,0 +1,12 @@
+id: R-7448667ddaad575484159c2eabf70b72
+from: C-10bbaf16dc9952a99c89c0d8d8724711
+to: C-6ebcf33447d75333b333d90a927f18e9
+type: dependency
+spec: structural:strong:outward
+reason: C19 is needed for the explicit mathematical inference in C26. The source identifies
+  Q_p(zeta_p)/Q_p as tamely ramified of degree p-1. At p=3 that degree is 2, which
+  cannot divide 3 in a field tower, so a cubic extension of Q_3 cannot contain zeta_3.
+uncertainty: medium
+evidence_ids:
+- E-b44a0985d3425d22b4b4676c10fec69a
+state: active

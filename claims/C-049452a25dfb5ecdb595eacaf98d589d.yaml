@@ -1,0 +1,37 @@
+id: C-049452a25dfb5ecdb595eacaf98d589d
+class: observed_fact
+statement: Tseitin (1968, printed p. 236) makes preservation of satisfiability at
+  every augmentation the invariant that justifies concluding contradiction when a
+  finite clause derivation reaches the empty disjunction.
+uncertainty: medium
+evidence_ids:
+- E-9b39e7bbecdc5a8dadf7453b149d08d2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Tseitin (1968, printed p. 236) makes preservation of satisfiability at
+        every augmentation the invariant that justifies concluding contradiction when
+        a finite clause derivation reaches the empty disjunction.
+  provenance:
+    evidence_ids:
+    - E-9b39e7bbecdc5a8dadf7453b149d08d2
+    source_ids:
+    - S-e069f495ef475ef595f3c03faa2a30ce
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

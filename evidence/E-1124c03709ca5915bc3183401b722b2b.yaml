@@ -1,0 +1,11 @@
+id: E-1124c03709ca5915bc3183401b722b2b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit102","surfaceSecond","PROVED","Check.imageSurfacesecond"]]
+source_ids:
+- S-7b16da19e55c576abffcf209da07af3a
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-38f65ded241d5f0c806b834e9af3d1d8

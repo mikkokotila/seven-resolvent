@@ -1,0 +1,39 @@
+id: C-fd1014cba31959518338b71a15468770
+class: observed_fact
+statement: PR 44 (3526c02, mikkokotila) proposes the local norm and ideal projection
+  certificates. The initial 14-statement export and clean replay succeeded in Lean
+  and Nanoda (66874 declarations). A fresh run using the final explicit prime proof
+  is pending.
+uncertainty: medium
+evidence_ids:
+- E-5e8fa91d7d6a5bcdafda8b76ad22f77a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Auxiliary theorems only; 17,53 conditional, 71 character vanishes.
+    observed: {}
+  outcome:
+    name: Initial replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 44 (3526c02, mikkokotila) proposes the local norm and ideal projection
+        certificates. The initial 14-statement export and clean replay succeeded in
+        Lean and Nanoda (66874 declarations). A fresh run using the final explicit
+        prime proof is pending.
+  provenance:
+    evidence_ids:
+    - E-5e8fa91d7d6a5bcdafda8b76ad22f77a
+    source_ids:
+    - S-e819cfa50c0a52ecb4d6345ae8f16413
+    derivation:
+      kind: calculated
+      method: Recheck archive and read status
+      inputs:
+      - local-norm/bundle/audit.json, bundle.rechecked
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

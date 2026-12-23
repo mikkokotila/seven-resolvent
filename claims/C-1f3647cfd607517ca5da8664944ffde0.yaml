@@ -1,0 +1,36 @@
+id: C-1f3647cfd607517ca5da8664944ffde0
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-4) + 1*a^3 + 1*b^3 + 1*c^3
+  = 0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-aeff0822de1b578391e5960e0cb3162e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for exclude_k4
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-4) + 1*a^3 + 1*b^3 + 1*c^3
+        = 0 → False'
+  provenance:
+    evidence_ids:
+    - E-aeff0822de1b578391e5960e0cb3162e
+    source_ids:
+    - S-1bd3df5ae6c15e2fae57572f85a9b184
+    - S-7a015488f7815c3d8fa5cb53643cb035
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1d81251102ed5a0cf6dfbc69196440d32aca48c87d1c99011ecf6974ab77d9b9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

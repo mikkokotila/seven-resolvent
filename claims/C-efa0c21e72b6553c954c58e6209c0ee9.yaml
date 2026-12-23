@@ -1,0 +1,37 @@
+id: C-efa0c21e72b6553c954c58e6209c0ee9
+statement: Milfoil guidance at move 77 — C3 supplies the decisive limitation. A positive
+  rational point of the reduced equation requires reconstruction satisfying the original
+  cuboid equations. C4 reports a sign error in that reconstruction.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ce895bd1eaae5a9894aabee5b26bd8d8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 77. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · A reduced point alone cannot certify a cuboid
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 77 — C3 supplies the decisive limitation. A positive
+        rational point of the reduced equation requires reconstruction satisfying
+        the original cuboid equations. C4 reports a sign error in that reconstruction.
+  provenance:
+    evidence_ids:
+    - E-ce895bd1eaae5a9894aabee5b26bd8d8
+    source_ids:
+    - S-9050c533d07b570585e370a3a068638f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2468a835618cabf4df2aa12f7f635eac8472bdbb5f85e0f8604f488bcb29b39c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

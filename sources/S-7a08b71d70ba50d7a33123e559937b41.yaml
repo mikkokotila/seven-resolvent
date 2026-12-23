@@ -1,0 +1,79 @@
+id: S-7a08b71d70ba50d7a33123e559937b41
+kind: conversation
+title: Adynatos research history · a8
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T16:07:45.713Z / a8
+excerpt: 'Assistant report a8
+
+  **All seven remain open. Adynatos made substantive progress.**
+
+
+  - Proved all seven fixed pair sums from the previous pilot impossible, regardless
+  of the third base’s size.
+
+  - Eliminated 546 of 588 candidate pair sums tested.
+
+  - For 114, proved that every pair sum must have absolute value of at least 125.
+
+  - Established a new restriction covering unbounded pair sums under explicit arithmetic
+  conditions.
+
+
+  **Adynatos remains general-purpose.** The cube-specific mathematics lives outside
+  the engine. The same proof machinery successfully handled unrelated fifth-power,
+  seventh-power and finite-state problems.
+
+
+  All finite certificates passed verification. The remaining challenge is eliminating
+  the nontrivial order-three ideal classes and exceptional cases.
+
+
+  [Results] · [Proofs] · [Executable engine and evidence]
+
+  Earlier observations in this exchange
+
+  p35 · I’ll check the workspace instructions first, then test whether the exact square
+  condition gives a proof that covers all possible bases for any of the seven targets.
+
+  p36 · I’ll keep the engine independent of the seven cases. The cube equations will
+  be inputs, and I’ll test the same proof rules on unrelated problems. Adynatos will
+  return “unknown” whenever it can’t prove full coverage.
+
+  p37 · I found a way to turn some unbounded square questions into a finite set of
+  proof obligations. The general rule applies to equations of the form \(a y^2+b=c
+  x^n\). I’ll test whether it can rule out entire values of \(x+y\) from the pilot,
+  with no bound on the third cube.
+
+  p38 · The first reduction worked for \(k=114\) with \(x+y=-5\). It turns the unbounded
+  square condition into a polynomial equation with a linear factor. I’ll check every
+  resulting divisor case and run the same process on the other targets.
+
+  p39 · The first pass excluded all seven fixed pair sums used in the pilot’s strongest
+  examples, for every integer value of the third base. That’s seven individual branches.
+  I’m now testing a symbolic argument that lets the pair sum vary without a size bound.
+
+  p40 · The symbolic argument ruled out one whole class of solutions for all seven
+  targets, with no bound on the pair sum. Other classes remain possible. I’ll now
+  check the arithmetic independently and test that the engine leaves known solvable
+  cases open.
+
+  p41 · The verifier confirmed the seven exclusions and the unbounded symbolic result.
+  For 114, only \(x+y=1\) remains among pair sums of absolute value at most 100. I’ll
+  try a second general reduction for the opposite sign of the constant term, which
+  the first rule leaves open.
+
+  p42 · For 114, Adynatos now rules out every pair sum from −124 through 124, regardless
+  of how large the bases are. The first unresolved sum is −125. Across all seven targets,
+  the verifier confirmed 546 of 588 exclusions tested after the initial modulo 3 filter.
+
+  p43 · The same engine handled a finite-state reachability problem and unrelated
+  fifth- and seventh-power equations. It also kept all 448 known solutions open and
+  rejected six altered certificates. I’m rebuilding the evidence from a clean copy
+  before reporting the results.
+
+  p44 · The clean rebuild reproduced both proof files byte for byte. I’m packaging
+  the general engine separately from the cube inputs, with the exact assumptions behind
+  the unbounded result and a list of the 42 pair-sum cases still open in the tested
+  interval.'
+access: inspected

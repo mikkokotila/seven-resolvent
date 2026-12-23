@@ -1,0 +1,37 @@
+id: C-b26ded4a33bf5657b0609396ee937b10
+statement: Milfoil guidance at move 191 — Yes. Certify the exact image of the coordinate
+  transformation over all signed integers before imposing norm equality. This preserves
+  universal coverage without seeking solutions.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ff99c03074f75ebaa64a77be78949dca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 191. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Test the exact coefficient image before norm equality
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 191 — Yes. Certify the exact image of the coordinate
+        transformation over all signed integers before imposing norm equality. This
+        preserves universal coverage without seeking solutions.
+  provenance:
+    evidence_ids:
+    - E-ff99c03074f75ebaa64a77be78949dca
+    source_ids:
+    - S-2f4244ebc1345c87b600a08642f909b3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c2385a48f8f1f97cc9b1f657943b4a99c8e6f47213351a852772581b8f62bd30
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

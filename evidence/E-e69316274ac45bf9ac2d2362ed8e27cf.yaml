@@ -1,0 +1,14 @@
+id: E-e69316274ac45bf9ac2d2362ed8e27cf
+kind: derivation
+summary: Automatic depth 3 delivered 16 of 17 exact integer target proofs, 76952 declarations,
+  Lean and Nanoda PASS, all statements identical to inputs. The seventh weighted claim
+  at 71 and all seven represented controls remain UNKNOWN. No prior application modules
+  or earlier reductions in imported laws.
+source_ids:
+- S-5cd971a269695e078c8dfda26a7333fb
+independent: false
+limitations:
+- Two supplied general cancellation laws. Separate repeated replay in progress.
+premise_claim_ids: []
+claim_ids:
+- C-635f7c3d36505ba9949d63d246e3039f

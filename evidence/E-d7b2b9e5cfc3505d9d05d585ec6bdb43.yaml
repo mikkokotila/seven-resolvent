@@ -1,0 +1,16 @@
+id: E-d7b2b9e5cfc3505d9d05d585ec6bdb43
+kind: external
+summary: Section 3 reports the k=3 search found no solutions beyond the known single-digit
+  solutions when the minimum absolute coordinate was at most 10^16. This is the endpoint
+  and domain of a completed search, not an unbounded nonexistence result.
+source_ids:
+- S-50e6796a2c305a24a63941e4f4feb67e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The k=3 search is the same
+  earlier computation repeated in E7, not a separately observed null result.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

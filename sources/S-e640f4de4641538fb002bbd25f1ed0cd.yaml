@@ -1,0 +1,10 @@
+id: S-e640f4de4641538fb002bbd25f1ed0cd
+kind: reasoning
+title: Guards
+uri: null
+date: null
+locator: local-norm/Mock.lean
+excerpt: Lean proved that form(0,0,3;1,1,0)=4 is a unit at 3 with square not 1 mod
+  9, that the index test fails for cube root of 10, and that a nonzero order two value
+  can double to zero.
+access: inspected

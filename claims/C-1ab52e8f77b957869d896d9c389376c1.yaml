@@ -1,0 +1,42 @@
+id: C-1ab52e8f77b957869d896d9c389376c1
+class: observed_fact
+statement: For finite Boolean conjunctive normal form formulas with input width at
+  most k, Atserias and Dalmau’s manuscript dated 2005-09-02 characterizes existence
+  of a width-at-most-k resolution refutation exactly by Spoiler winning the Boolean
+  existential game with k+1 pebbles.
+uncertainty: medium
+evidence_ids:
+- E-5e58b18fafa75fd8af90a3c638b1e9fe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C06 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For finite Boolean conjunctive normal form formulas with input width at
+        most k, Atserias and Dalmau’s manuscript dated 2005-09-02 characterizes existence
+        of a width-at-most-k resolution refutation exactly by Spoiler winning the
+        Boolean existential game with k+1 pebbles.
+  provenance:
+    evidence_ids:
+    - E-5e58b18fafa75fd8af90a3c638b1e9fe
+    source_ids:
+    - S-f3fce47ff6bb54128ee7ced9c3a2a8e1
+    - S-49e88a8e976357dca9875c1004048f2d
+    - S-fedcecfc15be5ec088ad4d82cabb5f46
+    - S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C06
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

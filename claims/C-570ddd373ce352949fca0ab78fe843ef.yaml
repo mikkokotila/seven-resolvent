@@ -1,0 +1,38 @@
+id: C-570ddd373ce352949fca0ab78fe843ef
+class: derived_inference
+statement: All nine uniform progressions and instances passed Lean and Nanoda, with
+  18127 exported declarations rechecked. The seven equations remain UNKNOWN. The 1373
+  leaves count applies to the seven only. Controls 3 and 6 have separate plans.
+uncertainty: medium
+evidence_ids:
+- E-886cead3018e5a828f73efe1505ee3ef
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Initial plans archive.
+    observed: {}
+  outcome:
+    name: First unbounded replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All nine uniform progressions and instances passed Lean and Nanoda, with
+        18127 exported declarations rechecked. The seven equations remain UNKNOWN.
+        The 1373 leaves count applies to the seven only. Controls 3 and 6 have separate
+        plans.
+  provenance:
+    evidence_ids:
+    - E-886cead3018e5a828f73efe1505ee3ef
+    source_ids:
+    - S-dc33413fb19a513aa54b2ca6a8a648d8
+    derivation:
+      kind: calculated
+      method: Lean and independent Nanoda recheck
+      inputs:
+      - offsets/plans/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-4d9b2f4ea6b15e889e566bf1dc6359bc
+class: derived_inference
+statement: The tangent search found homogeneous cubic identities and coprime endpoint
+  values for all seven. SymPy supplied polynomial Bezout coefficients for D and X,
+  normalized to integer coefficients.
+uncertainty: medium
+evidence_ids:
+- E-fce48f1059ff514bb32038607ce479a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integer polynomial proposals for X³+Y³+Z³=kD³. Lean checks the identities
+        independently of the search.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The tangent search found homogeneous cubic identities and coprime endpoint
+        values for all seven. SymPy supplied polynomial Bezout coefficients for D
+        and X, normalized to integer coefficients.
+  provenance:
+    evidence_ids:
+    - E-fce48f1059ff514bb32038607ce479a7
+    source_ids:
+    - S-77ecf5a99c6a503c942b585c8675c5b9
+    derivation:
+      kind: calculated
+      method: Local search with exact arithmetic, independently checked certificates
+      inputs:
+      - checks/pencil.py, pencil.json, emit_pencil.py, Seven.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

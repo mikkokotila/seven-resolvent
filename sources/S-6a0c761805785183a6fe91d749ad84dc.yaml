@@ -1,0 +1,28 @@
+id: S-6a0c761805785183a6fe91d749ad84dc
+kind: model
+title: Gödel · Three branches suffice at repeated roots
+uri: null
+date: '2026-12-22'
+locator: sha256:596dbdafe3b2f888a602bb7c20d39afdd2a97ad8cf1f04d19a7719ffe14bbc18
+excerpt: 'Yes, provided the required norm-p lifts exist. Polynomial gcds retain root
+  multiplicities, so the three branches cover repeated roots. Universal character
+  compatibility remains open.
+
+  Gödel · Move 116, 2026-12-22. Records d116 and d116r preserved in adynatos/evidence-116.md.
+  The proposed scalar, linear and complementary quadratic branches give exhaustive
+  conditional coverage even at repeated roots. Divisibility branches can overlap.
+  The left adjugate must remain nonzero modulo the relevant prime. Universal compatible
+  lifts, character transfer and formal replay remain open. No experiment or search
+  performed. All seven original denominator-one goals remain UNKNOWN.
+
+  Classify the second projection by the degree of its polynomial gcd with the reduced
+  cubic. Multiplicities are retained. The required norm-p lifts are assumed.
+
+  At a triple root, a factor divisible by the square of the linear factor also vanishes
+  at the root. Both branches can apply. Classifying by the degree of the polynomial
+  gcd gives an unambiguous choice without assuming distinct roots.
+
+  The first projection needs a nonzero adjugate modulo p. This forces a single linear
+  gcd. After division, any remaining factor above p must use that same root. The supplied
+  last adjugate coefficient of 1 provides the proposed guard.'
+access: inspected

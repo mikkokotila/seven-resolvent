@@ -1,0 +1,11 @@
+id: E-db2f3dc1105f5b6ab9e3e1473422b115
+kind: statement
+summary: Which order condition needs a distinct guard?
+source_ids:
+- S-069ff2bfd5c15a73980882fb8a1bcc4e
+independent: false
+limitations:
+- Historical response to move 149. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-2455d1141d0b5a3a8de3ae929dc255ee

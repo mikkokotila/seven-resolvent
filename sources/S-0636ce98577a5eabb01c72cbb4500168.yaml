@@ -1,0 +1,11 @@
+id: S-0636ce98577a5eabb01c72cbb4500168
+kind: reasoning
+title: Application to all seven
+uri: null
+date: null
+locator: refutation/verified/Limit.lean, LocalSeven.lean and Case18.lean through Case24.lean
+excerpt: Checked.limit114, limit390, limit627, limit633, limit732, limit921 and limit975
+  now prove for all bounds and all finite lists of valid fixed-modulus projection
+  certificates that arbitrarily large positive totals survive together. Each uses
+  the earlier ThreeCubes.Passes theorem and the actual Product.projection checker.
+access: inspected

@@ -1,0 +1,41 @@
+id: C-1c1bf9dec69157679cc9a3f02fe88606
+class: derived_inference
+statement: Vorobev’s 1962 theorem, as restated in Atserias and Kolaitis (2020, Theorem
+  5), characterizes finite schemas on which every pairwise consistent family of finitely
+  supported probability distributions admits an exact global marginal extension by
+  Vorobev regularity.
+uncertainty: medium
+evidence_ids:
+- E-2952e18ae0de5ee4b5ad0db50a9e1b27
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C01 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C01
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Vorobev’s 1962 theorem, as restated in Atserias and Kolaitis (2020, Theorem
+        5), characterizes finite schemas on which every pairwise consistent family
+        of finitely supported probability distributions admits an exact global marginal
+        extension by Vorobev regularity.
+  provenance:
+    evidence_ids:
+    - E-2952e18ae0de5ee4b5ad0db50a9e1b27
+    source_ids:
+    - S-a60c21ac1d205f0fabcd42062179ba54
+    - S-c51f54c82cd555eb8869081097e80498
+    - S-8478db3663f65a99ae5c3cd35ad741b0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C01
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

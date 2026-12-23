@@ -1,0 +1,11 @@
+id: R-eef312cfa0c0552ba38e7b0d234bde7f
+from: C-8fb3093bf50e52b98f05ad7f5079ac5a
+to: C-29333502832f5a209de13006f8aea777
+type: dependency
+spec: structural:strong:outward
+reason: The invariant at the prime above 3 supplies the nonzero term in the global
+  sum. The source also accounts for good-reduction and complex places.
+uncertainty: medium
+evidence_ids:
+- E-6d5832a18373552d907c6e1a80d30062
+state: active

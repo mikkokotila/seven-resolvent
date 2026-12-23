@@ -1,0 +1,12 @@
+id: S-06994f5d5255554fb2606890274bcf78
+kind: reasoning
+title: Current evidence baseline
+uri: null
+date: null
+locator: global-cubics/ideals/pr43-confirmed.json; global-cubics/replay-archive.log;
+  research/known_cubics/compatibility.md
+excerpt: Remote and local main match 21056c6. PR 43 remained merged ten minutes later.
+  Saved archive shows the same 13 proved at both depths. For a route to two actual
+  new proofs the outstanding requirements include certifying principal ideal vanishing
+  from local norm characters.
+access: inspected

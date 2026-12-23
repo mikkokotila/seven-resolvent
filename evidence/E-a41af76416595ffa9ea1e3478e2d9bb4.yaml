@@ -1,0 +1,11 @@
+id: E-a41af76416595ffa9ea1e3478e2d9bb4
+kind: statement
+summary: Results by export, case, status and theorem · [["audit102","independent","PROVED","Check.independentImages"]]
+source_ids:
+- S-7b16da19e55c576abffcf209da07af3a
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-78964cea85845acaaa121bb253e00fd9

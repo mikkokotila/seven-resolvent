@@ -1,0 +1,12 @@
+id: E-003c09c8253657209147f80b24d72bf8
+kind: statement
+summary: Canary review retrieved 25 leads then failed at the provider gate. Its separate
+  full-paper ask workflow was launched.
+source_ids:
+- S-5038fe3c694257069c43e0c0d876d053
+independent: false
+limitations:
+- No review conclusion yet.
+premise_claim_ids: []
+claim_ids:
+- C-0abe4ec1d2c45f199ad89f4f57b442ad

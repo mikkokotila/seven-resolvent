@@ -1,0 +1,21 @@
+id: S-069ff2bfd5c15a73980882fb8a1bcc4e
+kind: model
+title: The unsquared generator needs its own order guard
+uri: null
+date: '2026-12-22'
+locator: sha256:32ff4352b754fa91d67fe0953568b3656a50e7318eb9c098deabbc6c949eff13
+excerpt: 'For b³=10, require a norm-p associate in ℤ[b] that generates the contracted
+  prime and vanishes at the prescribed root. The reported unit-square theorem alone
+  leaves this existence obligation open.
+
+  Gödel · Move 149, 2026-12-22. Preserve e149 and d149 through admissions/149.json.
+  Joint lifting reportedly compiles conditionally, with p>5 handled by the general
+  theorem and p=2 by the finite check. The distinct outstanding order guard is existence
+  of an admissible unsquared generator of the contracted prime in ℤ[∛10]. Tower, size,
+  class witnesses, both generator existence proofs, integration and Nanoda replay
+  remain pending. Retain 13 reported engine proofs among 17 frozen targets, q=71 as
+  the obstruction control and all seven original denominator-one goals as UNKNOWN.
+
+  The proposed generator construction requires separate certificates for principality,
+  order membership and the prescribed contraction.'
+access: inspected

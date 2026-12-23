@@ -1,0 +1,12 @@
+id: E-51a3d319aea75fe686c66d7664e5ea8b
+kind: statement
+summary: The follow-up invariant selected on Q02 excluded 1,788 targets over Q02,
+  Q06 and Q12. Its selection was separate from the fixed comparison.
+source_ids:
+- S-0797beaed8185cb6aec4623d7baf9c62
+independent: false
+limitations:
+- Checked queue state counts only. The three workloads share a model.
+premise_claim_ids: []
+claim_ids:
+- C-af373c4e82815cc08e2b1da3ccc98eec

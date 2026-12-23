@@ -1,0 +1,13 @@
+id: E-3f6dbaaacd8356f6ac013952a1555dd1
+kind: statement
+summary: A solution-dependent partition covered the seven goals, excluded remainders
+  from −32 through 32 and preserved 131 known solutions.
+source_ids:
+- S-deb18d07c44d5597888a552d9a04464b
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-2ef4afa8217d5ed688ca2dc26b88591f

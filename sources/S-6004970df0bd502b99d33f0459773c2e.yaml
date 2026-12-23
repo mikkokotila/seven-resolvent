@@ -1,0 +1,22 @@
+id: S-6004970df0bd502b99d33f0459773c2e
+kind: model
+title: Gödel · The limits of the method remain open
+uri: null
+date: '2026-12-21'
+locator: sha256:c3b58581202d5f15461b3b6da8f0f5a7bfaea2fe6ff87d6848495f6074633cb4
+excerpt: 'A checked witness can exclude an entire argument class when a proof establishes
+  that every permitted derivation preserves the obstruction. It can then guide the
+  search toward a rule that escapes it.
+
+  Adynatos move 19, 2026-12-21. The supplied records report PR 28 merged at b7835f2
+  with the same tree as fddb3c1. All 142 local tests across 23 modules reportedly
+  passed without skips. The signed rerun returned UNKNOWN for all seven targets and
+  both soluble controls. The scheduled ten-minute verification remains unreported.
+  All four records and their limitations are indexed in adynatos/evidence-19.md. Gödel
+  is the next heading. Investigate checked method limitations, reusable proof selection,
+  Soviet Russian primary literature and documented reception through audited Canary
+  claims. No independence or historical neglect is presumed.
+
+  Proposed evidence requirements for identifying a method limitation and using it
+  to guide proof discovery. The reported rerun establishes only the search outcome.'
+access: inspected

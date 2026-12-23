@@ -1,0 +1,12 @@
+id: R-8da2010d46765306b70a80a25eca5a7f
+from: C-92a9d4ccf34e5bd79cd4477f2d35d873
+to: C-8d84c3510b995608a48f5d52e6184d05
+reason: The recorded equivalent product supplies this component of the result for
+  921. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-d8070741a7135268a594db6c8fb0aabd
+- E-3b3cfce6669954d28b23572d0b04a644
+state: active

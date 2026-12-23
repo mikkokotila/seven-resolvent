@@ -1,0 +1,11 @@
+id: E-a1d20c214bb656b5bcf808a6065b5472
+kind: derivation
+summary: Lean 4.37 and Nanoda · controls
+source_ids:
+- S-bb42de41d7765c37914358431966fe53
+independent: false
+limitations:
+- No classification of other coefficients.
+premise_claim_ids: []
+claim_ids:
+- C-789b4e990f315beb963c23d3c207032f

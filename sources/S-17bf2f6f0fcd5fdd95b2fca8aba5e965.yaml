@@ -1,0 +1,10 @@
+id: S-17bf2f6f0fcd5fdd95b2fca8aba5e965
+kind: reasoning
+title: Coupled ablation
+uri: null
+date: null
+locator: coupled/with/audit.json and coupled/without/audit.json
+excerpt: Matched depth three tests on ten claims with only the new detector toggled
+  closed three without and six with. Both rechecked, including variable and quartic
+  only with the new detector. Four represented controls remained open.
+access: inspected

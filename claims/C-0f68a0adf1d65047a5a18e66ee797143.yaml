@@ -1,0 +1,38 @@
+id: C-0f68a0adf1d65047a5a18e66ee797143
+statement: Milfoil guidance at move 104 — The frozen search demonstrated selective
+  coverage. It produced no intermediate proposal or refutation for any of the seven
+  locally compatible weighted affine cases, leaving general discovery unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-5a7907ff27fa5842a818ee6d185f71b7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 104. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Eight verified closures among 17 known impossibilities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 104 — The frozen search demonstrated selective
+        coverage. It produced no intermediate proposal or refutation for any of the
+        seven locally compatible weighted affine cases, leaving general discovery
+        unestablished.
+  provenance:
+    evidence_ids:
+    - E-5a7907ff27fa5842a818ee6d185f71b7
+    source_ids:
+    - S-3b24c18af017557ca85ae621e0281242
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:e241913cfc6ad5006846bee5c11ff87b6b2369cd2290d7e67da3dcd9e4c979b4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

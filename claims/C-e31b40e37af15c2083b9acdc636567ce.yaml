@@ -1,0 +1,37 @@
+id: C-e31b40e37af15c2083b9acdc636567ce
+statement: Milfoil guidance at move 175 — The full-ring filtration could bypass suborder
+  descent. The main remaining risk is proving that both projected characters respect
+  reduction modulo 9 on the same integral element.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-90c96627118f5e9892db66b61eed99fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 175. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The ideal index route leaves character descent as the main risk
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 175 — The full-ring filtration could bypass suborder
+        descent. The main remaining risk is proving that both projected characters
+        respect reduction modulo 9 on the same integral element.
+  provenance:
+    evidence_ids:
+    - E-90c96627118f5e9892db66b61eed99fd
+    source_ids:
+    - S-5d50baffea6e5f92b9838cc472f4d226
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f230473f33b723ec30a1867514d65123600b2b326ff456359e5a57dfd6a0bffe
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

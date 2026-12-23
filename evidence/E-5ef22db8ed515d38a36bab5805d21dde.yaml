@@ -1,0 +1,13 @@
+id: E-5ef22db8ed515d38a36bab5805d21dde
+kind: derivation
+summary: Lean proved that form(0,0,3;1,1,0)=4 is a unit at 3 with square not 1 mod
+  9, that the index test fails for cube root of 10, and that a nonzero order two value
+  can double to zero.
+source_ids:
+- S-e640f4de4641538fb002bbd25f1ed0cd
+independent: false
+limitations:
+- Does not preclude stronger distinct arguments.
+premise_claim_ids: []
+claim_ids:
+- C-9f430c2dbf5054bda5fabe72020bb45f

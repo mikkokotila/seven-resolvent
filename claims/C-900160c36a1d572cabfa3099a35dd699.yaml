@@ -1,0 +1,36 @@
+id: C-900160c36a1d572cabfa3099a35dd699
+class: derived_inference
+statement: Cassels’s congruence, as reported by Colliot-Thélène and Wittenberg (2012),
+  requires x≡y≡z mod 9 for every integer solution of x³+y³+z³=3.
+uncertainty: medium
+evidence_ids:
+- E-8f4a01caac2452ec9d2a0202cc7a181b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C16 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cassels’s congruence, as reported by Colliot-Thélène and Wittenberg (2012),
+        requires x≡y≡z mod 9 for every integer solution of x³+y³+z³=3.
+  provenance:
+    evidence_ids:
+    - E-8f4a01caac2452ec9d2a0202cc7a181b
+    source_ids:
+    - S-dfefd1c349995d278f4b2d0cb6253767
+    - S-0e1eb03a3d345ef186da1dd681d99cf4
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C16
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

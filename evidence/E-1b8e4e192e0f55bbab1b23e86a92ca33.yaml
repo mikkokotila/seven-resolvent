@@ -1,0 +1,16 @@
+id: E-1b8e4e192e0f55bbab1b23e86a92ca33
+kind: external
+summary: Soundness of the family, not the length of a proof search, gives the certificate
+  its conclusion against all width-k refutations.
+source_ids:
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The soundness theorem supplies
+  C04→C07’s exclusion of every bounded-width refutation. It reuses the S-AD proof
+  represented by E04, rather than a separate proof-search outcome.'
+premise_claim_ids:
+- C-fb3e5acb4f0951e485a2fb2419c72a51
+claim_ids: []

@@ -1,0 +1,9 @@
+id: S-37185048ec3a563897436f61572cf46d
+kind: reasoning
+title: Falsification
+uri: null
+date: null
+locator: local-norm/ShortCutoff.lean and BadIndex.lean
+excerpt: Lean rejected decreasing the certified numerical cutoff to 598 and substituting
+  1/4 for 1/3 in an integral step.
+access: inspected

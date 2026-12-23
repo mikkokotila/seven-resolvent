@@ -1,0 +1,13 @@
+id: E-4abe3247c5e952b2887be903f3306d8c
+kind: statement
+summary: Canary export reciprocity carried 5 supported claims and withheld 3 candidates.
+  The source ledger retains 5 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-2c901e0f39525691a47fc5545a0019b8
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

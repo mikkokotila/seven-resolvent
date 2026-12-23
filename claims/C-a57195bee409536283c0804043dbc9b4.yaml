@@ -1,0 +1,33 @@
+id: C-a57195bee409536283c0804043dbc9b4
+statement: 'Adynatos recorded PROVED for ∀ t y : ℤ, 2*t^3+6*t+1=(4*t^2+12)*y → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4047f523b58e59809dd92b302dc27ec6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for scaled
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t y : ℤ, 2*t^3+6*t+1=(4*t^2+12)*y → False'
+  provenance:
+    evidence_ids:
+    - E-4047f523b58e59809dd92b302dc27ec6
+    source_ids:
+    - S-a9425e2a88f85653b310cc751bf0e27a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a6129c756cf66a56540c20f1b81933c0ec7ea6f906ff4efed6deeda0447b8852
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

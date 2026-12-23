@@ -1,0 +1,38 @@
+id: C-57fee5f32e2e5d1098842c773f41a2e7
+class: derived_inference
+statement: The most reusable missing capability is lifting a check on a bounded set
+  of prime ideals to all primes via certified class generation and character cancellation
+  on principal ideals. Distinguish from the separate 71 obstruction failure.
+uncertainty: medium
+evidence_ids:
+- E-f47439daca5352ff897050e7d745eeaf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Both proposed paired arguments
+    observed: {}
+  outcome:
+    name: Remaining formal boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The most reusable missing capability is lifting a check on a bounded set
+        of prime ideals to all primes via certified class generation and character
+        cancellation on principal ideals. Distinguish from the separate 71 obstruction
+        failure.
+  provenance:
+    evidence_ids:
+    - E-f47439daca5352ff897050e7d745eeaf
+    source_ids:
+    - S-22641cf4f15f50069b291bbdaa62deae
+    derivation:
+      kind: calculated
+      method: compare proof dependencies
+      inputs:
+      - research/known_cubics/compatibility.md and cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-2a2f963246085c2180926946dfa2becd
+class: derived_inference
+statement: The first joint export before the updated parity screen passed Lean and
+  Nanoda and recheck.py for 16 roots and 18386 declarations. A stricter run for the
+  seven new examples is in progress. Original integer goals are still open.
+uncertainty: medium
+evidence_ids:
+- E-a0bdb356f3b75e9da57721840872f74d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - offsets/joint is an intermediate export only.
+    observed: {}
+  outcome:
+    name: First joint control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first joint export before the updated parity screen passed Lean and
+        Nanoda and recheck.py for 16 roots and 18386 declarations. A stricter run
+        for the seven new examples is in progress. Original integer goals are still
+        open.
+  provenance:
+    evidence_ids:
+    - E-a0bdb356f3b75e9da57721840872f74d
+    source_ids:
+    - S-847483ca440c5ddb8e503b4fcbaecf89
+    derivation:
+      kind: calculated
+      method: Lean and independent export recheck
+      inputs:
+      - offsets/joint/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

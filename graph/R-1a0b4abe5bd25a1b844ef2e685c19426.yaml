@@ -1,0 +1,11 @@
+id: R-1a0b4abe5bd25a1b844ef2e685c19426
+from: C-29333502832f5a209de13006f8aea777
+to: C-4849406de0115be48d42a5f0509ec3b4
+type: dependency
+spec: structural:strong:outward
+reason: The source identifies the invariant of the common coset representative zeta
+  as 2/3, making evaluation constant on the surface points.
+uncertainty: medium
+evidence_ids:
+- E-3eeac753ff0a5ae3b745e59911e0b862
+state: active

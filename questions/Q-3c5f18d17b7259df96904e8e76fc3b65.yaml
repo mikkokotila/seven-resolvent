@@ -1,0 +1,9 @@
+id: Q-3c5f18d17b7259df96904e8e76fc3b65
+question: Inspect whether the higher degree guard and root-table method suffice at
+  six.
+claim_ids:
+- C-3e68ffb837535fd1add4f7f8e021a71a
+- C-10c212fea6c158f29b2c3a074a90c2d6
+- C-4979a5b1ea8f5205bf8a3af6e7c35424
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

@@ -1,0 +1,11 @@
+id: R-bb9a6081d7f451f4bc32a12c30e7f19d
+from: C-2acb1aa0315d5b7dae9ed704dfc0f770
+to: C-cb30024a989f5868b4994f06f2162b5a
+type: dependency
+spec: structural:strong:outward
+reason: The converse first reduces a minimal cyclic counterexample to one of the two
+  regular uniform obstruction families.
+uncertainty: medium
+evidence_ids:
+- E-4e37c7470b8d5cf88573c5c1dbff6f91
+state: active

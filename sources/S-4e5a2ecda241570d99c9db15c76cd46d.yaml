@@ -1,0 +1,12 @@
+id: S-4e5a2ecda241570d99c9db15c76cd46d
+kind: reasoning
+title: Composition verified
+uri: null
+date: null
+locator: reductions/linked/next/closed/Case0.lean
+excerpt: At PR 37 revision be1e17a6a57a56ba12405c5647ca634e65a7a7a4 the expanded control
+  13abc=13(a+b+c)^3+1 was first reduced to two unbounded sign cases. Both were proved.
+  Checked.close_chain ends by applying the two branch proofs to the certified implication
+  and is a proof of the original impossibility over all integers. Lean and Nanoda
+  independently checked each stage with 3677, 2899 and 4830 declarations.
+access: inspected

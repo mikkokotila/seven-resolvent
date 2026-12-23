@@ -1,0 +1,14 @@
+id: E-75a98baaf7b1524cac4b48053f49f4c0
+kind: derivation
+summary: PR 42 merged into main b8e286282bdc6b58bc104279b1ede636976afe74 after explicit
+  bit-mis self-approval and no outstanding comments, checks or conflicts. Local tree
+  equals reviewed head. Bundled both searches, validation, prime-pair and conditional
+  class certificates with verified file digests into a local replay zip.
+source_ids:
+- S-f881e917a426570594992fb794528ddc
+independent: false
+limitations:
+- The archive and conditional proofs are not evidence of additional refutations
+premise_claim_ids: []
+claim_ids:
+- C-4e35464ef3d055859357aff280938c4e

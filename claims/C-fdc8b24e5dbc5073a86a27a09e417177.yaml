@@ -1,0 +1,36 @@
+id: C-fdc8b24e5dbc5073a86a27a09e417177
+statement: Research report a32 · Exhaustive alternatives closed six previously missed
+  benchmark cases and preserved six controls.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b33419a9947e59189b77e3c0d13b003d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a32
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a32 · Exhaustive alternatives closed six previously missed
+        benchmark cases and preserved six controls.
+  provenance:
+    evidence_ids:
+    - E-b33419a9947e59189b77e3c0d13b003d
+    source_ids:
+    - S-bc56d938512051fa9cccc40018f69b8e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T21:27:57.994Z / a32
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

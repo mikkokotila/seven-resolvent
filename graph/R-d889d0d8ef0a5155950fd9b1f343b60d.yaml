@@ -1,0 +1,11 @@
+id: R-d889d0d8ef0a5155950fd9b1f343b60d
+from: C-0a3768fd4c2f5bab8153988a9920ad0b
+to: C-389cd5583a115a0086ab627e1221d99f
+type: dependency
+spec: structural:strong:outward
+reason: The main theorem assumes the paper’s fixed positive semiring and finite-support
+  convention.
+uncertainty: medium
+evidence_ids:
+- E-9ab099cfe4085bc5a27c353f346317c0
+state: active

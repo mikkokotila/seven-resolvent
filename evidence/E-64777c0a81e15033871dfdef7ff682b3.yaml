@@ -1,0 +1,13 @@
+id: E-64777c0a81e15033871dfdef7ff682b3
+kind: derivation
+summary: Lean, Nanoda and replay accepted the point chart, rational base, Hensel cube,
+  integral family and preservation for arbitrary evaluations constant at 3. 18131
+  declarations checked.
+source_ids:
+- S-fe93c9f9702e59338b24b637b90b746d
+independent: false
+limitations:
+- Brauer theory, functoriality and reciprocity external.
+premise_claim_ids: []
+claim_ids:
+- C-024823461fd95d76b496e8ee518aa603

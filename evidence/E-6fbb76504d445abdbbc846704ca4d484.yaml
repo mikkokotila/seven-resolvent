@@ -1,0 +1,12 @@
+id: E-6fbb76504d445abdbbc846704ca4d484
+kind: statement
+summary: Results by export, case, status and theorem · [["audit74","smallPrimes","PROVED","Check.smallPrimes"],["audit89","smallPrimes","PROVED","Check.smallPrimes"]]
+source_ids:
+- S-f8abc34db64057cf846de8b52e7d7da3
+- S-f849f52ff84f53139dcaa9c8bf07bbbd
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c1a6b522d33855b6acac948d1a6ddf33

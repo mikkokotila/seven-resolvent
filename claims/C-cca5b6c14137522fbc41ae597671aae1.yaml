@@ -1,0 +1,37 @@
+id: C-cca5b6c14137522fbc41ae597671aae1
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^2 - 5*y^2 = 4 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-39094d9fc517590d8ef202fefe9ed504
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^2 - 5*y^2 = 4 → False'
+  provenance:
+    evidence_ids:
+    - E-39094d9fc517590d8ef202fefe9ed504
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1ca77638b08f71195e207098580e5b3a9536d7bcbba0fe728b4b634060209384
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,38 @@
+id: C-710b835bdbaf5121a161f159470feb45
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=108
+  → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-58b2ef3374db563c846215b0df1d845b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for representedPrime
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 125*x^3+85*y^3+68*z^3=108
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-58b2ef3374db563c846215b0df1d845b
+    source_ids:
+    - S-6390e4ea409c56eca67df4c8a6717326
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5f26342dfc58d2b7077381fc55cc35b1b3a2dcfbecf2717bc7749b832edb5f43
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

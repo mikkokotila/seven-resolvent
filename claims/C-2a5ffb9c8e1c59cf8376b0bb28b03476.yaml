@@ -1,0 +1,37 @@
+id: C-2a5ffb9c8e1c59cf8376b0bb28b03476
+statement: Milfoil guidance at move 168 — The norm-343 counterexample defeats unrestricted
+  equal-norm transfer. The main remaining risk is proving paired character cancellation
+  at 3 for projections of the same principal ideal.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-571baa360356572d98b1afe2bd2cc5ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 168. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Yes, the degree argument suffices for class coverage at 7
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 168 — The norm-343 counterexample defeats unrestricted
+        equal-norm transfer. The main remaining risk is proving paired character cancellation
+        at 3 for projections of the same principal ideal.
+  provenance:
+    evidence_ids:
+    - E-571baa360356572d98b1afe2bd2cc5ee
+    source_ids:
+    - S-16e38365e92a59658b521f1543a4b6f6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4a0b44c573c7d882e261588e89b6f54299196593feb77f642adee0c58d958c82
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

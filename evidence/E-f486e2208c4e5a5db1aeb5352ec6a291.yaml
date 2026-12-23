@@ -1,0 +1,13 @@
+id: E-f486e2208c4e5a5db1aeb5352ec6a291
+kind: derivation
+summary: Fourteen checked theorems force |h-3u n²|≥6 for every integer n. Exact divisibility
+  leaves offsets -3,0,3. There were 202 divisor cases and 3812 finite prefix entries
+  plus proofs of all tails.
+source_ids:
+- S-f0f4abc52a575c11ade25d36e0066159
+independent: false
+limitations:
+- A necessary condition only. The 202 cases need not be disjoint across offsets.
+premise_claim_ids: []
+claim_ids:
+- C-fb5e6082a5e251e0bef8a690f658d2c1

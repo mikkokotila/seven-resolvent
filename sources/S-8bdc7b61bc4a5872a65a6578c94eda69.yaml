@@ -1,0 +1,11 @@
+id: S-8bdc7b61bc4a5872a65a6578c94eda69
+kind: reasoning
+title: Canary audited first round
+uri: null
+date: null
+locator: godel/sources/transfer-audit.json C02,C03,C04 and canary/round-zero.json
+excerpt: Canary transfer round 0 audited 24 records over four papers. 11 were supported
+  and 13 flagged for correction. The audit flags a coordinate problem in the printed
+  map for 8.11. The source caveat does not itself settle the theorem. Round one corrections
+  are live.
+access: inspected

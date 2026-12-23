@@ -1,0 +1,12 @@
+id: E-7f827bbdb55a5e16a986077d90bd8b8c
+kind: external
+summary: 'feat: certify prime generators in cubic suborders (#46)'
+source_ids:
+- S-80ebd776a73c54df94e2bf00a93627d2
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-a52fc2d48aa351faa2e042510f43b395

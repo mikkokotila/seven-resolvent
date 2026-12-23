@@ -1,0 +1,12 @@
+id: S-75854f7d641b54bbb7b130e86b52eded
+kind: reasoning
+title: Character transfer
+uri: null
+date: null
+locator: Arithmology/Adynatos scratch PR41
+excerpt: Python discovery recovers both character pairs up to overall sign from primes
+  through 31. First field pair has 1 candidate, second pair 4. In the complete checks
+  through 599 and 388 respectively, all 75 and 48 required root pairs have cancelling
+  characters. Exhaustive finite ring multiplication, 17 local unit generators and
+  the Cassels–Guy residue projection passed.
+access: inspected

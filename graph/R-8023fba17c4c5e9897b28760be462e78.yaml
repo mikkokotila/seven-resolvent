@@ -1,0 +1,12 @@
+id: R-8023fba17c4c5e9897b28760be462e78
+from: C-c271b305cccd5cd1b212d2eaef5d9296
+to: C-c0d46fe4f13052c4abc5b7cd1cb2c76c
+reason: The recorded second signed branch supplies this component of the result for
+  627. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-4d22ca73162650bf83d75ba518c05402
+- E-bff63880e60f501983708d87bdf426aa
+state: active

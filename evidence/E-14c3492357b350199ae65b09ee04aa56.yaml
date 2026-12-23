@@ -1,0 +1,13 @@
+id: E-14c3492357b350199ae65b09ee04aa56
+kind: derivation
+summary: 'Canary godel supported claims in this batch: C01, C02, C03, C04, C06, C07,
+  C08, C09, C10, C11, C14. Withheld identifiers, excluded from evidence: C05, C12,
+  C13.'
+source_ids:
+- S-c94870b853bd5606ba589ed7d708e6af
+independent: false
+limitations:
+- Reports about the reviewed sources only. No independence or proof of a target.
+premise_claim_ids: []
+claim_ids:
+- C-94681b18bb8e585ab8035fdf759a9f43

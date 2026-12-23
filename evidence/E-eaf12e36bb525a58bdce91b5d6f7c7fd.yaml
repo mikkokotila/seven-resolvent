@@ -1,0 +1,13 @@
+id: E-eaf12e36bb525a58bdce91b5d6f7c7fd
+kind: derivation
+summary: A focused review found special-purpose limitations and trace/axiom checks
+  but no general mechanism synthesizing and reusing a rule-set insufficiency certificate
+  in the merged code.
+source_ids:
+- S-c31ec1273ead50ebaca3dafe0440d3a0
+independent: false
+limitations:
+- No exhaustive negative claim about untracked work.
+premise_claim_ids: []
+claim_ids:
+- C-c6f856be0a7a5614ad05bba569b9ef18

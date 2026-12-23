@@ -1,0 +1,38 @@
+id: C-58e068b458115fd8ae9270fd8f9f051a
+statement: Milfoil guidance at move 171 — The reported six generators and −1 cover
+  the finite model. Applying that result to every admissible principal ideal requires
+  proving that every integral element has the required coordinates modulo 3.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-d7f6a43f42a855c7b4406522d2171cc2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 171. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The missing implication is integral coverage at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 171 — The reported six generators and −1 cover
+        the finite model. Applying that result to every admissible principal ideal
+        requires proving that every integral element has the required coordinates
+        modulo 3.
+  provenance:
+    evidence_ids:
+    - E-d7f6a43f42a855c7b4406522d2171cc2
+    source_ids:
+    - S-cca747cca5375e9eac4ca8867dfa782f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7cddd6dc8b1270ebc96d6c66cfecd501f1d48a07f4666671d1ea6e64319edb0d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

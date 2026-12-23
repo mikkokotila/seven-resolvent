@@ -1,0 +1,12 @@
+id: R-d00d9f3e011e53458e7f2fc93566c77b
+from: C-73d607a4bb1154b59fc1d319e88c47d5
+to: C-03ba27004d0e5c95bec532c1bc33d815
+type: dependency
+spec: structural:strong:outward
+reason: The original Pythagorean finite nonexistence result uses validated refutations
+  of every top-level cube; a failed selected case alone cannot establish the bound-7825
+  upper result.
+uncertainty: medium
+evidence_ids:
+- E-bd6a6533b3555ddd98cc8d4bfad4663c
+state: active

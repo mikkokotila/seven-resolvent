@@ -1,0 +1,37 @@
+id: C-10b16e94a6c25faaad3cca88ee46f675
+class: observed_fact
+statement: Five projection tests and twelve regressions passed with no skips. Lean
+  rejected removal of one residue even though each remaining witness matched. Reuse
+  across four further pairs of orders was checked.
+uncertainty: medium
+evidence_ids:
+- E-611fac01c0d052f095a6749fc24a5370
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Projection PR 50
+    observed: {}
+  outcome:
+    name: Projection tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Five projection tests and twelve regressions passed with no skips. Lean
+        rejected removal of one residue even though each remaining witness matched.
+        Reuse across four further pairs of orders was checked.
+  provenance:
+    evidence_ids:
+    - E-611fac01c0d052f095a6749fc24a5370
+    source_ids:
+    - S-32899577c4b75e11bfead44facf4a344
+    derivation:
+      kind: calculated
+      method: Read unittest reports and inspect negative coverage test
+      inputs:
+      - cassels/ntest50.log and cassels/50reg.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

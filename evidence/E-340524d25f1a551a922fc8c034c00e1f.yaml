@@ -1,0 +1,15 @@
+id: E-340524d25f1a551a922fc8c034c00e1f
+kind: derivation
+summary: All four distributed proof exports replayed independently. All 39 distinct
+  targeted tests passed. Earlier paired, validation and tower runs replayed 18722,15516
+  and 72128 declarations. Reviewed source, obtained disclosed bit-mis self-approval
+  and merged PR 53 into e9b51d448f5186fa89c468f1128411a0f82896a8. Clean main matches
+  reviewed tree. No remote CI configured.
+source_ids:
+- S-d99f2888551c558ea616fa4ba2ecdbdf
+independent: false
+limitations:
+- Targeted suite only. No claim of independent human review.
+premise_claim_ids: []
+claim_ids:
+- C-3745c2129256526f97d5d290b07e4121

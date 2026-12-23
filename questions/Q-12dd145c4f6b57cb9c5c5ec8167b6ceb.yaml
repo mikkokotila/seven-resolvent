@@ -1,0 +1,13 @@
+id: Q-12dd145c4f6b57cb9c5c5ec8167b6ceb
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Isolated_Roots.zip!checks/audit.json?
+claim_ids:
+- C-158ef99225d15f45ac9aeefad3eb95ab
+- C-5c67deb6ebb0587fa5c806360435d7d3
+- C-e226b308767c5ade9ed7d8a36ea43255
+- C-662e64f7b6735d8286a25b9f2f68064e
+- C-211ca2d7d528595185067c2ca7bbb700
+- C-9acda9fb591e5e93be2b90caff2caafd
+- C-8e221d6b538053bea155b0bd02801b14
+- C-fe4fc05551355a9e9503b6f68cc72385
+- C-9c072a2324835951aa4f754b90b1180e
+state: open

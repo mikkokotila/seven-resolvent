@@ -1,0 +1,13 @@
+id: R-d8e6d9afc5e651cc85ef67424fc151a7
+from: C-8121d09574815a3fb50f41209172c2a0
+to: C-4cb9cb5c204054828f3379dc1e9bcb91
+reason: Proposed by the unfinished source review. The necessary map from an integral
+  surface point to a compatible pair is what makes exhaustive rejection of the pair
+  sufficient.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-aed1342f31115a1981adb04869d68ae6
+- E-84b550cec9385679ab3e210b0cd6b8a0
+state: active

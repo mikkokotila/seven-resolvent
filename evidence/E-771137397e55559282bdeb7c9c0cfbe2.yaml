@@ -1,0 +1,29 @@
+id: E-771137397e55559282bdeb7c9c0cfbe2
+kind: external
+summary: The source-specific distinction between the original two-field ratio, its
+  attributed idèle lemma, the cyclic local norm computation and geometric divisor
+  norms motivates verification of the missing arithmetic principal-ideal bridge.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. L21 supplies the source-bound C12 ->
+  C22 relationship. Its direction, stated reason, structural:strong:outward specification
+  and ordinal uncertainty were checked against the cited source construction and the
+  current propositions. This packet combines the named mathematical investigations.
+  Their different constructions are addressable, but the inspected introductions and
+  historical attributions show common Cassels–Guy/CKS ancestry; the packet does not
+  establish independent corroboration of its endpoint or a new independently verified
+  arithmetic character proof.'
+premise_claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+- C-8394edd05acc5a03979b1452debcae6e
+- C-4849406de0115be48d42a5f0509ec3b4
+- C-738810cf756b5287be4cc231be965817
+claim_ids: []

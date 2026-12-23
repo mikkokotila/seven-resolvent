@@ -1,0 +1,37 @@
+id: C-8bb741eb1dee5e1cb09e8127ec7930af
+statement: Milfoil guidance at move 134 — Yes. The reported Lean proof rules out the
+  fixedness premise under the stated assumptions. The Hilbert symbol remains unevaluated,
+  and no original integer exclusion follows.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-7b2f82c8808159628b4b7e70ee1c0fb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 134. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Preserve every open engine verdict as UNKNOWN
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 134 — Yes. The reported Lean proof rules out
+        the fixedness premise under the stated assumptions. The Hilbert symbol remains
+        unevaluated, and no original integer exclusion follows.
+  provenance:
+    evidence_ids:
+    - E-7b2f82c8808159628b4b7e70ee1c0fb1
+    source_ids:
+    - S-34059fcccc8b5f578a4bb728d6465d65
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:bfeae7ffa6759be56ea73328a1fa3da55ce8fc4350953b31f31b5e4fa836b7e5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

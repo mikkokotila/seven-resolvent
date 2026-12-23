@@ -1,0 +1,12 @@
+id: E-3d0ee09443875021b76e0143603f4c39
+kind: external
+summary: 'feat: certify exhaustive polynomial families and detect coverage gaps (#18)'
+source_ids:
+- S-5857813ffdad5e53930e53d6ed66c78f
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-220a44c260bc54d495fdbd4a73c3ee60

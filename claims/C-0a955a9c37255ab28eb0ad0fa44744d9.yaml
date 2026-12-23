@@ -1,0 +1,37 @@
+id: C-0a955a9c37255ab28eb0ad0fa44744d9
+class: derived_inference
+statement: Given only the coefficient map for x³+y³+z³−114, restriction search found
+  one frame. It recovered T=x+y+z, factors y+z, x+z, x+y, their sum 2T and scaled
+  product T³−114. A different xyz and linear input also produced its own frame.
+uncertainty: medium
+evidence_ids:
+- E-e820c11c5f805c6aa92b947f3f53c83f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Python proposals only, radius two, shifts up to two
+    observed: {}
+  outcome:
+    name: Coefficient-only trials
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Given only the coefficient map for x³+y³+z³−114, restriction search found
+        one frame. It recovered T=x+y+z, factors y+z, x+z, x+y, their sum 2T and scaled
+        product T³−114. A different xyz and linear input also produced its own frame.
+  provenance:
+    evidence_ids:
+    - E-e820c11c5f805c6aa92b947f3f53c83f
+    source_ids:
+    - S-41583a2e84c05638bb73eca94eedbef2
+    derivation:
+      kind: calculated
+      method: Compared restriction-search output and expanded coefficients
+      inputs:
+      - engine/frames.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

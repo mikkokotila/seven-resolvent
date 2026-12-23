@@ -1,0 +1,9 @@
+id: S-e251d757c1915024adf36c928f53cdcf
+kind: conversation
+title: Build record
+uri: null
+date: null
+locator: godel/replay.py --density
+excerpt: Fixed the side selected by a positive-product lemma in the initial proof
+  and ran a separate density export, preserving both earlier exports.
+access: inspected

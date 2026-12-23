@@ -1,0 +1,12 @@
+id: R-28f7b28290855af4869ad6de6358319e
+from: C-f84cce2345cc5e94a38227df0e5e489c
+to: C-4054068160e1584cad5d130b7fc75c9b
+reason: The nine initial misses motivated checking the published grounds of each benchmark
+  label.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-f356c82fdfb95239823f1bdd88480e56
+- E-e315b3d7650052cb97c3146cee7954af
+state: active

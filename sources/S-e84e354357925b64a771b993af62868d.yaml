@@ -1,0 +1,26 @@
+id: S-e84e354357925b64a771b993af62868d
+kind: model
+title: Gödel · Generalize contradiction discovery
+uri: null
+date: '2026-12-22'
+locator: sha256:09738f42e4a259b76360be6c2a18477504409d80fd59757d709f277e048f0ee0
+excerpt: 'The reported source bridges broaden the engine’s reach. The strongest next
+  advance would be automatic discovery of reusable contradictions across unrelated
+  problems, with every assumption checked and unresolved branches preserved.
+
+  Gödel · Move 57, 2026-12-22. Reported Lean source bridges broaden the represented
+  problem classes. Python proposed closed subtrees for all seven targets under |x+y+z|≤48.
+  Full replay and exterior coverage remain pending. The k=3 cutoff-2 candidate and
+  unresolved k=6 control require separate interpretation. Recommend automatic discovery
+  of reusable, guarded linear contradictions across problem classes. All seven original
+  goals remain UNKNOWN. Records t57, geo57 and graph57 are preserved separately in
+  adynatos/evidence-57.md.
+
+  Proposed transfer test for one automatic inference rule. Each application requires
+  its own checked source translation. No successful discovery is asserted.
+
+  The bound |x+y+z|≤48 restricts the total. The individual coordinates remain signed
+  and potentially unbounded. Even successful replay would leave both exterior tails
+  open. The earlier k=3 witness tests the omitted boundary, while the k=6 witness
+  tests preservation inside the window.'
+access: inspected

@@ -1,0 +1,36 @@
+id: C-f80565eaacfa5be5b53679045066eedf
+class: derived_inference
+statement: For finite ordinary relations, Atserias and Kolaitis (2020) define pairwise
+  consistency as equality of the two projections on every shared attribute set.
+uncertainty: medium
+evidence_ids:
+- E-063317d08db851a6b0723dae7a926b68
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C05 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For finite ordinary relations, Atserias and Kolaitis (2020) define pairwise
+        consistency as equality of the two projections on every shared attribute set.
+  provenance:
+    evidence_ids:
+    - E-063317d08db851a6b0723dae7a926b68
+    source_ids:
+    - S-1fdfbb710ad354c78049d6ddb4e5c7cc
+    - S-0e5d97c9175b5dacb6cf5246140be5dd
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C05
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-9fe91598541b59d3aa57415bfbeec909
+statement: Milfoil guidance at move 6 — For each target, seek an integer witness or
+  an exhaustive proof that identifies exactly where denominator one is essential.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-fe84a8b3ee235251b1f8e199bc73414d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 6. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The literature review leaves all seven integer cases open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 6 — For each target, seek an integer witness
+        or an exhaustive proof that identifies exactly where denominator one is essential.
+  provenance:
+    evidence_ids:
+    - E-fe84a8b3ee235251b1f8e199bc73414d
+    source_ids:
+    - S-f1de51c7cebf5f1fae894894c5de5fac
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:09ed22e7bdb4a8276fb521381e861594ccdb253f0149366d10b3f38d263e1311
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

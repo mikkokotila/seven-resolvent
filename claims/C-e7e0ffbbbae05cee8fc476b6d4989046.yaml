@@ -1,0 +1,36 @@
+id: C-e7e0ffbbbae05cee8fc476b6d4989046
+class: observed_fact
+statement: Heule (2018) explicitly leaves generation of the original encoding of five-colorings
+  of integers 1 through 161 excluding monochromatic a+b=c outside theorem-prover verification.
+uncertainty: medium
+evidence_ids:
+- E-bbdf4fcc2357562899286bac8f187d11
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Heule (2018) explicitly leaves generation of the original encoding of
+        five-colorings of integers 1 through 161 excluding monochromatic a+b=c outside
+        theorem-prover verification.
+  provenance:
+    evidence_ids:
+    - E-bbdf4fcc2357562899286bac8f187d11
+    source_ids:
+    - S-189a6d17d885553887a8ddab070d94b7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

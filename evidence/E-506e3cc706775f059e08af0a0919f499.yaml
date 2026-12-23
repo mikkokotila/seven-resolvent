@@ -1,0 +1,12 @@
+id: E-506e3cc706775f059e08af0a0919f499
+kind: statement
+summary: Check for any scope error in the deduction on fixed eventually periodic classifiers.
+  Preserve a clear distinction between mathematical notes and replayed certificates.
+source_ids:
+- S-372daa4874e75b0287b9c231b5aa1fbb
+independent: false
+limitations:
+- Historical response to move 197. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-e1ed75b3aa2f587aaf3684368512121d

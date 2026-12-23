@@ -1,0 +1,45 @@
+id: C-c48e0ef197eb55f1a9b6f0448972897c
+class: derived_inference
+statement: Exact path composition accepts both starting bits for the equality triangle
+  and neither for the odd triangle. Z3 independently supported that the two chain
+  equations imply x=z and exclude x+z=1 over the integers.
+uncertainty: medium
+evidence_ids:
+- E-038492bd92c75df7acaabe72b1159e7b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"modulus":2,"multiplier":1,"symbols":2,"width":4}
+      - controls={"x":[0,1]}
+      - hypotheses={"odd_triangle":{"initial":1},"satisfiable_control":{"initial":0}}
+      - projections={"word":{"offset":6,"terms":{"x":9}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Exact path composition accepts both starting bits for the equality triangle
+        and neither for the odd triangle. Z3 independently supported that the two
+        chain equations imply x=z and exclude x+z=1 over the integers.
+  provenance:
+    evidence_ids:
+    - E-038492bd92c75df7acaabe72b1159e7b
+    source_ids:
+    - S-35c99ad89f9e5f8797bf4bbb03895f33
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"modulus":2,"multiplier":1,"symbols":2,"width":4}
+      - controls = {"x":[0,1]}
+      - hypotheses = {"odd_triangle":{"initial":1},"satisfiable_control":{"initial":0}}
+      - projections = {"word":{"offset":6,"terms":{"x":9}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

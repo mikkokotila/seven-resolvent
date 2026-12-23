@@ -1,0 +1,17 @@
+id: E-2a8698e3e9ed5d5a80b74789dbbe042d
+kind: derivation
+summary: Lean checked the prescribed root lift over any number-field base with a power
+  basis, exact relative minimal polynomial and relative discriminant unit. For a cubic
+  basis T³=d the actual minimal polynomial and discriminant were proved, so a chosen
+  root works whenever 3d is nonzero mod p. The kernel is prime of absolute norm p,
+  and each subfield generator of absolute norm p killed by this evaluation generates
+  the projected ideal.
+source_ids:
+- S-227bbe38b91955cf8aedbe7b326c5e89
+independent: false
+limitations:
+- Fresh nanoda replay and integration pending. The theorem does not assert existence
+  of any particular tower or of norm-p generators.
+premise_claim_ids: []
+claim_ids:
+- C-1cfb1a9fb21755e8a3a293aedc9d5c62

@@ -1,0 +1,13 @@
+id: E-6eeb9f8fdb8f5dd092447770badb7f5e
+kind: derivation
+summary: All 26 final audited Canary claim envelopes were admitted once, recorded
+  in evidence files 120-122, linked to the original archive with SHA256, and checked
+  by verify.py.
+source_ids:
+- S-388d6e3c1b81501097c3eaf152581391
+independent: false
+limitations:
+- Source reports do not restore the q=71 projective corollary
+premise_claim_ids: []
+claim_ids:
+- C-dbc066a87b465b09aa25e7534fce3f5f

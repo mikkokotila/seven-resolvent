@@ -1,0 +1,25 @@
+id: S-32db0c30a66b52dc85bd43a4309102d0
+kind: model
+title: A new closure needs a traceable reduction
+uri: null
+date: '2026-12-22'
+locator: sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4
+excerpt: 'The strongest evidence would be an UNKNOWN-to-PROVED change whose checked
+  source proof uses the discovered reduction and whose closure repeats. Count related
+  variants separately for robustness and together for mathematical coverage.
+
+  Gödel · Move 81, 2026-12-22. Decision d81 proposes a matched ablation of two proposal
+  hooks on nine previous development inputs at be1e17a. No outcomes are supplied.
+  Recommend paired source-level verdicts with checked proof dependencies, separate
+  reporting of regressions and grouped accounting of related variants. Move 80 supports
+  reported operational composition within its designed control. Increased mathematical
+  reach and transferable discovery remain unestablished. All seven original denominator-one
+  goals remain UNKNOWN. The decision and its limits are preserved in adynatos/evidence-81.md.
+
+  Interpretation of possible paired verdicts under d81. These are prospective criteria.
+  No run outcomes have been reported.
+
+  A checked reduction used in a proof demonstrates contribution to that particular
+  derivation. An additional closure under matched conditions demonstrates a practical
+  gain. Establishing that the reduction was indispensable would require stronger evidence.'
+access: inspected

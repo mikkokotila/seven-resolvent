@@ -1,0 +1,38 @@
+id: C-58853df6e83a576c86f747233c070adc
+class: decision
+statement: Is this a universal impossibility capability? Remember, Adynatos must not
+  become a solver, that is Nietslov, Adynatos must go deeper and deeper in doing the
+  part Nietslov doesn't do, which is to say if a problem is impossible or not.
+uncertainty: medium
+evidence_ids:
+- E-210f7d8f65755f5b87a1a63134de2617
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - User direction on the distinction between Adynatos and Nietslov
+    observed: {}
+  outcome:
+    name: Current user instruction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Is this a universal impossibility capability? Remember, Adynatos must
+        not become a solver, that is Nietslov, Adynatos must go deeper and deeper
+        in doing the part Nietslov doesn't do, which is to say if a problem is impossible
+        or not.
+  provenance:
+    evidence_ids:
+    - E-210f7d8f65755f5b87a1a63134de2617
+    source_ids:
+    - S-3d2cd7e0982d509787690f01a6fe3ad2
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current request
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

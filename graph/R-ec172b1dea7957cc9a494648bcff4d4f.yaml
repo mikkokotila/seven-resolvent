@@ -1,0 +1,12 @@
+id: R-ec172b1dea7957cc9a494648bcff4d4f
+from: C-de90b857e04658ff84d811df1a190347
+to: C-0d811a3f91b358f0afd6e0be9dadd5b7
+reason: Proposed by the unfinished source review. The proof of Proposition 3.3 explicitly
+  uses principalisation of the ideal power before the unit-coefficient contradiction.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-30d0ff1f1419503bb07cfed9767f0368
+- E-bb8e76412fda5b40bd5db17bdebb0a77
+state: active

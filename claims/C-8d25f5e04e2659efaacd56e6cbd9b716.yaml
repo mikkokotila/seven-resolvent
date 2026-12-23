@@ -1,0 +1,35 @@
+id: C-8d25f5e04e2659efaacd56e6cbd9b716
+class: observed_fact
+statement: Controls k=3 and k=6 satisfy the nonzero branch with d=1. Nanoda checked
+  all six guard roots and dependencies, 4991 declarations.
+uncertainty: medium
+evidence_ids:
+- E-f5cb2a4061295b2683219250e0f08948
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Lean and Nanoda checks. The five stored exports all passed replay.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Controls k=3 and k=6 satisfy the nonzero branch with d=1. Nanoda checked
+        all six guard roots and dependencies, 4991 declarations.
+  provenance:
+    evidence_ids:
+    - E-f5cb2a4061295b2683219250e0f08948
+    source_ids:
+    - S-3405208608465687834bcba29e6b4dfa
+    derivation:
+      kind: calculated
+      method: Kernel export replay
+      inputs:
+      - checks/Boundary.nanoda.log, replay.sh
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

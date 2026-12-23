@@ -1,0 +1,12 @@
+id: E-57b0b1ce949258888b825eb7d4860ff5
+kind: statement
+summary: Results by export, case, status and theorem · [["audit23","sextic","PROVED","RootSpacingClaim2"],["audit162","sextic","PROVED","RootSpacingClaim2"]]
+source_ids:
+- S-682cae4ae1685094921b3382275d9089
+- S-95a7932b32c756a8bdedf35a8de4fc02
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-841300d06c5e566b827069c73bf6a4ff

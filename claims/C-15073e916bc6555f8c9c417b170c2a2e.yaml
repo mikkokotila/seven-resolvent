@@ -1,0 +1,37 @@
+id: C-15073e916bc6555f8c9c417b170c2a2e
+statement: Milfoil guidance at move 33 — C16 gives the clearest quantitative limit
+  on resolution. C17 connects that limit to a finite certificate, while C22 identifies
+  what a proposed certificate must establish.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-76ed8c4af429529382141994c358b3e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 33. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: C16 excludes resolution refutations below e(G)
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 33 — C16 gives the clearest quantitative limit
+        on resolution. C17 connects that limit to a finite certificate, while C22
+        identifies what a proposed certificate must establish.
+  provenance:
+    evidence_ids:
+    - E-76ed8c4af429529382141994c358b3e6
+    source_ids:
+    - S-3df42327e7fd5be4b9de9853699b2643
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f31bf2a5e632b2d6c4ef591c4161a587c816f51b11abe2813e23e6343140b099
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

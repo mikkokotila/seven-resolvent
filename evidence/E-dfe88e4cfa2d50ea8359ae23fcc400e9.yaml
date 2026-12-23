@@ -1,0 +1,15 @@
+id: E-dfe88e4cfa2d50ea8359ae23fcc400e9
+kind: derivation
+summary: Lean elaborated the general unbounded tower theorem with one compatible family
+  at all m and sum pinned modulo L^m, L=lcm(1,...,343) in the pending experiment.
+  Square lifting cancels a singular factor g and lifts i*(h+i) where h is a unit.
+  Export still running.
+source_ids:
+- S-456de8cfbcac5fe9ae4c49566abb915a
+independent: false
+limitations:
+- No seven-case replay claim yet. The initial local unit-pair proof was simplified
+  to a direct primitive-pair check.
+premise_claim_ids: []
+claim_ids:
+- C-5c11b21caa9a556b9ba5fa22eba4dff7

@@ -1,0 +1,18 @@
+id: E-2952e18ae0de5ee4b5ad0db50a9e1b27
+kind: external
+summary: The theorem is attributed to Theorem 4.2 of Vorobev (1962); the original
+  was not substantively reviewed.
+source_ids:
+- S-a60c21ac1d205f0fabcd42062179ba54
+- S-c51f54c82cd555eb8869081097e80498
+- S-8478db3663f65a99ae5c3cd35ad741b0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. The acquired passage is a secondary historical
+  restatement or proof attribution. Its current report family is verified, but independence
+  of the unavailable historical original is unknown; this row cannot count as a separately
+  inspected original historical family.'
+premise_claim_ids: []
+claim_ids:
+- C-1c1bf9dec69157679cc9a3f02fe88606

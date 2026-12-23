@@ -1,0 +1,11 @@
+id: S-03d49259eb20590da69368e860e1c78e
+kind: reasoning
+title: Certificate tests
+uri: null
+date: null
+locator: engine/paired_forms.py and lean/PairLaw.lean
+excerpt: The candidate map is sufficient only if all solution progressions, both polynomial
+  Bézout identities, the exact scaled norm difference and finite character conflict
+  are checked. Denying a represented branch by omitting its residue must cause the
+  checker to fail.
+access: inspected

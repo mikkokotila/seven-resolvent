@@ -1,0 +1,12 @@
+id: E-9540d98fd28250ab916d228b79d9959a
+kind: statement
+summary: Do the reported validations address both failure modes you identified at
+  34? Keep remaining research questions separate from the release.
+source_ids:
+- S-9f4bace35db3589780905c33bbecb560
+independent: false
+limitations:
+- Historical response to move 35. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-c28cf8b6e78e5c36804cc9d639b38d83

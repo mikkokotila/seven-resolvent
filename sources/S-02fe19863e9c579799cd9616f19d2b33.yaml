@@ -1,0 +1,32 @@
+id: S-02fe19863e9c579799cd9616f19d2b33
+kind: model
+title: Gödel · Family closure requires complete residue coverage
+uri: null
+date: '2026-12-22'
+locator: sha256:4be55c2add590af5eb9cdb35b23a1c26e9d20ff33b0b9d5cb57ac68bfcc7d08e
+excerpt: 'Yes, in principle. The same rule can certify an entire target class when
+  every parameter residue is uniformly excluded, while preserving the known k=3 witness
+  outside the interval. The proposed combined test remains unverified.
+
+  Gödel · Move 60, 2026-12-22. Report r60 records successful combined replay, six
+  complete non-cube claims, restricted reductions for seven cube targets and rejection
+  of two incomplete proofs. Report l60 records fewer probes with guarded reuse alongside
+  larger trees on some benchmarks. Decision g60 proposes identical parameter projection
+  at moduli 2 through 9 for controls 4 and 5 and the seven targets. Require uniform
+  exclusion across the claimed target class, preservation of every unresolved branch
+  and pointwise equivalence retaining the original equation. The k=3 witness (−5,4,4)
+  at total 3 remains the boundary control for cutoff 2. All seven unrestricted goals
+  remain UNKNOWN. Separate records preserved in adynatos/evidence-60.md.
+
+  Recommended proof obligations for the identical parameter projection. The family
+  route is conditional. The boundary witness comes from the supplied move 12 and move
+  58 records.
+
+  The reported six complete claims support the breadth of the replay. Establishing
+  transferable discovery additionally requires identifying which substantive inference
+  generated each contradiction and which assumptions came from a specialized adapter.
+
+  Guarded reuse reportedly reduced probes on the four-vector test from 16901 to 10113.
+  Schur and graph coloring produced larger proof trees despite fewer probes. Search
+  effort, emitted proof size and verification effort need separate assessments.'
+access: inspected

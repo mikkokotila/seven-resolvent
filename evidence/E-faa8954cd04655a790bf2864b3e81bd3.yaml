@@ -1,0 +1,11 @@
+id: E-faa8954cd04655a790bf2864b3e81bd3
+kind: statement
+summary: Results by export, case, status and theorem · [["audit135","reduce_chain","PROVED","Checked.reduce_chain"]]
+source_ids:
+- S-de422bbc554c53d8bb7efbfa04976828
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-f0e1a357dc195f0291a39bfec2dcd96e

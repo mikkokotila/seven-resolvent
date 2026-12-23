@@ -1,0 +1,37 @@
+id: C-04c8f85fa36a5251a21ff78d7a97e2f4
+statement: Milfoil guidance at move 174 — First establish λY∈S → Y∈S for every integral
+  Y, where λ=1+a and S=ℤ[a,T]. This permits denominator descent while preserving the
+  same element for both norm projections.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e0f20b0d3060562994a59db01247397a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 174. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Check single-step denominator cancellation first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 174 — First establish λY∈S → Y∈S for every integral
+        Y, where λ=1+a and S=ℤ[a,T]. This permits denominator descent while preserving
+        the same element for both norm projections.
+  provenance:
+    evidence_ids:
+    - E-e0f20b0d3060562994a59db01247397a
+    source_ids:
+    - S-f7c6d45a1d6b536ea41487ae9f911860
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2531f52e6e3c6c5a32bfe967b31109481246f3261564e40c743680ef62a79e33
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

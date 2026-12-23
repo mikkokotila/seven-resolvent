@@ -1,0 +1,20 @@
+id: S-9c4775160feb5cc79367b006c5367a56
+kind: model
+title: Gödel · Start with the ideal subgroup lemma
+uri: null
+date: '2026-12-22'
+locator: sha256:f4bcabcf8579eb6c37655a75b77b43a6dfaca03c48a0cdbc72398d3067914040
+excerpt: 'PR 41 reportedly merged as 711ccf3. The first reusable theorem should establish
+  when a finite collection of certified ideal classes suffices to cover every admissible
+  ideal.
+
+  Gödel · Move 128, 2026-12-22. Records e128 and d128 preserved by reference in adynatos/evidence-128.md
+  through admissions/128.json. GitHub PR 41 https://github.com/Arithmology/Adynatos/pull/41
+  reportedly merged as 711ccf3652752c1493e5805cdb0fbcc671a47764 after explicit self-approval.
+  Recommended next theorem is subgroup equality from principal ideals and certified
+  class generators. Universal compatibility, the separate q=71 obstruction failure
+  and all seven denominator-one goals remain unresolved.
+
+  The proposed theorem combines two independently certified premises. Each number
+  field must supply its own arithmetic certificates.'
+access: inspected

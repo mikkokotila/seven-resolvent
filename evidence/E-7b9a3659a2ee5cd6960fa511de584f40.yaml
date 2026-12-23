@@ -1,0 +1,19 @@
+id: E-7b9a3659a2ee5cd6960fa511de584f40
+kind: external
+summary: The authors explicitly retain this trust despite proving the general composition
+  lemma and running the individual formula checks.
+source_ids:
+- S-b671b86743d25900bdc5de94e5b67a8a
+- S-eaafb59544ef58bc9ac91b30fad66c43
+- S-7329d2c920215cf5a0a24ebab83518f4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-f0522b8bc0bf53d58530503a3c83f702

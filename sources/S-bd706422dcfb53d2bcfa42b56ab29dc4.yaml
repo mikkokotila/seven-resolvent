@@ -1,0 +1,133 @@
+id: S-bd706422dcfb53d2bcfa42b56ab29dc4
+kind: conversation
+title: Adynatos research history · a50
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T15:33:32.729Z / a50
+excerpt: 'Assistant report a50
+
+  **Adynatos can now eliminate isolated roots even when the quotient grows without
+  bound.** All seven original problems remain open.
+
+
+  ### Universal advances
+
+
+  - Automatically discovers variable divisors that prevent exact squareness.
+
+  - Discovers and proves infinite descent through common prime factors.
+
+  - Handles nonlinear substitutions and variable leading coefficients.
+
+
+  ### Results
+
+
+  | Test | Result |
+
+  |---|---:|
+
+  | Independent impossibility problems | 10 proved |
+
+  | Soluble controls | 5 correctly preserved |
+
+  | Unbounded families across the seven | 42 excluded |
+
+  | Regression tests | 129 passed |
+
+
+  Each excluded family contains infinitely many candidates that pass every modulus
+  through 256 simultaneously.
+
+
+  All formal results passed Lean and Nanoda.
+
+
+  **The remaining gap is exhaustive coverage.** We need Adynatos to establish that
+  every possible solution encounters an obstruction.
+
+
+  [PR #23](https://github.com/Arithmology/Adynatos/pull/23) merged following authorized
+  self-approval. The incorrectly authored PR #22 was closed unmerged.
+
+
+  [Download the verified proof archive].
+
+  Earlier observations in this exchange
+
+  p305 · I’ll read the project instructions, sync with `main`, and look for a general
+  way to exclude isolated roots with unbounded parameters. I’ll test it on independent
+  problems as well as the seven cube targets.
+
+  p306 · I found a way to test one candidate at a time, even when the quotient grows.
+  The engine can derive a divisor from the equation and use it to prove that a required
+  value cannot be a square. I’ll build the rule for general polynomials and test whether
+  it can close entire families.
+
+  p307 · I’m adding descent for cases where the divisor shares a factor with the candidate.
+  That closes a common loophole in residue arguments. The first independent test will
+  be the Reichardt–Lind equation, where a proof has to handle common factors and arbitrarily
+  large inputs.
+
+  p308 · The proof now splits into two cases. A negative Jacobi symbol either rules
+  out a square immediately or forces a common prime factor. I’m checking that dividing
+  out that prime produces a strictly smaller solution and preserves the equation.
+
+  p309 · Lean checked the descent theorem without assuming the inputs are coprime.
+  The search now looks for the same structure inside expanded polynomials. I’m testing
+  it on signed equations, nonlinear substitutions and nearby cases with known solutions.
+
+  p311 · The first construction worked in 40 of 42 modular tests. Both exceptions
+  were for 732 at slope \(5/2\). I found that allowing a common scale in the two slope
+  coefficients removes that restriction, so I’m making scale part of the search.
+
+  p312 · All 42 combinations now have candidates that pass every modulus through 256.
+  The independent tests also exposed a missing step for variable leading coefficients.
+  I added cancellation at the polynomial level so the proof stays valid even when
+  the canceled factor evaluates to zero.
+
+  p313 · Lean and Nanoda verified six complete exclusions, including Reichardt–Lind
+  and two other quartic equations. The three controls with solutions stayed open.
+  I’m now connecting the cube exclusions to the original equation and proving that
+  the quotient really can grow without bound.
+
+  p314 · Lean checked that the constructed candidates can have arbitrarily large divisors,
+  coordinates and quotients at the same time. It also checked the earlier filters
+  and the bounds placing the positive real root in the proportional range. I’m now
+  verifying each signed application.
+
+  p315 · The generated proof for 114 passed Lean for both signs and all three slopes.
+  I’m running the full batch and adding a second discovery method that can use a polynomial
+  coefficient as the obstructing divisor, including on equations outside the quartic
+  family.
+
+  p316 · All seven signed applications passed Lean and are now going through Nanoda.
+  The second method also passed Lean on four other equations, including a sixth power
+  and a quadratic whose leading coefficient varies with the input.
+
+  p317 · Nanoda verified the 42 unbounded exclusions. All seven original problems
+  remain open. I’m now testing a stronger statement for each family, that infinitely
+  many excluded inputs still pass every modulus through 256 simultaneously.
+
+  p318 · The independent benchmark finished with 10 complete proofs and five correctly
+  unresolved controls. Lean also checked the argument that carries a modular witness
+  along an infinite progression. I’m now generating the witnesses for all 42 families.
+
+  p319 · The new divisor search rejected all 42 individual candidates from the previous
+  round using its default offsets. I’m adding a direct proof export for individual
+  inputs so the same check can be replayed on other problems.
+
+  p320 · The three quartic benchmarks each admit a solution with no common factor
+  between the quartic coordinates and the modulus for every modulus through 256. The
+  descent proof still excludes all nonzero integer solutions. I’ve added those checks
+  to the regression suite.
+
+  p321 · The individual proof export passed both checkers. I also ran a negative test
+  that replaced an excluded input with one that has a solution. Lean rejected the
+  altered proof. The final regression run covers 129 tests.
+
+  p322 · The stronger result passed Lean and Nanoda. Each of the 42 families contains
+  infinitely many inputs that pass every modulus through 256 simultaneously, yet have
+  no integer root. The remaining gap is proving that every possible solution falls
+  under an exclusion.'
+access: inspected

@@ -1,0 +1,12 @@
+id: S-0e91b1a502ac587e9d1d96777080b0e8
+kind: reasoning
+title: Lower precision principle
+uri: null
+date: null
+locator: lean/LocalNorm.lean and research/known_cubics/cassels.md
+excerpt: For a relative monic cubic T^3-sT^2+tT-u with 3 dividing s and t, the norm
+  form is constant modulo 9 on coordinate triples equal modulo 3. Every mixed coefficient
+  is divisible by 3. The unmixed cubes are unchanged modulo 9. In the Cassels–Guy
+  tower use s=-3, t=3 and u=a+a². Modulo 3 the uniformizer T satisfies T^3=a+a² and
+  T^9=0. Thus modulo 3 may suffice for both projections.
+access: inspected

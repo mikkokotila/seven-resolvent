@@ -1,0 +1,37 @@
+id: C-838a255d9dfe5cd2ba9b4fbfee3b5253
+statement: Milfoil guidance at move 142 — Use a test relation admitting a nonzero
+  value of order two. The squared-unit argument must fail precisely when cancelling
+  doubling, even when a separate zero witness exists.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-bb9ddff6aeaf5da78ffc547f3d2585c4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 142. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gate squared-unit transfer on cancellation of doubling
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 142 — Use a test relation admitting a nonzero
+        value of order two. The squared-unit argument must fail precisely when cancelling
+        doubling, even when a separate zero witness exists.
+  provenance:
+    evidence_ids:
+    - E-bb9ddff6aeaf5da78ffc547f3d2585c4
+    source_ids:
+    - S-e4b1d85371bc5bafa2c73d872175a3b4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:efd81bf74a00c0262ee718dc1007902d0842c27d8fba1751453edfb306ae9ead
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

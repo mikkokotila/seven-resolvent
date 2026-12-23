@@ -1,0 +1,13 @@
+id: E-c3a706aa34c855d5814943f530e8604f
+kind: external
+summary: The Bell–Kochen–Specker proof by Cabello, Estebaranz and García Alcaine uses
+  18 four-dimensional vectors. Our distinct proposed benchmark generates 24 canonical
+  integer directions and checks orthogonality directly in Lean.
+source_ids:
+- S-007fcc2f14215789a07d04d8003194b5
+independent: false
+limitations:
+- No assertion about reproducing their precise configuration or about quantum physics.
+premise_claim_ids: []
+claim_ids:
+- C-915489737d9c5345af932b05cfbb4a41

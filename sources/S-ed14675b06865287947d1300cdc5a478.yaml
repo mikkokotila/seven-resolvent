@@ -1,0 +1,10 @@
+id: S-ed14675b06865287947d1300cdc5a478
+kind: conversation
+title: Score audit
+uri: null
+date: null
+locator: known-cubics/audit.py
+excerpt: Check exact formula alignment with the frozen digest and separate routes
+  actually used in the proofs. Keep the validation script and imports isolated from
+  the unmodified detector.
+access: inspected

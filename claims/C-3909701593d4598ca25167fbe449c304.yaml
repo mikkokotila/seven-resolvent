@@ -1,0 +1,33 @@
+id: C-3909701593d4598ca25167fbe449c304
+statement: Adynatos recorded PROVED for Adynatos.FamilyCover.Covers [⟨0,2,0⟩,⟨0,3,0⟩,⟨0,6,1⟩,⟨0,6,5⟩]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cba07871d4cd53bda58318c62e218959
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for overlapping
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.FamilyCover.Covers [⟨0,2,0⟩,⟨0,3,0⟩,⟨0,6,1⟩,⟨0,6,5⟩]
+  provenance:
+    evidence_ids:
+    - E-cba07871d4cd53bda58318c62e218959
+    source_ids:
+    - S-d6a29f1baa575d2a836b0d4a4ba1e132
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c525fbd96893df0bd2732e99a2e06fd2cd1fbe9fb84a3d46e2a13585682a93d7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

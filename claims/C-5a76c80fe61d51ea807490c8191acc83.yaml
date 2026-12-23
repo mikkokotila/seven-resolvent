@@ -1,0 +1,36 @@
+id: C-5a76c80fe61d51ea807490c8191acc83
+statement: Research report a6 · The pilot identified 114 as the smallest then-unresolved
+  positive target for three signed cubes.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-df8c67a6a9bb5506b1686e141786ccfe
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a6 · The pilot identified 114 as the smallest then-unresolved
+        positive target for three signed cubes.
+  provenance:
+    evidence_ids:
+    - E-df8c67a6a9bb5506b1686e141786ccfe
+    source_ids:
+    - S-91b14625bd425711a5be97eae7e3e0bb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:34:37.461Z / a6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

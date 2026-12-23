@@ -1,0 +1,12 @@
+id: E-d1ff839d85645e9aa927bd0119d8a29e
+kind: derivation
+summary: All 21 full theorem statements, proof bodies, original inputs, plans and
+  all open obligations in the primary pilot regenerated identically from the PR.
+source_ids:
+- S-82a04de27ffa5aaf97ec924818192ed4
+independent: false
+limitations:
+- Only the specified pilot, no completeness claim.
+premise_claim_ids: []
+claim_ids:
+- C-2da6e2dad72357168f75b0a33ec8d222

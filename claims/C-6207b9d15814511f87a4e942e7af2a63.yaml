@@ -1,0 +1,35 @@
+id: C-6207b9d15814511f87a4e942e7af2a63
+class: decision
+statement: The user selected Gödel as the signpost and heading for the next research
+  phase.
+uncertainty: medium
+evidence_ids:
+- E-6a0ea5d0c6795343b6048af672ad75cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current research world, after the integrality implementation.
+    observed: {}
+  outcome:
+    name: Research direction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The user selected Gödel as the signpost and heading for the next research
+        phase.
+  provenance:
+    evidence_ids:
+    - E-6a0ea5d0c6795343b6048af672ad75cc
+    source_ids:
+    - S-62bf24c8b6605fc281748032b8659e1e
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - User follow-up 2026-12-21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

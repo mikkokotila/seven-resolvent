@@ -1,0 +1,30 @@
+id: S-5dbe35cfb6a656c2b5d6905f444e5731
+kind: model
+title: Gödel · Finite projections leave arbitrarily large totals
+uri: null
+date: '2026-12-22'
+locator: sha256:628fd81860b79837a33be6c9e959e4684ae08d16e753cab3ec299753d474ee59
+excerpt: 'Yes, provided every projection preserves local solutions and depends on
+  a finite modulus. One common local triple then supplies a progression of passing
+  totals extending beyond any chosen finite window.
+
+  Gödel · Move 61, 2026-12-22. Report u61 records joint verification of the unrestricted
+  modulo-nine controls 4 and 5 and residual equivalences for all seven targets, which
+  remain UNKNOWN. Decision b61 proposes a reusable limitation theorem. Conditional
+  on the simultaneous local solvability reported in move 22 and local soundness of
+  every periodic projection, each finite collection admits arbitrarily large positive
+  passing totals beyond any bounded window. The proposed barrier concerns the projection
+  strategy alone. Formal preservation through the actual refutation rules remains
+  open. Separate records preserved in adynatos/evidence-61.md.
+
+  Conditional proof structure using the simultaneous local theorem reported in move
+  22. The surviving progression concerns projected totals alone.
+
+  Each projection must accept the total induced by every applicable local solution.
+  Necessity for ordinary integer solutions alone is insufficient. Verify the full
+  modulus needed by auxiliary transformations, divisions and guards.
+
+  The surviving total satisfies the finite filters. The residual equivalence still
+  contains the original cubic equation. Exact reasoning about the unbounded remainder
+  remains available.'
+access: inspected

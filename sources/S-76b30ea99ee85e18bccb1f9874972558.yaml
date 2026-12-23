@@ -1,0 +1,12 @@
+id: S-76b30ea99ee85e18bccb1f9874972558
+kind: reasoning
+title: Evidence boundary
+uri: null
+date: null
+locator: cassels/verified/ProofRecord.md, World.json, canary/cassels.index.json
+excerpt: The four exported stages all replayed independently from the first zip. Updated
+  five-stage package matched 16 exact statements to 17 targets, with three assisted,
+  seven controls unknown and no new exclusion at 71. A second package replay has started.
+  Canary RUN-4725a5275a4d4f6095be774c15807fbc delivered 28 supported claims into this
+  world exactly once. Its original-source coverage is partial.
+access: inspected

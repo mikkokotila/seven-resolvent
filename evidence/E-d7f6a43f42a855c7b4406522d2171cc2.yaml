@@ -1,0 +1,13 @@
+id: E-d7f6a43f42a855c7b4406522d2171cc2
+kind: statement
+summary: Identify any missing implication in the precision reduction. In particular
+  distinguish ring generation in the quotient from surjectivity of the global integral
+  coordinates.
+source_ids:
+- S-cca747cca5375e9eac4ca8867dfa782f
+independent: false
+limitations:
+- Historical response to move 171. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-58e068b458115fd8ae9270fd8f9f051a

@@ -1,0 +1,17 @@
+id: E-0bdbea69f5655bb2b920c318dbae419a
+kind: external
+summary: Haley defines equational compactness and attributes the compact-topological-algebra
+  implication to Tychonoff’s theorem. The general implication precedes and does not
+  assume the paper’s ascending-chain-condition classification of rings.
+source_ids:
+- S-8b3d739f396659d4bd39ba75b6e53188
+- S-aa3d53944dfa5cc9940a962c83ce61ad
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. The attributed statement is supported,
+  but Haley explicitly presents it as known background referring to Mycielski. The
+  original source was not acquired, so independent original-source ancestry is unknown.'
+premise_claim_ids: []
+claim_ids:
+- C-d9559add4c9e5b5c9293dcf9f4db96e5

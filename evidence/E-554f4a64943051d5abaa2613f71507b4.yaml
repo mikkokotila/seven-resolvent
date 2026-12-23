@@ -1,0 +1,12 @@
+id: E-554f4a64943051d5abaa2613f71507b4
+kind: assumption
+summary: Use CRT on the parameter to avoid any finite prime list, and a Bezout identity
+  for D,X to ensure a reduced denominator.
+source_ids:
+- S-10d567357d29575787196d32e990a221
+independent: false
+limitations:
+- A genuine rational witness still does not imply D=1.
+premise_claim_ids: []
+claim_ids:
+- C-7fa6dc89d33258db8692911b3e35c607

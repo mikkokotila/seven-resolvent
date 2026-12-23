@@ -1,0 +1,13 @@
+id: E-e5d4f10c6eca54af973a9628869a4274
+kind: derivation
+summary: Lean and Nanoda certified a non-solution satisfying all three projections
+  simultaneously and the target modulo 9 for each of the seven, including (-91,-79,74)
+  for 114.
+source_ids:
+- S-4cdf6b390dfe5adbbd491e09d1e9e02c
+independent: false
+limitations:
+- No assertion that these pass other prior necessary conditions.
+premise_claim_ids: []
+claim_ids:
+- C-6cec607d86555fcc8fadaedaffdc4b3b

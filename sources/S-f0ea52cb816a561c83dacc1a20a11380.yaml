@@ -1,0 +1,12 @@
+id: S-f0ea52cb816a561c83dacc1a20a11380
+kind: reasoning
+title: Nonexceptional class reduction
+uri: null
+date: null
+locator: local-norm/{Small,Projected,Outside}.lean and compiler logs
+excerpt: Lean accepted projectedGenerator, projectedPower, outside and coverExcept
+  in the prototype. For a Tower, all eligible ideals of norm p^r at most 599 outside
+  3,5 have marked zero. A prime ideal of any nonzero norm is over one rational prime.
+  Only classes above 3 or 5 still require a representative, in addition to constructing
+  a linked tower.
+access: inspected

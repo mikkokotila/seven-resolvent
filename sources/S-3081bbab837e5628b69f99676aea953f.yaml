@@ -1,0 +1,10 @@
+id: S-3081bbab837e5628b69f99676aea953f
+kind: conversation
+title: Canary run handling
+uri: null
+date: null
+locator: canary/round-zero.json and canary/refutation-finalize.json
+excerpt: Canary read five studies and audited 30 claims. I retained the complete first
+  audit, stopped the optional correction phase, and will admit only the final connector-supported
+  original claims after dependency checks.
+access: inspected

@@ -1,0 +1,11 @@
+id: R-af39e4f7354f5ee094337069cb2fa5b7
+from: C-bb3f3db1d0195f60b68ec750d6110817
+to: C-6730084856655c1ebf25fe47525ddc28
+type: dependency
+spec: structural:strong:outward
+reason: Root preservation under reduction supplies the parent-child relation needed
+  to apply the source’s finite-branch compactness pattern to polynomial roots.
+uncertainty: medium
+evidence_ids:
+- E-02d7ef066e085a9cbca2bdc65debf3d4
+state: active

@@ -1,0 +1,15 @@
+id: E-2cd00b70454a5620a3873cb0be342bef
+kind: derivation
+summary: Lean and Nanoda passed the five named auxiliary statements through 599 in
+  18722 declarations at the revised paired-table implementation. Independent saved-export
+  recheck still running. Roots Check.smallPrimes, Check.primeAExceptionalPrime, Check.primeBExceptionalPrime,
+  Check.primeCCancellation, Check.lostCoordinate. The source adjudications 17 and
+  53 remain UNKNOWN in engine search.
+source_ids:
+- S-b0f547a4a6985519bb5716b40d3c483c
+independent: false
+limitations:
+- All-prime class argument still written only
+premise_claim_ids: []
+claim_ids:
+- C-c08dad044ea750b899195604adb2db80

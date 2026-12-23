@@ -1,0 +1,10 @@
+id: S-b793fda8945a5852a99cb709831fccfb
+kind: reasoning
+title: Proposed norm argument
+uri: null
+date: null
+locator: global-cubics/Gauss.lean and research/known_cubics/cases.json
+excerpt: If every prime divisor p congruent to 1 modulo 3 of x²-xy+y² admits 2 as
+  a cube and x=y nonzero modulo 3, then x and y have the same parity. This could contradict
+  a forced parity obtained independently.
+access: inspected

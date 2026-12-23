@@ -1,0 +1,11 @@
+id: R-5b7caea03ef55559a55e3692869b6feb
+from: C-4b0312dd089c5c6f8e3ae1dc438e857b
+to: C-4ff64eecdd735b6a9641358e942c2a13
+type: dependency
+spec: structural:strong:outward
+reason: The formal family definition requires closure and extension for every query;
+  these are the proposed certificate checks.
+uncertainty: medium
+evidence_ids:
+- E-d1493c0d5b5359c0b7ec312c60e7617c
+state: active

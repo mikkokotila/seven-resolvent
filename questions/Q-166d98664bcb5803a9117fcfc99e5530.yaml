@@ -1,0 +1,10 @@
+id: Q-166d98664bcb5803a9117fcfc99e5530
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Coverage.zip!examples/audit.json?
+claim_ids:
+- C-eb1680bde0f25d54bdc553faf58af3d4
+- C-b91c86919546546698003ca2ff4640b8
+- C-194df73728b15bd8a4c1db0aa8090660
+- C-44be3392f46b5a92a671f3b356ee9cf5
+- C-3909701593d4598ca25167fbe449c304
+- C-443d068c6c8850cf89103a253c81f08d
+state: open

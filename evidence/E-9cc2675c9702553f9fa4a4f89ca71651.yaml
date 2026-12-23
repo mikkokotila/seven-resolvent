@@ -1,0 +1,11 @@
+id: E-9cc2675c9702553f9fa4a4f89ca71651
+kind: statement
+summary: Results by export, case, status and theorem · [["audit27","control_norm","PROVED","Witness_control_norm"]]
+source_ids:
+- S-99a49193b5d35754bb8abc1a35a94b5d
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a21ff38906785d0a87681aa7cc08b7a9

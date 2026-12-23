@@ -1,0 +1,14 @@
+id: E-78cc6e079e8453858381192892639ed8
+kind: statement
+summary: Results by export, case, status and theorem · [["audit114","split","PROVED","AdynatosClaim_split"],["audit115","split","PROVED","AdynatosClaim_split"],["audit120","split","PROVED","AdynatosClaim_split"],["audit121","split","PROVED","AdynatosClaim_split"]]
+source_ids:
+- S-2f132b44e861519d816aa78afd8a6097
+- S-faa4edc14492539a8ddea1330630fc57
+- S-201720e2a34b5b2c91a9e14b11ab43e4
+- S-3fa8a2edb3c95390a3d9adf1df86e854
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-853d51011833584ea0f5c47732b1830a

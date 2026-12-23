@@ -1,0 +1,13 @@
+id: E-d2d3616335db57d18c577a07b835373b
+kind: statement
+summary: The general refutation comparison covered geometry, additive combinatorics,
+  graph coloring, parity, tiling and factorization.
+source_ids:
+- S-3991dd509ab7570491c7c191876e6c43
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-c47937bae51d5d83a007991a8cd0adff

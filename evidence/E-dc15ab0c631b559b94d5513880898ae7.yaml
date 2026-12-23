@@ -1,0 +1,18 @@
+id: E-dc15ab0c631b559b94d5513880898ae7
+kind: external
+summary: Scaling equivalence is the exact relation used throughout the general-semiring
+  consistency definitions.
+source_ids:
+- S-da5a638431a85a85b519a0bc93b3a928
+- S-7467e682779c5101be0b504e09e3c106
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-7f3fa1ebebfd5d3bbb34b293523b712a

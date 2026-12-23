@@ -1,0 +1,24 @@
+id: E-277547e0e8b95f47890921303f5cfd00
+kind: external
+summary: Proposition 8.9 specializes Proposition 8.6 to p=5, whose proof reduces the
+  restricted local evaluation to (ω,p) and uses the inert-prime cubic-symbol formula
+  (4.4) to obtain the value 1/3.
+source_ids:
+- S-71c5e4b649665adb9bab0ff2dee525b3
+- S-ff6af32af37d5cabb30add2fec43fe39
+- S-6f1f3a6d30b05c19878ca24a74d079e3
+- S-3beb923ba78b5543ba130ac5b2d83c81
+- S-dd6f2dfa571954dc9304d888fdff8f42
+- S-2f42bbdcddda593ab2eabdc3079d4fc9
+- S-a313ac6eb56f500bb39bb8f62190aefd
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L25, C19 -> C11. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-ad0ce442b3cc50c5a2094ffb00f36dae
+claim_ids:
+- C-0ff7c7ddf4f55ea1ba5a514864f05a9e

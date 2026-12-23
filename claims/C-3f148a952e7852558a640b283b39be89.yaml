@@ -1,0 +1,36 @@
+id: C-3f148a952e7852558a640b283b39be89
+statement: 'Adynatos d8081d1 · feat: certify unbounded square exclusions and their
+  limits (#13)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3dd02ca7fceb5b4781133dac19e02600
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos d8081d1 · feat: certify unbounded square exclusions and their
+        limits (#13)'
+  provenance:
+    evidence_ids:
+    - E-3dd02ca7fceb5b4781133dac19e02600
+    source_ids:
+    - S-6ed0ae0492cb5a69850aea21460bc8c9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - d8081d10157e0fd15ce5dd465cbc6e9285340ca5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

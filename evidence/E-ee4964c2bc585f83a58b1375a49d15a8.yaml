@@ -1,0 +1,17 @@
+id: E-ee4964c2bc585f83a58b1375a49d15a8
+kind: external
+summary: Freshness and the explicit extension of a satisfying valuation are the source’s
+  justification; the scanned negation bars were visually checked.
+source_ids:
+- S-e14673fe14005797b517eec0f45f07d0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-db392e325508557cb8db8651d413c238

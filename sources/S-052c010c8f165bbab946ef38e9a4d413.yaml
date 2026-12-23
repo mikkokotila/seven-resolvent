@@ -1,0 +1,66 @@
+id: S-052c010c8f165bbab946ef38e9a4d413
+kind: conversation
+title: Adynatos research history · a9
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T16:35:16.272Z / a9
+excerpt: 'Assistant report a9
+
+  **All seven fixed-pair exclusions passed both Lean and Nanoda.**
+
+
+  - 4,130 declarations independently checked, zero errors.
+
+  - No `sorry`, custom axioms or native compiler trust.
+
+  - The proofs cover arbitrarily large integer bases.
+
+
+  I used an alternative mathematical reduction to formalize the same seven claims.
+
+
+  Adynatos now supports `--lean` and `--nanoda` for automatic proof generation and
+  verification. Unsupported proof rules return `UNKNOWN` in verified mode.
+
+
+  The seven original mathematical problems remain open.
+
+
+  [Complete Adynatos package] · [Lean theorems] · [Nanoda verification] · [Proof method]
+
+  Earlier observations in this exchange
+
+  p45 · I’ll read the workspace instructions, then check what Lean can verify from
+  the existing certificates and where Adynatos needs to emit more proof detail.
+
+  p46 · I found a shorter route for Lean. It reduces each unbounded equation to a
+  finite calculation using a positive quadratic form. I’ll have Lean check the reduction
+  itself, so the final theorems won’t rely on Python’s verdict.
+
+  p47 · Lean checked the unbounded reduction and six of the seven finite calculations.
+  For 921, the checker was missing a condition that the reduction already proves about
+  common divisors. I’ll connect that condition and rerun all seven. I’m also testing
+  a slower mode that avoids trusting Lean’s native compiler.
+
+  p48 · I’ll add Nanoda as a second check. All seven equations now pass Lean’s native
+  computation mode. That mode introduces extra trust in the compiler, so I’ll work
+  on removing that dependency before the Nanoda replay.
+
+  p49 · The first compiler-independent proof passed Lean for 114. I’ve started the
+  other six and a Nanoda replay that rejects any axiom outside Lean’s three standard
+  ones. The generated theorems will state the original signed-cube claims, including
+  each fixed pair sum.
+
+  p50 · All seven original statements passed Lean and Nanoda. Nanoda checked 4,130
+  declarations with no errors, using only the three standard axioms. I’ll now test
+  the one-command pipeline, including what happens when a proof is incomplete or altered.
+
+  p51 · Lean rejected three deliberate changes to the 114 proof: a wrong bound, a
+  corrupted numerical hint, and a changed equation. The general exporter also returned
+  “unknown” for an unsupported proof rule. I fixed a file-reading issue in the Nanoda
+  handoff and am rerunning the full command from scratch.
+
+  p52 · The full command passed for all seven pair sums. I’ve also packaged the proof
+  export so Nanoda can recheck it without running Lean or Adynatos. I’m testing that
+  replay from a fresh extraction of the ZIP.'
+access: inspected

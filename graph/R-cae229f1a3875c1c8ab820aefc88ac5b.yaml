@@ -1,0 +1,11 @@
+id: R-cae229f1a3875c1c8ab820aefc88ac5b
+from: C-d22f55ee26a459a3b7248014b9e20291
+to: C-0ff7c7ddf4f55ea1ba5a514864f05a9e
+type: dependency
+spec: structural:strong:outward
+reason: Proposition 8.11 invokes Corollary 8.10 to make the invariant sum equal 2/3
+  on the restricted integral model.
+uncertainty: medium
+evidence_ids:
+- E-441cad53c3f052cfbc21a9653523351e
+state: active

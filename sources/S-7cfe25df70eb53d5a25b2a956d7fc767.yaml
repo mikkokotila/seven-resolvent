@@ -1,0 +1,12 @@
+id: S-7cfe25df70eb53d5a25b2a956d7fc767
+kind: reasoning
+title: Fresh benchmark audit
+uri: null
+date: null
+locator: cassels/automatic51.log, cassels/automatic51/audit.json, cassels/*-zip51.log
+excerpt: The five-stage proof package replayed cleanly from the extracted archive.
+  A fresh depth-three search on ffc6bae replicated all 24 original outcomes with identical
+  audit summary, 13 automatic roots and seven unknown represented controls. The new
+  proof bytes differ as the underlying PureLift and PureRule sources changed. A six-stage
+  archive will include this new build and the periodicity export.
+access: inspected

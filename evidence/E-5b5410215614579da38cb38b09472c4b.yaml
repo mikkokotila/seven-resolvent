@@ -1,0 +1,11 @@
+id: E-5b5410215614579da38cb38b09472c4b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit146","cubicIndex_1_m3_3","PROVED","Check.cubicIndex_1_m3_3"]]
+source_ids:
+- S-597a2d77fc4a5efb8c58c65955ae76b6
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b9a694da0cda51939b9de44ba0c87e29

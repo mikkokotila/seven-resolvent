@@ -1,0 +1,11 @@
+id: E-492e847987d65744856b3c9ed4518220
+kind: statement
+summary: Results by export, case, status and theorem · [["audit31","power_3_921","PROVED","Windows.power_3_921"]]
+source_ids:
+- S-e36370c85f3b5687ba1de3d73d0bc15f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-73a087144f48542caa055e942404e248

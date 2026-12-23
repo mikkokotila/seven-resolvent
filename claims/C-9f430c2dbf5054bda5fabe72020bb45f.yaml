@@ -1,0 +1,37 @@
+id: C-9f430c2dbf5054bda5fabe72020bb45f
+class: observed_fact
+statement: Lean proved that form(0,0,3;1,1,0)=4 is a unit at 3 with square not 1 mod
+  9, that the index test fails for cube root of 10, and that a nonzero order two value
+  can double to zero.
+uncertainty: medium
+evidence_ids:
+- E-5ef22db8ed515d38a36bab5805d21dde
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Negative controls for wild lifting, orders and character cancellation
+    observed: {}
+  outcome:
+    name: Guards
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean proved that form(0,0,3;1,1,0)=4 is a unit at 3 with square not 1
+        mod 9, that the index test fails for cube root of 10, and that a nonzero order
+        two value can double to zero.
+  provenance:
+    evidence_ids:
+    - E-5ef22db8ed515d38a36bab5805d21dde
+    source_ids:
+    - S-e640f4de4641538fb002bbd25f1ed0cd
+    derivation:
+      kind: calculated
+      method: Lean compilation
+      inputs:
+      - local-norm/Mock.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

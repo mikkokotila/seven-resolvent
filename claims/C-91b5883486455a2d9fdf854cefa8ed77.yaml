@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-ee8546923440584693bd4421f86da8b5
+id: C-91b5883486455a2d9fdf854cefa8ed77
+statement: Closure gains recur on disguised development cases while eligible unfamiliar
+  families remain unresolved.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Closure gains recur on disguised development cases while eligible unfamiliar
+        families remain unresolved.
+  provenance:
+    evidence_ids:
+    - E-ee8546923440584693bd4421f86da8b5
+    source_ids:
+    - S-59759e29f5795601a527d1cbdcb944d9
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

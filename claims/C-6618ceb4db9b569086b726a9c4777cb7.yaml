@@ -1,0 +1,41 @@
+id: C-6618ceb4db9b569086b726a9c4777cb7
+class: derived_inference
+statement: Checked.limit114, limit390, limit627, limit633, limit732, limit921 and
+  limit975 now prove for all bounds and all finite lists of valid fixed-modulus projection
+  certificates that arbitrarily large positive totals survive together. Each uses
+  the earlier ThreeCubes.Passes theorem and the actual Product.projection checker.
+uncertainty: medium
+evidence_ids:
+- E-c9750361267b52cd8d3603164106e7f9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All finite windows on the total plus finite certified residual projections,
+        seven targets
+    observed: {}
+  outcome:
+    name: Application to all seven
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Checked.limit114, limit390, limit627, limit633, limit732, limit921 and
+        limit975 now prove for all bounds and all finite lists of valid fixed-modulus
+        projection certificates that arbitrarily large positive totals survive together.
+        Each uses the earlier ThreeCubes.Passes theorem and the actual Product.projection
+        checker.
+  provenance:
+    evidence_ids:
+    - E-c9750361267b52cd8d3603164106e7f9
+    source_ids:
+    - S-0636ce98577a5eabb01c72cbb4500168
+    derivation:
+      kind: calculated
+      method: Lean, Nanoda and independent replay
+      inputs:
+      - refutation/verified/Limit.lean, LocalSeven.lean and Case18.lean through Case24.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

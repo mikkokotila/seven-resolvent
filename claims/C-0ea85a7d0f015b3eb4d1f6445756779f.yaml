@@ -1,0 +1,49 @@
+id: C-0ea85a7d0f015b3eb4d1f6445756779f
+statement: Adynatos recorded PROVED for (((61498):ℤ)^3+(-61460)^3+(-7553)^3=615 ∧
+  ThreeCubes.Escapes 615) ∧ (((4246):ℤ)^3+(-4160)^3+(-1658)^3=624 ∧ ThreeCubes.Escapes
+  624) ∧ (((5017):ℤ)^3+(-4991)^3+(-1250)^3=642 ∧ ThreeCubes.Escapes 642) ∧ (((-17491):ℤ)^3+(17474)^3+(2498)^3=645
+  ∧ ThreeCubes.Escapes 645) ∧ (((-54701):ℤ)^3+(54676)^3+(6076)^3=651 ∧ ThreeCubes.Escapes
+  651) ∧ (((-7217):ℤ)^3+(7210)^3+(1030)^3=687 ∧ ThreeCubes.Escapes 687) ∧ (((26603):ℤ)^3+(-26569)^3+(-4162)^3=690
+  ∧ ThreeCubes.Escapes 690) ∧ (((8542):ℤ)^3+(-8252)^3+(-3944)^3=696 ∧ ThreeCubes.Escapes
+  696) ∧ (((4628):ℤ)^3+(-4243)^3+(-2833)^3=708 ∧ ThreeCubes.Escapes 708) ∧ (((-276893):ℤ)^3+(276892)^3+(6127)^3=714
+  ∧ ThreeCubes.Escapes 714) ∧ (((3220):ℤ)^3+(-3185)^3+(-1025)^3=750 ∧ ThreeCubes.Escapes
+  750) ∧ (((16991):ℤ)^3+(-16987)^3+(-1513)^3=771 ∧ ThreeCubes.Escapes 771)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6806e6791d6e5514a4f5c4f239f06674
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 48
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((61498):ℤ)^3+(-61460)^3+(-7553)^3=615 ∧
+        ThreeCubes.Escapes 615) ∧ (((4246):ℤ)^3+(-4160)^3+(-1658)^3=624 ∧ ThreeCubes.Escapes
+        624) ∧ (((5017):ℤ)^3+(-4991)^3+(-1250)^3=642 ∧ ThreeCubes.Escapes 642) ∧ (((-17491):ℤ)^3+(17474)^3+(2498)^3=645
+        ∧ ThreeCubes.Escapes 645) ∧ (((-54701):ℤ)^3+(54676)^3+(6076)^3=651 ∧ ThreeCubes.Escapes
+        651) ∧ (((-7217):ℤ)^3+(7210)^3+(1030)^3=687 ∧ ThreeCubes.Escapes 687) ∧ (((26603):ℤ)^3+(-26569)^3+(-4162)^3=690
+        ∧ ThreeCubes.Escapes 690) ∧ (((8542):ℤ)^3+(-8252)^3+(-3944)^3=696 ∧ ThreeCubes.Escapes
+        696) ∧ (((4628):ℤ)^3+(-4243)^3+(-2833)^3=708 ∧ ThreeCubes.Escapes 708) ∧ (((-276893):ℤ)^3+(276892)^3+(6127)^3=714
+        ∧ ThreeCubes.Escapes 714) ∧ (((3220):ℤ)^3+(-3185)^3+(-1025)^3=750 ∧ ThreeCubes.Escapes
+        750) ∧ (((16991):ℤ)^3+(-16987)^3+(-1513)^3=771 ∧ ThreeCubes.Escapes 771)
+  provenance:
+    evidence_ids:
+    - E-6806e6791d6e5514a4f5c4f239f06674
+    source_ids:
+    - S-f9279a65c3fd51bd910bb58d20de0fdf
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b705b906a99d0b12aa89c81a7b7ba53f00910f404c4277ba046ffce8280aa7c7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

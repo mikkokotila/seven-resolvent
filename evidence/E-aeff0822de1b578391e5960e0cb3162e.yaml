@@ -1,0 +1,12 @@
+id: E-aeff0822de1b578391e5960e0cb3162e
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","exclude_k4","PROVED","Checked.exclude_k4"],["audit139","exclude_k4","PROVED","Checked.exclude_k4"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+- S-7a015488f7815c3d8fa5cb53643cb035
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-1f3647cfd607517ca5da8664944ffde0

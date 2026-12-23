@@ -1,0 +1,40 @@
+id: C-1f1f4b7def7e56ab8c321f68d6dc3b60
+class: derived_inference
+statement: Local additive ZMod 3 characters on p-units that are determined by some
+  p power should factor through p if p is not three and through 9 otherwise. For x=y+p^k*v
+  correct y by u*v so its cube matches x*y² mod p^(k+1), using 3u=p^k at three or
+  inverse 3 mod p elsewhere.
+uncertainty: medium
+evidence_ids:
+- E-95c570f35273535fbf53dca92087758a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Monogenic pure cubic orders. Each character additive on all units at the specified
+        local prime.
+    observed: {}
+  outcome:
+    name: Proposed universal limitation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Local additive ZMod 3 characters on p-units that are determined by some
+        p power should factor through p if p is not three and through 9 otherwise.
+        For x=y+p^k*v correct y by u*v so its cube matches x*y² mod p^(k+1), using
+        3u=p^k at three or inverse 3 mod p elsewhere.
+  provenance:
+    evidence_ids:
+    - E-95c570f35273535fbf53dca92087758a
+    source_ids:
+    - S-d90fe12d4e9a5f8ea9cade151c441985
+    derivation:
+      kind: calculated
+      method: Cubic correction and descending precision
+      inputs:
+      - cassels/CharacterPrecision.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

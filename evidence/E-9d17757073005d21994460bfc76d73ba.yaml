@@ -1,0 +1,20 @@
+id: E-9d17757073005d21994460bfc76d73ba
+kind: external
+summary: The supporting cone analysis excludes characteristic 3, so its hypothesis
+  boundary does not supply the requested joint local image at 3.
+source_ids:
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-5b1f71a4756c50e1849311cb26972157
+- S-1d1d6a134d3d560f95444162e7caf91e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L41 supplies the source-bound
+  C19 -> C22c relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-a60edda92bab5cbbb76849bd5c2178bf
+claim_ids: []

@@ -1,0 +1,11 @@
+id: S-2690f36d62be55ba94fc8d73d101e983
+kind: conversation
+title: Mutation control
+uri: null
+date: null
+locator: test_reductions.py::test_unrelated_branch
+excerpt: Integrated upstream variable-discriminant support and started affected test
+  replays. The first deliberately duplicated sign mutation test rejected its malformed
+  Lean file at parsing due to wrong indentation. Corrected indentation to test a real
+  type mismatch.
+access: inspected

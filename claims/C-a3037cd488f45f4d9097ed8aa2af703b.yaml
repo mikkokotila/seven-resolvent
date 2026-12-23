@@ -1,0 +1,39 @@
+id: C-a3037cd488f45f4d9097ed8aa2af703b
+statement: Milfoil guidance at move 140 — The proposed descent can avoid assigning
+  characters to every ideal. Its decisive obligation is proving that division produces
+  admissible generators in the actual target orders, with the required character sum
+  preserved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-8862452b9f895b11a95cdd2cf8c9a1b3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 140. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Projected-generator cancellation needs an admissible quotient theorem
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 140 — The proposed descent can avoid assigning
+        characters to every ideal. Its decisive obligation is proving that division
+        produces admissible generators in the actual target orders, with the required
+        character sum preserved.
+  provenance:
+    evidence_ids:
+    - E-8862452b9f895b11a95cdd2cf8c9a1b3
+    source_ids:
+    - S-c8ebe1eac413572ebb3f7cf0d8e592dd
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f3091ef72fd7c5ebdcd76f721b644504c301ac2dfb023234ec202a0afdb2d32d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

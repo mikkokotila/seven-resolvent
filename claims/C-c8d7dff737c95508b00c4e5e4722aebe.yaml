@@ -1,0 +1,36 @@
+id: C-c8d7dff737c95508b00c4e5e4722aebe
+statement: Research report a5 · The proposed general application was to discover obstructions
+  and supply replayable certificates.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9d9aec1dd73a5a9483848bb9bfbc2d22
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a5 · The proposed general application was to discover
+        obstructions and supply replayable certificates.
+  provenance:
+    evidence_ids:
+    - E-9d9aec1dd73a5a9483848bb9bfbc2d22
+    source_ids:
+    - S-0b5f63a838e75641bc78d9ecda6dcc7c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:26:42.181Z / a5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

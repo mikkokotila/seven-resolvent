@@ -1,0 +1,39 @@
+id: C-73fdb715eaeb551494f6498b109519d0
+class: decision
+statement: Integrated upstream variable-discriminant support and started affected
+  test replays. The first deliberately duplicated sign mutation test rejected its
+  malformed Lean file at parsing due to wrong indentation. Corrected indentation to
+  test a real type mismatch.
+uncertainty: medium
+evidence_ids:
+- E-b10310f399575768b754b799b6ed0520
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Modification to negative control
+    observed: {}
+  outcome:
+    name: Mutation control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Integrated upstream variable-discriminant support and started affected
+        test replays. The first deliberately duplicated sign mutation test rejected
+        its malformed Lean file at parsing due to wrong indentation. Corrected indentation
+        to test a real type mismatch.
+  provenance:
+    evidence_ids:
+    - E-b10310f399575768b754b799b6ed0520
+    source_ids:
+    - S-2690f36d62be55ba94fc8d73d101e983
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - test_reductions.py::test_unrelated_branch
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

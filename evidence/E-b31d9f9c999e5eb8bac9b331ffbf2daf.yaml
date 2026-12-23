@@ -1,0 +1,23 @@
+id: E-b31d9f9c999e5eb8bac9b331ffbf2daf
+kind: external
+summary: The selected partial solutions leave a critical extension at every vertex;
+  a first clause crossing the root-property threshold must mention linearly many boundary
+  literals. The source parameter d is an expansion factor, not maximum graph degree.
+source_ids:
+- S-3c564f75d7e45d95a15c9edec1035bf0
+- S-ff5c87d8d7ba5484a37c2bfc24272f39
+- S-1aa1504fa79f5a9c96df00b53a70b795
+- S-59b6199c2aa95a25825a5ae10f857e44
+- S-78dfe78092d8510eb671ac627e4ad5ba
+- S-9291d72cca3e54babba40d60cf764bf4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The width argument belongs
+  to S-U’s modified-expander construction and Lemmas 5.2–5.3, which explicitly reuse
+  Lemmas 4.3 and 4.5. E18’s counting proof also uses the stronger clause-incidence
+  structure of Lemma 5.3.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-bc10854cded952869bd49919debbbba5

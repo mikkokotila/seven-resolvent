@@ -1,0 +1,13 @@
+id: E-fa8393b691d653b2a357071ac58c2f0c
+kind: assumption
+summary: A candidate integral cut should be checked against exact primitive scaled
+  witnesses and soluble controls, and excluded classes should carry explicit coverage
+  conditions.
+source_ids:
+- S-fb201b2cfe235543946f7b2771365b3e
+independent: false
+limitations:
+- One rejected lift is not an exhaustive obstruction.
+premise_claim_ids: []
+claim_ids:
+- C-63de8218d6385351a31bac2edfdad66c

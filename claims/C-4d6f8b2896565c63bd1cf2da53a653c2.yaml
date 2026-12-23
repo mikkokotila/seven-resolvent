@@ -1,0 +1,35 @@
+id: C-4d6f8b2896565c63bd1cf2da53a653c2
+class: derived_inference
+statement: Standalone Lean accepted two all-moduli controls, combining the odd and
+  2-power branches, and a finite field cubic image bound for the lift certificates.
+uncertainty: medium
+evidence_ids:
+- E-4aedd528dede5bb69e18ff51d6f9820e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Controls.lean CubicImage.lean CubicLift.lean
+    observed: {}
+  outcome:
+    name: Local comparison
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Standalone Lean accepted two all-moduli controls, combining the odd and
+        2-power branches, and a finite field cubic image bound for the lift certificates.
+  provenance:
+    evidence_ids:
+    - E-4aedd528dede5bb69e18ff51d6f9820e
+    source_ids:
+    - S-20065903acaf5eed882c55c3a120147f
+    derivation:
+      kind: calculated
+      method: Lean compilation
+      inputs:
+      - research/coupled/Controls.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

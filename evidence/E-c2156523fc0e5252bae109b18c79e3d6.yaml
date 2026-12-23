@@ -1,0 +1,14 @@
+id: E-c2156523fc0e5252bae109b18c79e3d6
+kind: derivation
+summary: Adynatos proved fourth powers, mixed sixth and third powers, a weighted sixth
+  power, a quartic product, and a cubic. Four witnessed cases remained unknown. Both
+  proof checkers passed and each positive used the expected intermediate.
+source_ids:
+- S-79fc1f2777385806bd36e38f0c34b5b1
+independent: false
+limitations:
+- Selected transfer cases do not establish completeness. An earlier separate mixed
+  example was proved by residues only.
+premise_claim_ids: []
+claim_ids:
+- C-0204473e4302525ba7fe86e7eeaf93fa

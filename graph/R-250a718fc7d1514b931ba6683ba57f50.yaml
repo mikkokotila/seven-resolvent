@@ -1,0 +1,12 @@
+id: R-250a718fc7d1514b931ba6683ba57f50
+from: C-92a9d4ccf34e5bd79cd4477f2d35d873
+to: C-61801460257c597b8f56c8b535f652fe
+reason: The equal coefficients force ratio one, outside the noncube substitution condition.
+  This limits the method without deciding the equation.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d8070741a7135268a594db6c8fb0aabd
+- E-4aef8215ec665aa583724d734723ce19
+state: active

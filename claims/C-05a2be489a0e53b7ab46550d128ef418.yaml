@@ -1,0 +1,39 @@
+id: C-05a2be489a0e53b7ab46550d128ef418
+class: observed_fact
+statement: 'Development Lean accepts indexExact by maximal ideal above the prime,
+  Mark.size by absolute ideal norms, and cancelJoint: two cubic bases, odd precision,
+  prime index, nilpotence, residue-one clauses and local joint factor markings imply
+  zero for every admissible joint marking.'
+uncertainty: medium
+evidence_ids:
+- E-a42b513a64385da0ba1545f59ea670cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arbitrary number fields satisfying the stated conditions
+    observed: {}
+  outcome:
+    name: Full ring gates
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Development Lean accepts indexExact by maximal ideal above the prime,
+        Mark.size by absolute ideal norms, and cancelJoint: two cubic bases, odd precision,
+        prime index, nilpotence, residue-one clauses and local joint factor markings
+        imply zero for every admissible joint marking.'
+  provenance:
+    evidence_ids:
+    - E-a42b513a64385da0ba1545f59ea670cd
+    source_ids:
+    - S-5681707748ea5c28af0c25e78825dea2
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/{LocalFiltration,JointProjection}.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

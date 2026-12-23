@@ -1,0 +1,43 @@
+id: C-2acb1aa0315d5b7dae9ed704dfc0f770
+class: derived_inference
+statement: In Atserias and Kolaitis (2020), the generalized Tseitin obstruction establishes
+  that every cyclic finite schema fails the universal pairwise-to-global consistency
+  guarantee for K-relations over any fixed positive semiring.
+uncertainty: medium
+evidence_ids:
+- E-f6a02d15487451c199ce08ca770a3787
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C15 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C15
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In Atserias and Kolaitis (2020), the generalized Tseitin obstruction establishes
+        that every cyclic finite schema fails the universal pairwise-to-global consistency
+        guarantee for K-relations over any fixed positive semiring.
+  provenance:
+    evidence_ids:
+    - E-f6a02d15487451c199ce08ca770a3787
+    source_ids:
+    - S-ffe9fce6a77f55a893d09a010ce67c4b
+    - S-36e616f68add5338953949d5c604bcb4
+    - S-cd3e0891a7cb5e0095420600d0127b19
+    - S-a89cce5957875e27b124dac26482a466
+    - S-e77b452204b75eaeae362d89a8b8be61
+    - S-9e6697b711865ee08edbef7dc9b02f49
+    - S-45343cbf333a50c4a47efde93b7c828e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C15
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

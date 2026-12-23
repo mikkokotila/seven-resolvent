@@ -1,0 +1,11 @@
+id: S-36b5fc4b21535422a5b76d390157b470
+kind: reasoning
+title: Coherent residual model
+uri: null
+date: null
+locator: godel/Coherent.lean and godel/evidence/audit.json
+excerpt: A general Lean lemma extracts a single coherent family from feasible finite
+  prefixes for finitely many integer coordinates, using an ultrafilter on prefix indices.
+  The model satisfies the level condition for every positive modulus and agreement
+  on every positive divisor.
+access: inspected

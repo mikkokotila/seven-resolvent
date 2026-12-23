@@ -1,0 +1,18 @@
+id: E-2d7f88fae17b59a8946b5e485a659ee9
+kind: external
+summary: The concrete input identity and composition interface is visible in the certification
+  method, rather than being assumed covered by the abstract checker theorem.
+source_ids:
+- S-69d2dc1c11405d4fb68de806da7099d1
+- S-23de644c16945a83a3a2efdb0600b593
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-483772fc597f5bc786b76c237e2c8087

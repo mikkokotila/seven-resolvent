@@ -1,0 +1,14 @@
+id: E-45d5670db6295895b653bf5623fdf21c
+kind: statement
+summary: Okay, let's now have Adynatos discover those mathematical reductions on its
+  own and see if we can prove any of the seven impossible. Again, keeping Adynatos
+  universal and following our research protocol.
+source_ids:
+- S-f70230166b475e4b8906db394b5b560a
+independent: false
+limitations:
+- No solving for witnesses. Require Lean-certified transfer from the actual source
+  input.
+premise_claim_ids: []
+claim_ids:
+- C-4c1c060ddbef5d09a6cbf21e2c2b460b

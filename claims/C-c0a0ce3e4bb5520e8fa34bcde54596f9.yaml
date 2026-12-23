@@ -1,0 +1,43 @@
+id: C-c0a0ce3e4bb5520e8fa34bcde54596f9
+class: observed_fact
+statement: 'Ben-Sasson and Wigderson’s manuscript dated 2002-04-25, Theorem 4.4, proves
+  W(τ(G,f)) ≥ e(G) for an odd-charge Tseitin formula on a finite connected graph with
+  at least two vertices, where W is minimum resolution-refutation width in literals
+  and e(G)=min{|E(S,V\S)| : n/3 ≤ |S| ≤ 2n/3}, with n=|V(G)|.'
+uncertainty: medium
+evidence_ids:
+- E-0369185f3056521ca3408aba6b9eb689
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C16 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Ben-Sasson and Wigderson’s manuscript dated 2002-04-25, Theorem 4.4,
+        proves W(τ(G,f)) ≥ e(G) for an odd-charge Tseitin formula on a finite connected
+        graph with at least two vertices, where W is minimum resolution-refutation
+        width in literals and e(G)=min{|E(S,V\S)| : n/3 ≤ |S| ≤ 2n/3}, with n=|V(G)|.'
+  provenance:
+    evidence_ids:
+    - E-0369185f3056521ca3408aba6b9eb689
+    source_ids:
+    - S-e5611755639f525a9a04a80b818a438a
+    - S-2958d374e3c251bba156d924e5d42e07
+    - S-e47a9eb8dfdf56009fbb37cdaf82e1fc
+    - S-18090a9ce1ed5ccc8a7179c3b6bae6c4
+    - S-b5b86ab7ff925b56a3bb5cdc5764191e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C16
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

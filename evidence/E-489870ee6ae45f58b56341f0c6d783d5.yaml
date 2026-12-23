@@ -1,0 +1,12 @@
+id: E-489870ee6ae45f58b56341f0c6d783d5
+kind: statement
+summary: Record the final result and preserve the distinction between insufficiency
+  of the current rule and solvability.
+source_ids:
+- S-6b1a370963c75c1897b4fc196b9fd859
+independent: false
+limitations:
+- Historical response to move 218. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1e8de01f0b025ea78f9fcd37188a0368

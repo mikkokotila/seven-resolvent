@@ -1,0 +1,38 @@
+id: C-9d64f38dfaec5f90822c9ade6b0fcb4c
+class: hypothesis
+statement: If every prime divisor p congruent to 1 modulo 3 of x²-xy+y² admits 2 as
+  a cube and x=y nonzero modulo 3, then x and y have the same parity. This could contradict
+  a forced parity obtained independently.
+uncertainty: medium
+evidence_ids:
+- E-a6e3b22999005cad9f06c6c65b4edbd6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integers with norm coprime to 6
+    observed: {}
+  outcome:
+    name: Proposed norm argument
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If every prime divisor p congruent to 1 modulo 3 of x²-xy+y² admits 2
+        as a cube and x=y nonzero modulo 3, then x and y have the same parity. This
+        could contradict a forced parity obtained independently.
+  provenance:
+    evidence_ids:
+    - E-a6e3b22999005cad9f06c6c65b4edbd6
+    source_ids:
+    - S-b793fda8945a5852a99cb709831fccfb
+    derivation:
+      kind: calculated
+      method: Nontrivial Jacobi summand fibers admit free actions of orders 2 and
+        3. Use norm composition.
+      inputs:
+      - global-cubics/Gauss.lean and research/known_cubics/cases.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

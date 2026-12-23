@@ -1,0 +1,36 @@
+id: C-3aec3c78995c5b03a14c7545a04563df
+statement: Adynatos recorded PROVED for Godel.Boundary 390 ∧ Godel.DenseFailure 390
+  ∧ Godel.ObserverResult 390
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d73ec61973a65e46a702b40d75cf9cca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Boundary 390 ∧ Godel.DenseFailure 390
+        ∧ Godel.ObserverResult 390
+  provenance:
+    evidence_ids:
+    - E-d73ec61973a65e46a702b40d75cf9cca
+    source_ids:
+    - S-52012761a29d53cea6225c8d09967100
+    - S-a0276c2eff815d73af0686ed6c22967d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 86c81003551621c69d286611cc689d3e865351a0e027c62625fbd8b63273d259
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

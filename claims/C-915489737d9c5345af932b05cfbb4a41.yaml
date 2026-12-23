@@ -1,0 +1,37 @@
+id: C-915489737d9c5345af932b05cfbb4a41
+class: derived_inference
+statement: The Bell–Kochen–Specker proof by Cabello, Estebaranz and García Alcaine
+  uses 18 four-dimensional vectors. Our distinct proposed benchmark generates 24 canonical
+  integer directions and checks orthogonality directly in Lean.
+uncertainty: medium
+evidence_ids:
+- E-c3a706aa34c855d5814943f530e8604f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Background to the geometry test
+    observed: {}
+  outcome:
+    name: 'Bell-Kochen-Specker theorem: A proof with 18 vectors'
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Bell–Kochen–Specker proof by Cabello, Estebaranz and García Alcaine
+        uses 18 four-dimensional vectors. Our distinct proposed benchmark generates
+        24 canonical integer directions and checks orthogonality directly in Lean.
+  provenance:
+    evidence_ids:
+    - E-c3a706aa34c855d5814943f530e8604f
+    source_ids:
+    - S-007fcc2f14215789a07d04d8003194b5
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Abstract
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

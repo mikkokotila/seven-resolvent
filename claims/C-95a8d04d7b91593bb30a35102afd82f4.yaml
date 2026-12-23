@@ -1,0 +1,36 @@
+id: C-95a8d04d7b91593bb30a35102afd82f4
+statement: 'Adynatos e9b51d4 · feat: discover integral paired norm reductions from
+  coefficients (#53)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-6ff453af3886580e9bf976908fb61fd3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos e9b51d4 · feat: discover integral paired norm reductions from
+        coefficients (#53)'
+  provenance:
+    evidence_ids:
+    - E-6ff453af3886580e9bf976908fb61fd3
+    source_ids:
+    - S-270543b43deb56d7aa141ff18afbd9b3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - e9b51d448f5186fa89c468f1128411a0f82896a8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

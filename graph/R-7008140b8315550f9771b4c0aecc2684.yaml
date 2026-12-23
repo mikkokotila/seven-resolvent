@@ -1,0 +1,12 @@
+id: R-7008140b8315550f9771b4c0aecc2684
+from: C-059ef6fd4c865b2784cc32d7a9ea0504
+to: C-7731fd7954125fcd80f60c3601f649d4
+reason: This result contributes one accepted invariant and three rejected controls
+  to the independent audit.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7212ccdd8d225006801c01da12844dea
+- E-4c52493f626b52549d348b9f936abb9e
+state: active

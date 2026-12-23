@@ -1,0 +1,13 @@
+id: E-d8daa1ba1c2355f69cb72bb2bcef0ecf
+kind: statement
+summary: Shared proof search propagated facts between methods and constructed checked
+  quadratic descent arguments.
+source_ids:
+- S-bcff04acf12854d8aaf0cd332e066914
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-4248eeb42fc45c8b8176d0efced131ef

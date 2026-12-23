@@ -1,0 +1,12 @@
+id: E-4aedd528dede5bb69e18ff51d6f9820e
+kind: derivation
+summary: Standalone Lean accepted two all-moduli controls, combining the odd and 2-power
+  branches, and a finite field cubic image bound for the lift certificates.
+source_ids:
+- S-20065903acaf5eed882c55c3a120147f
+independent: false
+limitations:
+- Await exported proof checks. No global existence.
+premise_claim_ids: []
+claim_ids:
+- C-4d6f8b2896565c63bd1cf2da53a653c2

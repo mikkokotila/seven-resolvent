@@ -1,0 +1,39 @@
+id: C-cc0b8b6d34b5553e81e3260320f1981b
+class: decision
+statement: Investigate a genuine global constraint for ordinary integer solutions
+  of the seven, using virtual solutions and known soluble siblings to separate it
+  from previous limitations. Canary review which-necessary-constraints-from-cubic-r-202612212054
+  on cubic reciprocity has begun.
+uncertainty: medium
+evidence_ids:
+- E-794ada9962b85f81b6c3df96b7d5a1d7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arbitrary signed coordinates on all seven, reusable arguments first.
+    observed: {}
+  outcome:
+    name: Next test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Investigate a genuine global constraint for ordinary integer solutions
+        of the seven, using virtual solutions and known soluble siblings to separate
+        it from previous limitations. Canary review which-necessary-constraints-from-cubic-r-202612212054
+        on cubic reciprocity has begun.
+  provenance:
+    evidence_ids:
+    - E-794ada9962b85f81b6c3df96b7d5a1d7
+    source_ids:
+    - S-662f6fc174f25a50990ab3f60deb85d0
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/reciprocity.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

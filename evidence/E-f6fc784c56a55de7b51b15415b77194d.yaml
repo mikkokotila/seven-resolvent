@@ -1,0 +1,33 @@
+id: E-f6fc784c56a55de7b51b15415b77194d
+kind: external
+summary: 'C07 supplies the retained prerequisite for C25: C02 gives the entire integral-norm
+  domain, C04 supplies the integral power basis and C05 the norm determinant. C06
+  and C07 show that enumerating every coordinate class modulo the prescribed positive
+  base-field ideal power is a sufficient and complete test of the chosen norm-residue
+  condition. A finite residue field is required for actual finiteness. The cubic example
+  C08 is not used as a general prerequisite, and no optimality or runtime bound is
+  inferred.'
+source_ids:
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+- S-48230045b41e5aceacff18b41ec0e3db
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This link-evidence row reuses
+  the same acquired source passages and complete premise list as E-C25. It documents
+  a logical prerequisite, not a second study or independent corroboration of C25.
+  Multiple reports here supply complementary algebraic prerequisites or context. Their
+  explicit shared classical ancestry precludes treating the source count alone as
+  independent support.'
+premise_claim_ids:
+- C-bc4c8286b93c5379b03009659974a32b
+- C-e149a929bc4b56fb8441d4156ba58fac
+- C-5902482d08065ad7b36acd13a26cd280
+- C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+- C-f11f777fb10d5e7dbbea44f562d29f32
+claim_ids: []

@@ -1,0 +1,54 @@
+id: C-7f3fa1ebebfd5d3bbb34b293523b712a
+statement: Canary export ask carried 18 supported claims and withheld 8 candidates.
+  The source ledger retains 4 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1d61b6bc98c854d1a1a304eab301cb0c
+- E-5a91f475ce4653cea88e1ce50a64e8d9
+- E-81199486fe905352bef5ba01dc2a131b
+- E-bdc5104c49d853bc9752c740d739c42d
+- E-dc15ab0c631b559b94d5513880898ae7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · ask
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export ask carried 18 supported claims and withheld 8 candidates.
+        The source ledger retains 4 additional evidence entries outside the delivered
+        assertion links.
+  provenance:
+    evidence_ids:
+    - E-5a91f475ce4653cea88e1ce50a64e8d9
+    source_ids:
+    - S-ad68d93016335df5aa61e258dc3333c2
+    - S-da5a638431a85a85b519a0bc93b3a928
+    - S-7467e682779c5101be0b504e09e3c106
+    - S-16ca02358b8f5fafa2f6cfb294ad547b
+    - S-c44881bc868853d0a2987aa08e211dea
+    - S-6b087457aacd54d19f790ea262cb63f6
+    - S-c51f54c82cd555eb8869081097e80498
+    - S-d62d6bd204d05c25bc01dc884dd9d32e
+    - S-4d5a4fd0d9ae55b3ba8128fc6a622e26
+    - S-d43f619e05785d5a92aaf6a771c6b460
+    - S-dbf89ed3033d598980db6a08ecb3b8db
+    - S-ab80aec185945192b813b9542b7fdbeb
+    - S-657b3d21cfc6524facf8417e509e71ce
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-5d0145f3e5864d72be53040492b9568e / 7a39d821aab546e863a01ec66841738051926667da67a0ea46a1c2fdf62d515e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-4eb05d089b0d57c7b60d98884c27dff7
+kind: external
+summary: 'feat: propagate equalities and prioritize missing premises in proof search
+  (#4)'
+source_ids:
+- S-5b6891bfc4f75b6da31904ef874fa413
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-fde8318a020055dd8f9c091c9ba899d7

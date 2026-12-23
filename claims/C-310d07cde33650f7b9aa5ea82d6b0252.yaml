@@ -1,0 +1,42 @@
+id: C-310d07cde33650f7b9aa5ea82d6b0252
+class: hypothesis
+statement: For any compatible family of solutions for a target and any positive modulus
+  M, one can find another compatible family agreeing modulo M (hence on all its divisors)
+  admitting no ordinary integer lift. Use a rational representation with one noninteger
+  coordinate, keep the old family on primes of Md and use the rational point elsewhere.
+uncertainty: medium
+evidence_ids:
+- E-c5675981f5e15a85b12419b8d70e42a8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Hypothesis for all seven, d the denominator, plus soluble controls with nonintegral
+        rational representations.
+    observed: {}
+  outcome:
+    name: Finite agreement test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For any compatible family of solutions for a target and any positive modulus
+        M, one can find another compatible family agreeing modulo M (hence on all
+        its divisors) admitting no ordinary integer lift. Use a rational representation
+        with one noninteger coordinate, keep the old family on primes of Md and use
+        the rational point elsewhere.
+  provenance:
+    evidence_ids:
+    - E-c5675981f5e15a85b12419b8d70e42a8
+    source_ids:
+    - S-45ef2b61499b51e29f7f257bfe228752
+    derivation:
+      kind: calculated
+      method: CRT on finite prefixes and compactness. Unbounded moduli coprime to
+        Md force a hypothetical lift's first coordinate to equal a noninteger rational.
+      inputs:
+      - Planned godel/Density.lean on top of Scope.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

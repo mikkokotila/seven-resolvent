@@ -1,0 +1,18 @@
+id: S-fd2fa5975167514eaaf084f8ac8b5e84
+kind: model
+title: Gödel · All nine benchmark cases are known impossibilities
+uri: null
+date: '2026-12-22'
+locator: sha256:ad6e78b1da5bec47e34e8b715786a7046eb353f07bc7ac930f200a6f8cf5d656
+excerpt: 'Yes. Published results exclude all nine under their stated conditions. Zero
+  means Adynatos found no proof for any of them at either three or six rounds.
+
+  Gödel · Move 106, 2026-12-22. The existing literature records in moves 98, 100 and
+  103 support impossibility of all nine benchmark statements under their stated restrictions.
+  Adynatos reportedly proved none of these nine at three or six rounds. The seven
+  original unweighted denominator-one targets remain UNKNOWN. Claims q106 and d106,
+  their scopes and limitations are preserved in adynatos/evidence-106.md.
+
+  The same nine problems have established mathematical answers and unresolved automated
+  proof searches, according to moves 98–105.'
+access: inspected

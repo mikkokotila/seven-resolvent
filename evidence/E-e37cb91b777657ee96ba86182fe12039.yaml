@@ -1,0 +1,13 @@
+id: E-e37cb91b777657ee96ba86182fe12039
+kind: derivation
+summary: Proof record archive has 237 members with digest 4195a8620aeefcc43b58460a4c5c8ab606342935c52998f279cb9e60e829e251.
+  Rechecked statements, root lists, axioms, manifests and ZIP CRC. Four replayable
+  directories, one UNKNOWN-only follow-up.
+source_ids:
+- S-08d89e37d31054f6a264cc5335df3ad1
+independent: false
+limitations:
+- Review of checksum and source identity does not establish unformalized Brauer theory.
+premise_claim_ids: []
+claim_ids:
+- C-d528ae6fbc9e5538a507dcce1ad83b2e

@@ -1,0 +1,67 @@
+id: S-71c04cd6434154949d46dbb38f532040
+kind: conversation
+title: Adynatos research history · a4
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T15:13:24.688Z / a4
+excerpt: 'Assistant report a4
+
+  Yes. I built and ran a fully offline benchmark using CPython’s independently authored
+  dependency graphs and queue implementation.
+
+
+  - **5,382 questions** across 18 systems and workloads.
+
+  - **21,528 solver runs** with zero incorrect decisions.
+
+  - Verified the complete package with network access blocked.
+
+
+  The most interesting result came from a follow-up experiment. A single invariant
+  derived from the two-job queue explained **all 1,788 impossible queue states**,
+  including 256 missed by the stronger baseline.
+
+
+  This gives us independent validation locally, although the additional target questions
+  are our own.
+
+
+  [Results] · [Complete offline benchmark]
+
+  Earlier observations in this exchange
+
+  p11 · I found a usable local source in CPython’s test suite. It contains dependency
+  graphs with known execution orders and cycles. I’ll use those graphs unchanged and
+  check the solver’s answers against Python’s own scheduler.
+
+  p12 · I’ll add a second check using Python’s local queue implementation. It lets
+  us test whether the engine can prove that certain job counts are impossible after
+  shutdown, and compare those proofs with the queue’s actual behavior.
+
+  p13 · Fifteen of the 17 graph fixtures fit the engine. One is empty and one exceeds
+  the ten-counter limit. With every completion subset and the queue cases included,
+  the offline benchmark has 5,382 questions. I’ve fixed the cases and solver settings
+  before measuring results.
+
+  p14 · The encoded rules matched every reachable transition in the local scheduler
+  and queue checks. A separate calculation agreed on all 5,382 answers. I’ll now run
+  the frozen solvers against those answers and verify their evidence.
+
+  p15 · The four solver configurations are running locally. The reference checks found
+  986 reachable states and 4,396 impossible targets, so I’ll report the two groups
+  separately to make the imbalance visible.
+
+  p16 · The queue cases are exposing a gap. Some targets the solvers leave open have
+  a short explanation. Once shutdown discards a job, the queue must be closed and
+  empty. I’ll check whether one proof covers those cases across all three workloads.
+
+  p17 · One eight-region invariant covers all 1,788 impossible queue targets. It was
+  selected using the two-job case and checked on the six- and twelve-job cases. I’ll
+  report it separately from the benchmark scores because I investigated it after seeing
+  the initial results.
+
+  p18 · All 21,528 solver runs finished with zero incorrect decisions. Guided and
+  blind discovery solved exactly the same questions. The separate queue proof covers
+  256 impossible targets that even the larger baseline left open. I’ll verify the
+  packaged results with network access blocked.'
+access: inspected

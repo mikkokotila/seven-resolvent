@@ -1,0 +1,18 @@
+id: E-7b435bb948cc53e0a70f36308e7a1725
+kind: external
+summary: The comparative conclusion uses the positive-semiring characterization with
+  its normalization convention, as stated in Theorem 3.
+source_ids:
+- S-6b087457aacd54d19f790ea262cb63f6
+- S-38ed04953af05d16a9ae12db3fa5528a
+- S-64c957e98d2f5cc29a0d9b9551f9848a
+- S-37e7fd68613b58b396ccdafe564b3f41
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

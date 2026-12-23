@@ -1,0 +1,14 @@
+id: Q-358f68e32097501dac3361697a315585
+question: Can the chart certificate and an explicit integer point coexist on the same
+  target?
+claim_ids:
+- C-3549b2f369905a5eac8d21b145ae80cd
+- C-c022c5d5d26754d5b7cd970a0a26e6c6
+- C-1e8af9567de555e29348775a84dba901
+- C-8fcb94caa472552aa70a244fa216c0a4
+- C-f2d4e70fa27353f7a99cfbc9d53f8659
+- C-768d3f5860c158669174e690ee56c76c
+- C-04ace6fe389c53698e2584200856e439
+- C-310384f1070951c29192d2542182dc99
+- C-4295201acb315493962c5edb0d477eff
+state: open

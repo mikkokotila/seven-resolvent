@@ -1,0 +1,43 @@
+id: C-e4d679cee3e054e18c25ec5ce5549565
+class: observed_fact
+statement: The cubic index theorem now compiles. The engine found integral basis certificates
+  for cubics with coefficients (0,0,2), (1,−3,3), (0,0,6), (0,−1,1) in the convention
+  T³−sT²+tT−u. It returned no certificate for T³−10 as desired. Lean verifies all
+  candidate primes and the change matrices. Units.lean proves unit squares of both
+  full rings enter the original order; ClassCoverage.vanishRelation compiles without
+  assuming a character is defined or single valued on all ideals.
+uncertainty: medium
+evidence_ids:
+- E-221cbca04b115c97a6acbcacc347a6d1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Standalone check, not yet exported. q17 and q53 use two of these bases.
+    observed: {}
+  outcome:
+    name: Index prime coverage, units and relational coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The cubic index theorem now compiles. The engine found integral basis
+        certificates for cubics with coefficients (0,0,2), (1,−3,3), (0,0,6), (0,−1,1)
+        in the convention T³−sT²+tT−u. It returned no certificate for T³−10 as desired.
+        Lean verifies all candidate primes and the change matrices. Units.lean proves
+        unit squares of both full rings enter the original order; ClassCoverage.vanishRelation
+        compiles without assuming a character is defined or single valued on all ideals.
+  provenance:
+    evidence_ids:
+    - E-221cbca04b115c97a6acbcacc347a6d1
+    source_ids:
+    - S-d908828feda6584d94ba62a3c6e02df9
+    derivation:
+      kind: calculated
+      method: Lean compilation and Python change discovery
+      inputs:
+      - local-norm/CubicIndex.lean, Units.lean, IndexProofs.lean, ClassCoverage.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

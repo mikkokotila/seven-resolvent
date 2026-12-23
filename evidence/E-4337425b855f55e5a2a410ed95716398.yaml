@@ -1,0 +1,20 @@
+id: E-4337425b855f55e5a2a410ed95716398
+kind: external
+summary: The theorem constructs a family in U_a(R)×∏p U_a(Zp) orthogonal to the full
+  Br(U_a⊗Q). It does not merely test one selected congruence, and it does not assert
+  an integer solution.
+source_ids:
+- S-ede1db0049715c39989981950010f53b
+- S-c4b8b98c99ec5df78ddebb871fa36131
+- S-b07602857dfd58d2a2bfa1b6914d701d
+- S-00fde5dd98c755a4a79bb1878dc95f50
+- S-e2019dd119af560f8cdb1616d55c4ffe
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The no-obstruction theorem
+  reuses the same group computation, local-solubility lemma and surjectivity result
+  as E11–E15.'
+premise_claim_ids: []
+claim_ids:
+- C-d52007e221075eb79ea692706b7c86c0

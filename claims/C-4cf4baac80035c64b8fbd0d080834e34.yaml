@@ -1,0 +1,40 @@
+id: C-4cf4baac80035c64b8fbd0d080834e34
+statement: 'Adynatos recorded UNKNOWN for ∀ (s t : Set ℕ), s ⊆ t → t.Nonempty → s
+  = ∅ → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-46fc6efdc6ef58c3b6f669a3da5578f8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_set
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ (s t : Set ℕ), s ⊆ t → t.Nonempty → s
+        = ∅ → False'
+  provenance:
+    evidence_ids:
+    - E-46fc6efdc6ef58c3b6f669a3da5578f8
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - f389bab2e507796f1fce165bcb0f60468978012b4c7a629af7264c39cefe5af9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

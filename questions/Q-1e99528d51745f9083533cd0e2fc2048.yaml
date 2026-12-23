@@ -1,0 +1,11 @@
+id: Q-1e99528d51745f9083533cd0e2fc2048
+question: Which exact inputs, check results and undecided cases occur in work/Exhaustiveness/witnesses/audit.json?
+claim_ids:
+- C-3873fa3bfcd05cebab9a05f026c50689
+- C-8a1a59be2dad5535bffc63b6f9d68c55
+- C-4af73b0e5cfc507096d7c2ee4012d87f
+- C-dc054353941c5dc8a06390214846db4a
+- C-23f0e12ccbeb5f63b9e64082fa3b3877
+- C-ce175e3a78255dcdab1e7585f37d00d7
+- C-fdc8b24e5dbc5073a86a27a09e417177
+state: open

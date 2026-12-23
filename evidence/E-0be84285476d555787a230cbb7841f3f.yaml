@@ -1,0 +1,22 @@
+id: E-0be84285476d555787a230cbb7841f3f
+kind: external
+summary: Sato’s finiteness assumption and Theorem 0.1 concern the different family
+  x_1^3 + p_1 p_2 x_2^3 + p_2 p_3 x_3^3 + p_3 p_1 x_4^3 = 0. They are not stated as
+  qualifications of the introductory Cassels–Guy counterexample.
+source_ids:
+- S-14775b070573565e942fc8fdd432329d
+- S-f8c3b4fa783e5fb59d1ff833225e59e4
+independent: true
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: independent. For this contextual qualification
+  only, Sato presents a separate original conditional rational-existence theorem for
+  a prime-product coefficient family, explicitly apart from the historical Cassels–Guy
+  counterexample. Its subject, assumptions and conclusion establish a distinct mathematical
+  investigation from the fixed-example evidence in E1–E10. This classification does
+  not make E11 independent support for the Cassels–Guy local/global theorem, and E11
+  is not claim-linked as such.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-7d76715b933a5ee19da38992181fbecf

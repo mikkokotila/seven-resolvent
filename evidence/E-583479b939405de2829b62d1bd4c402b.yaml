@@ -1,0 +1,14 @@
+id: E-583479b939405de2829b62d1bd4c402b
+kind: derivation
+summary: Published non-draft PR 53 under mikkokotila. No conflicts or open threads.
+  Retained 71 as disputed. Verified Python character predictors independently against
+  prior formulas on units. Independent original benchmark validation replay passed
+  15516 declarations.
+source_ids:
+- S-3318f51ee15a5a74a627be98a475392a
+independent: false
+limitations:
+- Awaiting remaining local replays, self-review and merge.
+premise_claim_ids: []
+claim_ids:
+- C-b59a06832f8453bbbae1bbef2cdfc206

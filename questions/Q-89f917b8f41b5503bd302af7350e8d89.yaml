@@ -1,0 +1,14 @@
+id: Q-89f917b8f41b5503bd302af7350e8d89
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Partitions.zip!controls/audit.json?
+claim_ids:
+- C-5e5d26b6d1135c8fac785d7ac022b7e3
+- C-197ff96cc96d5f8891a0da23350ce3bd
+- C-e2640237012655b89439173621448702
+- C-c5a96faf9e86507dbcc4f63116921184
+- C-448a3a4c106d53e08f0b64a6e3a25796
+- C-beea869bff585eb08993aa28cbdcaf75
+- C-fe2f5742f26c5bf0a08a4e97d9015c0d
+- C-023fb3e0562d548f97a0ff2995b37ce7
+- C-f9e0b95a5d28586091bdbadd0a8cb3e4
+- C-2ef4afa8217d5ed688ca2dc26b88591f
+state: open

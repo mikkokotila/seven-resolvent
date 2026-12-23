@@ -1,0 +1,36 @@
+id: C-d65e6358f5985e2c99c6f9c62f8dce28
+class: hypothesis
+statement: Non-solutions satisfying all three projections and the target modulo nine
+  exist for every target. The triple (-91,-79,74) is a candidate for 114.
+uncertainty: medium
+evidence_ids:
+- E-ada10f367f825737bd00cc9f0cc92988
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 'Python search: signed triples with distinct entries and all absolute pair
+        sums >1.'
+    observed: {}
+  outcome:
+    name: Negative control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Non-solutions satisfying all three projections and the target modulo nine
+        exist for every target. The triple (-91,-79,74) is a candidate for 114.
+  provenance:
+    evidence_ids:
+    - E-ada10f367f825737bd00cc9f0cc92988
+    source_ids:
+    - S-b2bc297bef355195809ab7385408fcc2
+    derivation:
+      kind: calculated
+      method: Enumerate small triples to produce witnesses, never a proof by exhaustion
+      inputs:
+      - pilots/three_cubes/projection_trial.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-6ac760a6769e53dba40ce64f222fdcf4
+statement: Milfoil guidance at move 173 — The reported proofs independently confirm
+  specific exclusions. The family-wide assertion retains its disputed status, and
+  71 and 179 remain undecided by this obstruction.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-8e1ea9fe9cc05fdd86cd4b8d57cfbd9e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 173. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Move 173 separates four evidence scopes
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 173 — The reported proofs independently confirm
+        specific exclusions. The family-wide assertion retains its disputed status,
+        and 71 and 179 remain undecided by this obstruction.
+  provenance:
+    evidence_ids:
+    - E-8e1ea9fe9cc05fdd86cd4b8d57cfbd9e
+    source_ids:
+    - S-c4e4c16c185d576ca0eb4ac2f22c10c3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:9956e293bd1cd663b07bc302ce542c45192440d7c93e9f04fde2f149e807f776
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

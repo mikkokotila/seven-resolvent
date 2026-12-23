@@ -1,0 +1,17 @@
+id: E-a9271e600c02599da180d18c997f4763
+kind: external
+summary: The three pairwise character restrictions are exactly condition (3) of Definition
+  3.1; their reciprocity proof is the remaining step establishing Lemma 3.2.
+source_ids:
+- S-21a8250ddd8553998a166e4c93e41a0d
+- S-a5220bfea2ce5fcd88b93f62689ab5ed
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is the same pairwise-character
+  proof as E3/E4, repurposed as relationship evidence rather than independently generated
+  support.'
+premise_claim_ids:
+- C-17323b9d78275207918ea530b0691fe9
+claim_ids:
+- C-e91920e1c3d75c37a10104cbc1aaf75d

@@ -1,0 +1,38 @@
+id: C-9d7aa939d8865745a4cde9023e61cef9
+statement: "Adynatos recorded PROVED for Adynatos.Pure.ShiftData.clears Check.Surface.U\
+  \ 9 18 ∧\n    ∀ i : Fin 18, 0 < i.val → Adynatos.Pure.ShiftData.passes Check.Surface.U\
+  \ Check.Surface.V Check.Surface.two Check.Surface.six 3 i.val"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2025eb798bf655518638236a77f95da2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for full
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for Adynatos.Pure.ShiftData.clears Check.Surface.U\
+        \ 9 18 ∧\n    ∀ i : Fin 18, 0 < i.val → Adynatos.Pure.ShiftData.passes Check.Surface.U\
+        \ Check.Surface.V Check.Surface.two Check.Surface.six 3 i.val"
+  provenance:
+    evidence_ids:
+    - E-2025eb798bf655518638236a77f95da2
+    source_ids:
+    - S-6532a0b5e17a5adca4e2e0b87697aef7
+    - S-adad3220140a5417adf25d9ea3413dc4
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 910284c29e49df79ce9bd3d0752a29df85ed4d2277d9d1d68f4c77066df58274
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

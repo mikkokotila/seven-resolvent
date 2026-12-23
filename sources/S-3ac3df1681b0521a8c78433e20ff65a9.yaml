@@ -1,0 +1,11 @@
+id: S-3ac3df1681b0521a8c78433e20ff65a9
+kind: reasoning
+title: Field package
+uri: null
+date: null
+locator: transfer/TransferFields.lean and research/known_cubics/SurfaceTransfer.lean
+excerpt: Local Lean accepts the unrestricted pair cancellation at 2 and 10 using the
+  field diagram, small-prime proof and the generic transfer. A first declaration name
+  collided with an existing lemma, corrected to cancelAll. An analogous field-only
+  theorem exists at 6 and 2.
+access: inspected

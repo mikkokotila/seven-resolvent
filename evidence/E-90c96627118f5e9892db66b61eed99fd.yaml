@@ -1,0 +1,12 @@
+id: E-90c96627118f5e9892db66b61eed99fd
+kind: statement
+summary: What are the remaining proof risks if we work in the full ring and use the
+  ideal index bound?
+source_ids:
+- S-5d50baffea6e5f92b9838cc472f4d226
+independent: false
+limitations:
+- Historical response to move 175. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-e31b40e37af15c2083b9acdc636567ce

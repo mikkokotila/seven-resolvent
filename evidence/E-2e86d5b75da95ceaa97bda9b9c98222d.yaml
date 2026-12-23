@@ -1,0 +1,27 @@
+id: E-2e86d5b75da95ceaa97bda9b9c98222d
+kind: external
+summary: 'Reconstruction from the sourced equation and norm criterion: write x=m/n
+  in lowest terms, n>0, and set A=m²−2n² and B=3n²−m². Then gcd(A,B)=1 because A+B=n²
+  and gcd(m,n)=1. A real solution forces A,B>0, since their sum is positive and neither
+  can vanish for rational m/n. The product AB=(n²y)²+(n²z)² has even valuation at
+  every prime p ≡ 3 mod 4. Coprimality forces that even-valuation property for each
+  factor. But if (m,n) have parities (even,odd), (odd,even), or (odd,odd), then respectively
+  B≡3, B≡3, or A≡3 mod 4. A positive integer congruent to 3 mod 4 has an odd exponent
+  of some prime congruent to 3 mod 4, a contradiction. This is a reconstruction, not
+  a quotation or verification of the original proof’s wording.'
+source_ids:
+- S-a093ce117d945798b052fa5c520bcab5
+- S-b9f4933ebbb157dfa5da1fb89929d5e7
+- S-603beeed1cc45bfcb62a1df98dd5ef8f
+- S-8fe91c0907d453db89378e034026ffb5
+- S-3f477b331a9859a3802fe9fd1203da10
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The reconstructed proof uses
+  the same fixed example and local norm criterion reused in E07 and E08. It does not
+  create independent empirical or historical evidence.'
+premise_claim_ids:
+- C-445d86df02425419953496adb1782f3b
+claim_ids:
+- C-f71557b7ba375ae88f9e6816daf5e7a2

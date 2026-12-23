@@ -1,0 +1,44 @@
+id: C-a3980b5e14055e9eaed2236504fa036a
+class: decision
+statement: For concrete challenge slices, choose z ≡ 0 mod D=k/3 and z ≡ D mod 9.
+  Require size exclusion by a product r of distinct primes congruent to 2 mod 3 and
+  local solubility for the same z. Test residue witnesses x ≡ 1,y ≡ −1 mod D and x
+  ≡ y ≡ ε mod 9. In the published symbols this makes the x,y numerator a square root
+  of −3 modulo D. The other two give ζ up to sign. Check compatibility through modulus
+  81k.
+uncertainty: medium
+evidence_ids:
+- E-92584eacd2da53f486d64bb451fe4ec0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All seven cubefree levels. Aim for explicit unrestricted-pair exclusions also
+        passing the published reciprocity conditions.
+    observed: {}
+  outcome:
+    name: Published admissibility test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For concrete challenge slices, choose z ≡ 0 mod D=k/3 and z ≡ D mod 9.
+        Require size exclusion by a product r of distinct primes congruent to 2 mod
+        3 and local solubility for the same z. Test residue witnesses x ≡ 1,y ≡ −1
+        mod D and x ≡ y ≡ ε mod 9. In the published symbols this makes the x,y numerator
+        a square root of −3 modulo D. The other two give ζ up to sign. Check compatibility
+        through modulus 81k.
+  provenance:
+    evidence_ids:
+    - E-92584eacd2da53f486d64bb451fe4ec0
+    source_ids:
+    - S-eae433706f4e51fe8a00f3389ed60b46
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Booker Sutherland Lemma 3.2 and Definition 3.1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

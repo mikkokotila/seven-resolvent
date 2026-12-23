@@ -1,0 +1,15 @@
+id: E-12ecdb58bb6e5b1fb82ac0619ab5e1d9
+kind: statement
+summary: Eliminate the imposed plane-offset bound whenever possible by differentiating
+  a symbolic section in the direction transverse to its proposed parameter. Solve
+  the resulting univariate constraints exactly over the integers and recheck the full
+  polynomial identity.
+source_ids:
+- S-1de8c0031d7c51a1a4d906e9b23c649d
+independent: false
+limitations:
+- A bounded search for normal directions remains. Identically zero constraints require
+  a separate fallback.
+premise_claim_ids: []
+claim_ids:
+- C-861ec70bb3df526fb10808ab3027edb4

@@ -1,0 +1,37 @@
+id: C-a9edf2881b2d538598902d81da0a94f2
+class: derived_inference
+statement: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q, identified
+  by Sato (2014), absence of integral triples in the chart t = 1 alone is insufficient
+  to establish absence of projective Q-points.
+uncertainty: medium
+evidence_ids:
+- E-2b0744c5aace58d4bc6ebf7eca2c9c49
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C10 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C10
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy surface 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0 in P^3_Q,
+        identified by Sato (2014), absence of integral triples in the chart t = 1
+        alone is insufficient to establish absence of projective Q-points.
+  provenance:
+    evidence_ids:
+    - E-2b0744c5aace58d4bc6ebf7eca2c9c49
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C10
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

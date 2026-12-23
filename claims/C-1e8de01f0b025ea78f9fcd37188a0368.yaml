@@ -1,0 +1,41 @@
+id: C-1e8de01f0b025ea78f9fcd37188a0368
+statement: Milfoil guidance at move 218 — The reported three- and six-round retests
+  refuted only controls 4 and 5, leaving all seven originals, their equivalent products
+  and every signed branch UNKNOWN. The coefficient obstruction limits the current
+  two-column rule and establishes neither existence nor impossibility of signed integer
+  solutions for any of the seven targets.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-489870ee6ae45f58b56341f0c6d783d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 218. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · All seven remain UNKNOWN at both depths
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 218 — The reported three- and six-round retests
+        refuted only controls 4 and 5, leaving all seven originals, their equivalent
+        products and every signed branch UNKNOWN. The coefficient obstruction limits
+        the current two-column rule and establishes neither existence nor impossibility
+        of signed integer solutions for any of the seven targets.
+  provenance:
+    evidence_ids:
+    - E-489870ee6ae45f58b56341f0c6d783d5
+    source_ids:
+    - S-6b1a370963c75c1897b4fc196b9fd859
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:61e4ef34fe4ae593ae38a160530f1643652dc120d2832b6bdae87ad4ffabdc6a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: R-e08bfc84eae058cf9590bf0365f83da1
+from: C-9aa6047f8bda559881176856754c6cd8
+to: C-7ff7faf8bdcc5230984416efdb13de70
+type: dependency
+spec: structural:strong:outward
+reason: The surface equation rules out a nontrivial projective point after a coordinate
+  pair is forced to vanish.
+uncertainty: medium
+evidence_ids:
+- E-43843631262f5bcda6ee96b52a2f633a
+state: active

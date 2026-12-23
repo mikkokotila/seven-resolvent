@@ -1,0 +1,12 @@
+id: R-5692c425e66b598badc6e402fca1ac5f
+from: C-6f3bca1e8a35549b8387cd16d5789d8b
+to: C-04430976eb225c6796d3305604eb7d7d
+reason: Proposed by the unfinished source review. The explicit norm polynomial is
+  the algebraic prerequisite of the second binary norm identity.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7bfc771057845ebe988916e68da2d3c4
+- E-2b979eb1530d5e9591f0aa9ea34ac12a
+state: active

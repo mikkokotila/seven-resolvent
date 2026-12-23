@@ -1,0 +1,37 @@
+id: C-5fcffacf834e5bffaaeda6e11d3aa0a6
+statement: Milfoil guidance at move 202 — Use a represented control and deliberately
+  omit its witness-containing parity class. Every retained direction can remain integral
+  while the parametrization silently loses an original solution.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2111a8ce0a2d57b8b60e2030070c6a60
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 202. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Drop the branch containing a known signed witness
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 202 — Use a represented control and deliberately
+        omit its witness-containing parity class. Every retained direction can remain
+        integral while the parametrization silently loses an original solution.
+  provenance:
+    evidence_ids:
+    - E-2111a8ce0a2d57b8b60e2030070c6a60
+    source_ids:
+    - S-0a69848e76a253c3b2adba52df2b6d42
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:5728680d8937d6c11ca6a0a62bc26f61f3ee4645a34be6bb8f27f985bbfade08
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

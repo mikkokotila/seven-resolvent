@@ -1,0 +1,17 @@
+id: E-b24c2cb2e5275728a9de6bd195161aa3
+kind: external
+summary: Proposition 3.1 transports the compactification’s cubic Brauer generator
+  to the affine surface without adding classes.
+source_ids:
+- S-a807b3065c52500d945580dd96cfe176
+- S-5c1e5a392bae5357addcaa2c3d425de0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Relationship evidence reuses
+  the underlying source/proof family of E13. The generator and quotient are the same
+  2012 computation reused by E12,E15,E17,E21 and relationship rows; multiple proposition
+  passages do not multiply families.'
+premise_claim_ids:
+- C-089fc9d16ca956aa9945e4969dd59b8b
+claim_ids: []

@@ -1,0 +1,13 @@
+id: E-a0bdb356f3b75e9da57721840872f74d
+kind: derivation
+summary: The first joint export before the updated parity screen passed Lean and Nanoda
+  and recheck.py for 16 roots and 18386 declarations. A stricter run for the seven
+  new examples is in progress. Original integer goals are still open.
+source_ids:
+- S-847483ca440c5ddb8e503b4fcbaecf89
+independent: false
+limitations:
+- Do not conflate first and stricter examples.
+premise_claim_ids: []
+claim_ids:
+- C-2a2f963246085c2180926946dfa2becd

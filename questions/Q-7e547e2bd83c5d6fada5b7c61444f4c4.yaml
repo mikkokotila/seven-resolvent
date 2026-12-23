@@ -1,0 +1,18 @@
+id: Q-7e547e2bd83c5d6fada5b7c61444f4c4
+question: Does the audited evidence exclude x³ + y³ + z³ = 390 for arbitrary signed
+  integers?
+claim_ids:
+- C-c5c7d408e2f453adaa854dd51d6d670b
+- C-dcb0e5796d125af281461165da6b0c0d
+- C-f5c2a8d49d3e568e8b77f1d9d78f25a3
+- C-adacf59d3f275434b588c5355ab7cd2d
+- C-46eb27409b78514a80a724400912f14d
+- C-256cf8dd4a8956e6ad31de8d877f47d8
+- C-bc40ccc66d6f5fdd83f3d9936e0c3a67
+- C-bec16abc703b51f1a9a6b98023ebb1e4
+- C-40716806cf365472b22aef8e3bba6561
+- C-61801460257c597b8f56c8b535f652fe
+- C-c39d667ecb1158feabea9840732587ac
+- C-9b375308f92359bd9973e04f54285fb6
+- C-33e3df9f686d5d9386b2d6afb0b980d1
+state: open

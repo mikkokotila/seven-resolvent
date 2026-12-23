@@ -1,0 +1,38 @@
+id: C-6255e2ad06e35d348a35505d533cb000
+class: observed_fact
+statement: Development Lean accepts cubic norm interpolation at every odd precision,
+  the relation-valued full-ring annihilation criterion, and joint transfer from the
+  sum on one principal square. A single projection need not be zero.
+uncertainty: medium
+evidence_ids:
+- E-9043fc99e44b548aaa966ec7224591ca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General number fields with the listed hypotheses; principal square uses exponent
+        three characters.
+    observed: {}
+  outcome:
+    name: Local to global composition
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Development Lean accepts cubic norm interpolation at every odd precision,
+        the relation-valued full-ring annihilation criterion, and joint transfer from
+        the sum on one principal square. A single projection need not be zero.
+  provenance:
+    evidence_ids:
+    - E-9043fc99e44b548aaa966ec7224591ca
+    source_ids:
+    - S-1e48539fc631552199a36aa431b433e7
+    derivation:
+      kind: calculated
+      method: Lean 4.37.0 development compile
+      inputs:
+      - cassels/{NormPrecision,LocalFiltration,OrderProjection,JointProjection}.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

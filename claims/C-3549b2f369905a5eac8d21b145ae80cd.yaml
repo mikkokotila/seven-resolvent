@@ -1,0 +1,37 @@
+id: C-3549b2f369905a5eac8d21b145ae80cd
+class: decision
+statement: Implemented polynomial division with denominators cleared, shifted bounds
+  on two complementary signed rays, and the Lean gap lemma. The generic proposer reads
+  exact divisibility and equations involving powers of one other variable.
+uncertainty: medium
+evidence_ids:
+- E-e3382a437f505d5e9aecf319fa155ef2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos branch feat/scale-witnesses based on d08686c.
+    observed: {}
+  outcome:
+    name: Implementation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Implemented polynomial division with denominators cleared, shifted bounds
+        on two complementary signed rays, and the Lean gap lemma. The generic proposer
+        reads exact divisibility and equations involving powers of one other variable.
+  provenance:
+    evidence_ids:
+    - E-e3382a437f505d5e9aecf319fa155ef2
+    source_ids:
+    - S-21b275bc334b5f7781605d5358847bd6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - engine/integrality.py and lean/Integrality.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

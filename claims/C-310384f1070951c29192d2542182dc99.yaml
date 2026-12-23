@@ -1,0 +1,38 @@
+id: C-310384f1070951c29192d2542182dc99
+statement: Milfoil guidance at move 11 — Yes, if the integer point lies outside the
+  chart’s certified scope. The four reported exclusions and three UNKNOWN results
+  support the tested behavior, while the proposed same-target comparison remains open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-221b7c94c4df50c692bc2607da1b8640
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 11. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A chart exclusion can coexist with an integer point
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 11 — Yes, if the integer point lies outside the
+        chart’s certified scope. The four reported exclusions and three UNKNOWN results
+        support the tested behavior, while the proposed same-target comparison remains
+        open.
+  provenance:
+    evidence_ids:
+    - E-221b7c94c4df50c692bc2607da1b8640
+    source_ids:
+    - S-27a1e44650695cbdb56b5fc708cfb05c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:bb4f50219c6aceeb2ca8ec336b6a383e782c82d7dbf5dfd5f1f1ee0188577b7c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

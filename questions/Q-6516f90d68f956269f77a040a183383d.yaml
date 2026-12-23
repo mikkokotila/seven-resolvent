@@ -1,0 +1,12 @@
+id: Q-6516f90d68f956269f77a040a183383d
+question: After freezing the engine, grammar, arithmetic laws and budget, independently
+  select a concealed eligible cubic for which all previously supplied maps fail after
+  normalization. Withhold its reference reduction and application-specific artifacts.
+  Give the engine only the coefficients and inspect the generation trace and final
+  proof dependencies. Resource exhaustion alone is inconclusive.
+claim_ids:
+- C-8d89b81e8b9c501e892280d6883b4adb
+- C-bb445f5d535c50c0aa0f5b8366c482ab
+- C-25329989742754e493e3eeda5df355d4
+- C-5c0d6a57f1255da385ce8da716192c20
+state: open

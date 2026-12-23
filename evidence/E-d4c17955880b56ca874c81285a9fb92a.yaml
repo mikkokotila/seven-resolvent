@@ -1,0 +1,13 @@
+id: E-d4c17955880b56ca874c81285a9fb92a
+kind: statement
+summary: Freeze the engine at e95620d. Compare original integer cubic equations with
+  modular obstructions, harder locally soluble ones and represented controls. Score
+  full double checked proofs separately from partial reductions.
+source_ids:
+- S-f5f65e02618e5de2a2c2f25c7ab6e55f
+independent: false
+limitations:
+- Do not change the engine or feed published proof steps.
+premise_claim_ids: []
+claim_ids:
+- C-7a44d3850404502e81a5b0baf0b74c31

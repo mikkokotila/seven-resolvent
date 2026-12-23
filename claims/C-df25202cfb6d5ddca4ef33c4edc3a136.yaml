@@ -1,0 +1,39 @@
+id: C-df25202cfb6d5ddca4ef33c4edc3a136
+class: derived_inference
+statement: PR 40 merged as a30b1a81d0255bdb998e85cd316e49f75a136469 after explicit
+  self-approval. All 190 tests passed with no skips. Local main matches remote. Independent
+  archive checksum 14546c030704b75c08c711ab83b1238c9c542e882c52edea6d738d7483260ac3.
+  Engine unchanged.
+uncertainty: medium
+evidence_ids:
+- E-ebc190396dc051d68e7fbbc47a316fe5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Release
+    observed: {}
+  outcome:
+    name: Release record
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 40 merged as a30b1a81d0255bdb998e85cd316e49f75a136469 after explicit
+        self-approval. All 190 tests passed with no skips. Local main matches remote.
+        Independent archive checksum 14546c030704b75c08c711ab83b1238c9c542e882c52edea6d738d7483260ac3.
+        Engine unchanged.
+  provenance:
+    evidence_ids:
+    - E-ebc190396dc051d68e7fbbc47a316fe5
+    source_ids:
+    - S-3c26b376222652feb021201d5ca68c61
+    derivation:
+      kind: calculated
+      method: GitHub metadata, checked tree and local replay
+      inputs:
+      - known-cubics/Adynatos-known-cubics.zip and test-summary.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

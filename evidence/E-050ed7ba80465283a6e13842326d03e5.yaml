@@ -1,0 +1,24 @@
+id: E-050ed7ba80465283a6e13842326d03e5
+kind: external
+summary: This is the contrapositive of C07. Equivalently, if the intersection of all
+  closed congruence-solution cylinders is empty, compactness makes some finite intersection
+  empty, and their least common multiple is an obstructing modulus. It does not assert
+  that every polynomial without an integer root has a finite congruence obstruction;
+  C13 gives the opposite boundary.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is contraposition of C07,
+  recorded explicitly. Reusing the same inverse-limit definitions and compactness
+  supplies no new independent evidence.'
+premise_claim_ids:
+- C-840f0547cc77519180b30face36cc43b
+claim_ids:
+- C-9065fd685cfd5a6f94b7aed030fad70d

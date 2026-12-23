@@ -1,0 +1,39 @@
+id: C-c1f6215f8cfe5a719b1c734ed477c21b
+class: observed_fact
+statement: Lean compiled the universal ideal coverage rule and five generated conditional
+  applications with cutoffs 2,4,8,599,388. Also compiled missing-representative implication
+  and two control instantiations. Test inputs include degree 2 one complex pair and
+  d=157² where the rational bound equals 100 exactly.
+uncertainty: medium
+evidence_ids:
+- E-9daff8dd968e515a8ba448b6a42a4cc5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arbitrary number fields satisfying each listed hypothesis
+    observed: {}
+  outcome:
+    name: Conditional class rule and tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean compiled the universal ideal coverage rule and five generated conditional
+        applications with cutoffs 2,4,8,599,388. Also compiled missing-representative
+        implication and two control instantiations. Test inputs include degree 2 one
+        complex pair and d=157² where the rational bound equals 100 exactly.
+  provenance:
+    evidence_ids:
+    - E-9daff8dd968e515a8ba448b6a42a4cc5
+    source_ids:
+    - S-bd060bb0d995555bb03ef79286ea6e68
+    derivation:
+      kind: calculated
+      method: Lean compilation
+      inputs:
+      - global-cubics/ideals/cc1.log,tc1.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

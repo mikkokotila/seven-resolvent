@@ -1,0 +1,35 @@
+id: C-fed1b556b6825030aad5d572db144b30
+class: decision
+statement: Model reuse will require a proof that the raised hypotheses and each new
+  inference preserve a common model. No heuristic matching of names.
+uncertainty: medium
+evidence_ids:
+- E-2b9ed72e87765335a4e5df9becbdc67b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Research experiment only.
+    observed: {}
+  outcome:
+    name: Proposed criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Model reuse will require a proof that the raised hypotheses and each new
+        inference preserve a common model. No heuristic matching of names.
+  provenance:
+    evidence_ids:
+    - E-2b9ed72e87765335a4e5df9becbdc67b
+    source_ids:
+    - S-c5d5d826eb1b55ffbc8e52060d398595
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Gödel research packet
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

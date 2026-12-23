@@ -1,0 +1,36 @@
+id: C-2570caf5ca8d5158a0b4a7e357189332
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-1) + (-2)*a^2 + (-1)*a^3 +
+  (-1)*a^4 + 1*a^2*c + 1*a*b + 2*c = 0 → (-1)*a^2 + 1*b = 0 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ed8a0c9f837954c7a1ab51e17b722557
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for exclude_hiddenGap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, (-1) + (-2)*a^2 + (-1)*a^3
+        + (-1)*a^4 + 1*a^2*c + 1*a*b + 2*c = 0 → (-1)*a^2 + 1*b = 0 → False'
+  provenance:
+    evidence_ids:
+    - E-ed8a0c9f837954c7a1ab51e17b722557
+    source_ids:
+    - S-1bd3df5ae6c15e2fae57572f85a9b184
+    - S-7a015488f7815c3d8fa5cb53643cb035
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 06cc67fe625c0ebc2583d87cc0fe452a8f3ecf863f0338aaa19b3366263230e7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

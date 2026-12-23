@@ -1,0 +1,44 @@
+id: C-c5345fba51485786a155b86541dd5e5c
+class: derived_inference
+statement: Over 𝔽₂, h(T)=T(T³−5) vanishes at both residues, while g(T)=T³−5 vanishes
+  only at 1. Z3 supplies s=0 with h′(s)=1 and g(s)=1 as a counterexample to sufficiency
+  of a simple root of h. The nonzero-cofactor guard is supported for this instance.
+uncertainty: medium
+evidence_ids:
+- E-5598a7f50c6e54e6b82478983b07206f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"modulus":2,"symbols":10,"width":5}
+      - controls={"multiplier":[0,1]}
+      - hypotheses={"enlarged_annihilator":{"word":10050},"relative_cubic":{"word":1005}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Over 𝔽₂, h(T)=T(T³−5) vanishes at both residues, while g(T)=T³−5 vanishes
+        only at 1. Z3 supplies s=0 with h′(s)=1 and g(s)=1 as a counterexample to
+        sufficiency of a simple root of h. The nonzero-cofactor guard is supported
+        for this instance.
+  provenance:
+    evidence_ids:
+    - E-5598a7f50c6e54e6b82478983b07206f
+    source_ids:
+    - S-85ab2273a3df5f809570bac27f16545c
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"modulus":2,"symbols":10,"width":5}
+      - controls = {"multiplier":[0,1]}
+      - hypotheses = {"enlarged_annihilator":{"word":10050},"relative_cubic":{"word":1005}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

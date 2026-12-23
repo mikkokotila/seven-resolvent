@@ -1,0 +1,37 @@
+id: C-e71015714b195810be9a53a74fed3b9e
+class: observed_fact
+statement: The first full linked export at local-norm/closed passed Lean and Nanoda
+  with 72121 declarations. primeA and primeB match the exact unrestricted integer
+  inputs, and primeCSilent states only the vanishing character.
+uncertainty: medium
+evidence_ids:
+- E-80fc75a0e7a85462bc547947a80e6687
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Complete proof, with manual proof design, using three allowed axioms.
+    observed: {}
+  outcome:
+    name: Unconditional family export
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first full linked export at local-norm/closed passed Lean and Nanoda
+        with 72121 declarations. primeA and primeB match the exact unrestricted integer
+        inputs, and primeCSilent states only the vanishing character.
+  provenance:
+    evidence_ids:
+    - E-80fc75a0e7a85462bc547947a80e6687
+    source_ids:
+    - S-278325f44a5f5b0abbe89fc8613540e8
+    derivation:
+      kind: calculated
+      method: Compile generated originals and independently verify the full export.
+      inputs:
+      - local-norm/closed/audit.json, Case7.lean and Case8.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

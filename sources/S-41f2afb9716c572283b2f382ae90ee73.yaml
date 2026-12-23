@@ -1,0 +1,13 @@
+id: S-41f2afb9716c572283b2f382ae90ee73
+kind: reasoning
+title: Separate images
+uri: null
+date: null
+locator: cassels/images51/audit.json, cassels/images51.recheck, research/known_cubics/OneSide.lean
+excerpt: The general image generator produced six checked exact image claims from
+  supplied maps. Check.simultaneousImages proves norm equality with both exact conditions
+  equivalent to the original 71 equation. Check.independentImages and Check.separateTests
+  prove that every projected input passes both one-sided tests of the two indicated
+  residues. All nine roots were independently replayed in Nanoda with 5466 declarations.
+  Replacing the first table with the opposite table fails despite retaining coverage.
+access: inspected

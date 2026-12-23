@@ -1,0 +1,11 @@
+id: R-237d7f1761dc50b69e3e58ab3a396159
+from: C-17323b9d78275207918ea530b0691fe9
+to: C-e0170b0fecbd587cb0a6829845210fd6
+type: dependency
+spec: structural:strong:outward
+reason: The common residue ε modulo 3 places actual solution coordinates in the domain
+  of the Eisenstein character used in the reciprocity proof.
+uncertainty: medium
+evidence_ids:
+- E-77c887771a7e521894b0a28640f0f5a4
+state: active

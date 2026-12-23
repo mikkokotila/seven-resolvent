@@ -1,0 +1,39 @@
+id: C-0a640fe0522554f89f7071bce62e8bee
+class: derived_inference
+statement: Search for norm-one multipliers U and integral matrices M such that evaluation
+  of Mx in a smaller order equals D times U times the original element. A finite cover
+  of all eligible residues by matrices with Mx=0 modulo D permits cancellation by
+  D in the full integer ring.
+uncertainty: medium
+evidence_ids:
+- E-e62a2c2cffed5b5bad564a43f8e299ad
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Generic order adjustment with denominator D nonzero.
+    observed: {}
+  outcome:
+    name: Order adjustment
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Search for norm-one multipliers U and integral matrices M such that evaluation
+        of Mx in a smaller order equals D times U times the original element. A finite
+        cover of all eligible residues by matrices with Mx=0 modulo D permits cancellation
+        by D in the full integer ring.
+  provenance:
+    evidence_ids:
+    - E-e62a2c2cffed5b5bad564a43f8e299ad
+    source_ids:
+    - S-772bba528786569c8ff8708f952b0d1d
+    derivation:
+      kind: calculated
+      method: Use adjugate change matrix and unit search
+      inputs:
+      - local-norm/RootGenerator.lean and Units.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

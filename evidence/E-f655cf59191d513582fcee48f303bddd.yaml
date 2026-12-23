@@ -1,0 +1,12 @@
+id: E-f655cf59191d513582fcee48f303bddd
+kind: external
+summary: Proposition 8.11 gives integral Hasse failures for 125x³+5qy³+4qz³=2 with
+  q prime congruent to 8 mod 9. Use 17,53,71.
+source_ids:
+- S-e5a6b1329f315877a6948ad6e1c5fefd
+independent: false
+limitations:
+- A published result, not a proof emitted here.
+premise_claim_ids: []
+claim_ids:
+- C-a5c1296ed2d75ea08e8df318fb16c286

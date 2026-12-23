@@ -1,0 +1,38 @@
+id: C-245c0817d2f95555804caf35e4f90ba6
+class: derived_inference
+statement: Monge’s acquired manuscript (indexed publication 2014), Section 2, p. 3,
+  identifies a root pi of a monic Eisenstein polynomial F over a local field K as
+  a uniformizer of L=K(pi).
+uncertainty: medium
+evidence_ids:
+- E-8a7cbc0404fa573a8aef72f73d02a079
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Monge’s acquired manuscript (indexed publication 2014), Section 2, p.
+        3, identifies a root pi of a monic Eisenstein polynomial F over a local field
+        K as a uniformizer of L=K(pi).
+  provenance:
+    evidence_ids:
+    - E-8a7cbc0404fa573a8aef72f73d02a079
+    source_ids:
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    - S-48230045b41e5aceacff18b41ec0e3db
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

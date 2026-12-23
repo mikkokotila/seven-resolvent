@@ -1,0 +1,12 @@
+id: E-8b3f4afe767e50e4898f72486858a22c
+kind: external
+summary: Heule separates re-encoding, contradiction per cube, and coverage of all
+  cubes in the Schur number five proof.
+source_ids:
+- S-1d4e16795af058d3be9eb0cd44d6e826
+independent: false
+limitations:
+- Our benchmark is smaller and does not claim that result.
+premise_claim_ids: []
+claim_ids:
+- C-5b4a8b21bf275c1a9da691768cc295f4

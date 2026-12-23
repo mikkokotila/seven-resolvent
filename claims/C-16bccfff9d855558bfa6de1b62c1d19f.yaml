@@ -1,0 +1,41 @@
+id: C-16bccfff9d855558bfa6de1b62c1d19f
+class: derived_inference
+statement: Lean and Nanoda verified 10 additional roots over 7786 declarations. For
+  each of the seven, no pure modular refutation exists for either ordered or plain
+  tests. For the plain tests, existence of a compatible family admitting a common
+  ordinary integer lift is equivalent to existence of an integer cube solution.
+uncertainty: medium
+evidence_ids:
+- E-a9269ff887c15b418e5d377fb01ad965
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.boundary114 through Checked.boundary975 in the research dossier. Lifts
+        means congruent at all levels, not literally the same representatives.
+    observed: {}
+  outcome:
+    name: Scope control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean and Nanoda verified 10 additional roots over 7786 declarations. For
+        each of the seven, no pure modular refutation exists for either ordered or
+        plain tests. For the plain tests, existence of a compatible family admitting
+        a common ordinary integer lift is equivalent to existence of an integer cube
+        solution.
+  provenance:
+    evidence_ids:
+    - E-a9269ff887c15b418e5d377fb01ad965
+    source_ids:
+    - S-3993cbb12fa55a46b97da3bdf919bd11
+    derivation:
+      kind: calculated
+      method: Lean and separate Nanoda replay, including the general bridge lemma
+      inputs:
+      - godel/Scope.lean, godel/scope/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-0ee01976c2ec59b3bfe2a74dbee41646
+class: derived_inference
+statement: PR 37 authored by mikkokotila merged to Arithmology/Adynatos at 917616b3d08ff8f82fbdccd13776e6e18b060611.
+  Tree identical to be1e17a. Clean primary main fast-forwarded. No open review comments.
+uncertainty: medium
+evidence_ids:
+- E-0f06b049d16b55a9bed5e9b84df0a26a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Verified by GitHub and local git.
+    observed: {}
+  outcome:
+    name: Remote revision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 37 authored by mikkokotila merged to Arithmology/Adynatos at 917616b3d08ff8f82fbdccd13776e6e18b060611.
+        Tree identical to be1e17a. Clean primary main fast-forwarded. No open review
+        comments.
+  provenance:
+    evidence_ids:
+    - E-0f06b049d16b55a9bed5e9b84df0a26a
+    source_ids:
+    - S-42ba850a56785a459da55c6c25985eee
+    derivation:
+      kind: calculated
+      method: Compared merge SHA, tree, review status and local HEAD.
+      inputs:
+      - https://github.com/Arithmology/Adynatos/pull/37
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

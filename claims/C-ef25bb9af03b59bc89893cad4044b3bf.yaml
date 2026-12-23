@@ -1,0 +1,39 @@
+id: C-ef25bb9af03b59bc89893cad4044b3bf
+class: derived_inference
+statement: The updated three-round run returned the same statuses on the exact same
+  25 formulas, with only 4 and 5 proved. All 14 generated sign cases and all seven
+  originals remain open. No global exclusion is inferred.
+uncertainty: medium
+evidence_ids:
+- E-c15879a2f3a75140a9b9c1879889f902
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Second checked run after integrating the variable-discriminant method and
+        improving proof replay.
+    observed: {}
+  outcome:
+    name: Repeated outcome
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The updated three-round run returned the same statuses on the exact same
+        25 formulas, with only 4 and 5 proved. All 14 generated sign cases and all
+        seven originals remain open. No global exclusion is inferred.
+  provenance:
+    evidence_ids:
+    - E-c15879a2f3a75140a9b9c1879889f902
+    source_ids:
+    - S-f65718b63e055b9ca9ceb353e85bd61f
+    derivation:
+      kind: calculated
+      method: Compared each branch text to the checked obligations and replayed the
+        two proof roots.
+      inputs:
+      - reductions/replay/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

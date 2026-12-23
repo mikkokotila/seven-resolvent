@@ -1,0 +1,11 @@
+id: E-aee10e9df4095eef8103e4d1d1bc2120
+kind: statement
+summary: Results by export, case, status and theorem · [["audit20","weighted","PROVED","AdynatosClaim_weighted"]]
+source_ids:
+- S-b1fb820da9ee50c6a75646c5b353fa04
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-181ddcdd46fc5553a522d45628b70a75

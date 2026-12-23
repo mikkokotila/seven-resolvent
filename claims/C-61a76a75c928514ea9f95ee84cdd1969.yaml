@@ -1,0 +1,41 @@
+id: C-61a76a75c928514ea9f95ee84cdd1969
+class: derived_inference
+statement: For each p dividing the common norm and each root in the first order require
+  one norm p lift with a compatible lift for each root in the second. The second projection
+  may be a scalar multiple of p, divisible by a linear lift or divisible by the adjugate
+  of a lift. Strip respectively 3, 1 or 2 powers of the same first-side lift via the
+  nonzero adjugate.
+uncertainty: medium
+evidence_ids:
+- E-0fecae0c22e25392be3cfda89a1ffae9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Rules require multiplicativity, vanishing on scalars and units
+    observed: {}
+  outcome:
+    name: Reduction design
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each p dividing the common norm and each root in the first order require
+        one norm p lift with a compatible lift for each root in the second. The second
+        projection may be a scalar multiple of p, divisible by a linear lift or divisible
+        by the adjugate of a lift. Strip respectively 3, 1 or 2 powers of the same
+        first-side lift via the nonzero adjugate.
+  provenance:
+    evidence_ids:
+    - E-0fecae0c22e25392be3cfda89a1ffae9
+    source_ids:
+    - S-824f2141d94d5084b45616fe76bd19b3
+    derivation:
+      kind: calculated
+      method: well-founded induction on absolute norm
+      inputs:
+      - global-cubics/pair/Pair.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

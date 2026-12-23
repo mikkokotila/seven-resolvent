@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-8c501e785f1e5d4696c22c1488d278cf
+id: C-040097d2d5ec588da681f4b6751824fb
+statement: Symbolic offset recovery alone restores the complete frames across all
+  four presentations under the original reconstruction rules.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Symbolic offset recovery alone restores the complete frames across all
+        four presentations under the original reconstruction rules.
+  provenance:
+    evidence_ids:
+    - E-8c501e785f1e5d4696c22c1488d278cf
+    source_ids:
+    - S-04c5f002a2dd556e8da6dd5ff51a2933
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

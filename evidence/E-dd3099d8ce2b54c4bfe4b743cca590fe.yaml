@@ -1,0 +1,20 @@
+id: E-dd3099d8ce2b54c4bfe4b743cca590fe
+kind: external
+summary: Here ζ₃ is a primitive cube root of unity and the subscript denotes the cubic
+  norm-residue symbol; corestriction is taken between the corresponding function fields.
+  Proposition 2.1 gives the class on X and Proposition 3.1 transfers it to U. The
+  noncube hypothesis is essential to the stated order.
+source_ids:
+- S-1fc8eabf3c365fc195560c023ff90bf9
+- S-a807b3065c52500d945580dd96cfe176
+- S-f520fd621bc7546f852676a234900172
+- S-5c1e5a392bae5357addcaa2c3d425de0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The generator and quotient
+  are the same 2012 computation reused by E12,E15,E17,E21 and relationship rows; multiple
+  proposition passages do not multiply families.'
+premise_claim_ids: []
+claim_ids:
+- C-45bdd1ef3e20548fb22298fe2c67f3c8

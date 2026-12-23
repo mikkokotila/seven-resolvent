@@ -1,0 +1,38 @@
+id: C-14895c3d8d2358cfa0353d4014759afe
+class: observed_fact
+statement: Split the six-round run into the completed 19-statement core and 28 separate
+  signed probes and stopped the duplicate six-round serial job after comparing identical
+  core requests, Steps.lean and probe code. Three-round serial check continues.
+uncertainty: medium
+evidence_ids:
+- E-3b7f00e6b6105c6bb57cfdb6446b3699
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Execution and preservation of scope
+    observed: {}
+  outcome:
+    name: Batch timing
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Split the six-round run into the completed 19-statement core and 28 separate
+        signed probes and stopped the duplicate six-round serial job after comparing
+        identical core requests, Steps.lean and probe code. Three-round serial check
+        continues.
+  provenance:
+    evidence_ids:
+    - E-3b7f00e6b6105c6bb57cfdb6446b3699
+    source_ids:
+    - S-3454a07281cf5209b997b88e6761ad6f
+    derivation:
+      kind: calculated
+      method: Exact input equality, no sharing of results between probes
+      inputs:
+      - seven-e9b51d4/signed/Requests6.lean, signed.py, core6/Requests.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

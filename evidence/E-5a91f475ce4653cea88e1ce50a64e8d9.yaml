@@ -1,0 +1,13 @@
+id: E-5a91f475ce4653cea88e1ce50a64e8d9
+kind: statement
+summary: Canary export ask carried 18 supported claims and withheld 8 candidates.
+  The source ledger retains 4 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-ad68d93016335df5aa61e258dc3333c2
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-7f3fa1ebebfd5d3bbb34b293523b712a

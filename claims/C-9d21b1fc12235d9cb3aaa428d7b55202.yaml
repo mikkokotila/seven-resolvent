@@ -1,0 +1,33 @@
+id: C-9d21b1fc12235d9cb3aaa428d7b55202
+class: observed_fact
+statement: Iskovskikh gives a locally soluble pair of quadrics with no nontrivial
+  rational point and a family with coefficient 3+4n.
+uncertainty: medium
+evidence_ids:
+- E-fbdd76ce32d156a48d4749040a775e98
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - 1971 example and remark.
+    observed: {}
+  outcome:
+    name: Исковских, Матем. заметки 10, 253–257
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Iskovskikh gives a locally soluble pair of quadrics with no nontrivial
+        rational point and a family with coefficient 3+4n.
+  provenance:
+    evidence_ids:
+    - E-fbdd76ce32d156a48d4749040a775e98
+    source_ids:
+    - S-495e7dad9d0b52b4873a70f4616b556e
+    derivation:
+      kind: reported
+      method: Read source
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

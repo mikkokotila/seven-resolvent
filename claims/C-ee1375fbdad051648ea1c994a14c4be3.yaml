@@ -1,0 +1,39 @@
+id: C-ee1375fbdad051648ea1c994a14c4be3
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b m : ℤ, a ≡ b [ZMOD m] →
+  ¬ m ∣ b^3-a^3 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f69e4ad9a275546d80f77ec55b0a356f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for power_mod
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ a b m : ℤ, a ≡ b [ZMOD m]
+        → ¬ m ∣ b^3-a^3 → False'
+  provenance:
+    evidence_ids:
+    - E-f69e4ad9a275546d80f77ec55b0a356f
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-d15500a11d0958d1b8a390e349132f45
+    - S-f058ae949df254bda628c06098b052ea
+    - S-824363bec8e65683921b2038f1caf55e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 96f79d3cbd268e8b11e0bca59df88645f8f1ce4a347a40e399bcbea1bb8490cb
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

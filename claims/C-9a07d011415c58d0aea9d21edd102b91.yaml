@@ -1,0 +1,36 @@
+id: C-9a07d011415c58d0aea9d21edd102b91
+statement: Research report a60 · Discovered reductions increased comparison exclusions
+  from two to six of nine without closing an unrestricted cube case.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-de81d976ed4153198c755c3cc2f6132e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a60
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a60 · Discovered reductions increased comparison exclusions
+        from two to six of nine without closing an unrestricted cube case.
+  provenance:
+    evidence_ids:
+    - E-de81d976ed4153198c755c3cc2f6132e
+    source_ids:
+    - S-34138d64129150e59033e0968b9a6e7c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T10:33:33.480Z / a60
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: Q-098d07eed86754b792ba31e55ca682de
+question: What single control most clearly tests transfer to the difficult global
+  cases?
+claim_ids:
+- C-251f5969e9925a7d8dcb6fb5cd8b4f76
+- C-7a44d3850404502e81a5b0baf0b74c31
+- C-66a0f154b8075c8bbdf4662153dc534f
+- C-aeeaad87d829509595d3a8772f0f83c6
+- C-5386ee02041855418d8afd7d361f5aed
+- C-af337c8fba5657f58a792178f5d896b0
+- C-10ec63c2e467527ba5b447dc596a1754
+- C-f84cce2345cc5e94a38227df0e5e489c
+state: open

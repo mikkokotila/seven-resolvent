@@ -1,0 +1,11 @@
+id: R-ee04acf94e2751f7a5b8f0ff1c1871d3
+from: C-9a55e3080989561a846c8905124ea0da
+to: C-a9e9d25b9d505cfc87445fc2495c1797
+type: dependency
+spec: structural:strong:outward
+reason: The denominator’s value belongs to K_b after rational evaluation, so N_{K_b/Q}(b)
+  in the derived norm relation has the required domain.
+uncertainty: medium
+evidence_ids:
+- E-591e567df7725cc3a4347d177f32aa73
+state: active

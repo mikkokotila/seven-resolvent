@@ -1,0 +1,38 @@
+id: C-2ae25aa1c2f65dc3867cd3919f78a39f
+class: decision
+statement: Gödel. Investigate method limitations as a second objective. Check whether
+  a self-diagnosing, reusable selector already exists. Review Soviet Russian work,
+  compare its documented reception, and send audited Canary claims to this world.
+uncertainty: medium
+evidence_ids:
+- E-02f7cd3d7be6528e81eff8ba5ca0b7d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - User request after PR 28.
+    observed: {}
+  outcome:
+    name: Research plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Gödel. Investigate method limitations as a second objective. Check whether
+        a self-diagnosing, reusable selector already exists. Review Soviet Russian
+        work, compare its documented reception, and send audited Canary claims to
+        this world.
+  provenance:
+    evidence_ids:
+    - E-02f7cd3d7be6528e81eff8ba5ca0b7d9
+    source_ids:
+    - S-190d700cd9eb59bbb5506b4b2d3370e2
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Gödel, 2026-12-21
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

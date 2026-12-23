@@ -1,0 +1,12 @@
+id: R-10c8f44c49925b1aac94809d21716db5
+from: C-059ef6fd4c865b2784cc32d7a9ea0504
+to: C-5125b9c7c5a45d1eb1c6474d28c5b4b3
+reason: The offline workload adds independently authored inputs to the earlier replay
+  and mutation checks.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-7212ccdd8d225006801c01da12844dea
+- E-9568eb2740aa5d8ca48e2677752730a4
+state: active

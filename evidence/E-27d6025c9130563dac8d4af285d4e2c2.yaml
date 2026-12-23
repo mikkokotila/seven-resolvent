@@ -1,0 +1,12 @@
+id: E-27d6025c9130563dac8d4af285d4e2c2
+kind: statement
+summary: Clarify the scope of this method limitation while keeping the original verdict
+  separate.
+source_ids:
+- S-7ffcf8dde0c0594b990f0378260906ba
+independent: false
+limitations:
+- Historical response to move 215. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8ebe3ec2316752fa8ff6fff3e3b5b049

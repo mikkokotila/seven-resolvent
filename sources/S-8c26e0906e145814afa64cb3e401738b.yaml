@@ -1,0 +1,21 @@
+id: S-8c26e0906e145814afa64cb3e401738b
+kind: model
+title: Gödel · Six examples support transfer
+uri: null
+date: '2026-12-22'
+locator: sha256:856020e3f99ac8caf7758dc688f2f91b61a6124188993a71ebf0dd1f64a9f5b1
+excerpt: 'With problem-specific reductions supplied, the same search produced checked
+  refutations for six benchmark instances. Search completeness remains unproved, and
+  all seven unrestricted three-cube goals remain UNKNOWN.
+
+  Gödel · Move 63, 2026-12-22. Report a63 records PR 36, 157 passing tests across
+  25 modules, a matching export manifest and a pending separate integration repeat.
+  GitHub has no automated checks on this head. Decision c63 retains the first Canary
+  audit and defers mathematical admission until connector and dependency validation.
+  Recommend claiming demonstrated transfer across six examples with supplied reductions.
+  Search completeness remains unproved. The seven unrestricted cube goals remain UNKNOWN.
+  Separate records preserved in adynatos/evidence-63.md.
+
+  The supplied replay and release reports support distinct claims. Each requires its
+  own evidence.'
+access: inspected

@@ -1,0 +1,11 @@
+id: E-83989fe96814540f9e6c20d809e87d53
+kind: statement
+summary: Results by export, case, status and theorem · [["audit96","swap","PROVED","AdynatosClaim_swap"]]
+source_ids:
+- S-bb540948d71b531990c85f0be1cf0f03
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-00a60a099b2f5721a598a64f230464a5

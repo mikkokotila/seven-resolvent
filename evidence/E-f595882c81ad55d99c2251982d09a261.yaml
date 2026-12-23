@@ -1,0 +1,13 @@
+id: E-f595882c81ad55d99c2251982d09a261
+kind: derivation
+summary: PR 47 confirmed merged after ten minutes. PR 48 a5fbba9c081f1b9ac2e950c4c44db353f316c847
+  for the prime-power transfer opened. Lean also checked sufficient root shape for
+  6,3 at 11 and 4,5 at 7, and its failure for 2,7 at 7 and 2,10 at 31.
+source_ids:
+- S-68346c53179f554ba42a3661bf828335
+independent: false
+limitations:
+- Negative tests concern sufficient conditions only. PR 48 full replays running.
+premise_claim_ids: []
+claim_ids:
+- C-5f7eb44350fd56cf8e73368d0faeaac5

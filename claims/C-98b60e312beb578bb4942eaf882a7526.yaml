@@ -1,0 +1,37 @@
+id: C-98b60e312beb578bb4942eaf882a7526
+statement: Milfoil guidance at move 130 — Require rejection when the squared comparison
+  is exactly equal at B, followed by acceptance at B+1 with identical field inputs.
+  The selector must return B+1.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-f6bbfec1b83557f19f6a83d4daf5b78c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 130. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Reject equality at the cutoff
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 130 — Require rejection when the squared comparison
+        is exactly equal at B, followed by acceptance at B+1 with identical field
+        inputs. The selector must return B+1.
+  provenance:
+    evidence_ids:
+    - E-f6bbfec1b83557f19f6a83d4daf5b78c
+    source_ids:
+    - S-3b6c50a83bca5c7496720bcc58ccb65d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:8f514a92abb2712e9d213e02bef0806885ba9e9e664faf3cb199d351c45a5db5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

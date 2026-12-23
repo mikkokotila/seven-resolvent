@@ -1,0 +1,36 @@
+id: C-eacde11b4b8858fb89c8f40bb6a68a60
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x*z+1=2*y^2 → z=x → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f5a98ee002b55ed4afa3099bbbfcc29a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for hiddenControl
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x*z+1=2*y^2 → z=x → False'
+  provenance:
+    evidence_ids:
+    - E-f5a98ee002b55ed4afa3099bbbfcc29a
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3992fe3cb6790972b24faf647366675e2d9417bf85741677ed16e8c93ac32830
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

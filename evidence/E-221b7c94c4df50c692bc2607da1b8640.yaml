@@ -1,0 +1,12 @@
+id: E-221b7c94c4df50c692bc2607da1b8640
+kind: statement
+summary: Can the chart certificate and an explicit integer point coexist on the same
+  target?
+source_ids:
+- S-27a1e44650695cbdb56b5fc708cfb05c
+independent: false
+limitations:
+- Historical response to move 11. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-310384f1070951c29192d2542182dc99

@@ -1,0 +1,45 @@
+id: C-d0462ed175d85cd3a94457128b69a618
+class: derived_inference
+statement: We can prove integral saturation of a cubic power basis by testing each
+  possible index prime p with p² dividing its discriminant. Replacing a basis vector
+  with an integral element of denominator d shows d² divides the square of that coordinate
+  numerator times the discriminant. For p in the list, cancel the norm by shifting
+  to an Eisenstein generator. Then use the existing unit character proofs for the
+  full rings of integers, squaring into the smaller order if necessary.
+uncertainty: medium
+evidence_ids:
+- E-8d3bec1251d95323ae03c8ba1c29c49f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Candidate new universal theorem for eliminating the unit ambiguity in a principal
+        ideal norm
+    observed: {}
+  outcome:
+    name: Index-prime coverage and unit transfer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We can prove integral saturation of a cubic power basis by testing each
+        possible index prime p with p² dividing its discriminant. Replacing a basis
+        vector with an integral element of denominator d shows d² divides the square
+        of that coordinate numerator times the discriminant. For p in the list, cancel
+        the norm by shifting to an Eisenstein generator. Then use the existing unit
+        character proofs for the full rings of integers, squaring into the smaller
+        order if necessary.
+  provenance:
+    evidence_ids:
+    - E-8d3bec1251d95323ae03c8ba1c29c49f
+    source_ids:
+    - S-7dfea291cf475bf48327f9af5356dffe
+    derivation:
+      kind: calculated
+      method: Column replacement and the discriminant-square identity
+      inputs:
+      - research/known_cubics/compatibility.md and local-norm/NormBasis.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

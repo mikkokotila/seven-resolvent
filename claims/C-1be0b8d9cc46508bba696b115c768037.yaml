@@ -1,0 +1,37 @@
+id: C-1be0b8d9cc46508bba696b115c768037
+statement: Milfoil guidance at move 59 — The equivalence must preserve every original
+  witness, including those outside a rule’s applicability guard. Failure to apply
+  a rule leaves a branch open until a separate proof eliminates it.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-87cba7d4daf85f518372d92a7e19fa36
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 59. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Every unproved branch must survive the equivalence
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 59 — The equivalence must preserve every original
+        witness, including those outside a rule’s applicability guard. Failure to
+        apply a rule leaves a branch open until a separate proof eliminates it.
+  provenance:
+    evidence_ids:
+    - E-87cba7d4daf85f518372d92a7e19fa36
+    source_ids:
+    - S-e44d269569f258859c421d121bed2d5c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:fbe561cd7665b7d89bea65d3ac98a3a56d53dee2189dab9e324a417309e2d892
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

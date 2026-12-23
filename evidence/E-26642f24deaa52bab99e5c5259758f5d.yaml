@@ -1,0 +1,12 @@
+id: E-26642f24deaa52bab99e5c5259758f5d
+kind: statement
+summary: Before implementing, which premises are essential and how can the local rule
+  be reused across unrelated problems?
+source_ids:
+- S-c5daf482bbe45718bed9fb064607eb10
+independent: false
+limitations:
+- Historical response to move 138. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-965aa11e05b755a2bcd919205ebb405f

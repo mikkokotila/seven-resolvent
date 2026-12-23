@@ -1,0 +1,36 @@
+id: C-1c43ea337d8b5aff8061e2f310d29483
+statement: Research report a72 · The first coverage review identified a difference
+  between the existing Milfoil state and the full project history.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-74c6da74c6f65300a7960b58023224c9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a72
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a72 · The first coverage review identified a difference
+        between the existing Milfoil state and the full project history.
+  provenance:
+    evidence_ids:
+    - E-74c6da74c6f65300a7960b58023224c9
+    source_ids:
+    - S-33dee3141c93516f99a0f896a6500ff4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-23T11:53:29.881Z / a72
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

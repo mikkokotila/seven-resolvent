@@ -1,0 +1,13 @@
+id: E-15490a1e574658d499d72b03037eacb6
+kind: derivation
+summary: Updated archive of five certificate bundles has SHA256 10c7af44849eab5b31034963e6f61e15472e6d46fc3fe33b2598ee79435dccd3.
+  All member hashes, testzip and original input comparisons pass. Replaying a freshly
+  extracted archive as a final check.
+source_ids:
+- S-abfae2c798ae5ce5b257d7f7ea9eb2df
+independent: false
+limitations:
+- Includes conditional claims explicitly. No change to benchmark score.
+premise_claim_ids: []
+claim_ids:
+- C-d28c002cb4575c888df7d2b4026a6844

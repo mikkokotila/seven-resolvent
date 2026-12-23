@@ -1,0 +1,43 @@
+id: C-3ecfe94b77fc51b39ded8ffb582e884e
+class: derived_inference
+statement: The combined-equation native search and independent replay verified 5459
+  declarations. It proved four of five including a norm, a quotient gap, a cubic product
+  and an inconsistent constant. The represented control stayed UNKNOWN. Lean separately
+  accepted the conditional 114 implication with both continuation goals. All seven
+  proposed 11/32 and 12/32 bounds, with automatically chosen cutoffs ranging from
+  13 to 27.
+uncertainty: medium
+evidence_ids:
+- E-366eecfa027053fbba00be62a0cb08dd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Native combined audit and partial Lean checks
+    observed: {}
+  outcome:
+    name: Combination results
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The combined-equation native search and independent replay verified 5459
+        declarations. It proved four of five including a norm, a quotient gap, a cubic
+        product and an inconsistent constant. The represented control stayed UNKNOWN.
+        Lean separately accepted the conditional 114 implication with both continuation
+        goals. All seven proposed 11/32 and 12/32 bounds, with automatically chosen
+        cutoffs ranging from 13 to 27.
+  provenance:
+    evidence_ids:
+    - E-366eecfa027053fbba00be62a0cb08dd
+    source_ids:
+    - S-0f0277e8b87158009cf7ca9daf23313d
+    derivation:
+      kind: calculated
+      method: Inspected checked source, controls and saved export
+      inputs:
+      - reductions/combined/audit.json, engine/reductions.py and lean/FactorBand.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

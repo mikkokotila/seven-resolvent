@@ -1,0 +1,11 @@
+id: Q-536331cac8b75468b95624e62a850aa4
+question: How can one guarantee infinitely many z on which BOTH local solubility and
+  global exclusion hold? Also check finite field argument.
+claim_ids:
+- C-48520b646bef565fba2925a3480993ba
+- C-50ddbdc886db53349157d5d09c6df231
+- C-e95193035ac25f55a5856e1ae9cd63d0
+- C-b0edeac9176d577fb1ca010b7dc277e9
+- C-840e697741595682abc5baac47cd2d0f
+- C-f647131e4a4b55ce91c083b65e700561
+state: open

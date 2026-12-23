@@ -1,0 +1,40 @@
+id: C-993f6f63ea605fd984fdaf28a6b4f70f
+class: decision
+statement: After isolating slow re-elaboration of generated branch terms, branch runs
+  now replay the local tactic and recompile the exported source. A superseded exploratory
+  print-and-parse run was stopped. The trace first found mod 13 while tactic replay
+  used grind. The separate standard export still tries standalone terms.
+uncertainty: medium
+evidence_ids:
+- E-4751a7c967ac5128a781d5c6d3232c62
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Branch-specific rendering choice, same propositions and double checking.
+    observed: {}
+  outcome:
+    name: Rendering choice
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: After isolating slow re-elaboration of generated branch terms, branch
+        runs now replay the local tactic and recompile the exported source. A superseded
+        exploratory print-and-parse run was stopped. The trace first found mod 13
+        while tactic replay used grind. The separate standard export still tries standalone
+        terms.
+  provenance:
+    evidence_ids:
+    - E-4751a7c967ac5128a781d5c6d3232c62
+    source_ids:
+    - S-12057f3d8c2858928000ad75da95b0e6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - reductions/linked/next/branches/lean.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

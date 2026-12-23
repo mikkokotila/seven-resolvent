@@ -1,0 +1,11 @@
+id: E-5cb1a650b5055fe2a7d05e66d0f4e260
+kind: statement
+summary: Results by export, case, status and theorem · [["audit105","627","PROVED","Checked.dense627"]]
+source_ids:
+- S-db81750070425f9f87f65b030e5a4386
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-15180d5649f95af484c3e29029d833c2

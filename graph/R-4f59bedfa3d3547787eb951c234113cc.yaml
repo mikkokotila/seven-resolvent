@@ -1,0 +1,13 @@
+id: R-4f59bedfa3d3547787eb951c234113cc
+from: C-7ca543f46b4656a3a6c17caabd12d5a2
+to: C-4b36257fcdeb5d01b51bb6ae6770f466
+reason: Proposed by the unfinished source review. The source-map inconsistency is
+  a prerequisite of the corrected verification ceiling for the LMU example within
+  the section-limited review.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-70f71a90926a5b519361c32aa2c66c4c
+- E-e26a97fe3cef52f487dea2969493ad5e
+state: active

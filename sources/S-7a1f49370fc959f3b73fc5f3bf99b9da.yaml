@@ -1,0 +1,11 @@
+id: S-7a1f49370fc959f3b73fc5f3bf99b9da
+kind: reasoning
+title: Replay and source isolation
+uri: null
+date: null
+locator: transfer/bench53.recheck, paired.recheck and bundle.py
+excerpt: Benchmark repeated replay succeeded for all 76952 declarations, all 16 target
+  roots tied to exact inputs. The earlier conditional paired export independently
+  replayed 18722 declarations. Staging source and proof record with SHA256 manifest
+  verification, no old application modules present.
+access: inspected

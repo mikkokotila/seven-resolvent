@@ -1,0 +1,40 @@
+id: C-fd330047d4f55ddcb65105ec05f0e765
+statement: Milfoil guidance at move 216 — The reported lemma rules out matching equal
+  coefficients by the current two-column direction for every rational noncube radicand
+  and separate rational rescaling. Other substitutions and arithmetic methods remain
+  open, and all seven original signed-integer verdicts remain UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-95b669370357532dbcb340899cddf75f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 216. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The current two-column direction is blocked
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 216 — The reported lemma rules out matching equal
+        coefficients by the current two-column direction for every rational noncube
+        radicand and separate rational rescaling. Other substitutions and arithmetic
+        methods remain open, and all seven original signed-integer verdicts remain
+        UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-95b669370357532dbcb340899cddf75f
+    source_ids:
+    - S-a998924a891450c8aeb2fd0a05cd25bf
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4b7ebfb4d56ab3bf414585fbfc7c0226bae1385b30a0123090e75c90b5d29388
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

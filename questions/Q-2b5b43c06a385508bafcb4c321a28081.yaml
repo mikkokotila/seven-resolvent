@@ -1,0 +1,17 @@
+id: Q-2b5b43c06a385508bafcb4c321a28081
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Exhaustiveness.zip!partitions/audit.json?
+claim_ids:
+- C-24ffc7771a2a5423a14eb0a400bcf816
+- C-2200b8ff0044559f8581862dc9994be3
+- C-505f9deda5f154388d73eafafbf0fa61
+- C-f8b70b4ad9ea5424ad3841ce54f35fcd
+- C-0cf66b2d4eb65e5cb928e3ddcc35d101
+- C-22e24cd3c54d57d380ef47a6674cbb00
+- C-992e3b1eadf054a29020eed78d7fbd98
+- C-be5fa6b63b1953108a39abff3ff3d4eb
+- C-af752305492e50d995407e8b3943d744
+- C-f3db59ae6219552294028f73406cbcba
+- C-7a9a6221301f591395b3afb08b5d3c1b
+- C-eb26a8e123f75a059e5d4edf4d588aa2
+- C-fdc8b24e5dbc5073a86a27a09e417177
+state: open

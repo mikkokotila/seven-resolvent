@@ -1,0 +1,12 @@
+id: R-6a1532b0f0a958d38e1418341b0bbef6
+from: C-22eb52b44f2350b9aa376432faf1dc63
+to: C-f7649cd2c8975945bbc4d5ee20a9be81
+reason: Choosing denominators coprime to arbitrary finite prime sets rules out a finite
+  hitting set of primes.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-15c10682c8a155329b6c8417b524131e
+- E-e1d731f983085fe990f1ae192966545b
+state: active

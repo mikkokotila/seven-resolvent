@@ -1,0 +1,10 @@
+id: S-2fa5da7c57f352ea83220de429971125
+kind: conversation
+title: Publication plan
+uri: null
+date: null
+locator: research/godel-limits
+excerpt: Keep the Gödel results as a separate reproducible research module under research/godel
+  in Arithmology/Adynatos. Keep production search unchanged. Reuse integrated integrality
+  machinery on the control. Use a separate reviewed PR.
+access: inspected

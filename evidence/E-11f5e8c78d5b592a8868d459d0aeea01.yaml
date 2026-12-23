@@ -1,0 +1,14 @@
+id: E-11f5e8c78d5b592a8868d459d0aeea01
+kind: derivation
+summary: All 142 tests in 23 modules passed on fddb3c1, none skipped. The wrapper
+  initially marked three green modules failed because proof-tool output followed the
+  unittest OK line. A corrected audit checked each expected test ID and each complete
+  unittest summary.
+source_ids:
+- S-89d5798bf8fa5be2948845cc4a61683d
+independent: false
+limitations:
+- Local tests. No hosted checks were configured.
+premise_claim_ids: []
+claim_ids:
+- C-82783c12f14053a79bdd72df46e12a9c

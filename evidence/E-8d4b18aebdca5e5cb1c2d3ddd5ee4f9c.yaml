@@ -1,0 +1,19 @@
+id: E-8d4b18aebdca5e5cb1c2d3ddd5ee4f9c
+kind: external
+summary: Theorem 1 identifies the transportation property as equivalent to the exact
+  guarantee for every acyclic schema.
+source_ids:
+- S-aa0c4c87bf75510aaeb15864acbf2ce0
+- S-b0390b8c6de15fd4b79d7f200ccd6dff
+- S-6c0b3133d1a95946aa9f8aa0929c82b9
+- S-caa35b15efdb5863883ed0e37935cd87
+- S-34eb9bf698d85f1a9bd2d4bf5555f8d9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids: []

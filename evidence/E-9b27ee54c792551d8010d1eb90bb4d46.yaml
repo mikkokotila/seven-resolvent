@@ -1,0 +1,16 @@
+id: E-9b27ee54c792551d8010d1eb90bb4d46
+kind: external
+summary: Section 3 fixes k≡3ε (mod 9); the first lines of the proof of Lemma 3.2 derive
+  the common residue ε modulo 3 directly from cube residues modulo 9.
+source_ids:
+- S-40cb3d18c4415840ba55fb8f7c1236c0
+- S-21a8250ddd8553998a166e4c93e41a0d
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The common-modulo-3 proof step
+  is reused in E3, E4 and E15; these are not additional proofs from independent study
+  families.'
+premise_claim_ids: []
+claim_ids:
+- C-e0170b0fecbd587cb0a6829845210fd6

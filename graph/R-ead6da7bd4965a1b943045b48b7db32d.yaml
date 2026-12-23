@@ -1,0 +1,12 @@
+id: R-ead6da7bd4965a1b943045b48b7db32d
+from: C-39ae7e1b8de651febd876f59f32c819d
+to: C-e0b4359a13205afca11ffb378da09367
+type: dependency
+spec: structural:strong:outward
+reason: In the section 6 vanishing argument, Lemma 5.5 reduces a unit first entry
+  at primes p≡2 mod 3 to the cube case of Lemma 5.3; its proof explicitly uses the
+  triviality on cube entries in equation (4.1).
+uncertainty: medium
+evidence_ids:
+- E-515ef519441254c0956daff9dc4e0f9d
+state: active

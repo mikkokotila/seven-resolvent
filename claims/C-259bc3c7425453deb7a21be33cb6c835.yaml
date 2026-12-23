@@ -1,0 +1,37 @@
+id: C-259bc3c7425453deb7a21be33cb6c835
+class: derived_inference
+statement: Lyczak, Mitankin and Uppal section 6 equation (6.1) supplies integral Hasse
+  failures for a(x³+y³)-2bz³=b. The selected (17,11), (17,29), (53,11) satisfy every
+  hypothesis.
+uncertainty: medium
+evidence_ids:
+- E-738e173b1fc95fa4939d39629d3cc5cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Three instances of one family
+    observed: {}
+  outcome:
+    name: Cubic surfaces failing the integral Hasse principle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lyczak, Mitankin and Uppal section 6 equation (6.1) supplies integral
+        Hasse failures for a(x³+y³)-2bz³=b. The selected (17,11), (17,29), (53,11)
+        satisfy every hypothesis.
+  provenance:
+    evidence_ids:
+    - E-738e173b1fc95fa4939d39629d3cc5cc
+    source_ids:
+    - S-810761517ca65ce4a68c852b8ecb5f23
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - section 6 equation 6.1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

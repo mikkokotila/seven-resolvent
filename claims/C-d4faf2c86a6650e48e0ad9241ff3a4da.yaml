@@ -1,0 +1,36 @@
+id: C-d4faf2c86a6650e48e0ad9241ff3a4da
+class: derived_inference
+statement: 'For any congruence-preserving D: integers to integers whose D(0),D(1)
+  are coprime, for any M positive and bound L, some t>L has gcd(M,D(t))=1.'
+uncertainty: medium
+evidence_ids:
+- E-19e363b4992058a483f35b026f4ebd65
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integer argument, unrestricted M. CRT on t using Adynatos.LocalForms.partition
+        and combine.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For any congruence-preserving D: integers to integers whose D(0),D(1)
+        are coprime, for any M positive and bound L, some t>L has gcd(M,D(t))=1.'
+  provenance:
+    evidence_ids:
+    - E-19e363b4992058a483f35b026f4ebd65
+    source_ids:
+    - S-6be95d9059fb5b0ea9261a4e10709d86
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+      inputs:
+      - checks/Primitive.lean, Primitive.parameter
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

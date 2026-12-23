@@ -1,0 +1,13 @@
+id: E-6550f0886306546ba44abc3d6e93b965
+kind: statement
+summary: Results by export, case, status and theorem · [["audit25","control_selmer","UNKNOWN",null],["audit156","control_selmer","UNKNOWN",null]]
+source_ids:
+- S-adb93e4495fa504ea558cbac7619a61b
+- S-9378b710394a55f78c63f009f864be08
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-e334d050fafa555889c834316255060b

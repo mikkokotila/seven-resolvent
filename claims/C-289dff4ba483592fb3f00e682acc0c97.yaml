@@ -1,0 +1,36 @@
+id: C-289dff4ba483592fb3f00e682acc0c97
+statement: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+(t^3+2)*y=t^4+3 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-afcd19bc913c5c6a9dc1318348f131bc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_positive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+(t^3+2)*y=t^4+3 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-afcd19bc913c5c6a9dc1318348f131bc
+    source_ids:
+    - S-6ebc1dcd138550b4bedb533640a1b8f4
+    - S-f378fdf2ea5a56fca7214fdfc993a909
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 18bc510ac15e928ee760c0a9d4e59a609f24b7fb8c459a449e150f3a74c979a2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

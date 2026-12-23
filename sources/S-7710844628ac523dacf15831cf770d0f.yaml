@@ -1,0 +1,11 @@
+id: S-7710844628ac523dacf15831cf770d0f
+kind: reasoning
+title: Benchmark audit
+uri: null
+date: null
+locator: work/ScaleSearch/inttest.log and controls01/audit.json
+excerpt: A trace audit of the first four valid proofs showed that two originally used
+  existing residue checks. The new scaled case used the gap rule with multiplier 4;
+  the first test had expected 2. A proof of impossibility alone would not demonstrate
+  use of the new method.
+access: inspected

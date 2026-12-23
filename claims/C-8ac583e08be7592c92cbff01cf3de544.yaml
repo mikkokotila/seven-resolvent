@@ -1,0 +1,41 @@
+id: C-8ac583e08be7592c92cbff01cf3de544
+class: derived_inference
+statement: 'For rational coordinates (x,y,z,w) on S: 5x^3 + 12y^3 + 9z^3 + 10w^3 =
+  0, evaluation of the numerator a = x + cuberoot(90^2)y/15 in the Cassels–Guy ratio
+  displayed by Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10,
+  lies in K_a = Q(cuberoot(90)).'
+uncertainty: medium
+evidence_ids:
+- E-ab5636d6894b5dc9917a745be68a250e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02a of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02a
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'For rational coordinates (x,y,z,w) on S: 5x^3 + 12y^3 + 9z^3 + 10w^3
+        = 0, evaluation of the numerator a = x + cuberoot(90^2)y/15 in the Cassels–Guy
+        ratio displayed by Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark
+        1.10, lies in K_a = Q(cuberoot(90)).'
+  provenance:
+    evidence_ids:
+    - E-ab5636d6894b5dc9917a745be68a250e
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

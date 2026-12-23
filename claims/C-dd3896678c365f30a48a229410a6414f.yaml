@@ -1,0 +1,45 @@
+id: C-dd3896678c365f30a48a229410a6414f
+class: hypothesis
+statement: 'A stronger limit may hold for both signs of all seven: arbitrarily large
+  common parameters can satisfy exact divisibility, all inequalities, and the discriminant-square
+  test for that exact quotient modulo an arbitrary finite list. Use a seed with quotient
+  -c^2, then shift the height by a multiple of the divisor times the product of moduli.
+  For large primes prove a cubic value set intersects the values z+c^2/z with z nonzero
+  and z^2 different from c^2. Lift small primes separately.'
+uncertainty: medium
+evidence_ids:
+- E-dd0daf174a425121a3948693731702b2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Preliminary checks c=1 or 2, using c=2 at absolute total 732.
+    observed: {}
+  outcome:
+    name: Exact-divisor limitation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'A stronger limit may hold for both signs of all seven: arbitrarily large
+        common parameters can satisfy exact divisibility, all inequalities, and the
+        discriminant-square test for that exact quotient modulo an arbitrary finite
+        list. Use a seed with quotient -c^2, then shift the height by a multiple of
+        the divisor times the product of moduli. For large primes prove a cubic value
+        set intersects the values z+c^2/z with z nonzero and z^2 different from c^2.
+        Lift small primes separately.'
+  provenance:
+    evidence_ids:
+    - E-dd0daf174a425121a3948693731702b2
+    source_ids:
+    - S-0876832555105359a65540ea2294e1c3
+    derivation:
+      kind: calculated
+      method: For k=3K, use h=3ct,u=K/c^2-9ct^3. Then h^3-k=-3uc^2. The discriminant
+        becomes a square modulo m when the cubic 2h+u is congruent to z+c^2/z.
+      inputs:
+      - lean/Coupled.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

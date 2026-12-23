@@ -1,0 +1,36 @@
+id: C-abdd862ffd095a7db70f0826ae4543e3
+statement: Research report a35 · The factorization stage reported that every absolute
+  coordinate must exceed 1,000 for any of the seven targets.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0665bc3721f35f2887fe75fb94f8c2ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a35
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a35 · The factorization stage reported that every absolute
+        coordinate must exceed 1,000 for any of the seven targets.
+  provenance:
+    evidence_ids:
+    - E-0665bc3721f35f2887fe75fb94f8c2ae
+    source_ids:
+    - S-3ede7b5899045d60a1e5322798fd1d9b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-20T22:34:53.597Z / a35
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

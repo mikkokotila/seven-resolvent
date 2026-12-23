@@ -1,0 +1,33 @@
+id: C-20d48a8e60d05d90b154d6d454aca683
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=114 → x+y+z≠4104'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-58255b789a6d557ebbef2075d1939b42
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 114_4104
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=114 → x+y+z≠4104'
+  provenance:
+    evidence_ids:
+    - E-58255b789a6d557ebbef2075d1939b42
+    source_ids:
+    - S-c27bf548c9175133b7ce541f74e2cf32
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - eb3b9abf0b6213ea90179ebd861c951ed35902e3418387cc4c4ed2c92fe23ac3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

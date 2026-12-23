@@ -1,0 +1,37 @@
+id: C-c6ef93c36144538288f160d99d13922b
+class: observed_fact
+statement: The generated Lean file compiled both universal refutations form(0,0,7)
+  = 2d³ and form(-3,0,3) = 2d³ with d nonzero. Automated search selects p=7 depth
+  1 and p=3 depth 2 respectively.
+uncertainty: medium
+evidence_ids:
+- E-82551596ab265d4685b875ffca4b2d5d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Polynomial T³−sT²+tT−u. Arbitrary integer numerators and nonzero denominators.
+    observed: {}
+  outcome:
+    name: Direct norm refutations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The generated Lean file compiled both universal refutations form(0,0,7)
+        = 2d³ and form(-3,0,3) = 2d³ with d nonzero. Automated search selects p=7
+        depth 1 and p=3 depth 2 respectively.
+  provenance:
+    evidence_ids:
+    - E-82551596ab265d4685b875ffca4b2d5d
+    source_ids:
+    - S-3398de0902755a7992ca0c82bc8f1ad6
+    derivation:
+      kind: calculated
+      method: Lean compilation after explicit normalization and name qualification
+      inputs:
+      - local-norm/Mock.lean and NormExclusion.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,42 @@
+id: C-9b375308f92359bd9973e04f54285fb6
+class: observed_fact
+statement: The full depth-three 47-case run proved only controls 4 and 5, with 45
+  UNKNOWN. All 56 individual sign probes completed successfully at depths three and
+  six, 28 per depth, each with depth zero and no proof. Across both depths, no original,
+  equivalent product or remaining branch was refuted for any seven. Both depth-specific
+  19-case runs also pass prior statement checks.
+uncertainty: medium
+evidence_ids:
+- E-2f7f86b314de55189ec4837dda278528
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Signed triples k=114,390,627,633,732,921,975. Latest main e9b51d448f5186fa89c468f1128411a0f82896a8.
+    observed: {}
+  outcome:
+    name: Complete retest
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The full depth-three 47-case run proved only controls 4 and 5, with 45
+        UNKNOWN. All 56 individual sign probes completed successfully at depths three
+        and six, 28 per depth, each with depth zero and no proof. Across both depths,
+        no original, equivalent product or remaining branch was refuted for any seven.
+        Both depth-specific 19-case runs also pass prior statement checks.
+  provenance:
+    evidence_ids:
+    - E-2f7f86b314de55189ec4837dda278528
+    source_ids:
+    - S-481dc80be9b15804a68e6f18fb7768ca
+    derivation:
+      kind: calculated
+      method: Verified every statement, ID, round limit, new root and each signed
+        probe log. No missing calls.
+      inputs:
+      - seven-e9b51d4/depth3/audit.json, signed/results.json, core3/audit.json, core6/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

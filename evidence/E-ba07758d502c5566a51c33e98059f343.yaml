@@ -1,0 +1,12 @@
+id: E-ba07758d502c5566a51c33e98059f343
+kind: statement
+summary: Updated PR 28 to fddb3c1 following remote merge of PR 27 db2ec95, preserving
+  the existing cubic rule ahead of the new integrality check.
+source_ids:
+- S-c9dd8e7665ed52cb82540dad640a0ec0
+independent: false
+limitations:
+- No new mathematical claims.
+premise_claim_ids: []
+claim_ids:
+- C-3bcc11a418b45e2991fb8b56aff6d6bc

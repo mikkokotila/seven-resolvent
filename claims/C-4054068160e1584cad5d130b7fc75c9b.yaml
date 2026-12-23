@@ -1,0 +1,38 @@
+id: C-4054068160e1584cad5d130b7fc75c9b
+statement: Research report a67 · The earlier report called all nine misses established
+  impossibilities. That assessment was too strong for q = 71 and is superseded by
+  the source and local checks.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e315b3d7650052cb97c3146cee7954af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a67
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a67 · The earlier report called all nine misses established
+        impossibilities. That assessment was too strong for q = 71 and is superseded
+        by the source and local checks.
+  provenance:
+    evidence_ids:
+    - E-e315b3d7650052cb97c3146cee7954af
+    source_ids:
+    - S-53fc944bf042597f9043e16a86c59e07
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T14:46:29.715Z / a67
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,32 @@
+id: S-2a6d3851abcb58e78f710754eb64e404
+kind: model
+title: Gödel · A route to infinitely many shared slices
+uri: null
+date: '2026-12-21'
+locator: sha256:24cee751364226ab696c379923f49ced07cd590dd75807a7510968082220b9e2
+excerpt: 'An explicit proof strategy couples local solubility and integer exclusion
+  on infinitely many identical slices for 114, 390 and 975. It combines the existing
+  height rule with congruences on an integer quotient and awaits formal verification.
+
+  Gödel, Adynatos move 38, 2026-12-21. forced38 reports an existing squarefree height
+  rule and unbounded excluded slices. book38 reports the limited scope of cubic reciprocity.
+  local38 and height38 are proposed research directions. An informal same-slice construction
+  combines forced divisibility, height and small congruences for 114, 390 and 975.
+  The finite-field argument admits a direct coefficient proof with exceptional-prime
+  lifting handled separately. Formal verification and extension to 627, 633, 732 and
+  921 remain open. All seven original integer existence questions remain UNKNOWN.
+  The four original envelopes are linked separately in adynatos/evidence-38.md. No
+  searches, experiments or independent replay occurred.
+
+  The proposed construction selects the same z for the local and integer arguments.
+  Their conjunction supplies the desired separation if the proof obligations are verified.
+
+  The two unbounded sets could be disjoint. Choose the forced divisor first, then
+  select z in its residue class while imposing both exceptional local conditions and
+  a height bound. This puts both conclusions on the same slice by construction.
+
+  The proposed weighted sums work. Their coefficient equations imply 5aˢ+4=0 under
+  the nonrepresentation hypothesis, and the cube-root identity then forces characteristic
+  seven. At three, use a separate unit-cube lifting argument. The full proof obligations
+  are in the ledger.'
+access: inspected

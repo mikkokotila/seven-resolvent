@@ -1,0 +1,10 @@
+id: S-12f0193837df5b64810495dfe6430877
+kind: reasoning
+title: Source check
+uri: null
+date: null
+locator: global-cubics/references/audit.json and ref.log
+excerpt: 21 separate checks pass Lean, Nanoda and replay with 14621 declarations including
+  all 6 rational witnesses, 7 integral modular coverage claims, 7 represented controls
+  and Check.projective71.
+access: inspected

@@ -1,0 +1,39 @@
+id: C-b39b522405665344bc707629a712095b
+class: derived_inference
+statement: Use T itself as common generator on both sides. h=a+a² satisfies h³=6+6h,
+  h=b(T+1), a=h²-h-4. Hence T³=-3T²+(b-3)T+b over the second field. Its shift recurrence
+  has integral coefficients as on the first side. Verify the same index powers in
+  both bases from this recurrence.
+uncertainty: medium
+evidence_ids:
+- E-df0075587aae5c96b40b169b43f566fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - a³=2, b³=6 and [E:L]=3.
+    observed: {}
+  outcome:
+    name: One generator in both towers
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use T itself as common generator on both sides. h=a+a² satisfies h³=6+6h,
+        h=b(T+1), a=h²-h-4. Hence T³=-3T²+(b-3)T+b over the second field. Its shift
+        recurrence has integral coefficients as on the first side. Verify the same
+        index powers in both bases from this recurrence.
+  provenance:
+    evidence_ids:
+    - E-df0075587aae5c96b40b169b43f566fd
+    source_ids:
+    - S-94f91552e8f451f9a8261184e989c9c1
+    derivation:
+      kind: calculated
+      method: Expand h³ and recover a from h
+      inputs:
+      - cassels/all.py and research/known_cubics/cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

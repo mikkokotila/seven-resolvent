@@ -1,0 +1,11 @@
+id: E-b2d6ed4e5a63583d921f511a8fa10f5f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit90","preserve","PROVED","Check.localPreservation"]]
+source_ids:
+- S-3b1369e511b45effb7716f4c6f58963a
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-0c4baae7d9f85de2b2d907c4e542c497

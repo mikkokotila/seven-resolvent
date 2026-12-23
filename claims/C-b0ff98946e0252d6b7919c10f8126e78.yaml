@@ -1,0 +1,37 @@
+id: C-b0ff98946e0252d6b7919c10f8126e78
+class: observed_fact
+statement: 21 separate checks pass Lean, Nanoda and replay with 14621 declarations
+  including all 6 rational witnesses, 7 integral modular coverage claims, 7 represented
+  controls and Check.projective71.
+uncertainty: medium
+evidence_ids:
+- E-96004dfe7fc855fdab4f5238c6c1f7f0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Arithmetic of projective witness and conditions at 5
+    observed: {}
+  outcome:
+    name: Source check
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 21 separate checks pass Lean, Nanoda and replay with 14621 declarations
+        including all 6 rational witnesses, 7 integral modular coverage claims, 7
+        represented controls and Check.projective71.
+  provenance:
+    evidence_ids:
+    - E-96004dfe7fc855fdab4f5238c6c1f7f0
+    source_ids:
+    - S-12f0193837df5b64810495dfe6430877
+    derivation:
+      kind: calculated
+      method: independent arithmetic
+      inputs:
+      - global-cubics/references/audit.json and ref.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

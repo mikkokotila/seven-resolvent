@@ -1,0 +1,37 @@
+id: C-40aaf4b5636552b893cc5825b2c1100f
+class: observed_fact
+statement: First Canary audit classified 17 of 26 local-norm literature claims supported
+  and 9 requiring correction. The two immutable round-zero records were saved and
+  digests checked.
+uncertainty: medium
+evidence_ids:
+- E-a0f440616d295fe8a7b0b171673a1a64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Canary run which-results-for-ramified-local-fields--202612221652
+    observed: {}
+  outcome:
+    name: Literature audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: First Canary audit classified 17 of 26 local-norm literature claims supported
+        and 9 requiring correction. The two immutable round-zero records were saved
+        and digests checked.
+  provenance:
+    evidence_ids:
+    - E-a0f440616d295fe8a7b0b171673a1a64
+    source_ids:
+    - S-75ff1f9a61ec51fe80a11dbf6148a612
+    derivation:
+      kind: calculated
+      method: Check SHA and audit coverage
+      inputs:
+      - godel/sources/local-norm-audit.json and canary/round-zero.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

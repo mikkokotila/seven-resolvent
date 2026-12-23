@@ -1,0 +1,9 @@
+id: Q-2935d5be251157cbad81283ab1aec68d
+question: Clarify the scope of this method limitation while keeping the original verdict
+  separate.
+claim_ids:
+- C-f80241ac878e5d2fa1494251804df543
+- C-2a281aec77d1502fb92cc8ad66b1f7f9
+- C-8ebe3ec2316752fa8ff6fff3e3b5b049
+- C-c11a3b1636e8563a827c9e6b76aafd5b
+state: open

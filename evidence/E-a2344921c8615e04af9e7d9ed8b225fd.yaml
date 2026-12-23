@@ -1,0 +1,12 @@
+id: E-a2344921c8615e04af9e7d9ed8b225fd
+kind: statement
+summary: Results by export, case, status and theorem · [["audit104","732","PROVED","Checked.limit732"],["audit108","732","PROVED","Checked.limit732"]]
+source_ids:
+- S-52012761a29d53cea6225c8d09967100
+- S-a0276c2eff815d73af0686ed6c22967d
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-e4baa7a4c4d75ea390ee5712aa56dd87

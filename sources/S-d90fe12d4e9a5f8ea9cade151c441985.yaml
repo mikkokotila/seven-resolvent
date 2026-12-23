@@ -1,0 +1,11 @@
+id: S-d90fe12d4e9a5f8ea9cade151c441985
+kind: reasoning
+title: Proposed universal limitation
+uri: null
+date: null
+locator: cassels/CharacterPrecision.lean
+excerpt: Local additive ZMod 3 characters on p-units that are determined by some p
+  power should factor through p if p is not three and through 9 otherwise. For x=y+p^k*v
+  correct y by u*v so its cube matches x*y² mod p^(k+1), using 3u=p^k at three or
+  inverse 3 mod p elsewhere.
+access: inspected

@@ -1,0 +1,13 @@
+id: E-fce48f1059ff514bb32038607ce479a7
+kind: derivation
+summary: The tangent search found homogeneous cubic identities and coprime endpoint
+  values for all seven. SymPy supplied polynomial Bezout coefficients for D and X,
+  normalized to integer coefficients.
+source_ids:
+- S-77ecf5a99c6a503c942b585c8675c5b9
+independent: false
+limitations:
+- Discovery is incomplete and does not establish historical priority.
+premise_claim_ids: []
+claim_ids:
+- C-4d9b2f4ea6b15e889e566bf1dc6359bc

@@ -1,0 +1,11 @@
+id: Q-b5b5e7ba4ea950d986d196d7edb8eac5
+question: On a represented control with a unique integral parametrization, split one
+  free parameter by parity. Delete only the branch containing the independently certified
+  witness, then restore it. Inspect the coverage obligation separately from the arithmetic
+  checks.
+claim_ids:
+- C-24d9d07b0c1b5319a206f0fd0bb664e2
+- C-ce52d83fdba35244a678c655e57f043b
+- C-8485aa4a04ce546cbf73dd6bc316a7cb
+- C-55e98be345d25c18bd1bde01b0c64f37
+state: open

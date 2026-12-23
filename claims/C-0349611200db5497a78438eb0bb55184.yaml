@@ -1,0 +1,36 @@
+id: C-0349611200db5497a78438eb0bb55184
+class: derived_inference
+statement: Sato (2014), Introduction, reports that 5x^3 + 9y^3 + 10z^3 + 12t^3 = 0,
+  viewed as a projective surface over Q, has a Q_p-point for every prime p.
+uncertainty: medium
+evidence_ids:
+- E-21e407007d53585797e39e6eb330a2ee
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C2 of RUN-97f5dbd944a64acfb9e9784ebadb4633
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sato (2014), Introduction, reports that 5x^3 + 9y^3 + 10z^3 + 12t^3 =
+        0, viewed as a projective surface over Q, has a Q_p-point for every prime
+        p.
+  provenance:
+    evidence_ids:
+    - E-21e407007d53585797e39e6eb330a2ee
+    source_ids:
+    - S-961251aa2a635d7d94a9195f1eed3b85
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

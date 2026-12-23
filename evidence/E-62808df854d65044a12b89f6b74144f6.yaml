@@ -1,0 +1,14 @@
+id: E-62808df854d65044a12b89f6b74144f6
+kind: derivation
+summary: The final 30-root export passes Lean and Nanoda including unrestricted distance
+  greater than u from all 3u n² in the outside survivors. They evade every fixed width
+  for arbitrarily large u. All 190 tests passed in 29 modules.
+source_ids:
+- S-fefa00dcefbf505b9ccf64158d3d2bcc
+independent: false
+limitations:
+- This concerns exact division plus fixed congruences. The final depth-three search
+  on the exact remainder is still separate.
+premise_claim_ids: []
+claim_ids:
+- C-afac01f95f7e56c18193228789782f69

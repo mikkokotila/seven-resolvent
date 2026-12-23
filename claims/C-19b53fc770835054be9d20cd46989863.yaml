@@ -1,0 +1,41 @@
+id: C-19b53fc770835054be9d20cd46989863
+class: observed_fact
+statement: PR 43 at 82aad4a contains a general proof for a ring endomorphism fixing
+  ω, sending b to ω²b, and ε=x+yb+zb² with rational coefficients. If the three orbit
+  terms have product −pq and prime p does not divide q then ε cannot be fixed. Lean
+  checked the proof and 22 source validation claims including its specialization at
+  5.
+uncertainty: medium
+evidence_ids:
+- E-46c6a94efe7a5c1e934c4acd50814135
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - arXiv 2311.10008v4 §§4.3,8.2 and independent source audit
+    observed: {}
+  outcome:
+    name: Orbit norm source audit
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 43 at 82aad4a contains a general proof for a ring endomorphism fixing
+        ω, sending b to ω²b, and ε=x+yb+zb² with rational coefficients. If the three
+        orbit terms have product −pq and prime p does not divide q then ε cannot be
+        fixed. Lean checked the proof and 22 source validation claims including its
+        specialization at 5.
+  provenance:
+    evidence_ids:
+    - E-46c6a94efe7a5c1e934c4acd50814135
+    source_ids:
+    - S-6429870c26b856119684b1f86d23b646
+    derivation:
+      kind: calculated
+      method: Lean compilation, trace identity and valuation at an arbitrary prime
+      inputs:
+      - research/known_cubics/OrbitNorm.lean and global-cubics/source-audit/v43.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

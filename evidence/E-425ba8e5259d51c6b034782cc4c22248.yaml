@@ -1,0 +1,14 @@
+id: E-425ba8e5259d51c6b034782cc4c22248
+kind: statement
+summary: Combine a discovered linear factor and its univariate residual with automatic
+  dilation descent to show the homogeneous form has no rational root. Prove the bound
+  for all common divisors and three pairs simultaneously.
+source_ids:
+- S-3b695a3997e15f1fa99282dab4b6ce7b
+independent: false
+limitations:
+- First Lean lemma build lacked abs_mul; the integer absolute-value identity now compiles
+  with natAbs.
+premise_claim_ids: []
+claim_ids:
+- C-5a26ac861e8158adaefa037921cc8ea9

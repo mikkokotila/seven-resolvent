@@ -1,0 +1,41 @@
+id: C-61e99a94af66515dbf14d79a889548a4
+class: derived_inference
+statement: Lean accepted Offset.unbounded parameterized by a checked finite plan.
+  It proves arbitrarily large signed coordinates on which a compatible binary model
+  exists but every integer pair is excluded. Sample finite plan checks at 114 and
+  921 passed Lean's kernel. Python candidates have been found at all seven targets
+  and the represented levels 3 and 6.
+uncertainty: medium
+evidence_ids:
+- E-bdbeca0fbdd65ce1aa1254e26df72d6a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Working files fg37/Offset.lean, BinaryLocal.lean and shift.py, prior to publication.
+    observed: {}
+  outcome:
+    name: Provisional separation proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean accepted Offset.unbounded parameterized by a checked finite plan.
+        It proves arbitrarily large signed coordinates on which a compatible binary
+        model exists but every integer pair is excluded. Sample finite plan checks
+        at 114 and 921 passed Lean's kernel. Python candidates have been found at
+        all seven targets and the represented levels 3 and 6.
+  provenance:
+    evidence_ids:
+    - E-bdbeca0fbdd65ce1aa1254e26df72d6a
+    source_ids:
+    - S-19f44f0b26d95d138813315d599c5ee2
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and local Python
+      inputs:
+      - work/ScaleSearch/fg37
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

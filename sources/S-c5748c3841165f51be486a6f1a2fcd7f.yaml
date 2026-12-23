@@ -1,0 +1,25 @@
+id: S-c5748c3841165f51be486a6f1a2fcd7f
+kind: model
+title: Gödel · Verify the benchmark behind the proof
+uri: null
+date: '2026-12-22'
+locator: sha256:d1c33bfd27363ac906dbb25b08c0cf4baca4948696de479c07134aeb1bc60909
+excerpt: 'Require an independent Lean proof connecting each mathematical benchmark
+  to the exact constraints consumed by its refutation. Two unrelated impossible instances
+  can agree on satisfiability while representing different problems.
+
+  Gödel · Move 56, 2026-12-22. The reported shared search produced Lean-elaborated
+  contradiction trees for four smaller finite encodings. Source correspondence and
+  Nanoda export remain pending. The larger board has a candidate only. Recommend independent,
+  componentwise benchmark validation and a deliberately corrupted instance test before
+  attributing results to the mathematical problems. Preserve the signed integer tail
+  and adjacent k=3 control. All seven original targets remain UNKNOWN. Records t56
+  and d56 are retained in adynatos/evidence-56.md.
+
+  Recommended proof dependencies. The source correspondence and finite refutation
+  must concern the same instance before the mathematical conclusion receives credit.
+
+  Add an edge between two nonadjacent vertices in a copy of the Grötzsch instance.
+  Require the independent edge comparison to reject the altered instance even if its
+  contradiction tree checks successfully. Restore the original and require clean replay.'
+access: inspected

@@ -1,0 +1,10 @@
+id: Q-321bf403255451948ea169c748620c3c
+question: What minimal factor support conditions allow us to handle primes above 3
+  and 5 without invoking a splitting theorem?
+claim_ids:
+- C-197309770bee5017b63981dadc8b754f
+- C-cac0a080a31459dbbfb9f005f4b002a1
+- C-89dbfb1c530d5950aaaaa7774ae62dac
+- C-fa6c4d73d49052e4a2c6b076e7cb76f4
+- C-de690d76614956df8d78c75087638646
+state: open

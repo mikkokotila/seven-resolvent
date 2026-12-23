@@ -1,0 +1,12 @@
+id: S-e866f01f3b0257fc8e79cf233a811a57
+kind: reasoning
+title: Second tower transfer
+uri: https://github.com/Arithmology/Adynatos/pull/48
+date: null
+locator: lean/FrobeniusClass.lean, research/known_cubics/CasselsSeven.lean
+excerpt: Lean accepted byResidueSize for general prime-power norms and the Cassels–Guy
+  auxiliary theorem for every prime above 7. The three generators multiply to 7 times
+  (1-6b+3b²), and each has absolute norm 343. A cube root of 2 rules out finite residue
+  cardinalities 7 and 49. PR 48 head 3dd508b57964b2a195904c8f3e3a73f7fafd32a6 includes
+  the auxiliary proof and the test for the element-level counterexample.
+access: inspected

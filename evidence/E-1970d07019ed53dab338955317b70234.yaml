@@ -1,0 +1,12 @@
+id: E-1970d07019ed53dab338955317b70234
+kind: statement
+summary: E02_qualification and E03_qualification both name C25. The first corrected
+  audit had flagged both omissions.
+source_ids:
+- S-69d799befdc85b8c88a2f07f0eae167b
+independent: false
+limitations:
+- This describes the proposed repair only.
+premise_claim_ids: []
+claim_ids:
+- C-faec5463d6d05e9a95384b017d6b9d4c

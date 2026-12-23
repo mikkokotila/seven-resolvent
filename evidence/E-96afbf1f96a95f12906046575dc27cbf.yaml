@@ -1,0 +1,14 @@
+id: E-96afbf1f96a95f12906046575dc27cbf
+kind: derivation
+summary: Started clean CLI search at depths 3 and 6 on 47 statements. Seven originals,
+  seven equivalent products, fourteen signed bands, fourteen coupled exact-division
+  and square branches and five standard controls. Diagnostic traced paired_forms on/off
+  using the current source, with existing field modules reused only if byte-identical.
+source_ids:
+- S-a20ebdb91c725e3f90fc1ea1bb1154e3
+independent: false
+limitations:
+- Search in progress. Supplemental control trace does not replace the two clean runs.
+premise_claim_ids: []
+claim_ids:
+- C-f80241ac878e5d2fa1494251804df543

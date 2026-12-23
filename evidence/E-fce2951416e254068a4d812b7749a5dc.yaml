@@ -1,0 +1,13 @@
+id: E-fce2951416e254068a4d812b7749a5dc
+kind: derivation
+summary: The affine lift printed in Proposition 8.11 has incompatible coordinates.
+  The map [5x:-1:y:z] satisfies the projective equation and the conditions at 5. All
+  six weighted examples in the two families have verified rational witnesses.
+source_ids:
+- S-ccea55d1c1cc517a807c31cba7d8d7d2
+independent: false
+limitations:
+- This substitution is not the global reciprocity proof. Canary audit to follow separately.
+premise_claim_ids: []
+claim_ids:
+- C-791fbb3dde2a53dead0ce94981ffa22a

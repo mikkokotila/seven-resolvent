@@ -1,0 +1,17 @@
+id: E-44814805e3645280b1264db5c5c36a4f
+kind: derivation
+summary: Minkowski gives a class generation bound below 50000 from the discriminant
+  of the naive tensor basis, below 1800 using adjoining w, below 600 using t. Good
+  prime ideals of degree one reduce to a checked table. Degree two projections are
+  inverse linear classes or squares, degree three projections scalar or cubes. At
+  2 linear and quadratic behavior over K, both projections ramify. Thus the compatibility
+  relation should hold at all root pairs by norming a prime of F over each simultaneous
+  pair. K has class number one even where L has no roots.
+source_ids:
+- S-aca2f9ec25235c529c3cd35aa1747a91
+independent: false
+limitations:
+- Minkowski and local field arguments not in Lean
+premise_claim_ids: []
+claim_ids:
+- C-5d314d33ef385076ab09505e48c00028

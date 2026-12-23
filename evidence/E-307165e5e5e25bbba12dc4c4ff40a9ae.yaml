@@ -1,0 +1,12 @@
+id: E-307165e5e5e25bbba12dc4c4ff40a9ae
+kind: external
+summary: 'feat: certify exact integer images of affine maps (#51)'
+source_ids:
+- S-4fef35e3830e5a4c9355c41d9908aba8
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-5d86881e00a85c96a0af34abea580239

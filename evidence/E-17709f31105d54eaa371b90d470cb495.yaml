@@ -1,0 +1,13 @@
+id: E-17709f31105d54eaa371b90d470cb495
+kind: derivation
+summary: A generic ordered product reduction with a positive growing lower slope and
+  modular witnesses may admit arbitrarily large common modular survivors on both signs
+  even after enforcing every exact inequality of its two generated branches.
+source_ids:
+- S-a2194ab35e1d5c5ea298778bbd85f5ba
+independent: false
+limitations:
+- No claim that any exact integer solution follows.
+premise_claim_ids: []
+claim_ids:
+- C-b2b12669a2d05da0aabf6f3f977d8d9e

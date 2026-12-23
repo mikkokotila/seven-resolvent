@@ -1,0 +1,13 @@
+id: E-f8ea7a9042de5fe28efb839459ac2971
+kind: statement
+summary: Test the scope with the same equation both certified inaccessible to the
+  modular calculus and proved impossible by the new exact gap rule. Keep the experiment
+  in the research dossier for this review.
+source_ids:
+- S-8da7cd49f8145caeadeb6544717ebf4b
+independent: false
+limitations:
+- A standalone proof is not an integrated selector.
+premise_claim_ids: []
+claim_ids:
+- C-87968d2007af558891844480cbc4def7

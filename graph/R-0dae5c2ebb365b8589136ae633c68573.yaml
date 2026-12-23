@@ -1,0 +1,15 @@
+id: R-0dae5c2ebb365b8589136ae633c68573
+from: C-02612043e7c25e57b69d095d3e5d85d8
+to: C-7ca543f46b4656a3a6c17caabd12d5a2
+reason: C25 checks the printed map against the original source and target equations.
+  That defect supplies only the proof-verification qualification in C02. It does not
+  supply the authors' theorem statement and does not establish that the reported nonrepresentation
+  theorem is false. This qualification appears in the second correction and awaits
+  audit.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-45606542bb385d67a25414bd006068cb
+- E-70f71a90926a5b519361c32aa2c66c4c
+state: active

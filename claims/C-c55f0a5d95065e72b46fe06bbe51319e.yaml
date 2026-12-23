@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-11151e45abfb5970b8f8b6a4c1d2fce9
+id: C-c55f0a5d95065e72b46fe06bbe51319e
+statement: At least one translation yields the required offsets but loses its frame
+  without parameter centering, then recovers it with centering.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At least one translation yields the required offsets but loses its frame
+        without parameter centering, then recovers it with centering.
+  provenance:
+    evidence_ids:
+    - E-11151e45abfb5970b8f8b6a4c1d2fce9
+    source_ids:
+    - S-06fdd4c1a93d561aadb304febfbcbaf3
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

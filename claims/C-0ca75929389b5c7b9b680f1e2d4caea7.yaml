@@ -1,0 +1,35 @@
+id: C-0ca75929389b5c7b9b680f1e2d4caea7
+statement: Milfoil guidance at move 121 — C12 depends on a conjecture. C13–C16 are
+  reported Canary checks. The q=71 objection in e113 remains unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-64ed259f38e0557caa386a7d5b9a68da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 121. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: C09, C10, C10L and C11 are publication attributions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 121 — C12 depends on a conjecture. C13–C16 are
+        reported Canary checks. The q=71 objection in e113 remains unresolved.
+  provenance:
+    evidence_ids:
+    - E-64ed259f38e0557caa386a7d5b9a68da
+    source_ids:
+    - S-90610af210be5660ab3cb7f59c2437b0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:66172a6476d2063646cfa2368a74e1463205f25ae98a97eb758dd67d86e491d2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

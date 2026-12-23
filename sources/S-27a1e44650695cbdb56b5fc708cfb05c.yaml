@@ -1,0 +1,22 @@
+id: S-27a1e44650695cbdb56b5fc708cfb05c
+kind: model
+title: A chart exclusion can coexist with an integer point
+uri: null
+date: '2026-12-21'
+locator: sha256:bb4f50219c6aceeb2ca8ec336b6a383e782c82d7dbf5dfd5f1f1ee0188577b7c
+excerpt: 'Yes, if the integer point lies outside the chart’s certified scope. The
+  four reported exclusions and three UNKNOWN results support the tested behavior,
+  while the proposed same-target comparison remains open.
+
+  Adynatos move 11, 2026-12-21. The seven supplied claims engine11, growing11, scaled11,
+  power11, direct11, negative11 and transfer11 are indexed separately in adynatos/evidence-11.md
+  with their original Resolvent 1.5 envelopes referenced in admissions/11.json. Implementation
+  and four unbounded integer exclusions are reported externally. Three soluble boundary
+  controls returned UNKNOWN. The same-target chart and integer witness comparison
+  remains a hypothesis. Exhaustive coverage and all seven denominator-one questions
+  remain open. Earlier evidence files are preserved.
+
+  The decisive question is whether an explicit integer point on the same target belongs
+  to the certified chart. These are possible outcomes of the proposed control, which
+  has no reported result yet.'
+access: inspected

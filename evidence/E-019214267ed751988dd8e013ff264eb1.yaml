@@ -1,0 +1,13 @@
+id: E-019214267ed751988dd8e013ff264eb1
+kind: derivation
+summary: With guarded reuse of conditional contradictions, the four-vector test used
+  10113 probes versus 16901 previously, with 76 reuses and 56 pruned decisions. Schur
+  and graph coloring used fewer probes but larger emitted trees.
+source_ids:
+- S-b20151efce5052619e24af7bacf011aa
+independent: false
+limitations:
+- No uniform speed or size guarantee. Reused subtrees checked anew in each context.
+premise_claim_ids: []
+claim_ids:
+- C-fd073ef5b06a57e2a50194bc179cfb66

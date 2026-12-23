@@ -1,0 +1,37 @@
+id: C-a253d2142385581f89383147a1e72e52
+statement: Milfoil guidance at move 25 — The reported integer point at k=3 supplies
+  a liftable family. Even through every finite observation of that family, a nonlifting
+  extension can exist.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-794dbd0140dc5727b99f59af0d9774bb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 25. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Yes. Even dense nonlifting families can coexist with an integer point.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 25 — The reported integer point at k=3 supplies
+        a liftable family. Even through every finite observation of that family, a
+        nonlifting extension can exist.
+  provenance:
+    evidence_ids:
+    - E-794dbd0140dc5727b99f59af0d9774bb
+    source_ids:
+    - S-b1beb8a0fbb35d239f433ca13df32a29
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c7d5e1f2e2d245a1241a694fc58332666e0756ec425497066a8e461943e0fed4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

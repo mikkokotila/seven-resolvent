@@ -1,0 +1,21 @@
+id: E-7f6433a166415a0c83fadaf5ef60d536
+kind: external
+summary: Substitution into the printed target gives 125*u1^3+2*u2^3+5*q*u3^3+4*q,
+  which is not the defining source equation; visual inspection confirms the printed
+  coordinates.
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-89c60d91bb84586594a475685052c103
+- S-fc47046b812552d39d3b72ba47f04e94
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected an exact substitution
+  of the map printed in Proposition 8.11. This evidence reuses the mathematical source
+  family LMU2026 represented by E16 and EL08 for the same source equations; it is
+  not an independently observed or independently acquired confirmation of the associated
+  claim. Source-bound arithmetic or logical recombination is a verification/derivation
+  using those equations and does not create an external evidence source.'
+premise_claim_ids: []
+claim_ids:
+- C-97aef855fdcf5bb79787e6d2e9bfbf80

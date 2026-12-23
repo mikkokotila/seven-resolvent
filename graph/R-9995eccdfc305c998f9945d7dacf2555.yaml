@@ -1,0 +1,11 @@
+id: R-9995eccdfc305c998f9945d7dacf2555
+from: C-c47937bae51d5d83a007991a8cd0adff
+to: C-9a07d011415c58d0aea9d21edd102b91
+reason: Autonomous generation replaces supplied reductions in the common comparison.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d2d3616335db57d18c577a07b835373b
+- E-de81d976ed4153198c755c3cc2f6132e
+state: active

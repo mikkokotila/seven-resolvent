@@ -1,0 +1,45 @@
+id: C-1a61e2a42e0c5b49bb8a317cf24358e5
+class: derived_inference
+statement: Both factors 2t−1 and 3t−1 are nonzero modulo m at 22 of the 30 tested
+  settings. At m=6 this holds for every residue t=0 through 5, so neither factor individually
+  admits a modular root.
+uncertainty: medium
+evidence_ids:
+- E-235f0c4281da5362a232506c8e3172c5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"symbols":10,"width":2}
+      - controls={"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - hypotheses={"first_factor":{"multiplier":2},"second_factor":{"multiplier":3}}
+      - projections={"modulus":{"offset":0,"terms":{"m":1}},"word":{"offset":-1,"terms":{"m":1,"t":10}}}
+      - targets={"state":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both factors 2t−1 and 3t−1 are nonzero modulo m at 22 of the 30 tested
+        settings. At m=6 this holds for every residue t=0 through 5, so neither factor
+        individually admits a modular root.
+  provenance:
+    evidence_ids:
+    - E-235f0c4281da5362a232506c8e3172c5
+    source_ids:
+    - S-ffdb22dd4f6a581f8bfb5d9d30e34c9e
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"symbols":10,"width":2}
+      - controls = {"m":[2,3,4,5,6],"t":[0,1,2,3,4,5]}
+      - hypotheses = {"first_factor":{"multiplier":2},"second_factor":{"multiplier":3}}
+      - projections = {"modulus":{"offset":0,"terms":{"m":1}},"word":{"offset":-1,"terms":{"m":1,"t":10}}}
+      - targets = {"state":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-c07e53a300fc547f9dc0e005908a7243
+kind: statement
+summary: Results by export, case, status and theorem · [["audit28","627","PROVED","SignedCubes.SquareFamilies.level627"],["audit159","627","PROVED","SignedCubes.SquareFamilies.level627"],["audit160","627","PROVED","SignedCubes.SquareFamilies.level627"]]
+source_ids:
+- S-a93ea45214ba571b87a76e65d9a38e73
+- S-bd99c7808e2351a3b7e0b27d083f4b2b
+- S-77f34f8480db5a83acdf0b8de3810325
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-92dd6e98a35f5c9f9a92703df585b837

@@ -1,0 +1,133 @@
+id: S-bcff04acf12854d8aaf0cd332e066914
+kind: conversation
+title: Adynatos research history · a23
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T22:43:31.467Z / a23
+excerpt: 'Assistant report a23
+
+  **Implemented, verified and merged in [PR #5](https://github.com/Arithmology/Adynatos/pull/5).**
+
+
+  Adynatos now shares mathematical facts across reasoning methods, discovers intermediate
+  lemmas, eliminates redundant deductions and constructs infinite descent proofs.
+
+
+  ### Verified results
+
+
+  | Problem | Result |
+
+  |---|---|
+
+  | [1988 IMO Problem 6](https://www.imo-official.org/problems/1988/eng.pdf) | **Proved**
+  |
+
+  | Markov–Hurwitz, three variables, \(k\ge4\) | **Proved impossible** |
+
+  | Four-variable variant, \(k\ge5\) | **Proved impossible** |
+
+  | Cross-term variant, \(k\ge7\) | **Proved impossible** |
+
+  | Seven original three-cubes problems | Open |
+
+
+  All four new mathematical proofs cover unbounded positive integers.
+
+
+  - Existing benchmark improved from **14/16 to 16/16**.
+
+  - All 24 successful claims verified by Lean and Nanoda.
+
+  - All 12 false controls independently confirmed with counterexamples.
+
+  - All 34 local tests passed. No external model dependency.
+
+
+  **The significant advance is that Adynatos can now discover global descent arguments.**
+  Its current method requires quadratic structure, which limits its applicability
+  to the seven cubic problems.
+
+
+  [Download the complete verified proof bundle]
+
+
+  The authorized `bit-mis` self-review is recorded. Local and remote `main` are synchronized.
+
+  Earlier observations in this exchange
+
+  p114 · I’ll read the project instructions, sync `main`, and implement the shared
+  search with local Grind integration. I’ll test it on the seven cases and at least
+  two difficult problems from other families, with Lean and Nanoda checking the proofs.
+
+  p115 · I’ve selected two tests with known full proofs, so we can measure whether
+  the engine closes the whole problem. One is the 1988 IMO divisibility problem. The
+  other rules out positive solutions of the Markov equation for every coefficient
+  at least four. Both require reasoning over unbounded integers.
+
+  p116 · The first integrated search compiles. I’m checking that a fact Grind proves
+  can trigger a different Adynatos rule, and that one surviving branch keeps the whole
+  claim open. Those checks distinguish cooperation from a simple fallback.
+
+  p117 · The cooperation test worked. Grind derived an equality from two inequalities,
+  Adynatos used it to rewrite the equation, and the residue checker closed the contradiction.
+  A nearby equation with a real integer solution stayed open. I’m now testing a general
+  descent rule for the harder cases.
+
+  p118 · The integrated run proved all 16 benchmark claims and left all four false
+  controls open. Both formulations of the seven cube problems remain open. The descent
+  search found the thresholds 2 and 4 for the two harder examples, and Lean accepted
+  the generated arguments. I’m now checking the full statements and their Nanoda exports.
+
+  p119 · The search generated a smaller solution from a hypothetical counterexample
+  in both hard examples. I’m connecting that step to the ordinary theorem interface
+  so Adynatos can recognize the polynomial from the Lean statement and propose the
+  descent itself.
+
+  p120 · Both complete proofs now pass Lean and Nanoda from the input statements alone.
+  Adynatos derived that the positive quotient must be a square and that the three-variable
+  Markov equation has no positive solution for any coefficient ≥ 4. The two nearby
+  false claims stayed open. I’ll compare against the previous engine and test whether
+  the same method transfers to other equations.
+
+  p121 · I’ve added two transfer tests, a four-variable equation and a version with
+  cross terms and the equality reversed. Each has a nearby solvable control. I’m also
+  rerunning the same inputs against the previous release and Grind alone.
+
+  p122 · The previous release and Grind alone both left all 28 comparison inputs open.
+  The four-variable test also exposed an expensive step in the first implementation.
+  I’ve changed how Adynatos checks the possible variable orderings so each branch
+  carries fewer assumptions.
+
+  p123 · The new search found proofs for both transfer equations. I’m now testing
+  reuse of earlier Adynatos proofs. The check asks it to combine two previously certified
+  exclusions, then changes one alternative to a case with a solution that must stay
+  open.
+
+  p124 · Lean and Nanoda verified all four unbounded descent results and three smaller
+  tests of how the engines cooperate. All seven nearby false claims stayed open. The
+  proof-reuse test also passed. I’m rerunning everything together and checking that
+  the saved proofs replay independently.
+
+  p126 · The implementation is pushed. On the existing benchmark, Adynatos improved
+  from 14 of 16 to 16 of 16. The previous engine and standalone Grind each proved
+  zero of the seven new examples. I’m checking the combined run and the regression
+  test for reusing earlier proofs.
+
+  p127 · [PR #5](https://github.com/Arithmology/Adynatos/pull/5) is open. I’ll also
+  verify counterexamples to all 12 false test claims separately, so we have direct
+  evidence that those claims should stay unproved.
+
+  p128 · All 34 local tests passed. Lean rejected a deliberately corrupted descent
+  proof. Lean and Nanoda also verified explicit counterexamples to all 12 false claims.
+  Those counterexamples were kept separate from Adynatos’s search.
+
+  p129 · The combined run passed both checkers. It produced 23 proofs and left 11
+  false claims plus both formulations of the seven cube problems open. The separate
+  proof-reuse run adds a 24th proof. I’m now checking that the downloadable archive
+  replays after extraction.
+
+  p130 · All three exports replayed from the extracted archive. The authorized self-review
+  is recorded under `bit-mis`, and GitHub shows no conflicts or unresolved comments.
+  I’ll merge now and verify that `main` matches the tested commit.'
+access: inspected

@@ -1,0 +1,38 @@
+id: C-c346b136ed005ec099762d8a8b589419
+statement: Milfoil guidance at move 15 — The reported audit rejects all seven projection
+  examples modulo 7. Their value is precise but limited. They establish that the projections
+  plus modulo 9 are insufficient, while the stronger filter remains unresolved.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-7fc9537b3992581ab734afdeb11000a0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 15. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A method limit requires more than UNKNOWN
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 15 — The reported audit rejects all seven projection
+        examples modulo 7. Their value is precise but limited. They establish that
+        the projections plus modulo 9 are insufficient, while the stronger filter
+        remains unresolved.
+  provenance:
+    evidence_ids:
+    - E-7fc9537b3992581ab734afdeb11000a0
+    source_ids:
+    - S-5331c599b486502183e2c108f6855df4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:1760fd24ce8762e41def69b22c4e14624cdc1f5fa8a4bd5e0d12777d8e0933fa
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

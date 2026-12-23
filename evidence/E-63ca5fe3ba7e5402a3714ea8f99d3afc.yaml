@@ -1,0 +1,15 @@
+id: E-63ca5fe3ba7e5402a3714ea8f99d3afc
+kind: statement
+summary: Run the same pipeline on the seven and all generated ordered remainders without
+  the source formula or labels as hints. Prove a reusable rational separation around
+  the balancing point of the two ordered factors using polynomial inequalities over
+  both full rays. Compare controls, equation deletions, and changed coefficients.
+source_ids:
+- S-756a5af731a1575597b5d0f106b545e3
+independent: false
+limitations:
+- The rational inequalities alone need not refute an unbounded problem. Retain the
+  exact source obligation.
+premise_claim_ids: []
+claim_ids:
+- C-d3f625a9633253dcaa5c327362060bae

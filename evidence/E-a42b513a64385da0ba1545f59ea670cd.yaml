@@ -1,0 +1,14 @@
+id: E-a42b513a64385da0ba1545f59ea670cd
+kind: derivation
+summary: 'Development Lean accepts indexExact by maximal ideal above the prime, Mark.size
+  by absolute ideal norms, and cancelJoint: two cubic bases, odd precision, prime
+  index, nilpotence, residue-one clauses and local joint factor markings imply zero
+  for every admissible joint marking.'
+source_ids:
+- S-5681707748ea5c28af0c25e78825dea2
+independent: false
+limitations:
+- Not yet instantiated or replayed.
+premise_claim_ids: []
+claim_ids:
+- C-05a2be489a0e53b7ab46550d128ef418

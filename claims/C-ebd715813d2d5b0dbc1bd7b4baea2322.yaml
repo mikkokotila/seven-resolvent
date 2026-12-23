@@ -1,0 +1,37 @@
+id: C-ebd715813d2d5b0dbc1bd7b4baea2322
+class: observed_fact
+statement: Atserias and Dalmau connect resolution refutation width k to the Boolean
+  existential k+1 pebble game. An appropriate counterstrategy can certify a method
+  limitation.
+uncertainty: medium
+evidence_ids:
+- E-b7ba1a0e335e56419fce553deb7f7b41
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Their theorem 2, r-CNF and stated conventions.
+    observed: {}
+  outcome:
+    name: A Combinatorial Characterization of Resolution Width
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Dalmau connect resolution refutation width k to the Boolean
+        existential k+1 pebble game. An appropriate counterstrategy can certify a
+        method limitation.
+  provenance:
+    evidence_ids:
+    - E-b7ba1a0e335e56419fce553deb7f7b41
+    source_ids:
+    - S-e1311d24b15c5ec99eb1a95c5d2a4e99
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - CCC 2003 version, Theorem 2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

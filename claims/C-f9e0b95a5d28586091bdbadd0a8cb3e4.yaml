@@ -1,0 +1,37 @@
+id: C-f9e0b95a5d28586091bdbadd0a8cb3e4
+statement: Adynatos recorded PROVED for (((-50539):ℤ)^3+(50054)^3+(15440)^3=645 ∧
+  Adynatos.ExactPartition.Eqn (⟨[-645,0,0,1],fun _ _ => 3,fu… [full statement in long-statement
+  artifact, SHA-256 fa25a36d132f63a15c6ca06471a2a03ad1b11e5f2f8169db8306e4a659026f7d]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c7c5b662ad7d5ccfb16b011cee6615b4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 128
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-50539):ℤ)^3+(50054)^3+(15440)^3=645 ∧
+        Adynatos.ExactPartition.Eqn (⟨[-645,0,0,1],fun _ _ => 3,fu… [full statement
+        in long-statement artifact, SHA-256 fa25a36d132f63a15c6ca06471a2a03ad1b11e5f2f8169db8306e4a659026f7d]
+  provenance:
+    evidence_ids:
+    - E-c7c5b662ad7d5ccfb16b011cee6615b4
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fa25a36d132f63a15c6ca06471a2a03ad1b11e5f2f8169db8306e4a659026f7d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,10 @@
+id: S-c04d6e37a1185fc5a432bd8211d4b7e7
+kind: reasoning
+title: Common norm counterexample
+uri: null
+date: null
+locator: global-cubics/common.py, evalpair.py
+excerpt: The unrestricted equal-norm character hypothesis is false. At norm 31^3=29791,
+  (25,-23,10) in d=2 has left character 1 and (31,0,0) in d=10 has right character
+  0.
+access: inspected

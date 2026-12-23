@@ -1,0 +1,37 @@
+id: C-60595a665b34536d9c75f6cb967d7640
+class: derived_inference
+statement: The checked reuse lemma transports a block to new premises when the very
+  same compatible family satisfies those premises. This supplies a precise sufficient
+  condition for reuse.
+uncertainty: medium
+evidence_ids:
+- E-8dedd9d4c1e758048b265facad36a8ac
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Godel.reuse, same observation map and inference semantics.
+    observed: {}
+  outcome:
+    name: Reopening boundary
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The checked reuse lemma transports a block to new premises when the very
+        same compatible family satisfies those premises. This supplies a precise sufficient
+        condition for reuse.
+  provenance:
+    evidence_ids:
+    - E-8dedd9d4c1e758048b265facad36a8ac
+    source_ids:
+    - S-07cad9a2da8f5f6e8a7e0a4e97294a77
+    derivation:
+      kind: calculated
+      method: Apply blocked to the new model using its old compatibility proof
+      inputs:
+      - godel/Scope.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

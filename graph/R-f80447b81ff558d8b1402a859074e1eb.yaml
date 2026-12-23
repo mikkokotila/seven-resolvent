@@ -1,0 +1,11 @@
+id: R-f80447b81ff558d8b1402a859074e1eb
+from: C-6646ce7de09259b581ab7a02609fbb57
+to: C-faec5463d6d05e9a95384b017d6b9d4c
+reason: The pause prevented a final audit of the corrected dependencies.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-24977fcf5c0c539a960700244409da66
+- E-1970d07019ed53dab338955317b70234
+state: active

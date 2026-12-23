@@ -1,0 +1,27 @@
+id: E-01cc8b5bd81d5b0b86e3c0e084f422f0
+kind: external
+summary: The branching proof requires every finite level to be nonempty and roots
+  to reduce to roots; it does not require every chosen root to lift to every higher
+  level. This proof-scope distinction explains why arbitrary independent choices are
+  insufficient.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-9468ee8a4ada560fa0b4dd015ff67432
+- S-5718957cc76951b889d085eeb8646135
+- S-c30d50844dd85c5d80e529c935bda4b2
+- S-e385465321415afcbc9bea2eeb9c6222
+- S-f97d295922a45b3493e86b3c65c518b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row reuses the same Theorem
+  20 finite-witness sets and branch argument as E08, with C05 and C08 recorded. It
+  supports the compatibility caution without creating another proof family.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids:
+- C-6730084856655c1ebf25fe47525ddc28
+- C-bb3f3db1d0195f60b68ec750d6110817
+claim_ids:
+- C-9e63ffda9f425c7485fb3d0de58c1435

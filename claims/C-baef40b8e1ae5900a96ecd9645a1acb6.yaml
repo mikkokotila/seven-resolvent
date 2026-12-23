@@ -1,0 +1,37 @@
+id: C-baef40b8e1ae5900a96ecd9645a1acb6
+class: decision
+statement: Compose discovered reductions from each original signed equation with the
+  gap, keeping both signs separate. Check every source implication, exclusion and
+  local limit independently.
+uncertainty: medium
+evidence_ids:
+- E-85f8bac689f15576acaa985129ac2edb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full pilot
+    observed: {}
+  outcome:
+    name: Source replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Compose discovered reductions from each original signed equation with
+        the gap, keeping both signs separate. Check every source implication, exclusion
+        and local limit independently.
+  provenance:
+    evidence_ids:
+    - E-85f8bac689f15576acaa985129ac2edb
+    source_ids:
+    - S-5299fc2ce76c5f2ca0ff03805c343dee
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/coupled/trial.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

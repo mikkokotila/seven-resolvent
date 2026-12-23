@@ -1,0 +1,13 @@
+id: E-b767733cd758533bb6eb081a7aa7f333
+kind: derivation
+summary: Run both depths also on the 19 core and control claims alone and issue identical
+  independent probes in parallel for each sign, to avoid delaying primary results
+  behind expensive branches.
+source_ids:
+- S-7144648e2a8d5802b7829d4ba6aa184f
+independent: false
+limitations:
+- One branch or control never settles a global claim.
+premise_claim_ids: []
+claim_ids:
+- C-ccf7fa65ad2651b3a29609dd78887ae5

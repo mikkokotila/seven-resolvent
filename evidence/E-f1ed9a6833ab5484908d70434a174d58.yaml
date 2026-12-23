@@ -1,0 +1,12 @@
+id: E-f1ed9a6833ab5484908d70434a174d58
+kind: external
+summary: 'chore: import Adynatos engine, proof catalogue and three-cubes pilot'
+source_ids:
+- S-a78f1718e28755c69a142263e9cd37f0
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-973e46ccde255065a2a12928a558e24a

@@ -1,0 +1,38 @@
+id: C-77159919d73b573caffe75c02e3c021e
+statement: 'Adynatos recorded UNKNOWN for ∀ k u v w : ℤ, 6≤k → 0<u → 0<v → 0<w → k*u*v*w=u^2+v^2+w^2+u*v+v*w+w*u
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-32d4d08d4c9650eebcd5d620599cab38
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_cross
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ k u v w : ℤ, 6≤k → 0<u → 0<v → 0<w →
+        k*u*v*w=u^2+v^2+w^2+u*v+v*w+w*u → False'
+  provenance:
+    evidence_ids:
+    - E-32d4d08d4c9650eebcd5d620599cab38
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-1e6acd8996ca5e648f0ed7704c55135f
+    - S-c6bc43a5c4145a3ba6c26d8fab996ff6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 802d7a32e091466eebd6759f0e154e6bb93f41df9da08288be644cb5c36980df
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

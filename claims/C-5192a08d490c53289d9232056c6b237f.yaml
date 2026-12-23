@@ -1,0 +1,35 @@
+id: C-5192a08d490c53289d9232056c6b237f
+class: observed_fact
+statement: Sergeev gives a triangular integral basis using maximal divisibility constraints
+  on denominators.
+uncertainty: medium
+evidence_ids:
+- E-e54fcdf2237d5aa781aed0726b4f0d29
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cubic extensions over a principal ideal domain
+    observed: {}
+  outcome:
+    name: Э. А. Сергеев, Целый базис алгебраических полей, 1973
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sergeev gives a triangular integral basis using maximal divisibility constraints
+        on denominators.
+  provenance:
+    evidence_ids:
+    - E-e54fcdf2237d5aa781aed0726b4f0d29
+    source_ids:
+    - S-68d8ec47f0b754f49fa5e7096b108ad6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Theorem (2) pp.229–234
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

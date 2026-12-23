@@ -1,0 +1,33 @@
+id: C-ac2bf04d310356f2a2322b578db060e6
+statement: Adynatos recorded PROVED for Godel.Boundary 627
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-316206fb74ea5f3f8d6a23301d43bb85
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Boundary 627
+  provenance:
+    evidence_ids:
+    - E-316206fb74ea5f3f8d6a23301d43bb85
+    source_ids:
+    - S-52a58336735851f4a8dc0ee1b3d65a37
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c6f7edb040125e9d8589e8ef78bbf8237e74623b966616fc9641da2f892422e9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

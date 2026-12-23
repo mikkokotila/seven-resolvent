@@ -1,0 +1,11 @@
+id: S-8551889cbfde5ab781d7f726aa86e039
+kind: reasoning
+title: Independent discovery
+uri: null
+date: null
+locator: transfer/explore.py and engine/paired_forms.py
+excerpt: First coefficient-only trial found maps for the 17, 53 and Cassels–Guy cases
+  and returned no map proving 71. Cassels–Guy used scale 3, with the two outside coordinates
+  congruent to -1 mod 3 and the middle coordinate odd. The earlier assisted proof
+  used scale 15 and the condition at 5.
+access: inspected

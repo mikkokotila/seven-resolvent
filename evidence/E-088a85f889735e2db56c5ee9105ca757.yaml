@@ -1,0 +1,18 @@
+id: E-088a85f889735e2db56c5ee9105ca757
+kind: derivation
+summary: At be1e17a the matched nine cases at three rounds closed two without discovery
+  and six with it. With only the two new discovery hooks disabled, only a direct contradiction
+  and the non-unimodular transformed variant failed. With discovery the hidden norm,
+  hidden polynomial gap, hidden product and original growth cubic changed from UNKNOWN
+  to PROVED. The first three used elimination and the fourth used factor discovery.
+  All four used their step in both the trace and checked Lean replay. They also closed
+  in the earlier separate batches. Represented controls and 114 remained open.
+source_ids:
+- S-936fe05a191053d9a5bb2a34f9e6c5a0
+independent: false
+limitations:
+- Four gains but only three distinct mathematical cases. This is a fixed development
+  corpus. No general success rate, no change to the seven.
+premise_claim_ids: []
+claim_ids:
+- C-911c01aebbe050f79c79d5e1c98b190d

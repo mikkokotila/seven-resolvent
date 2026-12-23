@@ -1,0 +1,12 @@
+id: E-4c08ee86281e5b76a662b7a62da9a549
+kind: derivation
+summary: 'Canary reciprocity supported claims in this batch: C1, C2, C3, C4, C7. Withheld
+  identifiers, excluded from evidence: C5, C6, C8.'
+source_ids:
+- S-4223c2dc92485683ab7b58ac90f10f3a
+independent: false
+limitations:
+- Reports about the reviewed sources only. No independence or proof of a target.
+premise_claim_ids: []
+claim_ids:
+- C-8f4671c8637c52069d5c5d805a2e33f4

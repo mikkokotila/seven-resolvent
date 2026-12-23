@@ -1,0 +1,45 @@
+id: C-cbc70acf4df5514c8c58890062dc256f
+statement: "Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (w\
+  \ : NumberField.RingOfIntegers K),\n    w^3 = (0)*w^2-(0)*w+(2) →\n    (∀ x, ∃ z,\
+  \ Adynatos.Pure.evaluate w z = x) →\n    (∀ z, Algebra.norm ℤ (Adynatos.Pure.evaluate\
+  \ w z) = Adynatos.LocalNorm.form (0) (0) (2) z.a z.b z.c) →\n    (∀ z, Algebra.norm\
+  \ ℤ (Adynatos.Pure.evaluate (Adynatos.Pure.evaluate w ⟨0,0,1⟩) z) = Adynatos.Pure.N\
+  \ (4) z) →\n    ∀ p : ℕ, ¬2 ∣ p → Adynatos.Pure.Adjusts (Adynatos.Pure.evaluate\
+  \ w ⟨0,0,1⟩) (4) p"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c91ab6ad07985552871ea047704cdda0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for adjustOrder_0_0_2_0_0_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K : Type) [Field K] [NumberField K] (w\
+        \ : NumberField.RingOfIntegers K),\n    w^3 = (0)*w^2-(0)*w+(2) →\n    (∀\
+        \ x, ∃ z, Adynatos.Pure.evaluate w z = x) →\n    (∀ z, Algebra.norm ℤ (Adynatos.Pure.evaluate\
+        \ w z) = Adynatos.LocalNorm.form (0) (0) (2) z.a z.b z.c) →\n    (∀ z, Algebra.norm\
+        \ ℤ (Adynatos.Pure.evaluate (Adynatos.Pure.evaluate w ⟨0,0,1⟩) z) = Adynatos.Pure.N\
+        \ (4) z) →\n    ∀ p : ℕ, ¬2 ∣ p → Adynatos.Pure.Adjusts (Adynatos.Pure.evaluate\
+        \ w ⟨0,0,1⟩) (4) p"
+  provenance:
+    evidence_ids:
+    - E-c91ab6ad07985552871ea047704cdda0
+    source_ids:
+    - S-90af6c7929fc5a548c2334ec897fe65c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ec0291a434af3b2a7be6d52d08ac24b2480d7fad52a4cde9e627f202fa1cf1af
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

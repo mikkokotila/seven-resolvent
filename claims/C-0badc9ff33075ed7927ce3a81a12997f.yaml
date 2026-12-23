@@ -1,0 +1,40 @@
+id: C-0badc9ff33075ed7927ce3a81a12997f
+class: hypothesis
+statement: For an order with d divisible by 3 and Z prime to 3, missing coefficient
+  in A forces the last coordinate of C to vanish modulo 3. Multiplication by a unit
+  preserving that residue should reduce to a bounded real embedding interval and a
+  finite norm check.
+uncertainty: medium
+evidence_ids:
+- E-2e47acb6c9a554548d8bcd11a698713a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Testing the general norm multiplier criterion, including d=6 and m=10
+    observed: {}
+  outcome:
+    name: Next stage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For an order with d divisible by 3 and Z prime to 3, missing coefficient
+        in A forces the last coordinate of C to vanish modulo 3. Multiplication by
+        a unit preserving that residue should reduce to a bounded real embedding interval
+        and a finite norm check.
+  provenance:
+    evidence_ids:
+    - E-2e47acb6c9a554548d8bcd11a698713a
+    source_ids:
+    - S-a4d76bbac4565f079d5acf696e958d16
+    derivation:
+      kind: calculated
+      method: Test whether all residue classes of norm m contradict the forced last
+        coefficient.
+      inputs:
+      - global-cubics/PureBox.lean and Selmer example
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-a4750ec3b4ca5ac8bfdd19f8bab39d91
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","joint","PROVED","AdynatosClaim_joint"],["audit169","joint","PROVED","AdynatosClaim_joint"],["audit167","joint","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-7122c71ec4e056bb917c54c17a5a7c58

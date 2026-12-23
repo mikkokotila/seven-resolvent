@@ -1,0 +1,20 @@
+id: E-5926287c7861599f9d3b7de58c1b5d6b
+kind: external
+summary: The source separates the number of steps from their individual formula length;
+  the polynomial refutation is in the specified axiomatic calculus, not resolution.
+source_ids:
+- S-a0fa4833d77557e6aa0502b0476067ad
+- S-ff5c87d8d7ba5484a37c2bfc24272f39
+- S-5998b012df8a5a6ead2f6676fb3cd32a
+- S-5959b2b08e535c99907b392641f1d800
+- S-a7101e19cdd454a8975ad4589faa41c1
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The axiomatic upper bound is
+  constructed for S-U’s same S_m family in Lemma 6.1. It is a different proof-system
+  endpoint from E18 within one investigation, not independent corroboration of the
+  resolution lower bound.'
+premise_claim_ids: []
+claim_ids:
+- C-1244522c822953b0bc2bb0562349b36a

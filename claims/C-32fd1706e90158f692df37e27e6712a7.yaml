@@ -1,0 +1,36 @@
+id: C-32fd1706e90158f692df37e27e6712a7
+statement: 'Adynatos 8769588 · feat: certify prime-power coverage and two weighted
+  cubic impossibilities (#48)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9462827238d6591390c44b90cd2c1ebb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 8769588 · feat: certify prime-power coverage and two weighted
+        cubic impossibilities (#48)'
+  provenance:
+    evidence_ids:
+    - E-9462827238d6591390c44b90cd2c1ebb
+    source_ids:
+    - S-0a23b83a3396516dbfb831a1c56b0594
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 8769588bd832ec72b048c74a7e5a72702bba448c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

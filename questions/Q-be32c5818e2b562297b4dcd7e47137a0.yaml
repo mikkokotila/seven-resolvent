@@ -1,0 +1,9 @@
+id: Q-be32c5818e2b562297b4dcd7e47137a0
+question: For the source audit at 71, which step of the local-to-global argument deserves
+  a check against the actual formulas?
+claim_ids:
+- C-1ba1ab8508e75ba18af43990477b72bc
+- C-4e35464ef3d055859357aff280938c4e
+- C-b92acb22bce454248cdeae26f07c26ae
+- C-74310e51215056609312c0ea2817e73e
+state: open

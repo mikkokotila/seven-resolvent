@@ -1,0 +1,10 @@
+id: S-b963fc2784c95632943b17b136bfec97
+kind: reasoning
+title: Prime table and projection
+uri: null
+date: null
+locator: global-cubics/pair/Checked.lean and Projection.lean
+excerpt: Lean compiled the integer projection, the prime obstruction, a verified prime
+  table through 97 and a theorem forcing an offending prime greater than 97 under
+  the nonzero sum test. Parameters q=17 and q=53 satisfy this test. q=71 does not.
+access: inspected

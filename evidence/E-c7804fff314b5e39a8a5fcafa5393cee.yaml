@@ -1,0 +1,12 @@
+id: E-c7804fff314b5e39a8a5fcafa5393cee
+kind: statement
+summary: The separate checker accepted the boxes invariant for Transfers-051-1 over
+  208 transition obligations and rejected all three altered controls.
+source_ids:
+- S-0582125f8bb55db986d958b452900265
+independent: false
+limitations:
+- Checker transcript for the selected benchmark instance at cap 256.
+premise_claim_ids: []
+claim_ids:
+- C-d5048cbc73a055da91a7bb9fe119dfa1

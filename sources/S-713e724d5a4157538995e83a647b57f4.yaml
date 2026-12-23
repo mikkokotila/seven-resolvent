@@ -1,0 +1,114 @@
+id: S-713e724d5a4157538995e83a647b57f4
+kind: conversation
+title: Adynatos research history · a63
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T13:03:33.560Z / a63
+excerpt: 'Assistant report a63
+
+  **Merged [PR #39](https://github.com/Arithmology/Adynatos/pull/39).**
+
+
+  Adynatos now discovers contradictions that enforce exact divisibility and squareness
+  using the same solution-dependent divisor.
+
+
+  | Result | Verified |
+
+  |---|---:|
+
+  | Development problems proved impossible | 3 → 6 |
+
+  | Divisor cases exhaustively eliminated | 202 |
+
+  | Original seven proved impossible | **0/7** |
+
+  | Tests passed | 190/190 |
+
+
+  Lean and Nanoda verified the proofs. Milfoil and Canary research records are complete
+  for this iteration.
+
+
+  **The significant finding:** We proved that arbitrarily large candidates survive
+  exact divisibility, every prescribed finite collection of modular tests, and exclusions
+  of any fixed width.
+
+
+  The next universal capability should target exact square obstructions where the
+  distance from the discovered quadratic families grows with the divisor itself.
+
+
+  [Research report] · [Verified proof archive]
+
+  Earlier observations in this exchange
+
+  p454 · I’ll check the project instructions and latest `main`, then continue in the
+  same Milfoil thread. The test is whether Adynatos can rule out every admissible
+  divisor while using that same divisor in the square condition.
+
+  p455 · The latest `main` already combines several divisor tests. I’m building on
+  that by keeping one divisor and its exact quotient together through the square check.
+  I’ll test cases where each condition can pass separately but the pair can’t pass
+  together.
+
+  p456 · The first joint test passed. For \(4t\,v(v+1)=t^3-3t+4\), \(t=-4\) gives
+  an integer quotient but fails the square test. At \(t=-2\), the discriminant is
+  a square but the quotient isn’t integral. Lean and Nanoda verified that no integer
+  \(t\) passes both.
+
+  p457 · The comparison caught an important distinction. The previous engine already
+  closed the first example. I’ve added two harder controls and found a possible way
+  to prove a stronger limitation for the seven, with exact divisibility preserved
+  throughout. I’m checking that argument in Lean.
+
+  p458 · On the same ten inputs, Adynatos proved six impossibilities with the new
+  method enabled and three with it disabled. Lean and Nanoda verified the proofs.
+  The four examples with known solutions stayed open. I’m now testing how far the
+  method reaches on the seven.
+
+  p459 · Lean checked that two of the new impossibility proofs cover equations that
+  pass every fixed modulus. That gives us a concrete test of what the exact arithmetic
+  adds. For the seven, I’m checking both signs and keeping the divisor fixed through
+  each square test.
+
+  p460 · Adynatos found a change of variables that puts the discriminant strictly
+  between consecutive squares on an unbounded family. Lean checked the exclusion.
+  I’m now testing whether the family contains candidates that satisfy exact divisibility
+  and every prescribed finite list of modular checks, and whether such candidates
+  also remain outside it.
+
+  p461 · Lean checked the construction on both sides of the exclusion. For any finite
+  list of moduli, it preserves exact divisibility and produces arbitrarily large candidates
+  inside and outside the excluded family. I’m now replaying the full chain from each
+  original equation through Lean and Nanoda.
+
+  p462 · I found a way to close some of the cases outside the first exclusion. Fixing
+  an offset leaves only finitely many possible divisors, while the other parameter
+  can still grow without bound. I’m adding a proof that checks every allowed divisor
+  and covers the entire remaining range.
+
+  p463 · Lean and Nanoda verified 30 results, including the reductions from all seven
+  original equations and the exclusions for both signs. All seven still have open
+  cases. I’m checking the additional fixed-offset proofs now, including whether the
+  engine rejects an incomplete divisor list.
+
+  p464 · The fixed-offset proofs passed for all fourteen signed branches. They cover
+  202 divisor cases and prove the exclusion for every integer \(n\), including the
+  infinite tails. I’ve sent the remaining exact conditions back through theorem search.
+
+  p465 · All 190 tests passed with no skips. [PR #39](https://github.com/Arithmology/Adynatos/pull/39)
+  is open and conflict-free. Canary’s three audited findings are in the same Milfoil
+  thread. I also verified two older claims through recall after they fell outside
+  Milfoil’s active view.
+
+  p466 · For 114, one newly excluded case has divisor 57 and exact quotient 3,247.
+  Its discriminant is 30,677, between \(175^2\) and \(176^2\). The proof covers the
+  entire family containing that case. The separate search on what remains is still
+  running.
+
+  p467 · [PR #39](https://github.com/Arithmology/Adynatos/pull/39) is merged, and
+  local `main` matches GitHub. The final search proved the two impossible controls
+  and left all fourteen signed branches open. That leaves **0 of 7 proved impossible**.
+  I’m recording the result and verified proof archive in Milfoil.'
+access: inspected

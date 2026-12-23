@@ -1,0 +1,12 @@
+id: E-69343ad3a9fa53039ecc34523ae7ce55
+kind: external
+summary: 'feat: certify variable discriminants in quadratic norm obstructions (#35)'
+source_ids:
+- S-9c4000bbbe0f5d989bcc6db1612d4d42
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-3be359b180d4527fadffc8d4b4429bbb

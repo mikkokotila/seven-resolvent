@@ -1,0 +1,12 @@
+id: E-fadc8f21780158a69a4d6a678ac75447
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","control_sign","UNKNOWN",null]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-ed2dd0ef1e4859f6af4dfbba7b0b718a

@@ -1,0 +1,12 @@
+id: E-b51570ac80da592d9cbc7d644355d4d8
+kind: statement
+summary: Never infer integer existence or impossibility from a method boundary or
+  a literature gap.
+source_ids:
+- S-af321153019b517b833b9c5e702588fd
+independent: false
+limitations:
+- Historical response to move 8. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-1caaa237cb85553b8a5b1b9113e0eec4

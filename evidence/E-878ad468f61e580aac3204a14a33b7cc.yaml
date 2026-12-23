@@ -1,0 +1,13 @@
+id: E-878ad468f61e580aac3204a14a33b7cc
+kind: statement
+summary: Finite conjunctions of fixed modular tests have surviving triples for each
+  of the seven targets.
+source_ids:
+- S-8b45864ef4e95a88adf30e48ffa2e289
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-40716806cf365472b22aef8e3bba6561

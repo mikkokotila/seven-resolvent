@@ -1,0 +1,9 @@
+id: Q-0842bcfdb9cc5bc7a3980552dd2e3da6
+question: After global class coverage what single unproved premise is shared most
+  widely across applications?
+claim_ids:
+- C-7b7c1441e2365e1d953b45f9603f27b3
+- C-c1f6215f8cfe5a719b1c734ed477c21b
+- C-2dd70d97a71e54e5b4756b1e0f969490
+- C-74310e51215056609312c0ea2817e73e
+state: open

@@ -1,0 +1,42 @@
+id: C-bbf3015a240d5110a3fe8a48913419c7
+class: observed_fact
+statement: For a*u1^3+a*u2^3−2*b*u3^3=b over Q, where a,b are positive coprime integers,
+  a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak,
+  Mitankin and Uppal (2026, Remark 6.1) obtain affine rational points by unirationality
+  of the smooth compactification a*x1^3+a*x2^3−2*b*x3^3=b*x0^3 containing [0:1:−1:0].
+uncertainty: medium
+evidence_ids:
+- E-3de86eaa4fb151fcad0a5171da992bed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a*u1^3+a*u2^3−2*b*u3^3=b over Q, where a,b are positive coprime integers,
+        a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6), Lyczak,
+        Mitankin and Uppal (2026, Remark 6.1) obtain affine rational points by unirationality
+        of the smooth compactification a*x1^3+a*x2^3−2*b*x3^3=b*x0^3 containing [0:1:−1:0].
+  provenance:
+    evidence_ids:
+    - E-3de86eaa4fb151fcad0a5171da992bed
+    source_ids:
+    - S-2a3fea85a446566099f1c4d6b0c8bcf0
+    - S-af7ada23a962523a915e5c7e1a2b0804
+    - S-9df7fa2049e556f0a30c6d253b7ff04f
+    - S-2d443e4bc0f45c2ca535b33912579dec
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

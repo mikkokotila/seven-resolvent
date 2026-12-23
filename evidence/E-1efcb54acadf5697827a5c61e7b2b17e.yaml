@@ -1,0 +1,11 @@
+id: E-1efcb54acadf5697827a5c61e7b2b17e
+kind: statement
+summary: How should prior built-in method coverage affect the reported result?
+source_ids:
+- S-25f739d2cc985210ae9b80d91e86f2ff
+independent: false
+limitations:
+- Historical response to move 100. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-6c3e8a5e0f4558a1a4590421ba5743de

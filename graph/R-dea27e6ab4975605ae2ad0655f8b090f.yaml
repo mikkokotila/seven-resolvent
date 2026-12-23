@@ -1,0 +1,12 @@
+id: R-dea27e6ab4975605ae2ad0655f8b090f
+from: C-1c1bf9dec69157679cc9a3f02fe88606
+to: C-c53569f586245df4bad809cf40c22aeb
+reason: The later restatement and the original paper delimit the scope of the consistency
+  criterion. These are related sources, not replication.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-2952e18ae0de5ee4b5ad0db50a9e1b27
+- E-34d2a8808f975dee837955a7541ff169
+state: active

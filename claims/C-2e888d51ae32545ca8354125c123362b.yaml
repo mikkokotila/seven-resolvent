@@ -1,0 +1,44 @@
+id: C-2e888d51ae32545ca8354125c123362b
+class: decision
+statement: Fixed a standalone replay regression by suppressing imports of unused intermediate
+  proof modules. All four standalone tests passed on rerun. The preliminary mod-13
+  chain spent over thirteen minutes in the elaborator. Stopped the exploratory execution
+  after a controlled trial showed the kernel could check the same reflected proof
+  quickly. Replaced these two internal checks with kernel checking and launched new
+  full replays.
+uncertainty: medium
+evidence_ids:
+- E-179eea971bbe50abb09193b8bfe9b1c2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Changes to verifier and proof rendering only, pending repeat runs on updated
+        upstream base.
+    observed: {}
+  outcome:
+    name: Proof replay decision
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fixed a standalone replay regression by suppressing imports of unused
+        intermediate proof modules. All four standalone tests passed on rerun. The
+        preliminary mod-13 chain spent over thirteen minutes in the elaborator. Stopped
+        the exploratory execution after a controlled trial showed the kernel could
+        check the same reflected proof quickly. Replaced these two internal checks
+        with kernel checking and launched new full replays.
+  provenance:
+    evidence_ids:
+    - E-179eea971bbe50abb09193b8bfe9b1c2
+    source_ids:
+    - S-bdf0934d397a5f8181b4900d9e53015b
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Forward.lean, theorems.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

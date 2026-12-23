@@ -1,0 +1,35 @@
+id: C-e9ac2ce6f3cd5ec596cae3c65b9ed38d
+class: derived_inference
+statement: 'Canary final audited coupled batch, original labels in attachment order:
+  C1, C2, C3. Withheld labels excluded: .'
+uncertainty: medium
+evidence_ids:
+- E-b287611eab125e65af1589c528ad23d5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Final audited public study after correction. Partial literature coverage.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary final audited coupled batch, original labels in attachment order:
+        C1, C2, C3. Withheld labels excluded: .'
+  provenance:
+    evidence_ids:
+    - E-b287611eab125e65af1589c528ad23d5
+    source_ids:
+    - S-45d3aa83d79f5dffb4cd9f67c8d6e559
+    derivation:
+      kind: calculated
+      method: Validated the connector and original evidence links
+      inputs:
+      - canary/coupled.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

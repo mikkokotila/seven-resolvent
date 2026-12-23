@@ -1,0 +1,12 @@
+id: S-0154d34d918d5bf4a1e1b8b3efed5c32
+kind: reasoning
+title: Two closed statements
+uri: null
+date: null
+locator: local-norm/Actual.lean, Complete.lean, Complete.log
+excerpt: Lean compiled the actual linked tower and the family rule for any q and u
+  with q%9=8, N10(u)=q and 1+right(u) nonzero. The exact original unrestricted signed
+  statements primeA at q=17 and primeB at q=53 compiled. Each depends only on propext,
+  Classical.choice and Quot.sound. No field, ideal, height or nonzero-coordinate premise
+  remains.
+access: inspected

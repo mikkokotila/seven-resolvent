@@ -1,0 +1,38 @@
+id: C-0ce89b6eae5c57e19f806c656d97aa0a
+statement: 'Adynatos recorded PROVED for ∀ a b m n : ℤ, m ∣ n → a ≡ b [ZMOD n] → ¬
+  a ≡ b [ZMOD m] → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-c087f01b42ba551d8af06185845995dc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for weak_mod
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b m n : ℤ, m ∣ n → a ≡ b [ZMOD n] →
+        ¬ a ≡ b [ZMOD m] → False'
+  provenance:
+    evidence_ids:
+    - E-c087f01b42ba551d8af06185845995dc
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-824363bec8e65683921b2038f1caf55e
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 055215d029934189c5a2893c9364009e126488eabc83ae7208e5f88e5bbb464c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-5b82b0f760c75c6fb1fe3dec0adc30b8
+kind: statement
+summary: Results by export, case, status and theorem · [["audit114","variable","UNKNOWN",null],["audit115","variable","PROVED","AdynatosClaim_variable"],["audit118","variable","PROVED","AdynatosClaim_variable"]]
+source_ids:
+- S-2f132b44e861519d816aa78afd8a6097
+- S-faa4edc14492539a8ddea1330630fc57
+- S-a0656e137ad152c4882f86b796911b92
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-187ea888617254939c5dfbb348d2e19a

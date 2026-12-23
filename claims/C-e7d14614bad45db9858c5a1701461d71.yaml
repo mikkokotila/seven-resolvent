@@ -1,0 +1,38 @@
+id: C-e7d14614bad45db9858c5a1701461d71
+class: derived_inference
+statement: The affine Iskovskikh equation identified by de la Bretèche and Browning
+  (2013) is the t=1 chart of the two-quadrics model r²=st, y²+z²=(s−2t)(3t−s) in projective
+  four-space.
+uncertainty: medium
+evidence_ids:
+- E-3436bf7725605275a92bdaf6b1183eb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C04 of RUN-5fb645e08f7b40fbb63b07675e5d2f27
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C04
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The affine Iskovskikh equation identified by de la Bretèche and Browning
+        (2013) is the t=1 chart of the two-quadrics model r²=st, y²+z²=(s−2t)(3t−s)
+        in projective four-space.
+  provenance:
+    evidence_ids:
+    - E-3436bf7725605275a92bdaf6b1183eb1
+    source_ids:
+    - S-a093ce117d945798b052fa5c520bcab5
+    - S-b9f4933ebbb157dfa5da1fb89929d5e7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C04
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: R-323ee30441f9593fbcd7e301e093a00c
+from: C-cb300f51193a5b03a9c06a3c8e7cc60b
+to: C-16781a59e0275dffb31d100860bea73a
+reason: Proposed by the unfinished source review. The general surjectivity theorem
+  is specialised at ell=2,p=5,q=71 after fixing the chart.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3e416003414e544aa8a0261717255cbe
+- E-459c3bab758a5ded8cfb9ff32aacac81
+state: active

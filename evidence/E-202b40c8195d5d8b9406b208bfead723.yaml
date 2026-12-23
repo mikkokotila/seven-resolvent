@@ -1,0 +1,18 @@
+id: E-202b40c8195d5d8b9406b208bfead723
+kind: external
+summary: Set y = z = 0 and t = 1 in the sourced equation; choosing x to have cube
+  -12/5 makes 5x^3 + 12 equal zero. The fourth coordinate is nonzero, so the tuple
+  is a projective point. This is an elementary symbolic deduction, not a reported
+  numerical experiment.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The real-point substitution
+  is an elementary deduction from E1''s sourced polynomial, with premise C1; performing
+  exact arithmetic does not create another original-source study family.'
+premise_claim_ids:
+- C-d232b10963345e27bba648b8ef376416
+claim_ids:
+- C-172446a798a950ee9656efc8650a8b7e

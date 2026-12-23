@@ -1,0 +1,36 @@
+id: C-6955bad8906a5a238659260f9f7ee49b
+statement: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^4 + y^4 = 7 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-98c02fc1cbd251fa919c0bddf4058e98
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for fourth
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y : ℤ, x^4 + y^4 = 7 → False'
+  provenance:
+    evidence_ids:
+    - E-98c02fc1cbd251fa919c0bddf4058e98
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - aeae3bab8d4436b430abaca8f86eb522457290d714f190bda3178ecfab7e2259
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

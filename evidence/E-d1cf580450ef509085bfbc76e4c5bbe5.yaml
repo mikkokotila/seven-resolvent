@@ -1,0 +1,20 @@
+id: E-d1cf580450ef509085bfbc76e4c5bbe5
+kind: statement
+summary: 'Source fidelity: the introduction explicitly gives the fundamental unit,
+  the order 2^(i+1) modulo 2^i for i>=1, the required bound two and the consequent
+  failed naive transfer. The claim keeps this precise field and exceptional prime
+  and does not generalize to every even-degree method. E26/R_HIR_P2 preserve the adverse
+  source statement; L43/L44 correctly carry its limits into C15 and C18. Exact small-i
+  ring computations are checking aids rather than new evidence families. Freshness:
+  historical policy, source as_of 2021-07-30, null review_after, correction trigger
+  and rationale are consistent with the inspected edition; no reassessment date has
+  passed.'
+source_ids:
+- S-eb97d6d647145f79b9e1342e2cecdbcc
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-43ec4283f0ca5e71bd92c1bb7b013951

@@ -1,0 +1,39 @@
+id: C-485a13fc40d454a397893fe027321b50
+class: derived_inference
+statement: A single Adynatos replay from the research worktree at base 9c29f8c generated
+  the exact division proof and passed Lean, Nanoda and recheck.py for 11 roots and
+  7836 declarations. Seven Boundary, DenseFailure and ObserverResult conjunctions.
+  Four controls for 3, 6, 4 and growth.
+uncertainty: medium
+evidence_ids:
+- E-04bc83196a2a528d917e14a2b53c8b41
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - godel/combined at 9c29f8c plus staged research files
+    observed: {}
+  outcome:
+    name: First joint replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A single Adynatos replay from the research worktree at base 9c29f8c generated
+        the exact division proof and passed Lean, Nanoda and recheck.py for 11 roots
+        and 7836 declarations. Seven Boundary, DenseFailure and ObserverResult conjunctions.
+        Four controls for 3, 6, 4 and growth.
+  provenance:
+    evidence_ids:
+    - E-04bc83196a2a528d917e14a2b53c8b41
+    source_ids:
+    - S-55c538b6c7c95da8813aed9b4d5fac9e
+    derivation:
+      kind: calculated
+      method: Lean export and Nanoda recheck
+      inputs:
+      - godel/combined/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

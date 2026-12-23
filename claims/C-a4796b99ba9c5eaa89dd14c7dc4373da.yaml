@@ -1,0 +1,38 @@
+id: C-a4796b99ba9c5eaa89dd14c7dc4373da
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z t : ℤ, t=x+y+z → 5*x*y*z=2*t+3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9a9b33284341542b92219f460c08ed2c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for hiddenFrame
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z t : ℤ, t=x+y+z → 5*x*y*z=2*t+3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-9a9b33284341542b92219f460c08ed2c
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8fae80d2d0249bf90f1aab8484e165f4ed7f2eb1c411bf2cecdf0dd4ea4a7907
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

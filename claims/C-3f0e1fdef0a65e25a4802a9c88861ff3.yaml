@@ -1,0 +1,35 @@
+id: C-3f0e1fdef0a65e25a4802a9c88861ff3
+statement: 'Adynatos recorded PROVED for ∀ j k i : ℤ, 36 = 15*k^3 + 27*i^3 - 30*j^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f86d4c4067bd55589509e1d2cc1e766a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for signs
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ j k i : ℤ, 36 = 15*k^3 + 27*i^3 - 30*j^3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-f86d4c4067bd55589509e1d2cc1e766a
+    source_ids:
+    - S-00c095ddc3a35856be3a139ba477f530
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e784f8645442cd52af738ee61df262c439b0ab68d5d90c8a56f88824aef763e4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

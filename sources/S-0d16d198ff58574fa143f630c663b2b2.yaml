@@ -1,0 +1,11 @@
+id: S-0d16d198ff58574fa143f630c663b2b2
+kind: reasoning
+title: Constraint discovery
+uri: null
+date: null
+locator: engine/local_filtration.py and research/known_cubics/filtration.py
+excerpt: Python search finds index 3, depth 18 and 17 paired constraints from the
+  two input cubics. With no prime lifts this reduces the character kernel candidates
+  from 104 to 4, including the verified pair. The prior through-31 sample also had
+  four. Principal replay and old-certificate regression underway.
+access: inspected

@@ -1,0 +1,33 @@
+id: C-f2d4e70fa27353f7a99cfbc9d53f8659
+class: derived_inference
+statement: 'Lean and Nanoda verified impossibility: (t²+2) divides t³+2t+1'
+uncertainty: medium
+evidence_ids:
+- E-73a7d3ab4f1759388acde13ee46883ff
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - All signed integers, no parameter bound.
+    observed: {}
+  outcome:
+    name: AdynatosClaim_direct
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Lean and Nanoda verified impossibility: (t²+2) divides t³+2t+1'
+  provenance:
+    evidence_ids:
+    - E-73a7d3ab4f1759388acde13ee46883ff
+    source_ids:
+    - S-6be777354e895353a56c06c3f600923e
+    derivation:
+      kind: calculated
+      method: Lean export, Nanoda replay
+      inputs:
+      - work/ScaleSearch/controls01/audit.json (Lean 4.37.0, Nanoda 0.4.31)
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

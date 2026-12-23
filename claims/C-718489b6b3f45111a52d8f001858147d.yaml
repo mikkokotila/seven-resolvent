@@ -1,0 +1,33 @@
+id: C-718489b6b3f45111a52d8f001858147d
+statement: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=390 → x+y+z≠312'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-36d02708ec075c64ac8b2eb71e0e4441
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 390_312
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ x y z : ℤ, x^3+y^3+z^3=390 → x+y+z≠312'
+  provenance:
+    evidence_ids:
+    - E-36d02708ec075c64ac8b2eb71e0e4441
+    source_ids:
+    - S-c27bf548c9175133b7ce541f74e2cf32
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e71be86635e8d2d5cfc2eba9031a43c1caf84aa681fe16c5811bce15f9251f6a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

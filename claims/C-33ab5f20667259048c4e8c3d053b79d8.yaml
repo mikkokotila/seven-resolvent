@@ -1,0 +1,35 @@
+id: C-33ab5f20667259048c4e8c3d053b79d8
+class: decision
+statement: Verify the three adjacent offsets allowed by divisibility and exhaust their
+  integral divisors with an exact square proof on each entire half-line.
+uncertainty: medium
+evidence_ids:
+- E-cf5345cf633f52608de4452425554a68
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Additional exclusion
+    observed: {}
+  outcome:
+    name: Offsets
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Verify the three adjacent offsets allowed by divisibility and exhaust
+        their integral divisors with an exact square proof on each entire half-line.
+  provenance:
+    evidence_ids:
+    - E-cf5345cf633f52608de4452425554a68
+    source_ids:
+    - S-ba33f89ac2905f1abdacf68d5ce3f83f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - research/coupled/Offsets.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

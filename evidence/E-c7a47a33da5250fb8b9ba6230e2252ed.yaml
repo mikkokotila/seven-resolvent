@@ -1,0 +1,13 @@
+id: E-c7a47a33da5250fb8b9ba6230e2252ed
+kind: statement
+summary: Results by export, case, status and theorem · [["audit44","control_negative","UNKNOWN",null],["audit177","control_negative","UNKNOWN",null]]
+source_ids:
+- S-6ebc1dcd138550b4bedb533640a1b8f4
+- S-f378fdf2ea5a56fca7214fdfc993a909
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-b155e88c1d1c5e2e9980c95dde06411a

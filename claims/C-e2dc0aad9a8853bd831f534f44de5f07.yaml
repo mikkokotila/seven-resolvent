@@ -1,0 +1,39 @@
+id: C-e2dc0aad9a8853bd831f534f44de5f07
+class: decision
+statement: Go after exact divisibility and squareness with the same solution-dependent
+  divisor. Keep the engine general and refutation-only. Compare newly exposed cases
+  beyond the seven. Build on ba21798 with the new divisor-cover rules. Canary review
+  started.
+uncertainty: medium
+evidence_ids:
+- E-58caa0d4b81059169a06b55268eead2e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current task, seven cube totals and general integer equations.
+    observed: {}
+  outcome:
+    name: Current request
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Go after exact divisibility and squareness with the same solution-dependent
+        divisor. Keep the engine general and refutation-only. Compare newly exposed
+        cases beyond the seven. Build on ba21798 with the new divisor-cover rules.
+        Canary review started.
+  provenance:
+    evidence_ids:
+    - E-58caa0d4b81059169a06b55268eead2e
+    source_ids:
+    - S-1990e41ed6ab5d76801d9b123808c0aa
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - User go after same divisor; git ba21798
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

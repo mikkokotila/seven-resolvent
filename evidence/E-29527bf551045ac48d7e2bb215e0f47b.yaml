@@ -1,0 +1,13 @@
+id: E-29527bf551045ac48d7e2bb215e0f47b
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-1192fdc1e358573fbe4d6fb848d497f2
+source_ids:
+- S-213b8b1ee83d580d9d81487c5f914a9e
+summary: The frozen engine generates previously withheld reductions that enter complete
+  checked proofs across unrelated eligible families.
+claim_ids:
+- C-8fb9d10fb5cb5d1aab846c1f68b57fcb

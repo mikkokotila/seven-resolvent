@@ -1,0 +1,37 @@
+id: C-4b29b66f05605448ad8e3c858fc305f8
+class: decision
+statement: Canary read five studies and audited 30 claims. I retained the complete
+  first audit, stopped the optional correction phase, and will admit only the final
+  connector-supported original claims after dependency checks.
+uncertainty: medium
+evidence_ids:
+- E-48d0cb88d41f5142898c9677ae2be58b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Run what-proof-obligations-make-exhaustive-c-202612220831
+    observed: {}
+  outcome:
+    name: Canary run handling
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary read five studies and audited 30 claims. I retained the complete
+        first audit, stopped the optional correction phase, and will admit only the
+        final connector-supported original claims after dependency checks.
+  provenance:
+    evidence_ids:
+    - E-48d0cb88d41f5142898c9677ae2be58b
+    source_ids:
+    - S-3081bbab837e5628b69f99676aea953f
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - canary/round-zero.json and canary/refutation-finalize.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

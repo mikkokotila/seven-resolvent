@@ -1,0 +1,39 @@
+id: C-9ff2aadb3c305b069c8e0bd8c80ae4a5
+statement: Milfoil guidance at move 60 — Yes, in principle. The same rule can certify
+  an entire target class when every parameter residue is uniformly excluded, while
+  preserving the known k=3 witness outside the interval. The proposed combined test
+  remains unverified.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-59905f7d1b365293a3c0d1c19f024f7b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 60. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Family closure requires complete residue coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 60 — Yes, in principle. The same rule can certify
+        an entire target class when every parameter residue is uniformly excluded,
+        while preserving the known k=3 witness outside the interval. The proposed
+        combined test remains unverified.
+  provenance:
+    evidence_ids:
+    - E-59905f7d1b365293a3c0d1c19f024f7b
+    source_ids:
+    - S-02fe19863e9c579799cd9616f19d2b33
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4be55c2add590af5eb9cdb35b23a1c26e9d20ff33b0b9d5cb57ac68bfcc7d08e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

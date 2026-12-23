@@ -1,0 +1,11 @@
+id: R-8f0bbe6807fc5789b3ec918f1d00393c
+from: C-840f0547cc77519180b30face36cc43b
+to: C-8c668e5529f35c97b873977e5d9f03a4
+type: dependency
+spec: structural:strong:outward
+reason: The nonempty finite intersections established using simultaneous roots modulo
+  a least common multiple are the hypothesis needed for the compactness step.
+uncertainty: medium
+evidence_ids:
+- E-2ae9589f85b557abb65d300c93520c90
+state: active

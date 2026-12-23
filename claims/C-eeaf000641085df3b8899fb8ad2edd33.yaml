@@ -1,0 +1,39 @@
+id: C-eeaf000641085df3b8899fb8ad2edd33
+statement: Milfoil guidance at move 180 — After linkage, report joint vanishing on
+  admissible principal ideals under every remaining theorem hypothesis. Universal
+  prime compatibility and the original Cassels–Guy exclusion still require separate
+  proofs.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-21aeac6dc7e45680908b8ef3736b68e4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 180. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Principal cancellation remains conditional on the linked field data
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 180 — After linkage, report joint vanishing on
+        admissible principal ideals under every remaining theorem hypothesis. Universal
+        prime compatibility and the original Cassels–Guy exclusion still require separate
+        proofs.
+  provenance:
+    evidence_ids:
+    - E-21aeac6dc7e45680908b8ef3736b68e4
+    source_ids:
+    - S-6f29fe0f805550f6a26df55e6aca3880
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:09acf10cbf87ab6dd327da10237414ac03f2897c19efe4bb21c99a5b1ffd87c0
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

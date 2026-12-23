@@ -1,0 +1,44 @@
+id: C-674e26dd676c52d9a80125541a4d05a4
+class: derived_inference
+statement: Final parity-screened export passed Lean and Nanoda and independent recheck.py,
+  16 roots and 18393 declarations. Across the seven targets it verifies unbounded
+  exclusions with compatible local answers, and one explicit exclusion apiece with
+  residues pinned modulo 27k. For 114, z=66407583497327836883 forces signed sum −71379712406811738311
+  and fails modulo 5. Final smallest witness moduli are 5,7,13,11,13,19,19. This updates
+  screen44 where 13 also works at 114. All seven original obligations are UNKNOWN.
+uncertainty: medium
+evidence_ids:
+- E-57a98adc47ba511ba0b47de43413280a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Final offsets/finalJoint before merge.
+    observed: {}
+  outcome:
+    name: Uniform and joint replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Final parity-screened export passed Lean and Nanoda and independent recheck.py,
+        16 roots and 18393 declarations. Across the seven targets it verifies unbounded
+        exclusions with compatible local answers, and one explicit exclusion apiece
+        with residues pinned modulo 27k. For 114, z=66407583497327836883 forces signed
+        sum −71379712406811738311 and fails modulo 5. Final smallest witness moduli
+        are 5,7,13,11,13,19,19. This updates screen44 where 13 also works at 114.
+        All seven original obligations are UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-57a98adc47ba511ba0b47de43413280a
+    source_ids:
+    - S-a6174671c51c5d469e6600d17b3e3dda
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda including export replay
+      inputs:
+      - offsets/finalJoint/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

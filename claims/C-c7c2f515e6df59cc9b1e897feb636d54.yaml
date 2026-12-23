@@ -1,0 +1,37 @@
+id: C-c7c2f515e6df59cc9b1e897feb636d54
+class: derived_inference
+statement: A translated mixed form of 114 recovered T=a+2b+2c. Changing its last affine
+  shift from 1 to 2 lost the frame because an individual factor required an offset
+  of 3, outside the initial box.
+uncertainty: medium
+evidence_ids:
+- E-4a4a94b677335392b52574dce6710ea4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Exploratory rearrangement of variables
+    observed: {}
+  outcome:
+    name: Shift sensitivity
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A translated mixed form of 114 recovered T=a+2b+2c. Changing its last
+        affine shift from 1 to 2 lost the frame because an individual factor required
+        an offset of 3, outside the initial box.
+  provenance:
+    evidence_ids:
+    - E-4a4a94b677335392b52574dce6710ea4
+    source_ids:
+    - S-18e365b4418a53809431a06dc248c7f5
+    derivation:
+      kind: calculated
+      method: Compared proposals on two substitutions
+      inputs:
+      - engine/frames.py prototype
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

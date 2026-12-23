@@ -1,0 +1,15 @@
+id: E-fc6566a82d05530fbfab6282410e25a9
+kind: derivation
+summary: For ε in Q(β), the orbit ε,rε,r²ε has rational trace and norm −5q. Fixedness
+  would force ε to equal its trace divided by three, and −5q to be a rational cube.
+  Its valuation at 5 is one for q coprime to 5. Thus fixedness is impossible.
+source_ids:
+- S-d2324ad9791c502f9166c3a4b8911597
+independent: false
+limitations:
+- This shows an invalid step, not that the ignored symbol itself is necessarily nonzero
+  or any integer equation soluble
+premise_claim_ids:
+- C-f3cf0f80b98f5b7bbab590b54eaebe58
+claim_ids:
+- C-909957498cab5f2cb6c94bb62e0cdf6c

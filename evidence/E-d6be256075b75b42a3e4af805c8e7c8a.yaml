@@ -1,0 +1,26 @@
+id: E-d6be256075b75b42a3e4af805c8e7c8a
+kind: external
+summary: Table 2 is indexed by the local group Gal(K_{w′}/k_w); its G row has full
+  local degree 9 and uses the additional ξ(P). The following equation depends explicitly
+  on the chosen ε. The inspected overview does not define g(P).
+source_ids:
+- S-63abe6edf9995b21a182ffa49b453e97
+- S-491ad04c76035f0c859cfcf423a5e322
+- S-4909ed302fea5fc592d2b230ec316e50
+- S-c1bb2dea6f965087b0c1e47c7860aede
+- S-c00f63e641875c8b9d587f5f48c1e843
+- S-ea3041396bd1562a82ddb31e05827e82
+- S-29f56e890c855180aac4ffe210991c3f
+- S-ef6385d28e935f59afff782d69575df7
+- S-44f4da858be955b59bcf2ada4b539675
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the full local-group
+  row and auxiliary equation in Table 2. This evidence reuses the mathematical source
+  family LMU2026 represented by E07 and EL21; it is not an independently observed
+  or independently acquired confirmation of the associated claim.'
+premise_claim_ids:
+- C-3a2258641bc35501a022ef6b75e385e3
+claim_ids:
+- C-cf7b6fa4a69c5e3f8528b663501e4900

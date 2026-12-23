@@ -1,0 +1,118 @@
+id: S-c549b132ad7f5ef188c85ec5b9b36eac
+kind: conversation
+title: Adynatos research history · a37
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T08:54:17.655Z / a37
+excerpt: 'Assistant report a37
+
+  **Adynatos now proves square exclusions at unbounded sizes for all seven targets.
+  However, none of the seven is settled.**
+
+
+  We proved two things simultaneously:
+
+
+  - Infinitely many admissible coprime factorizations fail exact squareness, despite
+  passing every square test through modulus 256.
+
+  - Infinitely many other admissible factorizations survive the new inequality, even
+  after considering every possible square factor.
+
+
+  The divisor, cofactor and third coordinate can all grow arbitrarily large.
+
+
+  **The remaining gap is now precisely identified.** We need an additional obstruction
+  covering the surviving families.
+
+
+  The universal engine also proved four independent impossibility problems completely.
+
+
+  All 83 tests passed. Lean and Nanoda verified all 12 exported theorems. [PR #13](https://github.com/Arithmology/Adynatos/pull/13)
+  was self-approved through `bit-mis` and merged.
+
+
+  [Download the proofs and numerical examples]
+
+  Earlier observations in this exchange
+
+  p212 · I’ll check the current proofs and look for a way to exclude whole families
+  of factorizations without putting a bound on any coordinate.
+
+  p213 · I found a way to compare the required square with a nearby square whose value
+  depends on the factorization itself. I’ll test whether it gives a uniform exclusion
+  and check the equality case separately, since that’s where a real solution could
+  slip through.
+
+  p214 · I found a family for each target where the factors can grow past any bound
+  and the proposed square passes several modular tests. I’m checking that the prime
+  restriction holds throughout each family and that the exact value still falls strictly
+  between squares.
+
+  p215 · The new inequality applies to a whole class of equations \(ay^2=x^3+c\).
+  It lets the candidate divisor vary without a fixed upper limit. I’m formalizing
+  the inequality in Lean and building examples that pass every square test modulo
+  2 through 256.
+
+  p216 · Lean checked the general inequality. For all seven targets, Adynatos also
+  found starting values that pass the square test modulo every integer from 2 through
+  256. I’ll now verify that those properties persist as the coordinates grow and that
+  each proposed split fails exact squareness.
+
+  p217 · Lean checked the prime restriction for the new construction. I’m now making
+  the divisor itself grow as well. That would give a stronger test than repeatedly
+  excluding one fixed pair sum while the other quantities increase.
+
+  p218 · Lean checked the step that forces increasingly large powers into the divisor
+  while preserving chosen congruences. I’ll connect that to the square inequality
+  and verify that the divisor, its coprime cofactor, and the third coordinate can
+  all exceed the same arbitrary bound.
+
+  p219 · Lean checked the construction with all three quantities growing together.
+  I’m now running it on the seven targets and on 282, which has a known solution.
+  That control tests whether Adynatos keeps a family of excluded factorizations separate
+  from an impossibility proof for the whole equation.
+
+  p220 · The full proofs for 114 and 975 compiled in Lean. Each excludes a particular
+  factorization at arbitrarily large sizes. Other factorizations of the same residual
+  can still remain, so I’m checking exactly where the inequality stops working.
+
+  p221 · All seven targets and the solvable control 282 passed Lean and Nanoda. The
+  result is a genuine unbounded exclusion, and 282 shows why it still falls short
+  of a global proof. I’m now testing whether the same inequality can close other equations
+  completely through Adynatos’s standard search.
+
+  p223 · Lean checked the stronger rule and a region where it cannot exclude anything,
+  even after trying every square factor of the pair sum. I’m now constructing arbitrarily
+  large examples inside that region to test whether the other conditions eliminate
+  them.
+
+  p224 · Adynatos found proofs for all four independent benchmark equations and left
+  the three solvable controls open. Each benchmark passes every modulus through 256.
+  The search used the new inequality for the infinite range and checked the remaining
+  finite cases directly.
+
+  p225 · Lean checked the construction on both sides of the inequality. The surviving
+  family passes the new test for every square factor and comparison point. That gives
+  us a precise limit on this method. I’m rerunning the final certificates for each
+  target through Nanoda.
+
+  p227 · For 114, I found two concrete examples with the same 259-digit divisor, \(457^{97}\).
+  Both pass the modular tests. The new inequality rejects one and lets the other through,
+  even though a direct integer square-root check rejects that one too. I’m including
+  both in the evidence package.
+
+  p228 · The final Lean and Nanoda run passed for all seven targets and 282. It verifies
+  both the exclusions and the surviving families. I’m replaying the packaged proofs
+  and waiting for the remaining regression tests before merging [PR #13](https://github.com/Arithmology/Adynatos/pull/13).
+
+  p229 · All 12 exported theorems replayed from the ZIP, and its script reproduced
+  all 16 numerical examples. Lean also rejected each of three deliberately altered
+  certificates. One regression group is still running.
+
+  p230 · All 83 tests passed locally. GitHub reports a clean merge with no outstanding
+  review comments. I’ll record the authorized self-approval as `bit-mis`, merge PR
+  #13, and verify `main`.'
+access: inspected

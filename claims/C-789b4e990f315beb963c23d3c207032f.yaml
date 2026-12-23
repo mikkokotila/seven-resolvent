@@ -1,0 +1,31 @@
+id: C-789b4e990f315beb963c23d3c207032f
+class: derived_inference
+statement: At b=2 a solution is (12,20,-17,63,49). Dropping coprimality permits 3·3·5²=9²+12².
+uncertainty: medium
+evidence_ids:
+- E-a1d20c214bb656b5bcf808a6065b5472
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Boundary controls.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At b=2 a solution is (12,20,-17,63,49). Dropping coprimality permits 3·3·5²=9²+12².
+  provenance:
+    evidence_ids:
+    - E-a1d20c214bb656b5bcf808a6065b5472
+    source_ids:
+    - S-bb42de41d7765c37914358431966fe53
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

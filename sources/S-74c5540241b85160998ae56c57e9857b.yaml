@@ -1,0 +1,13 @@
+id: S-74c5540241b85160998ae56c57e9857b
+kind: reasoning
+title: Norm congruence without a second basis
+uri: null
+date: null
+locator: local-norm/precision.log and lean/NormBasis.lean
+excerpt: An integral element X can first be multiplied by a scalar prime to 3 to land
+  in the order O_K[T], using denominator cancellation at 1+a and replacing the remaining
+  denominator by its rational norm. For any integral Y,Z, twice the relative cubic
+  norm of Y+3Z can be interpolated from norms of Y, Y+Z, Y-Z and Z with all coefficients
+  of nonconstant contributions divisible by 3. This should control the second projection
+  without constructing a new integral basis.
+access: inspected

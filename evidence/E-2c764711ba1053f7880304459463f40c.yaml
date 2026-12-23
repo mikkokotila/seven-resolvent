@@ -1,0 +1,15 @@
+id: E-2c764711ba1053f7880304459463f40c
+kind: derivation
+summary: Lean accepted the finite field proof for p=3s+1 greater than 7. The moments
+  at i=s and i=1 imply A=−5 for A=a^s then p divides 21. This corrects the preliminary
+  5A+4 suggestion of local38. A unit pair modulo 7 and modulo 9 for a suffices for
+  binary cube solutions at every modulus via digit lifting and CRT, and Godel.coherent
+  proves compatibility.
+source_ids:
+- S-268b9ac3fb2d5ba69a4d271eab5416a6
+independent: false
+limitations:
+- Lean only at this stage. Sufficient condition only.
+premise_claim_ids: []
+claim_ids:
+- C-cb4cc5ee91ee5bc5aca2a2d9ceb13c68

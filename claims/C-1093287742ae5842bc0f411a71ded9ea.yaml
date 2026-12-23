@@ -1,0 +1,35 @@
+id: C-1093287742ae5842bc0f411a71ded9ea
+class: decision
+statement: Clarify the zero proof counts for the seven weighted benchmark equations,
+  Selmer and Fermat.
+uncertainty: medium
+evidence_ids:
+- E-24d1c6a34b605014a29a0dd0eb383bae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Same nine benchmark problems as moves 98–105
+    observed: {}
+  outcome:
+    name: User clarification
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Clarify the zero proof counts for the seven weighted benchmark equations,
+        Selmer and Fermat.
+  provenance:
+    evidence_ids:
+    - E-24d1c6a34b605014a29a0dd0eb383bae
+    source_ids:
+    - S-2948dbad80455f1cbfc2a4c336ee5bf6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current question
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

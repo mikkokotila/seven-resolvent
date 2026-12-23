@@ -1,0 +1,13 @@
+id: E-1c4cd00597145fb7ae20b23df794cb9e
+kind: statement
+summary: Keep Gödel as the heading, archive all four Canary batches from the new reviews
+  and the six exports. Seven integer goals remain open. No independence inference
+  and no automatic selector deployed.
+source_ids:
+- S-7897c65d94a4592ab1ac41a43349abc0
+independent: false
+limitations:
+- Future work only. Mixed exact reasoning remains available.
+premise_claim_ids: []
+claim_ids:
+- C-8623aaf3783d564b8f3419cb7dba78c8

@@ -1,0 +1,11 @@
+id: S-43e5d0ff71825a5e88f6bdaf8cac8e96
+kind: reasoning
+title: Domain obligations
+uri: null
+date: null
+locator: research/known_cubics/arguments.md
+excerpt: Preserving the actual chart and determining which operations descend to an
+  equivalence class are separate proof obligations. This matters when comparing field
+  points and integral points in the source audit. PR 41 head dd5eb94 records Manin,
+  scope boundaries and the prime conditions.
+access: inspected

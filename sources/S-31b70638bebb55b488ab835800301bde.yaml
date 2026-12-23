@@ -1,0 +1,126 @@
+id: S-31b70638bebb55b488ab835800301bde
+kind: conversation
+title: Adynatos research history · a56
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T21:52:56.127Z / a56
+excerpt: 'Assistant report a56
+
+  **0 of 7 proved impossible.** We did establish a stronger global criterion for Adynatos.
+
+
+  - Proved that every nonsquare integer \(T\geq0\) has a detectable obstruction at
+  a prime power dividing \(T^2\).
+
+  - Proved that infinitely many candidates survive every power of every prime through
+  343, plus every prime dividing the residual.
+
+  - Proved that an additional prime outside those sets eliminates each such candidate.
+
+
+  For **114**, we also completely eliminated \(z=-937\), using an obstruction at \(71^2\).
+
+
+  **The remaining gap** is proving that every admissible factorization encounters
+  such an obstruction.
+
+
+  Both [PR #33](https://github.com/Arithmology/Adynatos/pull/33) and [PR #34](https://github.com/Arithmology/Adynatos/pull/34)
+  are merged after authorized self-approval. All 145 tests passed. Lean and Nanoda
+  verified the proofs. Milfoil contains all 52 research admissions.
+
+
+  [Research report and proof evidence]
+
+  Earlier observations in this exchange
+
+  p382 · I’ll check the latest Adynatos work and the existing Milfoil thread, then
+  test a global argument against all seven and the known soluble controls.
+
+  p383 · [Booker and Sutherland](https://arxiv.org/pdf/2007.01209#page=8) show that
+  cubic reciprocity excludes some residue classes, but those restrictions still leave
+  candidates. I’ll use them as a benchmark and look for a constraint that depends
+  on the actual integer factors of a proposed solution.
+
+  p384 · I have a candidate for a stronger result on all seven. It would exclude arbitrarily
+  large choices of the smallest coordinate even when the remaining two cubes pass
+  every modulus simultaneously. I’m checking both halves in Lean. The local-solubility
+  proof is essential to showing this goes beyond the existing tests.
+
+  p385 · Lean now verifies the local part. For two cubes, a suitable solution modulo
+  7 and 9 guarantees solutions at every positive modulus. I’m combining that with
+  a bound on the actual integer pair sum, so each exclusion can be checked against
+  the very same locally soluble equation.
+
+  p386 · The first search found shifts for three targets. Adding tests modulo 13 and
+  5 produced candidates for the other four. Lean has checked the general argument.
+  I’m now testing whether the generated certificates cover every branch they claim
+  to cover.
+
+  p387 · All seven plans passed Lean and Nanoda. For each target, Adynatos proved
+  there are arbitrarily large fixed coordinates where every modular test can pass
+  together, yet no integer pair works. The same result holds for 3 and 6, which have
+  solutions elsewhere. I’m now testing explicit examples against the published cubic-reciprocity
+  restrictions.
+
+  p388 · I found a stronger example for each target. Each one passes the original
+  size bound and preserves specific residues across all moduli. Requiring the actual
+  integer pair sum then gives a contradiction modulo 11, 13 or 19. I’m checking the
+  full certificates and independently recomputing the cubic symbols.
+
+  p389 · The stricter seven examples passed Lean and Nanoda, and the independent symbol
+  check passed all 21 evaluations. All 143 regression tests also passed. I’ve found
+  a way to test the remaining gap directly by constructing arbitrarily large candidates
+  that survive the same fixed set of filters.
+
+  p390 · The coverage test found a real limit. For each eligible divisor fixed in
+  advance, Lean and Nanoda verified that arbitrarily large candidates survive the
+  sign, size, divisibility and registered residue checks. This leaves room to choose
+  the divisor *after* seeing the candidate. All seven equations remain open.
+
+  p391 · [PR #33](https://github.com/Arithmology/Adynatos/pull/33) is ready to merge.
+  I checked that both exports match the committed Lean files, that all 25 theorem
+  roots passed, and that both reports still mark the seven unrestricted equations
+  `UNKNOWN`. The cubic-symbol computation is separate from the formal proofs.
+
+  p392 · PR #33 is merged. I’ll now test whether choosing the divisor after seeing
+  the third cube can eliminate candidates that survived every fixed choice.
+
+  p393 · Lean checked the key step for arbitrary powers. On these factorizations,
+  every eligible divisor of the residual must already divide the same candidate sum.
+  I’m checking whether that sum also passes the full set of residue tests.
+
+  p394 · The search found suitable starting values for all seven and for 282, which
+  has a known solution. I’m testing a stronger claim now. Can one candidate sum survive
+  every power of every prime through 343, even though no integer pair realizes that
+  sum?
+
+  p395 · Lean checked the general lifting argument. The same candidate sum can pass
+  tests at arbitrarily high precision across a fixed set of primes. I’m now running
+  the proof exports for all seven and the control through Lean and Nanoda.
+
+  p396 · All nine new proof roots passed Lean and Nanoda. I’m now testing whether
+  every false candidate in these families has a detectable failure at a prime above
+  343 that doesn’t divide the residual.
+
+  p397 · I found a limitation in the examples. Their residuals have no nontrivial
+  divisor where cubing is bijective. I’ll make that explicit and test a broader condition
+  covering every prime that divides the residual, at every power.
+
+  p398 · Lean checked the stronger result. For these families, the same sum survives
+  every power of every prime dividing the residual and every prime through 343. A
+  different prime must expose the failure. I’m checking the full export and the boundary
+  cases now.
+
+  p399 · All 145 repository tests passed. I also found a small example for 114. With
+  \(z=-937\), only \(x+y=1\) is possible, and \(71^2\) rules it out. I’m adding that
+  example to the formal replay.
+
+  p400 · PR #34 is open and conflict-free. Lean and Nanoda passed all 13 new proof
+  roots, including the example for 114. Lean also rejected a deliberately wrong prime
+  and a corrupted lifting step. I’ll complete the authorized self-review and merge.
+
+  p401 · PR #34 is merged, and local main matches the tested commit. Both proof archives
+  replayed successfully. I’m checking the research record and the links to the evidence
+  before closing this run.'
+access: inspected

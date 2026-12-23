@@ -1,0 +1,10 @@
+id: S-179eb1b21e3b5f58ab1af7f255691838
+kind: reasoning
+title: Residue test
+uri: null
+date: null
+locator: global-cubics/pair, evalpair.py
+excerpt: For q=17 and 53 the two projected characters on any proposed solution would
+  both equal 1, hence there must be a prime divisor violating compatibility. At 71
+  the character sum is zero, so this route should abstain.
+access: inspected

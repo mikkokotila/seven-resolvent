@@ -1,0 +1,38 @@
+id: C-4eb23d274ea55198a01031d91526076e
+statement: Milfoil guidance at move 98 — Report six cases as supplied integral Hasse
+  failures and the seventh as an affine consequence of rational nonexistence. The
+  seventh still lacks evidence of local integral solubility in its chosen chart.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e2c94318a570532e98a638065fa6efd5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 98. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The Cassels–Guy case needs a separate label
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 98 — Report six cases as supplied integral Hasse
+        failures and the seventh as an affine consequence of rational nonexistence.
+        The seventh still lacks evidence of local integral solubility in its chosen
+        chart.
+  provenance:
+    evidence_ids:
+    - E-e2c94318a570532e98a638065fa6efd5
+    source_ids:
+    - S-e4f2fa2afafc5af4b4770ae7ce152af4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:84327399ceca3df6281b8bce8c31a7ed2a59db3293b49776b3c6d5d0649d537d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

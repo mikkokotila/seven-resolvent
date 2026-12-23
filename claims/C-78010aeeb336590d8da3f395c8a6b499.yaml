@@ -1,0 +1,56 @@
+id: C-78010aeeb336590d8da3f395c8a6b499
+class: derived_inference
+statement: For local cubic-symbol evaluation in Lyczak, Mitankin and Uppal (2026,
+  section 4), use the bilinear valuation/unit decomposition in completions of Q(ω),
+  with ω fixed primitive, uniformizer p at primes p≠3 and π=1−ω at 3, removing the
+  3-adic unit sign (a cube) before applying principal-unit formulas and summing under
+  corestriction, provided valid evaluation charts, valuations, residue or integer
+  expansion coefficients and any required norm data are already supplied.
+uncertainty: medium
+evidence_ids:
+- E-6aa8421dc8a55b1ba4b00fb483066d48
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For local cubic-symbol evaluation in Lyczak, Mitankin and Uppal (2026,
+        section 4), use the bilinear valuation/unit decomposition in completions of
+        Q(ω), with ω fixed primitive, uniformizer p at primes p≠3 and π=1−ω at 3,
+        removing the 3-adic unit sign (a cube) before applying principal-unit formulas
+        and summing under corestriction, provided valid evaluation charts, valuations,
+        residue or integer expansion coefficients and any required norm data are already
+        supplied.
+  provenance:
+    evidence_ids:
+    - E-6aa8421dc8a55b1ba4b00fb483066d48
+    source_ids:
+    - S-e02d4fca9ce653deae0f882164ac6f20
+    - S-294a5fee624358a9adb76118ece61a70
+    - S-ff6af32af37d5cabb30add2fec43fe39
+    - S-6f1f3a6d30b05c19878ca24a74d079e3
+    - S-bca2d56646af5d47a9f951b939b0aad7
+    - S-705439614884590a9e88b79d785d30c2
+    - S-491ad04c76035f0c859cfcf423a5e322
+    - S-6753899215c05895a2d24a9f12c67b69
+    - S-71c5e4b649665adb9bab0ff2dee525b3
+    - S-c00f63e641875c8b9d587f5f48c1e843
+    - S-ea3041396bd1562a82ddb31e05827e82
+    - S-29f56e890c855180aac4ffe210991c3f
+    - S-ef6385d28e935f59afff782d69575df7
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

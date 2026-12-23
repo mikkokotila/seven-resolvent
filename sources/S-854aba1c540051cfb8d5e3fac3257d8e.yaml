@@ -1,0 +1,21 @@
+id: S-854aba1c540051cfb8d5e3fac3257d8e
+kind: model
+title: The decisive obligation is simultaneous factor removal
+uri: null
+date: '2026-12-22'
+locator: sha256:9aa2fdbd0b4864f05d76215fe57d86dca3d500c1909da22efeb965fd6a44ad87
+excerpt: 'Prove that every excess norm admits a strictly smaller admissible multiplier
+  while preserving AB=ZD. The finite table of norm-p lifts alone leaves this decisive
+  implication open.
+
+  Gödel · Move 110, 2026-12-22. PR 41 at 730124b reportedly passed separate Nanoda
+  rechecking of 71904 declarations. Regression and depth six remain pending. The proposed
+  general cubic-order descent h110c is unproved. Prioritize simultaneous common-factor
+  removal preserving AB=ZD and strictly decreasing positive norm. The Selmer and Cassels–Guy
+  literature reports remain separate from implementation evidence. All four original
+  records and envelopes are retained in adynatos/evidence-110.md. All seven original
+  unweighted goals remain UNKNOWN.
+
+  The proposed descent succeeds only if every excess-norm case admits a smaller multiplier
+  satisfying the same integral relation.'
+access: inspected

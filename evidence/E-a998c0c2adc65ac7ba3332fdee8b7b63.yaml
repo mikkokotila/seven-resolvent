@@ -1,0 +1,12 @@
+id: E-a998c0c2adc65ac7ba3332fdee8b7b63
+kind: statement
+summary: TwoPhaseLocking and LastZero were candidate Petri-net benchmark systems.
+source_ids:
+- S-a0f42e25219e5bf8aa6402ae49c3404e
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-31ca1887ac2750a6badf98b62e734adb

@@ -1,0 +1,10 @@
+id: S-5d8435e2570f57189dc8f71bab8eda76
+kind: reasoning
+title: Substitution compilation
+uri: null
+date: null
+locator: transfer/CheckPair.lean and engine/paired_forms.py
+excerpt: Lean accepted the generated three new substitutions in scratch after changing
+  the cast lemma and variable rendering. A full automatic run is in progress. Existing
+  Nietslov records inspected contained no matching instance.
+access: inspected

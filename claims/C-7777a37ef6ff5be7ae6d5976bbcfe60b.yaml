@@ -1,0 +1,46 @@
+id: C-7777a37ef6ff5be7ae6d5976bbcfe60b
+class: derived_inference
+statement: Three initial numerical candidates were rejected merely by parity. Replaced
+  these with a stricter search requiring N coprime to all primes 2 modulo 3 below
+  50. Across the new seven signed examples a direct computation in each residue field
+  gave all three cubic character exponents zero. With x≡0 and y≡−z mod D instead of
+  the earlier special z, all seven also satisfy s≡N mod 6, d|N, and the original height
+  test. Final exact sums fail at q=13,7,13,11,13,19,19 respectively in target order.
+uncertainty: medium
+evidence_ids:
+- E-e519d4c42f815c9fb47ebad0e001a131
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Numerical comparison to Booker–Sutherland Definition 3.1; direct modular power
+        checks in split and inert cases. First edition before and after the parity
+        check distinct.
+    observed: {}
+  outcome:
+    name: Concrete tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Three initial numerical candidates were rejected merely by parity. Replaced
+        these with a stricter search requiring N coprime to all primes 2 modulo 3
+        below 50. Across the new seven signed examples a direct computation in each
+        residue field gave all three cubic character exponents zero. With x≡0 and
+        y≡−z mod D instead of the earlier special z, all seven also satisfy s≡N mod
+        6, d|N, and the original height test. Final exact sums fail at q=13,7,13,11,13,19,19
+        respectively in target order.
+  provenance:
+    evidence_ids:
+    - E-e519d4c42f815c9fb47ebad0e001a131
+    source_ids:
+    - S-d765ddb0c10a50fd8bc369829f541699
+    derivation:
+      kind: calculated
+      method: Independent Python symbol check on seven fixed rows
+      inputs:
+      - research/offsets/examples.py and check_symbols.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,34 @@
+id: C-86232785291d578bae290027e83cff06
+statement: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+2*t*y=t^2+1 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-37c9ad9c41bf55c8aa76bc013c9ee652
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_irrational
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, 0<t → y^2+2*t*y=t^2+1 → False'
+  provenance:
+    evidence_ids:
+    - E-37c9ad9c41bf55c8aa76bc013c9ee652
+    source_ids:
+    - S-7793f2e48e565ca49f09a226e412c24a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1c057753221ebb127d58cd4bdb18df82d86a0dbaf5190e9424cf5fd50194e05e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-1b19e79c4fda5eb7ac81744c11a419ac
+class: decision
+statement: Develop general machinery for the nine missed impossible cubics while retaining
+  exact domain and Lean and Nanoda proof checking.
+uncertainty: medium
+evidence_ids:
+- E-e97d25c1dcc457fda43dea1bca5009d3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The same nine misses at a30b1a8
+    observed: {}
+  outcome:
+    name: User goal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Develop general machinery for the nine missed impossible cubics while
+        retaining exact domain and Lean and Nanoda proof checking.
+  provenance:
+    evidence_ids:
+    - E-e97d25c1dcc457fda43dea1bca5009d3
+    source_ids:
+    - S-df0e0bd87fbd59f98b99958129f8fe1c
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current question
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-f0e1a357dc195f0291a39bfec2dcd96e
+statement: 'Adynatos recorded PROVED for (∀ a b c : ℤ, (-1) + (-13)*a^3 + (-39)*a^2*b
+  + (-39)*a^2*c + (-39)*a*b^2 + (-65)*a*b*c + (-39)*a*c^2… [full statement in long-statement
+  artifact, SHA-256 293cb210a5f31458b8d3431be002ac3899b5a91313c328a0d7a9a35c219d8f2a]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-faa8954cd04655a790bf2864b3e81bd3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for reduce_chain
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for (∀ a b c : ℤ, (-1) + (-13)*a^3 + (-39)*a^2*b
+        + (-39)*a^2*c + (-39)*a*b^2 + (-65)*a*b*c + (-39)*a*c^2… [full statement in
+        long-statement artifact, SHA-256 293cb210a5f31458b8d3431be002ac3899b5a91313c328a0d7a9a35c219d8f2a]'
+  provenance:
+    evidence_ids:
+    - E-faa8954cd04655a790bf2864b3e81bd3
+    source_ids:
+    - S-de422bbc554c53d8bb7efbfa04976828
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 293cb210a5f31458b8d3431be002ac3899b5a91313c328a0d7a9a35c219d8f2a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

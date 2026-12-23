@@ -1,0 +1,21 @@
+id: E-37de4d9dbf1d50beb67a7f142577a403
+kind: external
+summary: In Q_3(ω), with ω a fixed primitive cube root and π=1−ω, Lyczak, Mitankin
+  and Uppal (2026, equation 4.6) compute the cubic-symbol index of principal units
+  u_b=1+b1*π+b2*π^2+… and u_c=1+c1*π+c2*π^2+… of Z_3[ω], with integer coefficients
+  b_i,c_i in consistent π-adic expansions, as b1*c1*(b1−c1)−b1*c2+b2*c1 (mod 3), where
+  index i denotes invariant i/3 in Q/Z.
+source_ids:
+- S-bca2d56646af5d47a9f951b939b0aad7
+- S-705439614884590a9e88b79d785d30c2
+- S-71c5e4b649665adb9bab0ff2dee525b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the principal-unit
+  formula (4.6). This evidence reuses the mathematical source family LMU2026 represented
+  by E22, EL14 and EL18; it is not an independently observed or independently acquired
+  confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-3cc42c8af031540385442d8a0d697bd2

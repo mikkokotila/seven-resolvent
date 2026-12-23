@@ -1,0 +1,38 @@
+id: C-ca846a4e9c21555aa3669293346b38ee
+statement: 'Adynatos recorded PROVED for ∀ l : List ℕ, l.Nodup → ¬ l.reverse.Nodup
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-60757b0c6364533cbeaf8ed8d9fa1ee2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for list_reverse
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ l : List ℕ, l.Nodup → ¬ l.reverse.Nodup
+        → False'
+  provenance:
+    evidence_ids:
+    - E-60757b0c6364533cbeaf8ed8d9fa1ee2
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c27050e2fda748b7638d9836ffe9848c35a60f7b7a11a974189f255d1e5fbde6
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

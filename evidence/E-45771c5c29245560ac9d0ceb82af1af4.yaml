@@ -1,0 +1,15 @@
+id: E-45771c5c29245560ac9d0ceb82af1af4
+kind: assumption
+summary: Use the old simultaneous congruence witnesses to construct a single compatible
+  system of answers at every positive modulus. Prove by induction no finite derivation
+  using only pointwise checks, reduction compatibility and truth-preserving rules
+  on such families can derive false.
+source_ids:
+- S-1f709233fae25bc0b21398d6e1309091
+independent: false
+limitations:
+- The witnesses can depend on the modulus and need not come from one ordinary integer
+  tuple. Compatibility alone is not a new exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-daac941a671152ef895d1c9528cbffa8

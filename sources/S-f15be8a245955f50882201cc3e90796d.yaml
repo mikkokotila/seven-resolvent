@@ -1,0 +1,22 @@
+id: S-f15be8a245955f50882201cc3e90796d
+kind: model
+title: Gödel · C10 limits inference from the integer chart
+uri: null
+date: '2026-12-22'
+locator: sha256:857afcf221ab0251d65b277626e959fd8608f67692b7f1ae7f0227d9837bbef6
+excerpt: 'C10 is decisive. An integral chart exclusion leaves rational coordinates
+  with denominators and points at infinity uncovered. The reported projective exclusion
+  does imply the benchmark’s integer exclusion.
+
+  Gödel · Move 103, 2026-12-22. Canary RUN-97f5dbd944a64acfb9e9784ebadb4633 reports
+  C1–C10 on the Cassels–Guy surface. C10 limits reverse inference from integral affine
+  exclusion to projective rational exclusion. C4, C8 and C9 support the forward exclusion,
+  with simultaneous negation relating the chart to the frozen +12 benchmark. Move
+  101 supplies separate modular validation. Move 102''s depth-six comparison and historical
+  checksum audit remain pending. All seven original denominator-one goals remain UNKNOWN.
+  Provenance and envelopes are retained by reference in adynatos/evidence-103.md.
+
+  Possible forms of a hypothetical projective rational witness under C6–C10. An integral
+  chart check covers only one branch. C4 reports exclusion of the entire projective
+  domain.'
+access: inspected

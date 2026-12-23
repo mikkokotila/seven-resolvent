@@ -1,0 +1,17 @@
+id: E-8c5515b8e40653bba4b690f232193bae
+kind: external
+summary: The graph-width theorem excludes width at most k whenever k<e(G), providing
+  the obstruction to which the game characterization is applied.
+source_ids:
+- S-770c08068b3851fda405a214dcba2601
+- S-2958d374e3c251bba156d924e5d42e07
+- S-b5b86ab7ff925b56a3bb5cdc5764191e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-BW’s Theorem 4.4 supplies
+  the no-width-k premise of C16→C17 under k<e(G). This is an application of the E16
+  theorem, not independent evidence for C17.'
+premise_claim_ids:
+- C-c0a0ce3e4bb5520e8fa34bcde54596f9
+claim_ids: []

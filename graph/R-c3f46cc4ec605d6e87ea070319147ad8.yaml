@@ -1,0 +1,11 @@
+id: R-c3f46cc4ec605d6e87ea070319147ad8
+from: C-bb3f3db1d0195f60b68ec750d6110817
+to: C-1aa2665c81bd5eceaa5a944f25440691
+type: dependency
+spec: structural:strong:outward
+reason: The equivalent factorial inverse limit makes an infinite root branch determine
+  every positive-modulus coordinate.
+uncertainty: medium
+evidence_ids:
+- E-f26e0f28273e53efb2dd455da9821efc
+state: active

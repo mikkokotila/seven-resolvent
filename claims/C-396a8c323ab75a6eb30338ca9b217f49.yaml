@@ -1,0 +1,35 @@
+id: C-396a8c323ab75a6eb30338ca9b217f49
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b c d k : ℤ, 0<a → 0<b → 0<c → 0<d
+  → 4≤k → a^2+b^2+c^2+d^2=k*a*b*c*d → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4835c773dbf75cef9e8958ea393fd4ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_four
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b c d k : ℤ, 0<a → 0<b → 0<c → 0<d
+        → 4≤k → a^2+b^2+c^2+d^2=k*a*b*c*d → False)'
+  provenance:
+    evidence_ids:
+    - E-4835c773dbf75cef9e8958ea393fd4ed
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - efdc079a4b96f4b727a2103c5a21e9be22d47698ba17aa76163039af06496c35
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

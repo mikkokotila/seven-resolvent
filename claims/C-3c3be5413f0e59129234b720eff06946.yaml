@@ -1,0 +1,38 @@
+id: C-3c3be5413f0e59129234b720eff06946
+class: decision
+statement: Discover change of coordinates, root obstruction, factor table, unit and
+  reduction box from the reified polynomial. Test a new cubic order and changed multipliers,
+  preserve the zero boundary.
+uncertainty: medium
+evidence_ids:
+- E-4347142515b152f28be4229f0e516e20
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Generate universal certificates independently of benchmark labels.
+    observed: {}
+  outcome:
+    name: Next test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Discover change of coordinates, root obstruction, factor table, unit and
+        reduction box from the reified polynomial. Test a new cubic order and changed
+        multipliers, preserve the zero boundary.
+  provenance:
+    evidence_ids:
+    - E-4347142515b152f28be4229f0e516e20
+    source_ids:
+    - S-177ea0b886575437a40deef61b416bf4
+    derivation:
+      kind: calculated
+      method: Enumerate small unit and prime certificates and have both kernels check
+        the original proposition.
+      inputs:
+      - global-cubics/pure.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

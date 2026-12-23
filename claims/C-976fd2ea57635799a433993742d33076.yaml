@@ -1,0 +1,35 @@
+id: C-976fd2ea57635799a433993742d33076
+statement: Adynatos recorded IMPOSSIBLE for PolyExcluded [1] [1, 1, 1] 1
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ea7097bcfa6a55b793a44ef177f9f5f6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for quadratic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded IMPOSSIBLE for PolyExcluded [1] [1, 1, 1] 1
+  provenance:
+    evidence_ids:
+    - E-ea7097bcfa6a55b793a44ef177f9f5f6
+    source_ids:
+    - S-c4976212484254449be70a74633dbd95
+    - S-b93c7cf84d865c41869790762f907f83
+    - S-ddb3899f08705227866d3204feab0b2c
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fc0d15c450a98369b843a85fbac45d1470b2885f071c23cee972f8649debd3de
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

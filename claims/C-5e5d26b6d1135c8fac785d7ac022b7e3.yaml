@@ -1,0 +1,37 @@
+id: C-5e5d26b6d1135c8fac785d7ac022b7e3
+statement: Adynatos recorded PROVED for (((-20606):ℤ)^3+(20605)^3+(1084)^3=813 ∧ Adynatos.ExactPartition.Eqn
+  (⟨[-813,0,0,1],fun _ _ => 3,fun… [full statement in long-statement artifact, SHA-256
+  b18d590a80a0bba0aeae9ed735637872700c3a228442fbd9ec306c948a902411]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1b3e8ca9665058e889233bdecc9008c7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-20606):ℤ)^3+(20605)^3+(1084)^3=813 ∧
+        Adynatos.ExactPartition.Eqn (⟨[-813,0,0,1],fun _ _ => 3,fun… [full statement
+        in long-statement artifact, SHA-256 b18d590a80a0bba0aeae9ed735637872700c3a228442fbd9ec306c948a902411]
+  provenance:
+    evidence_ids:
+    - E-1b3e8ca9665058e889233bdecc9008c7
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - b18d590a80a0bba0aeae9ed735637872700c3a228442fbd9ec306c948a902411
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

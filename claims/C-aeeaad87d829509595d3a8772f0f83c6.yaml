@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-07f3b89b77f75e708d8c020be7a4c76f
+id: C-aeeaad87d829509595d3a8772f0f83c6
+statement: The frozen engine discovers a reduction from the unfamiliar cubic and uses
+  it in an exhaustive, independently checked source refutation.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#explanation.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The frozen engine discovers a reduction from the unfamiliar cubic and
+        uses it in an exhaustive, independently checked source refutation.
+  provenance:
+    evidence_ids:
+    - E-07f3b89b77f75e708d8c020be7a4c76f
+    source_ids:
+    - S-780d031cc53656b7ab4dbddaf4cc954a
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#explanation.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

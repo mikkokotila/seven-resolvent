@@ -1,0 +1,10 @@
+id: Q-5f6d2dcf64645cd8b84f8d7c0d446578
+question: What failure would still falsely transfer a fixed-prime test to a global
+  claim?
+claim_ids:
+- C-c6ef93c36144538288f160d99d13922b
+- C-9f430c2dbf5054bda5fabe72020bb45f
+- C-1efdbcd4ae80517da7d007f15216e259
+- C-001d345555d95fdc8252120481dd486d
+- C-de690d76614956df8d78c75087638646
+state: open

@@ -1,0 +1,13 @@
+id: E-2cd5bd88f2ef5f7dabbabcac72741070
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","affine_curve","PROVED","AdynatosClaim_affine_curve"],["audit174","affine_curve","PROVED","AdynatosClaim_affine_curve"],["audit175","affine_curve","PROVED","AdynatosClaim_affine_curve"]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-815e0cba4f8753398951af31c115606f
+- S-4f1332dc3df2552cbe96006f807be4c2
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-03b915955a3c5929a227c49da6f587d0

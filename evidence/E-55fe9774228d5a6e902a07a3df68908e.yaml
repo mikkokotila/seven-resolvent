@@ -1,0 +1,14 @@
+id: E-55fe9774228d5a6e902a07a3df68908e
+kind: statement
+summary: Test the quantifier reversal with existing unbounded coprime splits DQ where
+  all prime factors of Q are 1 modulo 3. Prove every divisor r of DQ permitting all
+  cube roots divides D, and test fixed-sum residues in the same family.
+source_ids:
+- S-2ba18b6737a057da936c98e845924c88
+independent: false
+limitations:
+- The old splits fail exact squareness. The goal is to test sufficiency of this method
+  alone.
+premise_claim_ids: []
+claim_ids:
+- C-4c8571c96f485bb28b0940fa6f58cdff

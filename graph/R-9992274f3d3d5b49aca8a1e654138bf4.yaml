@@ -1,0 +1,11 @@
+id: R-9992274f3d3d5b49aca8a1e654138bf4
+from: C-39ae7e1b8de651febd876f59f32c819d
+to: C-9ef78ab9714e5259b1e4b7cae9c20ec9
+type: dependency
+spec: structural:strong:outward
+reason: The local computations in Lemmas 5.6 and 5.7 evaluate the equal-coefficient
+  cyclic class defined at the start of section 5.
+uncertainty: medium
+evidence_ids:
+- E-067314a27ca450ec892e66456af704f9
+state: active

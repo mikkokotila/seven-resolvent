@@ -1,0 +1,11 @@
+id: S-10ee48ddb933531088715a9419a3d42d
+kind: reasoning
+title: SignedCubes.ScaleTrial.family_k
+uri: null
+date: null
+locator: work/ScaleSearch/trial2/audit.json, 5077 declarations
+excerpt: 'For each of 114,390,627,633,732,921,975 Lean and Nanoda verified Trial:
+  the generated X,Y,Z,D satisfy the cubic identity for every integer t, D never divides
+  X, and reduced denominators avoid every fixed finite set of primes at arbitrarily
+  large heights.'
+access: inspected

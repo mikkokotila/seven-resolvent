@@ -1,0 +1,13 @@
+id: E-c10ca21a853f51a3bfd1c4230e478cf5
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-56d1043a6d985353b8b5a8e8e3a5fb4b
+source_ids:
+- S-b225d46d9b2053d6861cda4220306331
+summary: The same discovery rules produce additional checked closures on structurally
+  unfamiliar families, with generated reductions present in the source proofs.
+claim_ids:
+- C-75ebb1d910e850bf815b45789b1dd865

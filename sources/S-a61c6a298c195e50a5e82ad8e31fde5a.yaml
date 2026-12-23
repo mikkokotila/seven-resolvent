@@ -1,0 +1,10 @@
+id: S-a61c6a298c195e50a5e82ad8e31fde5a
+kind: reasoning
+title: Character verification
+uri: null
+date: null
+locator: cassels/{Product,CharacterLaws,SurfaceUnits}.lean
+excerpt: Development Lean accepts both character laws, reducing the mod 9 product
+  to normalization by units and 9^4 digit cases. The unit orbit proof applies on the
+  full infinite norm ±1 sets using the positive units (5,4,3) and (109,60,33).
+access: inspected

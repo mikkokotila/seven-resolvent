@@ -1,0 +1,29 @@
+id: E-81aabcace8aa5eddba317e7b802f73df
+kind: external
+summary: For each integer m>=1, C02 identifies the integral-norm domain with O_L,
+  and C06 gives a well-defined norm residue on O_L/p_K^m O_L. Thus containment of
+  the entire finite norm image in S is necessary and sufficient for the stated all-elements
+  assertion. No smaller or sampled set of coordinate classes is substituted for the
+  full quotient.
+source_ids:
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+- S-48230045b41e5aceacff18b41ec0e3db
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is a marked mathematical
+  deduction using C02, C06. The cited theoretical reports are reused for those premises
+  and in the associated link-evidence records; they do not supply independent replications
+  of this derived proposition. Multiple reports here supply complementary algebraic
+  prerequisites or context. Their explicit shared classical ancestry precludes treating
+  the source count alone as independent support.'
+premise_claim_ids:
+- C-bc4c8286b93c5379b03009659974a32b
+- C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+claim_ids:
+- C-f11f777fb10d5e7dbbea44f562d29f32

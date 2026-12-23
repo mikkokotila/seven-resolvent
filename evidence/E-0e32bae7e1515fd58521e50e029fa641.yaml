@@ -1,0 +1,12 @@
+id: E-0e32bae7e1515fd58521e50e029fa641
+kind: external
+summary: 'feat: certify fixed-sum obstructions outside residual prime factors (#34)'
+source_ids:
+- S-8c5be404433b5792a07ac38fc70fdb19
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-dbab71fe1f5059ca92bbd5a9e7f6a50b

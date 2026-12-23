@@ -1,0 +1,10 @@
+id: Q-6565be94d5bd594482c86502156ad2c7
+question: What are the remaining proof risks if we work in the full ring and use the
+  ideal index bound?
+claim_ids:
+- C-5192a08d490c53289d9232056c6b237f
+- C-f811b2762f995c25b7b551158e54e7bd
+- C-c6d3ba28b089528bb98b61a8e72c6d02
+- C-e31b40e37af15c2083b9acdc636567ce
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

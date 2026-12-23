@@ -1,0 +1,20 @@
+id: E-eb1abf268af95d8c8472e75657deb205
+kind: external
+summary: These are the positive-semiring and finiteness hypotheses; modular tuple
+  labels do not change the coefficient semiring.
+source_ids:
+- S-bce65b37e71c546293e3feec50018cf8
+- S-6b4056329d465dfc8a9c279168e09ead
+- S-f1fe5b16de095ebeaae5dfc46f196968
+- S-b6e0ed65a4c5533ea259f11798eb132f
+- S-b7623973ea62552b9183a584c2c4643f
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-389cd5583a115a0086ab627e1221d99f

@@ -1,0 +1,9 @@
+id: S-1009d12e99015140b32c236cf19fc50a
+kind: reasoning
+title: Retest · 921
+uri: https://github.com/Arithmology/Adynatos/tree/e9b51d448f5186fa89c468f1128411a0f82896a8/pilots/three_cubes/original
+date: '2026-12-23'
+locator: seven-e9b51d4/core{3,6}/audit.json and signed/results.json / 921
+excerpt: cube_921, product_921, branch_k921_0, branch_k921_1, pos921, neg921 had zero
+  exclusions in the retest.
+access: inspected

@@ -1,0 +1,41 @@
+id: C-8dead62a664954fb95f4a123a375a828
+class: observed_fact
+statement: Lyczak, Mitankin and Uppal (2026, section 6) prove everywhere integral
+  local solubility for a*u1^3+a*u2^3−2*b*u3^3=b when a,b are positive coprime integers,
+  a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5 (mod 6).
+uncertainty: medium
+evidence_ids:
+- E-db92e50817df5116887aeeab4acdfae4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lyczak, Mitankin and Uppal (2026, section 6) prove everywhere integral
+        local solubility for a*u1^3+a*u2^3−2*b*u3^3=b when a,b are positive coprime
+        integers, a≡17 (mod 18), b≡11 (mod 18), and every prime dividing a*b is 5
+        (mod 6).
+  provenance:
+    evidence_ids:
+    - E-db92e50817df5116887aeeab4acdfae4
+    source_ids:
+    - S-2a3fea85a446566099f1c4d6b0c8bcf0
+    - S-af7ada23a962523a915e5c7e1a2b0804
+    - S-dbc937a6291454f2a464c6515537f13b
+    - S-40b43655052f57c7a72ed2206bf1295e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

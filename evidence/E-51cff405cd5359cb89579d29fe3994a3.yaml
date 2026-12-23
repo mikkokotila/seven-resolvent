@@ -1,0 +1,13 @@
+id: E-51cff405cd5359cb89579d29fe3994a3
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-b44265d457d0540e82ae29008bb8ae72
+source_ids:
+- S-82d2077eb5435e4da6b1a46f2149228e
+summary: Successful proofs use previously catalogued reductions on familiar families,
+  and the concealed unrelated cases yield no new checked transport beyond the baseline.
+claim_ids:
+- C-04b943cd027a5b05a606d6424c7f695d

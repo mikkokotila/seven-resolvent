@@ -1,0 +1,21 @@
+id: S-0c7df468d95657b8953d4fcd3e1b3579
+kind: model
+title: Gödel · The fixed sum still needs a modular witness
+uri: null
+date: '2026-12-21'
+locator: sha256:281f85878365503f153af846ed13b36cb4cb113cf42f653d7251c1afb6c1d8d3
+excerpt: 'The divisor argument supplies one candidate signed sum for every eligible
+  r. Survival still requires that same sum to pass the registered residue tests on
+  an unbounded subfamily.
+
+  Gödel · Move 47, 2026-12-21. PR 33 reportedly merged at 481d2f0dd206dcdf917c1e137123c077cfe43410
+  with the tested tree and 143 completed tests. No remote CI. Decision d47 proposes
+  using the unbounded coprime splits from SquareFamilies.lean against adaptive cube-permutation
+  divisors. Divisor containment has an elementary proof outline. Joint fixed-sum residue
+  survival modulo M=5135130 on an unbounded subfamily remains unverified. The old
+  splits reportedly fail exact squareness. All seven original targets remain UNKNOWN.
+  Both scoped records and their original envelopes are referenced in adynatos/evidence-47.md.
+
+  The proposed quantifier reversal requires one coordinate and one signed sum satisfying
+  every applicable condition together. The final two obligations remain open.'
+access: inspected

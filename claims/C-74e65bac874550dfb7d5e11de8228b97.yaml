@@ -1,0 +1,39 @@
+id: C-74e65bac874550dfb7d5e11de8228b97
+class: derived_inference
+statement: The candidate map is sufficient only if all solution progressions, both
+  polynomial Bézout identities, the exact scaled norm difference and finite character
+  conflict are checked. Denying a represented branch by omitting its residue must
+  cause the checker to fail.
+uncertainty: medium
+evidence_ids:
+- E-6296fbeb86175cc4a830bf7943c7f7cb
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - General admission gates
+    observed: {}
+  outcome:
+    name: Certificate tests
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The candidate map is sufficient only if all solution progressions, both
+        polynomial Bézout identities, the exact scaled norm difference and finite
+        character conflict are checked. Denying a represented branch by omitting its
+        residue must cause the checker to fail.
+  provenance:
+    evidence_ids:
+    - E-6296fbeb86175cc4a830bf7943c7f7cb
+    source_ids:
+    - S-03d49259eb20590da69368e860e1c78e
+    derivation:
+      kind: calculated
+      method: Relate the generator to the quantified implication
+      inputs:
+      - engine/paired_forms.py and lean/PairLaw.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

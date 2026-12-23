@@ -1,0 +1,39 @@
+id: C-1a5df8f2dea95c248f819262572bc847
+statement: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField K]\
+  \ [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F] [Algebra\
+  \ L F] (E : Check.Principal.Tower K L F), Check.Principal.Linked E → ∀ x y z : ℤ,\
+  \ 125*x^3+265*y^3+212*z^3=2 → False"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-36412ca2fe8b5400bbc13334143735fa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for primeBTowerReduction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField\
+        \ K] [Field L] [NumberField L]\n    [Field F] [NumberField F] [Algebra K F]\
+        \ [Algebra L F] (E : Check.Principal.Tower K L F), Check.Principal.Linked\
+        \ E → ∀ x y z : ℤ, 125*x^3+265*y^3+212*z^3=2 → False"
+  provenance:
+    evidence_ids:
+    - E-36412ca2fe8b5400bbc13334143735fa
+    source_ids:
+    - S-c8f67fab1efc5d159d7a2d1a1deab47a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 93045192249a27486a0d2c905a0ab1c33b42134b45bed07efb10d3e06cfb33a8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

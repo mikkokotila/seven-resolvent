@@ -1,0 +1,11 @@
+id: E-e2b8d66c335d5a0dbc51f953d397d6e0
+kind: statement
+summary: Which invariant best certifies that a proposed enlarged lattice is integral?
+source_ids:
+- S-a96430dd5638532cbb432f010afafc64
+independent: false
+limitations:
+- Historical response to move 156. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-e986edce6ef6556c97f1265b3c71b776

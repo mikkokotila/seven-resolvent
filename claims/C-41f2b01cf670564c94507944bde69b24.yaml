@@ -1,0 +1,35 @@
+id: C-41f2b01cf670564c94507944bde69b24
+class: derived_inference
+statement: The full projection package for each pair is equivalent to s dividing z^3-k
+  at all seven targets, formally validating limit13.
+uncertainty: medium
+evidence_ids:
+- E-332b3a5d53c950609e01680a1847e638
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Includes divisibility and inequalities together for all shifts and scales.
+    observed: {}
+  outcome:
+    name: SignedCubes.ProjectionTrial.trial
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The full projection package for each pair is equivalent to s dividing
+        z^3-k at all seven targets, formally validating limit13.
+  provenance:
+    evidence_ids:
+    - E-332b3a5d53c950609e01680a1847e638
+    source_ids:
+    - S-313ecfbdee185c0db73c721d59f17aea
+    derivation:
+      kind: calculated
+      method: Both checkers verified original at m=0 and n=g=1
+      inputs:
+      - work/ScaleSearch/proj2/ProjectionTrial.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

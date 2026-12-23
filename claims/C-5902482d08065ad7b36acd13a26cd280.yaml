@@ -1,0 +1,40 @@
+id: C-5902482d08065ad7b36acd13a26cd280
+class: derived_inference
+statement: Keating’s acquired manuscript (indexed publication 2018), Proposition 1.1
+  proof, p. 2, represents the relative norm N_L/K(x) as the determinant of multiplication
+  by x on L.
+uncertainty: medium
+evidence_ids:
+- E-395356f6a6625c208f3448deeacf1d38
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C05 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C05
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Keating’s acquired manuscript (indexed publication 2018), Proposition
+        1.1 proof, p. 2, represents the relative norm N_L/K(x) as the determinant
+        of multiplication by x on L.
+  provenance:
+    evidence_ids:
+    - E-395356f6a6625c208f3448deeacf1d38
+    source_ids:
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C05
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

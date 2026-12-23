@@ -1,0 +1,36 @@
+id: C-102be074ba0c5065aaf678e1fbb21b32
+class: derived_inference
+statement: We can seek the two independent norm-p generators via principal degree-one
+  ideals in smaller fields, plus adjustment of generators into the specified orders.
+uncertainty: medium
+evidence_ids:
+- E-21dc0b8773345c8d81d80bae65900f7b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Pure cubic orders with a verified global basis or finite-index order
+    observed: {}
+  outcome:
+    name: Generator goal
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We can seek the two independent norm-p generators via principal degree-one
+        ideals in smaller fields, plus adjustment of generators into the specified
+        orders.
+  provenance:
+    evidence_ids:
+    - E-21dc0b8773345c8d81d80bae65900f7b
+    source_ids:
+    - S-25d9efd881555a1b88171cc562a06c4e
+    derivation:
+      kind: calculated
+      method: Compare separate generator hypotheses with unit-square proof
+      inputs:
+      - Units.lean, compatibility.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-33bfdda0c649591ea0d798c7d41f8ca1
+class: derived_inference
+statement: Including the negative orientation of the second vector also produced a
+  candidate for 633.
+uncertainty: medium
+evidence_ids:
+- E-08629b3fb6c15095945d1ed3c7e44b25
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Same filter, 633, seed denominator 4.
+    observed: {}
+  outcome:
+    name: Orientation probe
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Including the negative orientation of the second vector also produced
+        a candidate for 633.
+  provenance:
+    evidence_ids:
+    - E-08629b3fb6c15095945d1ed3c7e44b25
+    source_ids:
+    - S-56029ca7c6e1599e812f1efda9572358
+    derivation:
+      kind: calculated
+      method: Endpoint floor and translated coefficient signs
+      inputs:
+      - work/ScaleSearch/test633.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

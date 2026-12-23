@@ -1,0 +1,33 @@
+id: C-355f8fc815955a57a5b3b647e0de356e
+statement: Adynatos recorded PROVED for Godel.Limit 627
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-468fe2aa1e4e5fe888d18cc50da8185f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Godel.Limit 627
+  provenance:
+    evidence_ids:
+    - E-468fe2aa1e4e5fe888d18cc50da8185f
+    source_ids:
+    - S-f8dd787786715456b7c287bce4f9a8d3
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 27aef975999f984f88e8c4a47db00563adb0b2b302b3bd5f0bd6ca9f114563e4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

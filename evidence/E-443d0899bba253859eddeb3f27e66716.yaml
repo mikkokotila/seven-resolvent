@@ -1,0 +1,14 @@
+id: E-443d0899bba253859eddeb3f27e66716
+kind: statement
+summary: Test moduli 2 through 9 with the identical parameter projection on controls
+  4,5 and all seven, exposing a universal family claim only on verified empty residue
+  cover. For open problems preserve the full original equation in both directions
+  of the residual equivalence.
+source_ids:
+- S-086bd05db2a25e73817f8a8b1ceebf0a
+independent: false
+limitations:
+- Never promote closure of one finite interval or empty search result.
+premise_claim_ids: []
+claim_ids:
+- C-e013aeef1854538a8458a6bb8c2b5396

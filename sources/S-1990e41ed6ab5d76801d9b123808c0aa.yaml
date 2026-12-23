@@ -1,0 +1,11 @@
+id: S-1990e41ed6ab5d76801d9b123808c0aa
+kind: conversation
+title: Current request
+uri: null
+date: null
+locator: User go after same divisor; git ba21798
+excerpt: Go after exact divisibility and squareness with the same solution-dependent
+  divisor. Keep the engine general and refutation-only. Compare newly exposed cases
+  beyond the seven. Build on ba21798 with the new divisor-cover rules. Canary review
+  started.
+access: inspected

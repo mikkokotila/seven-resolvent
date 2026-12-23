@@ -1,0 +1,16 @@
+id: E-52d4d154794e5d66a6a01f0e2969aa79
+kind: derivation
+summary: Final joint replay passed 25 theorem roots with 4564 exported declarations
+  and no disallowed axiom. Six complete examples, two infinite control families, seven
+  restricted equivalences and seven method limits, one restricted positive control
+  and two known control identities. The direct triangle CLI emitted UNKNOWN with one
+  probe and double-checked PROVED with 19 probes.
+source_ids:
+- S-ccbefb429b505c44874b1046e284832c
+independent: false
+limitations:
+- All seven unrestricted goals stay UNKNOWN. The six cases show transfer of the same
+  search, with mathematical reductions supplied.
+premise_claim_ids: []
+claim_ids:
+- C-6b7038c5a41c551da22ef60ecd83040a

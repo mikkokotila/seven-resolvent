@@ -1,0 +1,12 @@
+id: S-6daae348a131546f85dcff8ab53d1966
+kind: reasoning
+title: Adynatos release
+uri: https://github.com/Arithmology/Adynatos/pull/36
+date: null
+locator: refutation/test-summary.txt and PR 36
+excerpt: PR 36 merged to Arithmology/Adynatos as a1fe5642bc11f93290e25a5f6b2a70f2d3624e6d
+  after identified self-approval by bit-mis for mikkokotila. The primary local main
+  equals origin/main and the tested tree. All six rerun modules passed 48 tests. The
+  final per-test audit verified all 157 tests across 25 modules, zero skips. No GitHub
+  check runs or review threads.
+access: inspected

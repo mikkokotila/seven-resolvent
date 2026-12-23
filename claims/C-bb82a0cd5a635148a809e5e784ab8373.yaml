@@ -1,0 +1,37 @@
+id: C-bb82a0cd5a635148a809e5e784ab8373
+statement: Milfoil guidance at move 90 — Under the reported hypotheses, arbitrarily
+  large candidates survive on both sides with exact divisibility and modular squareness.
+  The candidate may change with the modulus list.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-2232037b97015f3281a138101cd5d4af
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 90. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Exact squareness remains open outside the window
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 90 — Under the reported hypotheses, arbitrarily
+        large candidates survive on both sides with exact divisibility and modular
+        squareness. The candidate may change with the modulus list.
+  provenance:
+    evidence_ids:
+    - E-2232037b97015f3281a138101cd5d4af
+    source_ids:
+    - S-473fb361d96251488f6be1f4455c9ea0
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:acac29537690b7c21a501bd0b9efecd3666c5952968f9981bf0772694495e0f2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

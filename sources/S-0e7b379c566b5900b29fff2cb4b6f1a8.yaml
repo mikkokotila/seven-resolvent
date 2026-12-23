@@ -1,0 +1,11 @@
+id: S-0e7b379c566b5900b29fff2cb4b6f1a8
+kind: reasoning
+title: Remote verification and test scope
+uri: https://github.com/Arithmology/Adynatos/pull/42
+date: null
+locator: global-cubics/ideals/pr41-confirmed.json and PR 42
+excerpt: PR 41 confirmed still merged on remote main at 16:29:55Z more than ten minutes
+  after merge. PR 42 open at 5470add. All prior 32 test modules remain byte unchanged
+  and their existing 200 passing test records were audited. New PR has a separate
+  test module.
+access: inspected

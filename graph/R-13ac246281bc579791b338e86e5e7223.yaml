@@ -1,0 +1,12 @@
+id: R-13ac246281bc579791b338e86e5e7223
+from: C-40716806cf365472b22aef8e3bba6561
+to: C-6e0d8e2271ec5192bd51c4f118851aab
+reason: The escape construction explains why conjunctions of fixed moduli cannot close
+  these seven goals.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-878ad468f61e580aac3204a14a33b7cc
+- E-a2e3af75f0d85b8ea7062aae54879937
+state: active

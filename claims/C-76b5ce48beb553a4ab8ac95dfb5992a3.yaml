@@ -1,0 +1,37 @@
+id: C-76b5ce48beb553a4ab8ac95dfb5992a3
+statement: Milfoil guidance at move 147 — The selected root must annihilate the actual
+  relative minimal polynomial. A simple root of a larger monic annihilator can fail
+  this requirement, as the exact check over 𝔽₂ demonstrates.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-57f78c1c158257c4b008d92a4fa21390
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 147. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: A simple root alone is insufficient
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 147 — The selected root must annihilate the actual
+        relative minimal polynomial. A simple root of a larger monic annihilator can
+        fail this requirement, as the exact check over 𝔽₂ demonstrates.
+  provenance:
+    evidence_ids:
+    - E-57f78c1c158257c4b008d92a4fa21390
+    source_ids:
+    - S-d7ed0ce8a01f5f528a8fb0e931ba89b9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:9419cb8c75de1c1817a25ad5e5fb6a1339bf6f8fc9cec2ab6f9c9c815e3f06db
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

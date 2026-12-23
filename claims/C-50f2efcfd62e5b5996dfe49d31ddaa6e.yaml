@@ -1,0 +1,37 @@
+id: C-50f2efcfd62e5b5996dfe49d31ddaa6e
+class: derived_inference
+statement: A secant of the two supplied points produces a third denominator coprime
+  to both originals for each target. Repeated secants and coordinate permutations
+  supplied 32 pairwise coprime denominators per target.
+uncertainty: medium
+evidence_ids:
+- E-234b6225df5b557787fd56f151a1e35c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Diagonal cubic in four homogeneous coordinates.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A secant of the two supplied points produces a third denominator coprime
+        to both originals for each target. Repeated secants and coordinate permutations
+        supplied 32 pairwise coprime denominators per target.
+  provenance:
+    evidence_ids:
+    - E-234b6225df5b557787fd56f151a1e35c
+    source_ids:
+    - S-7c19f0dcc5365b7d89f42d3e34f485ca
+    derivation:
+      kind: calculated
+      method: Integer substitution, normalization and gcd
+      inputs:
+      - checks/secants.py, seeds.json, points.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

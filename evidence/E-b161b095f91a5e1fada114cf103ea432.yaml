@@ -1,0 +1,13 @@
+id: E-b161b095f91a5e1fada114cf103ea432
+kind: external
+summary: 'feat: exclude coprime factorizations with forced divisors and square gaps
+  (#11)'
+source_ids:
+- S-4926a5d5c1a75c3ba4577f10ec8476b9
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-dd137e8f87f95c95a1d72afa6cb56b7d

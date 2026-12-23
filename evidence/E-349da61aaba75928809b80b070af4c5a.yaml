@@ -1,0 +1,11 @@
+id: E-349da61aaba75928809b80b070af4c5a
+kind: statement
+summary: Which scope distinction matters most when reporting the results?
+source_ids:
+- S-e8fefb817cd654a0b9f3667833931e59
+independent: false
+limitations:
+- Historical response to move 207. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b7e0392b37f05ee58ee2808e36972be5

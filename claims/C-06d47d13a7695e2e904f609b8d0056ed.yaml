@@ -1,0 +1,36 @@
+id: C-06d47d13a7695e2e904f609b8d0056ed
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 5*x*y*z=2*(x+y+z)-1 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-81b54921c91553f28227374bc37bea6c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 5*x*y*z=2*(x+y+z)-1 → False'
+  provenance:
+    evidence_ids:
+    - E-81b54921c91553f28227374bc37bea6c
+    source_ids:
+    - S-63cc7cd0f5cc552f829170885d6a0852
+    - S-edfe4bda05b85b4eb24a51fdbf592156
+    - S-9faf23fdb536552992b0e6eafc237dd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 3c316b785205ffbd9fbb88dd167a9f65547e4a6c86e8eedbcff39190878076a1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

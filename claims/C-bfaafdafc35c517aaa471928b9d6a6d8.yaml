@@ -1,0 +1,38 @@
+id: C-bfaafdafc35c517aaa471928b9d6a6d8
+class: derived_inference
+statement: The tuple (−1/2,1,1/2,−1/2) printed as a rational point for q=17 in Lyczak,
+  Mitankin and Uppal (2026, Remark 8.4) gives residual 4, rather than 0, in x0^3+2*x1^3+85*x2^3+68*x3^3=0.
+uncertainty: medium
+evidence_ids:
+- E-fd4413f156ec5f8cb35eb0d232afc83e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C14 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The tuple (−1/2,1,1/2,−1/2) printed as a rational point for q=17 in Lyczak,
+        Mitankin and Uppal (2026, Remark 8.4) gives residual 4, rather than 0, in
+        x0^3+2*x1^3+85*x2^3+68*x3^3=0.
+  provenance:
+    evidence_ids:
+    - E-fd4413f156ec5f8cb35eb0d232afc83e
+    source_ids:
+    - S-ed816e468eef52de94f4a4bd35c4826f
+    - S-3ef52320547e5903a0e66625e6bf5e6a
+    - S-384ce112633359e6996032f06415e85e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-59eb46a44beb55dcb3effdb7d1af20fd
+kind: reasoning
+title: Local norm release
+uri: null
+date: null
+locator: local-norm/final/audit.json, final.rechecked and t44.log, global-cubics/ideals/tc44.log,
+  GitHub PR 44
+excerpt: PR 44 merged as fc4d00e after explicit bit-mis self-approval. Two final exports
+  and replays checked 14 roots including 66874 declarations with no errors, six new
+  tests and three affected tests passed and 200 unchanged prior test logs are green.
+access: inspected

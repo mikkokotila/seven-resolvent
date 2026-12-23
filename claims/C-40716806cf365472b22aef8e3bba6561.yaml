@@ -1,0 +1,36 @@
+id: C-40716806cf365472b22aef8e3bba6561
+statement: Research report a17 · Finite conjunctions of fixed modular tests have surviving
+  triples for each of the seven targets.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-878ad468f61e580aac3204a14a33b7cc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a17
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a17 · Finite conjunctions of fixed modular tests have
+        surviving triples for each of the seven targets.
+  provenance:
+    evidence_ids:
+    - E-878ad468f61e580aac3204a14a33b7cc
+    source_ids:
+    - S-8b45864ef4e95a88adf30e48ffa2e289
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T19:24:44.422Z / a17
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

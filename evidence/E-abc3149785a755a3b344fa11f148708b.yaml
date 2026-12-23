@@ -1,0 +1,16 @@
+id: E-abc3149785a755a3b344fa11f148708b
+kind: derivation
+summary: Split a diagonal four-term polynomial into two binary forms. For each pure
+  order and orientation the coefficient ratio fixes a direction up to a rational cube.
+  Enumerate bounded coordinates for a multiplier of the necessary signed norm, retaining
+  denominators made integral by proved congruences. Seek a polynomial Bézout identity
+  for the first adjugate with integer coefficients.
+source_ids:
+- S-09d0ccf74a5f537299b295f280a954df
+independent: false
+limitations:
+- Finite search is a proposal only. The original signed equation and every condition
+  will be rechecked in Lean.
+premise_claim_ids: []
+claim_ids:
+- C-45ef06361bda584ab611f416fde7d9d4

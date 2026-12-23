@@ -1,0 +1,11 @@
+id: E-00f4494aa4a45139ad07579e7dfa125f
+kind: statement
+summary: Which negative controls best distinguish this test from individual triviality?
+source_ids:
+- S-5679c1ade1c95684a64997d82363daae
+independent: false
+limitations:
+- Historical response to move 179. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-fba3521005d0558b95866c7ed58f0726

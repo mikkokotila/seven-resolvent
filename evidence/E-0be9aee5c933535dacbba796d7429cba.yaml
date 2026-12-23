@@ -1,0 +1,38 @@
+id: E-0be9aee5c933535dacbba796d7429cba
+kind: external
+summary: Within the identified inspected sections, the established objects are the
+  two-field rational function, an attributed final idèle lemma, and a geometric divisor-norm
+  construction, compared with a separately constructed cyclic Brauer class. Those
+  positive source statements do not supply a verified definition of the proposed arithmetic
+  pair in this run. This does not claim that such definitions are absent from the
+  full papers or literature.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+- S-94b152a00f575e8aa6027f5358d95082
+- S-509dabc055bc59f7babe3697b3668702
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-5b1f71a4756c50e1849311cb26972157
+- S-1d1d6a134d3d560f95444162e7caf91e
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. This is retained claim-linked evidence
+  for C22b; its source fidelity is assessed separately in that claim check. This packet
+  combines the named mathematical investigations. Their different constructions are
+  addressable, but the inspected introductions and historical attributions show common
+  Cassels–Guy/CKS ancestry; the packet does not establish independent corroboration
+  of its endpoint or a new independently verified arithmetic character proof.'
+premise_claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+- C-8394edd05acc5a03979b1452debcae6e
+- C-738810cf756b5287be4cc231be965817
+- C-8d11930bc1885c86bcc32ffd8b3f9130
+claim_ids:
+- C-8f93cffc41b05b64b7fbe7845cd7a792

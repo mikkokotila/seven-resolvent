@@ -1,0 +1,38 @@
+id: C-73d286c147415f53b3b88f14fd2e385d
+class: hypothesis
+statement: A model for ordered representatives weakens to the plain cube congruences.
+  A compatible family of plain solutions comes from an integer solution exactly when
+  there is a single ordinary integer triple agreeing modulo every positive modulus.
+uncertainty: medium
+evidence_ids:
+- E-0f637a81702b565da87a1059ae29e0c3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Existence of a family with an integer lift, not that every family lifts.
+    observed: {}
+  outcome:
+    name: Scope control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A model for ordered representatives weakens to the plain cube congruences.
+        A compatible family of plain solutions comes from an integer solution exactly
+        when there is a single ordinary integer triple agreeing modulo every positive
+        modulus.
+  provenance:
+    evidence_ids:
+    - E-0f637a81702b565da87a1059ae29e0c3
+    source_ids:
+    - S-ffc566d027815e08b4122491c956b9c1
+    derivation:
+      kind: calculated
+      method: Congruences at every modulus force equality for fixed integers
+      inputs:
+      - Proposed godel/Scope.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

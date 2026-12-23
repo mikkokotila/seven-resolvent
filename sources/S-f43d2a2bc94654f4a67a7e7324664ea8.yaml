@@ -1,0 +1,11 @@
+id: S-f43d2a2bc94654f4a67a7e7324664ea8
+kind: reasoning
+title: Seven checked limits
+uri: null
+date: null
+locator: godel/Cases.lean and godel/evidence/obligations.json
+excerpt: All seven have compatible answers at every positive modulus simultaneously.
+  At m the chosen signed representative satisfies m<y<x<-z. Reduction from any positive
+  multiple preserves the residues of all three coordinates. No refutation of Godel.ordered
+  k is derivable in the specified calculus.
+access: inspected

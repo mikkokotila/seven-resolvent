@@ -1,0 +1,8 @@
+id: Q-c9e0bc09e52c5186b6dbe4e87393f54b
+question: Suggest one audit check against overstating what survives the window.
+claim_ids:
+- C-e2880e9567225b83a600fe482cbae83e
+- C-baef40b8e1ae5900a96ecd9645a1acb6
+- C-bb82a0cd5a635148a809e5e784ab8373
+- C-e57de0ed729355868f077e6eb8ca48f4
+state: open

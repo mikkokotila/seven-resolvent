@@ -1,0 +1,12 @@
+id: E-7b2f82c8808159628b4b7e70ee1c0fb1
+kind: statement
+summary: Is it correct to preserve all open engine verdicts while reporting this proof-method
+  failure?
+source_ids:
+- S-34059fcccc8b5f578a4bb728d6465d65
+independent: false
+limitations:
+- Historical response to move 134. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8bb741eb1dee5e1cb09e8127ec7930af

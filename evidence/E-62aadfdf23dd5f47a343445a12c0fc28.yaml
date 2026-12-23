@@ -1,0 +1,16 @@
+id: E-62aadfdf23dd5f47a343445a12c0fc28
+kind: external
+summary: Theorem 2’s direction from Duplicator survival to absence of a width-k refutation
+  is Lemma 3.
+source_ids:
+- S-49e88a8e976357dca9875c1004048f2d
+- S-fedcecfc15be5ec088ad4d82cabb5f46
+- S-a83cab5d7ec15dad9cc1d6abec4bc0b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Theorem 2 uses Lemma 3 for
+  the C04→C06 direction. This is a dependency within S-AD, reusing E04 and E06.'
+premise_claim_ids:
+- C-fb3e5acb4f0951e485a2fb2419c72a51
+claim_ids: []

@@ -1,0 +1,11 @@
+id: R-a73b49d8313059398adc46b2b8189bb8
+from: C-4849406de0115be48d42a5f0509ec3b4
+to: C-ad90b4a4a6805510b8b46852dd82c434
+type: dependency
+spec: structural:strong:outward
+reason: The source norm identities and cube neighbourhood put each of the six computed
+  residues into the same local norm coset.
+uncertainty: medium
+evidence_ids:
+- E-2ed7a84d79145e718a557d03305dd731
+state: active

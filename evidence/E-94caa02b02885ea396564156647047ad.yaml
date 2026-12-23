@@ -1,0 +1,14 @@
+id: E-94caa02b02885ea396564156647047ad
+kind: statement
+summary: Results by export, case, status and theorem · [["audit17","control_shift","UNKNOWN",null],["audit174","control_shift","UNKNOWN",null],["audit175","control_shift","UNKNOWN",null]]
+source_ids:
+- S-94f4d9714dc15dc6bb52ea3e0a845676
+- S-815e0cba4f8753398951af31c115606f
+- S-4f1332dc3df2552cbe96006f807be4c2
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-e0443e451a6f527491087278f8513a04

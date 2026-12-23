@@ -1,0 +1,12 @@
+id: E-35d8d09e83885549a61dcc969d689215
+kind: statement
+summary: Which claim here bears most directly on a checkable limit of a proof method?
+  Do not infer independence.
+source_ids:
+- S-30772304b0395b05b0e1ae0e77caf60b
+independent: false
+limitations:
+- Historical response to move 32. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-adeba636d6e958589564790bd0b069b8

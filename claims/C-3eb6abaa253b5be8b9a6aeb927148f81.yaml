@@ -1,0 +1,40 @@
+id: C-3eb6abaa253b5be8b9a6aeb927148f81
+class: observed_fact
+statement: Both checks passed on all five exported method theorems with 5577 declarations,
+  including projectedCharacters, for arbitrary positive or zero finite exponents and
+  all functions satisfying the local-unit assumptions. The result contains no cubic
+  refutation.
+uncertainty: medium
+evidence_ids:
+- E-86c362d959f35a41a7041a94e6d67fbf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Limit on the 71 projection only. The relaxed witnesses need not preserve exact
+        coordinates.
+    observed: {}
+  outcome:
+    name: Character barrier checked
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both checks passed on all five exported method theorems with 5577 declarations,
+        including projectedCharacters, for arbitrary positive or zero finite exponents
+        and all functions satisfying the local-unit assumptions. The result contains
+        no cubic refutation.
+  provenance:
+    evidence_ids:
+    - E-86c362d959f35a41a7041a94e6d67fbf
+    source_ids:
+    - S-b07e18ec1cab5b1db55a76e6e090cd92
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda 0.4.31 export and recheck
+      inputs:
+      - cassels/shadow50/audit.json and shadow50.recheck
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

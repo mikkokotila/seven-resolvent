@@ -1,0 +1,13 @@
+id: E-8caa9fa34d8c5994bcb2f77b7814ba33
+kind: external
+summary: Canary exported 26 supported local norm claims. This part contains 4 complete
+  scoped envelopes. Partial coverage. The non-totally-ramified and Russian source
+  coverage gaps remain in Canary. No claim exceeds the source hypotheses.
+source_ids:
+- S-2497253fd14a5b25a1e32f1d20449970
+independent: false
+limitations:
+- Literature only. No unconditional ruling on any benchmark claim.
+premise_claim_ids: []
+claim_ids:
+- C-ab2e6f1e3639532591715acbde13709e

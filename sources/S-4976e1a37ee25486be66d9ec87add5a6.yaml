@@ -1,0 +1,202 @@
+id: S-4976e1a37ee25486be66d9ec87add5a6
+kind: conversation
+title: Adynatos research history · a70
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T20:08:29.268Z / a70
+excerpt: 'Assistant report a70
+
+  **Adynatos now proves 8 of the 9 previously missed impossibilities.** All eight
+  are verified by Lean and Nanoda.
+
+
+  | Benchmark | Before | Now |
+
+  |---|---:|---:|
+
+  | Weighted three-cube analogues | 0/7 | **6/7** |
+
+  | Selmer and Fermat cubics | 0/2 | **2/2** |
+
+  | Overall benchmark | 8/17 | **16/17** |
+
+
+  Five new proofs were discovered automatically. Three required supplied mathematical
+  reductions.
+
+
+  **The remaining case is \(q=71\).** We identified a gap in the [published argument](https://arxiv.org/pdf/2311.10008v4#page=33).
+  Adynatos also proved that several entire families of proof methods cannot resolve
+  it. Its impossibility remains unestablished.
+
+
+  The seven original unweighted sums of three cubes remain unresolved.
+
+
+  All four PRs are merged following disclosed self-approval. All 22 integration tests
+  passed. The Milfoil research record now contains 200 admissions.
+
+
+  [Proof record and historical analysis] · [Verified proof archive] · [Repository](https://github.com/Arithmology/Adynatos)
+
+  Earlier observations in this exchange
+
+  p573 · I’ll verify the merged work, then continue with Cassels–Guy. The next step
+  is to prove that every relevant integral element reaches the finite calculation
+  we checked.
+
+  p574 · I confirmed PR #48 is on `main`. I’m continuing the same Milfoil thread and
+  using Canary to cross-check the Cassels–Guy argument.
+
+  p575 · I found a shortcut worth checking. The element used in the Cassels–Guy proof
+  has norm 6. That may let us reduce every algebraic integer to three residue classes
+  directly, bypassing the denominator argument. I’ll test it in Lean.
+
+  p576 · Lean checked the shortcut as a general theorem for any prime residue field.
+  It shows how finitely many multiplications can cover the full ring of integers.
+  I’ll now verify that both norm calculations preserve the precision the characters
+  need.
+
+  p577 · Lean checked the precision identity for cubic norms. It applies even when
+  the chosen field basis doesn’t span every algebraic integer over the integers. I’m
+  now connecting both projections so Adynatos can prove their values cancel even when
+  each one is nonzero.
+
+  p578 · The joint argument now compiles in Lean. I also recompiled the earlier proof
+  modules for 17 and 53 against the revised interface. The next check is whether the
+  new rule rejects elements whose norms share the excluded prime.
+
+  p579 · Lean checked the excluded-prime case. I also found that the same element
+  generates both cubic extensions. That lets Adynatos compare the two norm calculations
+  at each power directly and verify the calculation with one reusable rule.
+
+  p580 · Lean independently recomputed the two norm coordinates I sampled at the highest
+  required power, 17. Both matched the earlier determinant calculation. I’ll now have
+  the checker derive every row from the defining polynomials, so a missing or misordered
+  row can’t pass.
+
+  p581 · Lean checked all 17 generator pairs and proved that the 18th power is divisible
+  by 9. That closes the finite calculation. I still need to verify the character laws
+  and connect the calculation to the actual number fields before it proves anything
+  about the original equation.
+
+  p582 · Both character laws now pass Lean, including the proof that every global
+  unit has value zero. At power 2 the two values are 1 and 2 modulo 3. Their sum vanishes,
+  and neither value does on its own. That’s the capability the earlier proof rule
+  lacked.
+
+  p583 · The local proof now covers every admissible element under the stated field
+  assumptions. I’m constructing the fields and embeddings in Lean so the proof can
+  establish those assumptions itself. The global step still needs coverage of all
+  relevant ideal classes.
+
+  p584 · Lean constructed the linked fields and proved cancellation on every admissible
+  principal ideal in that construction. That’s a result about an infinite family.
+  The Cassels–Guy score stays unchanged until we extend it to all required ideals
+  and derive the contradiction from the original equation.
+
+  p585 · The new search reduced 104 candidate character pairs to four using only the
+  two cubic relations. The verified pair is among them. I’ve started the independent
+  Nanoda replay and will use the existing ideal-class machinery to tackle the global
+  step.
+
+  p586 · Lean checked the bound of 388 for the actual field. That reduces the ideal-class
+  part of the proof to prime ideals of norm at most 388. It puts no bound on the integers
+  in the original equation.
+
+  p587 · Lean checked the small-prime tables, including all three roots above 7. The
+  earlier 17 and 53 certificates also passed Nanoda again. I’m now checking the exceptional
+  primes, where equal norms alone can give the wrong answer.
+
+  p588 · The global cancellation theorem now compiles for every admissible pair, with
+  no bound on the prime or coordinates. Nanoda also verified the earlier principal-ideal
+  result. I’m checking the final reduction from the exact benchmark equation.
+
+  p590 · The clean Lean build passed all seven exported claims for Cassels–Guy, including
+  the original equation. For 71, I found equal-norm examples matching every projected
+  residue pair modulo 5 and 9. I’ll check whether they prove a limitation of that
+  whole class of arguments.
+
+  p591 · All nine affected test modules passed. For 71, the next question is whether
+  increasing the powers of 5 and 3 can reveal anything new. I’m testing that for additive
+  characters of order three, with the scope stated explicitly.
+
+  p592 · **Cassels–Guy is verified.** Lean and Nanoda passed the exact benchmark statement.
+  That brings the original nine misses to **8/9**, with five automatic and three assisted
+  proofs. The remaining case is 71. The seven unweighted sums are a separate study
+  and remain unchanged.
+
+  p593 · [PR #49](https://github.com/Arithmology/Adynatos/pull/49) is open. All 51
+  affected tests passed and the independent replay checked 72,107 declarations without
+  errors. GitHub shows no configured checks, conflicts or review threads. I’ll use
+  the authorized bit-mis self-approval and merge it.
+
+  p594 · Lean checked a stronger limitation for 71. For the two projections we used,
+  additive characters of order three gain no information beyond mod 5 and mod 9, even
+  at arbitrarily high powers. All nine residue pairs occur in the relaxed problem.
+  This rules out that proof strategy and leaves the integer equation undecided.
+
+  p595 · Nanoda verified all five results about the limits of the method. I’m now
+  testing the checker by removing one of the nine residue witnesses. The remaining
+  rows are valid, so the proof should fail specifically because coverage is incomplete.
+
+  p596 · Lean rejected the table with one residue missing. All 17 tests passed. That
+  gives us a checked reason to stop adding precision to these characters for the last
+  case, \(q=71\). The equation itself remains undecided.
+
+  p597 · [PR #50](https://github.com/Arithmology/Adynatos/pull/50) is merged after
+  disclosed self-approval. I’m checking each exported theorem against the original
+  benchmark wording before packaging the proofs. That check keeps results about a
+  method’s limits separate from proofs that an equation is impossible.
+
+  p598 · The remaining case has a useful exact constraint. Its second coefficient
+  triple must satisfy \(4a+b+18c=0\), and every integer triple on that plane reconstructs
+  integer inputs. I’m testing what happens when the proof keeps that equation on one
+  side at a time.
+
+  p599 · I found two sets of witnesses covering all nine residue pairs. One keeps
+  the first side exact and deliberately violates the second. The other does the reverse.
+  If Lean confirms both, we’ll know why combining those separate tests still loses
+  the information we need.
+
+  p600 · All four proof exports passed a fresh Nanoda replay from the extracted archive.
+  Canary also finished its literature review. It corroborated the historical methods
+  through later papers, though it couldn’t retrieve the original 1966 paper.
+
+  p601 · Lean and Nanoda verified both one-sided covers and the exact joint reduction.
+  Every projected residue survives each test separately. The missing step is to rule
+  out one pair meeting both exact conditions at the same norm. The score remains 8
+  of 9.
+
+  p602 · [PR #51](https://github.com/Arithmology/Adynatos/pull/51) is merged after
+  disclosed self-approval. The new rule also passed Lean and Nanoda on four unrelated
+  integer maps. Swapping the two witness tables preserved every residue but failed
+  verification, as intended. I’ll replay the updated archive and confirm the remote
+  merge.
+
+  p603 · I’ve also checked the arithmetic behind a broader limit. Even after fixing
+  any number of base‑3 digits of \(y\) and \(z\) in the surviving classes, the two
+  norms can agree modulo any fixed integer while both grow arbitrarily large. I’m
+  checking that argument separately from the verified exclusions.
+
+  p604 · The fresh automatic run reproduced all 24 benchmark outcomes. Adynatos proved
+  13 of 17 targets automatically and left all seven represented controls undecided.
+  The three assisted proofs bring the total to 16 of 17.
+
+  p605 · [PR #52](https://github.com/Arithmology/Adynatos/pull/52) is merged. Lean
+  and Nanoda verified the broader limit for every allowed ternary branch at 71. Any
+  test that eventually repeats with a fixed period fails to distinguish the two sets
+  of norm values, even above an arbitrary cutoff. This leaves exact equality undecided.
+
+  p606 · The [proof record] now distinguishes the original methods, the proofs Adynatos
+  produced, and the limits at 71. I’m replaying all six exports from the final archive
+  and running the five affected test modules together on merged `main`.
+
+  p607 · All 22 integration tests passed on `main`, and Nanoda replayed all six exports
+  from the final archive without errors. The last scheduled remote merge check is
+  still pending.
+
+  p608 · All four PRs are confirmed merged with no unresolved review threads. Local
+  `main` matches GitHub. I’m finishing the audit of the shared Milfoil record, including
+  the 28 claims Canary supported in this review.'
+access: inspected

@@ -1,0 +1,12 @@
+id: R-714414c4ac9e53f6a9fee5b1d49ba825
+from: C-6ca58d1814705550b81bcae4f149ce47
+to: C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+type: dependency
+spec: structural:strong:outward
+reason: The Tseitin width proof uses the connected-graph parity criterion to show
+  every proper subset of vertex constraints is satisfiable, so the empty clause needs
+  all n constraints.
+uncertainty: medium
+evidence_ids:
+- E-34e3f2f3ba065745b45f936ef07ba1f7
+state: active

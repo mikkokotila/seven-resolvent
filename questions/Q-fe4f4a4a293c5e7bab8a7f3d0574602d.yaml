@@ -1,0 +1,9 @@
+id: Q-fe4f4a4a293c5e7bab8a7f3d0574602d
+question: What must the equivalence record to ensure we cannot mistake an inadmissible
+  branch for proof of the whole goal?
+claim_ids:
+- C-15406e56753d51baaf478270856a4acd
+- C-c9ebbf73393d5d30a0817309e23f53f0
+- C-1be0b8d9cc46508bba696b115c768037
+- C-c47937bae51d5d83a007991a8cd0adff
+state: open

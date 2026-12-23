@@ -1,0 +1,14 @@
+id: E-92c0848532375b48b59a3cfab1fb4855
+kind: statement
+summary: Take the abstention direction suggested at 28. Generalize the adaptive observer
+  from triples to arbitrary observation maps. Test that dense nonlifting completions
+  force any sound finite lift acceptance rule never to accept, and that existence
+  of an exact recognizer is then equivalent to absence of liftable families.
+source_ids:
+- S-7c14c9433c6550bfacad3708f4ee84e6
+independent: false
+limitations:
+- A proof-level selection rule only. No automatic method switching yet.
+premise_claim_ids: []
+claim_ids:
+- C-11a391e3c62052199e6520e0eab5538b

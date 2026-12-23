@@ -1,0 +1,35 @@
+id: C-bfd59668a3e057f4962f4232691fb4be
+class: decision
+statement: Integrate the signed divisibility gap test with polynomial discovery. Also
+  test it against primitive rational witnesses on generated families.
+uncertainty: medium
+evidence_ids:
+- E-7d12aaa41fc456d1ae82fb1b43a8a237
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Universal rule, pilot-specific instantiation at the seven targets.
+    observed: {}
+  outcome:
+    name: Plan
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Integrate the signed divisibility gap test with polynomial discovery.
+        Also test it against primitive rational witnesses on generated families.
+  provenance:
+    evidence_ids:
+    - E-7d12aaa41fc456d1ae82fb1b43a8a237
+    source_ids:
+    - S-69635aadf6015444a34250d121884342
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Adynatos feat/scale-witnesses based on d08686c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

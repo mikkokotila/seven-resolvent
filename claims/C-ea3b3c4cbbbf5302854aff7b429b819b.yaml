@@ -1,0 +1,37 @@
+id: C-ea3b3c4cbbbf5302854aff7b429b819b
+statement: Milfoil guidance at move 40 — Even a verified infinite progression of targets
+  could leave integer solutions at other coordinates for every target. All seven original
+  questions remain UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-14a2fa622b3c5397831275b3829f8365
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 40. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Progressions of targets leave coordinate coverage open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 40 — Even a verified infinite progression of
+        targets could leave integer solutions at other coordinates for every target.
+        All seven original questions remain UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-14a2fa622b3c5397831275b3829f8365
+    source_ids:
+    - S-6871eb8face45cb0b7a6cf2fa2604f79
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:6a5fe606a8d37c5cae0ea38cedec0c84cd5e5bcca963c5b3361f8e4f6ffefb64
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

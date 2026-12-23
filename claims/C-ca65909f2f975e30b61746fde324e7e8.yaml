@@ -1,0 +1,38 @@
+id: C-ca65909f2f975e30b61746fde324e7e8
+statement: Milfoil guidance at move 73 — Exact differentiation can remove the offset
+  cutoff for eligible, nondegenerate sections. Recovery of the failed case and much
+  larger translations still depends on reconstructing the complete affine frame.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-5988faa70dad59429b28918b5ce4a9b8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 73. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The offset cutoff can be removed conditionally
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 73 — Exact differentiation can remove the offset
+        cutoff for eligible, nondegenerate sections. Recovery of the failed case and
+        much larger translations still depends on reconstructing the complete affine
+        frame.
+  provenance:
+    evidence_ids:
+    - E-5988faa70dad59429b28918b5ce4a9b8
+    source_ids:
+    - S-55cc1f497c375637bd14bff47eb2a1d4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

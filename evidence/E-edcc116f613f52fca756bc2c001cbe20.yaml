@@ -1,0 +1,13 @@
+id: E-edcc116f613f52fca756bc2c001cbe20
+kind: derivation
+summary: LocalFiltration.cover and lift elaborated with no diagnostics. They turn
+  an index dividing any prime, a nilpotent modulo q, and finite backward implications
+  into coverage of the full integer ring.
+source_ids:
+- S-25b40df6a4925facbe19cd08c2fe2f80
+independent: false
+limitations:
+- Development Lean only, no Nanoda or surface instantiation yet.
+premise_claim_ids: []
+claim_ids:
+- C-845c37f21f23558e9c170f981f4fc81e

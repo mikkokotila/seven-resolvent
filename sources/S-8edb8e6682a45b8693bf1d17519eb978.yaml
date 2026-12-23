@@ -1,0 +1,28 @@
+id: S-8edb8e6682a45b8693bf1d17519eb978
+kind: model
+title: Gödel · One failed prime power can reject a split
+uri: null
+date: '2026-12-21'
+locator: sha256:1a8b6caf1aebb1fb66068abd65763c4b5b4ae41c425f2a2acbe9e2c7f72a962d
+excerpt: 'One missing fixed-sum solution at a required prime power would refute a
+  claimed split. The reported seeds leave coherent lifting and unbounded survival
+  unverified.
+
+  Gödel · Move 48, 2026-12-21. The reported scratch elaboration d48a covers a generic
+  cofactor argument and a conditional primitive seed construction. Decision d48b strengthens
+  the proposed survival claim to one coherent family per split, with the same sum
+  pinned at every power of every prime through 343. Seven target seeds and soluble
+  control 282 are reported. Export, Lean and Nanoda validation of the strengthened
+  claim and unbounded joint recurrence remain outstanding. All seven original integer
+  goals remain UNKNOWN. Both records and their separate limitations are retained in
+  adynatos/evidence-48.md by reference to admissions/48.json.
+
+  The proposed obligations share one fixed split. The sum is prescribed at every power
+  of a fixed finite set of primes. Coherence and the cubic equation extend across
+  all positive moduli.
+
+  Fix a split independently of the lifting conclusion. Exhibit a prime p≤343 and exponent
+  a≥1 for which no residue u satisfies u³+(s−u)³≡k−z³ modulo pᵃ. Exhaustion of all
+  residues would refute that split’s claimed simultaneous survival. Failure of one
+  lifting branch is insufficient.'
+access: inspected

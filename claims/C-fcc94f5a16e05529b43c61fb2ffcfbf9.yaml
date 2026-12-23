@@ -1,0 +1,33 @@
+id: C-fcc94f5a16e05529b43c61fb2ffcfbf9
+statement: Adynatos recorded PROVED for Trial.batch (390) [(5,1565,102),(5,5345,189),(5,5525,192),(5,7865,229),(5,8495,238),(5,8855,243),(5,14345,309),(5,14435,310),(5,17045,337),(5,20195,367),(5,20735,372),(5,24245,402),(17,15131,586),(17,21863,704),(23,8603,514),(41,18089,994),(47,18887,1088),(59,6227,700),(83,13559,1225),(131,14849,1610),(206,13826,1949),(206,5636,1244),(206,18614,2261),(206,3404,967),(221,6461,1380),(230,8810,1644),(233,7427,1519),(278,24752,3029),(299,14261,2384),(326,16394,2669),(353,19427,3024),(374,24362,3485),(398,16718,2979)]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5c231ef5bbfe5a97853da96b26057d43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level390_pos_0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trial.batch (390) [(5,1565,102),(5,5345,189),(5,5525,192),(5,7865,229),(5,8495,238),(5,8855,243),(5,14345,309),(5,14435,310),(5,17045,337),(5,20195,367),(5,20735,372),(5,24245,402),(17,15131,586),(17,21863,704),(23,8603,514),(41,18089,994),(47,18887,1088),(59,6227,700),(83,13559,1225),(131,14849,1610),(206,13826,1949),(206,5636,1244),(206,18614,2261),(206,3404,967),(221,6461,1380),(230,8810,1644),(233,7427,1519),(278,24752,3029),(299,14261,2384),(326,16394,2669),(353,19427,3024),(374,24362,3485),(398,16718,2979)]
+  provenance:
+    evidence_ids:
+    - E-5c231ef5bbfe5a97853da96b26057d43
+    source_ids:
+    - S-0feb2cd063985adb9a8cf2f4865bc6ac
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 6d8cab0f363ed81ba7e967640e7580e06c7ce96235fe240adb13f5d599905d2b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

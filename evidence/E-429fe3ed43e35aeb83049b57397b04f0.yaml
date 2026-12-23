@@ -1,0 +1,13 @@
+id: E-429fe3ed43e35aeb83049b57397b04f0
+kind: statement
+summary: Canary export arithmetic carried 13 supported claims and withheld 8 candidates.
+  The source ledger retains 2 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-dfc02ca683c55b968db3ff1a084a5121
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-118f1ddb97a65fdc8acec557b47a6fcb

@@ -1,0 +1,13 @@
+id: E-1b5f31f9a79853da8d71485699f7c43e
+kind: statement
+summary: Canary export local-norm carried 26 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-319a5ca933555a448eb21f20c7e664ed
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-8014609bba005f4fa16ffe211aa5dcd4

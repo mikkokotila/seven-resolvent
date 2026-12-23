@@ -1,0 +1,42 @@
+id: C-e2eddd7372c158a09000d4ff647ffed0
+class: derived_inference
+statement: We can attempt to replace the supplied maps by discovering two homogeneous
+  linear maps whose norms differ by a nonzero multiple of the input polynomial. A
+  reusable catalogue should supply only arithmetic laws quantified over unrestricted
+  pairs in fields, with no knowledge of the equations, target names, or substitutions.
+  Biased recognition of the known theorem instances must be excluded.
+uncertainty: medium
+evidence_ids:
+- E-d69475d04d0851c78012eb6e4312663c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Any four diagonal cubic terms with a coordinate fixed to one
+    observed: {}
+  outcome:
+    name: Common-norm discovery
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We can attempt to replace the supplied maps by discovering two homogeneous
+        linear maps whose norms differ by a nonzero multiple of the input polynomial.
+        A reusable catalogue should supply only arithmetic laws quantified over unrestricted
+        pairs in fields, with no knowledge of the equations, target names, or substitutions.
+        Biased recognition of the known theorem instances must be excluded.
+  provenance:
+    evidence_ids:
+    - E-d69475d04d0851c78012eb6e4312663c
+    source_ids:
+    - S-4c77015ec9bb5dbc850358f2720bed28
+    derivation:
+      kind: calculated
+      method: Factor the ratio of cubic coefficients up to cubes and solve a common
+        norm scale
+      inputs:
+      - lean/PairedNorm.lean and research/known_cubics/SurfaceReduction.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

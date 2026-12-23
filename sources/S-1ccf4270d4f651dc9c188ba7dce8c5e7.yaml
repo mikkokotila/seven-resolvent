@@ -1,0 +1,35 @@
+id: S-1ccf4270d4f651dc9c188ba7dce8c5e7
+kind: model
+title: Every modulus passes. Only the control has an integer root.
+uri: null
+date: '2026-12-21'
+locator: sha256:44d0aa70a15c48166640d294cc06c085671ba10a56da443d46e5597cb250fdf3
+excerpt: 'Give Adynatos the expanded equations 6t²−5t+1=0 and 6t²−t=0 with their factors
+  hidden. Require it to discover and certify the first equation''s impossibility while
+  preserving the second equation''s witness t=0.
+
+  Recommend testing automatic integer factor splitting on expanded P(t)=6t²−5t+1 and
+  Q(t)=6t²−t. Both have roots modulo every positive integer. Only Q has an integer
+  root, witnessed by t=0. Boolean arc consistency likewise preserves full domains
+  for the chain and both triangles, although exact composition rejects the odd triangle.
+  Seven experiment receipts support the finite checks and linear claims. The universal
+  modular argument is a separate mathematical proof awaiting Lean verification. Priority
+  precedents include Atserias and Kolaitis, arXiv, 2020-09-20, https://arxiv.org/abs/2009.09488
+  (abstract), and Berend and Bilu, American Mathematical Society, 1996, https://doi.org/10.1090/s0002-9939-96-03210-8
+  (Crossref bibliographic record). Arithmology, GitHub, retrieved 2026-12-21, https://raw.githubusercontent.com/Arithmology/Adynatos/1d928d27a285917798d41809afc62ac11452849c/pilots/three_cubes/Coverage.lean
+  establishes a conditional escape theorem for three cubes. Exact example priority,
+  automatic discovery and applicability to three cubes remain open.
+
+  Start every Boolean domain at {0,1}. Delete a value only if an incident edge has
+  no supporting neighbour. Refute only when a domain empties. Neither equality nor
+  disequality permits the first deletion. Yet x+y=1 and y+z=1 force x=z. The assignment
+  010 witnesses both the chain and its equality closure.
+
+  Define the restricted arithmetic rule to refute F=0 only by exhibiting m>0 for which
+  no integer t satisfies m∣F(t). The local observation is existence of a residue.
+  Different residues may witness different moduli and different equations.
+
+  At modulus 6, neither linear factor of P has a root, yet their product vanishes
+  at t=5. Reject any certificate that splits a zero product in this residue ring.
+  A correct integer verdict can conceal an invalid proof.'
+access: inspected

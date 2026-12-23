@@ -1,0 +1,43 @@
+id: C-f7c87399995e5f6bb564d357ef71349c
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 17*x^3+17*y^3-22*z^3=12 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3420387a42e555f8a0255a6ff2608743
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for representedEqual
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, 17*x^3+17*y^3-22*z^3=12 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-3420387a42e555f8a0255a6ff2608743
+    source_ids:
+    - S-c9842357e31150b995393e4a5dc26ff6
+    - S-24136422e0405e8b8f475ece12a11238
+    - S-51a35ebbf6aa551db9037560684d8393
+    - S-755c865908bc5051a8021509200c1d81
+    - S-905abd517fd65e1789c31f62a34f7fbe
+    - S-2bc74c67afee574eb309ed0a200b00c2
+    - S-851c4b87efb2525daad1f458d58f8cd3
+    - S-df27d7aa40445d25b2c93f35d399568d
+    - S-ddcf5722dd2b5c818e59bffbe5796f24
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 739111c4a523271df775f85f8ce0c02f5dc1f4c56b5b4aab360d0058a0777bb3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

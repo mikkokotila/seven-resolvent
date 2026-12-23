@@ -1,0 +1,48 @@
+id: C-a1ce27bee2035065b3b7bd3395217902
+statement: The first corrected audit marked C23 supported within its stated scope.
+  For nonzero integers a,b,c,d, let theta^3=a^2 b and eta^3=a^2 c be noncube rational
+  radicands with K=Q(theta) and L=Q(eta) both of degree three; the paired rewrite
+  derived from Lyczak-Mitankin-Uppal (2026 arXiv v4) and Hirakawa (acquired 2021 arXiv
+  v3 associated with the 2023 publication) adds no algebraic restriction on the same
+  integer x,y,z, since each of N_(K/Q)(ax+theta y)=a^2(d-c z^3) and N_(L/Q)(ax+eta
+  z)=a^2(d-b y^3) expands to a^2(a x^3+b y^3+c z^3-d)=0.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-58f8af8f6efb5f3cb080ca99abc030f5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C23 supported within its stated scope.
+        For nonzero integers a,b,c,d, let theta^3=a^2 b and eta^3=a^2 c be noncube
+        rational radicands with K=Q(theta) and L=Q(eta) both of degree three; the
+        paired rewrite derived from Lyczak-Mitankin-Uppal (2026 arXiv v4) and Hirakawa
+        (acquired 2021 arXiv v3 associated with the 2023 publication) adds no algebraic
+        restriction on the same integer x,y,z, since each of N_(K/Q)(ax+theta y)=a^2(d-c
+        z^3) and N_(L/Q)(ax+eta z)=a^2(d-b y^3) expands to a^2(a x^3+b y^3+c z^3-d)=0.
+  provenance:
+    evidence_ids:
+    - E-58f8af8f6efb5f3cb080ca99abc030f5
+    source_ids:
+    - S-a479c8c912c852d8ae8e6eb91ff748ca
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C23 / W4388788894-p0008,
+        W4388788894-p0009, W4388788894-p0012, W3044071473-p0003, W3044071473-p0006,
+        W3044071473-p0028, W3044071473-p0040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

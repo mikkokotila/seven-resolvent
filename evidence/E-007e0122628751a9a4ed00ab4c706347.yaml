@@ -1,0 +1,13 @@
+id: E-007e0122628751a9a4ed00ab4c706347
+kind: external
+summary: Drozd introduces a multiplication table associated to a nondegenerate binary
+  cubic and describes the effect of replacing an integral basis via unimodular equivalence,
+  crediting Delone and Faddeev.
+source_ids:
+- S-33b050db7bea56468db0e1af6b681ed9
+independent: false
+limitations:
+- No proof of any benchmark instance.
+premise_claim_ids: []
+claim_ids:
+- C-96bd41d2532156e08c34611fa6f1ddb4

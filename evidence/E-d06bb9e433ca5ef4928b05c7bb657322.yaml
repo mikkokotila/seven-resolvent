@@ -1,0 +1,13 @@
+id: E-d06bb9e433ca5ef4928b05c7bb657322
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","absequence","PROVED","AdynatosClaim_absequence"],["audit51","absequence","UNKNOWN",null]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-3030cab2282356cfb6e298f05884dced

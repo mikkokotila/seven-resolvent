@@ -1,0 +1,38 @@
+id: C-92f599da90655334b08e31e9bbe1afd5
+class: observed_fact
+statement: Manin 1968 studies structures on classes of points of a cubic hypersurface
+  arising from line intersections. His 1969 paper connects the subject to Brauer equivalence.
+  Both have English editions.
+uncertainty: medium
+evidence_ids:
+- E-d6e8f0e849f35b20b78aa4b6240af095
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - MathNet Russian record and abstract for part I and bibliographic record and
+        Russian excerpt for part III
+    observed: {}
+  outcome:
+    name: Кубические гиперповерхности. I, III
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Manin 1968 studies structures on classes of points of a cubic hypersurface
+        arising from line intersections. His 1969 paper connects the subject to Brauer
+        equivalence. Both have English editions.
+  provenance:
+    evidence_ids:
+    - E-d6e8f0e849f35b20b78aa4b6240af095
+    source_ids:
+    - S-ff59dc7905805a399cbb6f4067ac7212
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - MathNet im2514 and sm3583
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

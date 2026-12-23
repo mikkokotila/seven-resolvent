@@ -1,0 +1,40 @@
+id: C-9eb530f6bfac5c779d30bb990f099bec
+class: derived_inference
+statement: A general Lean lemma extracts a single coherent family from feasible finite
+  prefixes for finitely many integer coordinates, using an ultrafilter on prefix indices.
+  The model satisfies the level condition for every positive modulus and agreement
+  on every positive divisor.
+uncertainty: medium
+evidence_ids:
+- E-f39d4e5b80025cf2a402314eaa3b659c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Godel.coherent, Lean 4.37 and Nanoda replay, 7766 declarations across ten
+        roots.
+    observed: {}
+  outcome:
+    name: Coherent residual model
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A general Lean lemma extracts a single coherent family from feasible finite
+        prefixes for finitely many integer coordinates, using an ultrafilter on prefix
+        indices. The model satisfies the level condition for every positive modulus
+        and agreement on every positive divisor.
+  provenance:
+    evidence_ids:
+    - E-f39d4e5b80025cf2a402314eaa3b659c
+    source_ids:
+    - S-36b5fc4b21535422a5b76d390157b470
+    derivation:
+      kind: calculated
+      method: Lean proof, Nanoda export and separate replay
+      inputs:
+      - godel/Coherent.lean and godel/evidence/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

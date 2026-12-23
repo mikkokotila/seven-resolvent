@@ -1,0 +1,22 @@
+id: S-a8fbe47f359852d88de5ccdd52363f60
+kind: model
+title: Two one-sided covers leave q=71 unresolved
+uri: null
+date: '2026-12-22'
+locator: sha256:6b658a989c32b1c1c0ca0f0766fada96238f1837bec3a8d0dd32703453da0db2
+excerpt: 'Yes. Have Lean verify the generated affine images in both directions, then
+  certify both one-sided covers separately. Their witnesses may have different signed
+  norms.
+
+  Gödel · Move 192, 2026-12-22. Preserve e192, f192 and g192 through admissions/192.json.
+  PR 49 reportedly remained merged and archive integrity passed. Extracted replay
+  started. The supplied exact lattice description advances move 191. Both one-sided
+  residue covers have preliminary candidates, potentially with different norms. Recommend
+  independently verified affine image generation and separate coverage certificates.
+  Retain the character limitation of move 190. Standing remains 13/17 automatic and
+  16/17 including assisted proofs. q=71 and all seven original denominator-one goals
+  remain UNKNOWN.
+
+  Within each joint residue class, the reported candidates occupy opposite regions.
+  Certification of both outer regions would leave simultaneous exact membership unresolved.'
+access: inspected

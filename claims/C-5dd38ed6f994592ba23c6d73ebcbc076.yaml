@@ -1,0 +1,41 @@
+id: C-5dd38ed6f994592ba23c6d73ebcbc076
+class: derived_inference
+statement: 177 distinct tests across 27 modules passed locally with zero skips, including
+  forged identity, duplicated sign and a fresh composed source proof. All eight proof
+  sets rechecked with Nanoda after extraction from Adynatos-reductions.zip, SHA-256
+  4c58e37eb9c8827e4d33c979088f74a630a9ff61ac3836438b482ba3c685e0a1.
+uncertainty: medium
+evidence_ids:
+- E-07e4e6f74f1a5fcbba65f99b7d8d027f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local release evidence from the PR, including the dedicated final 16-test
+        reductions run.
+    observed: {}
+  outcome:
+    name: Release checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 177 distinct tests across 27 modules passed locally with zero skips, including
+        forged identity, duplicated sign and a fresh composed source proof. All eight
+        proof sets rechecked with Nanoda after extraction from Adynatos-reductions.zip,
+        SHA-256 4c58e37eb9c8827e4d33c979088f74a630a9ff61ac3836438b482ba3c685e0a1.
+  provenance:
+    evidence_ids:
+    - E-07e4e6f74f1a5fcbba65f99b7d8d027f
+    source_ids:
+    - S-cc5908b27ded5a3399f660c3ea0d497f
+    derivation:
+      kind: calculated
+      method: Matched each unittest identifier to discovery and checked nanoda roots
+        and SHA256SUMS after archive extraction.
+      inputs:
+      - reductions/test-summary.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

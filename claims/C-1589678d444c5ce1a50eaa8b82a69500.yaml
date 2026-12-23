@@ -1,0 +1,37 @@
+id: C-1589678d444c5ce1a50eaa8b82a69500
+statement: Milfoil guidance at move 99 — Compare each frozen equation independently
+  with the actual local theorem and engine theorem. A proof can be mathematically
+  valid while attached to the wrong benchmark.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-6c12ee34281f5067812ba60052d4c549
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 99. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Check equation identity before scoring
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 99 — Compare each frozen equation independently
+        with the actual local theorem and engine theorem. A proof can be mathematically
+        valid while attached to the wrong benchmark.
+  provenance:
+    evidence_ids:
+    - E-6c12ee34281f5067812ba60052d4c549
+    source_ids:
+    - S-9e7ce2555d8859599ab72a65424fd7f2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:384f9fd9d23c8b65f2cdd15fbc5baa1bb814170f0d61d36766ed5079be157632
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

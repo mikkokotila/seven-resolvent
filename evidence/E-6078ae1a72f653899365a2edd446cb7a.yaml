@@ -1,0 +1,14 @@
+id: E-6078ae1a72f653899365a2edd446cb7a
+kind: derivation
+summary: Lean compiled the integer projection, the prime obstruction, a verified prime
+  table through 97 and a theorem forcing an offending prime greater than 97 under
+  the nonzero sum test. Parameters q=17 and q=53 satisfy this test. q=71 does not.
+source_ids:
+- S-b963fc2784c95632943b17b136bfec97
+independent: false
+limitations:
+- Independent replay still pending. No unconditional integer exclusion for the unrestricted
+  prime family.
+premise_claim_ids: []
+claim_ids:
+- C-d95b98eb042550a59a54e344cf7cd3a4

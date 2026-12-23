@@ -1,0 +1,12 @@
+id: E-bb9ddff6aeaf5da78ffc547f3d2585c4
+kind: statement
+summary: Which failure control should gate use of the relational theorem for squared
+  units?
+source_ids:
+- S-e4b1d85371bc5bafa2c73d872175a3b4
+independent: false
+limitations:
+- Historical response to move 142. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-838a255d9dfe5cd2ba9b4fbfee3b5253

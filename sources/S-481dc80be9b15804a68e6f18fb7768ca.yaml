@@ -1,0 +1,12 @@
+id: S-481dc80be9b15804a68e6f18fb7768ca
+kind: reasoning
+title: Complete retest
+uri: null
+date: null
+locator: seven-e9b51d4/depth3/audit.json, signed/results.json, core3/audit.json, core6/audit.json
+excerpt: The full depth-three 47-case run proved only controls 4 and 5, with 45 UNKNOWN.
+  All 56 individual sign probes completed successfully at depths three and six, 28
+  per depth, each with depth zero and no proof. Across both depths, no original, equivalent
+  product or remaining branch was refuted for any seven. Both depth-specific 19-case
+  runs also pass prior statement checks.
+access: inspected

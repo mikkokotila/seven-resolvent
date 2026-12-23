@@ -1,0 +1,12 @@
+id: E-8e1ea9fe9cc05fdd86cd4b8d57cfbd9e
+kind: statement
+summary: Confirm that the final ledger separates a source assertion, fully verified
+  exclusion, automatic discovery, and the finite experiment for the second family.
+source_ids:
+- S-c4e4c16c185d576ca0eb4ac2f22c10c3
+independent: false
+limitations:
+- Historical response to move 173. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-6ac760a6769e53dba40ce64f222fdcf4

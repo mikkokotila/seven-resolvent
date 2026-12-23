@@ -1,0 +1,11 @@
+id: E-0ea3f299f19b54738d6a6533f30230a9
+kind: statement
+summary: Which boundary case matters for the norm bound?
+source_ids:
+- S-77a85948c7925893a5d5eff2c866559e
+independent: false
+limitations:
+- Historical response to move 151. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-26fcb1055d185d21a89a0cee8161bfce

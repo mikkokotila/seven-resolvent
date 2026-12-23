@@ -1,0 +1,15 @@
+id: E-8190a6cf385d5428845ea0f4b6ea5490
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","markov","PROVED","AdynatosClaim_markov"],["audit169","markov","PROVED","AdynatosClaim_markov"],["audit170","markov","PROVED","AdynatosClaim_markov"],["audit167","markov","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-d26074cd3055561494ce941b0de84970
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-c508c1a745f7529abae74486f0200a8a

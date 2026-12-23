@@ -1,0 +1,12 @@
+id: E-940fa0f72d89507b962c674901b130e0
+kind: statement
+summary: The saved exclusion for 77 uses residue 5 modulo 9. Summing three cube residues
+  from {0, 1, −1} cannot give it.
+source_ids:
+- S-b8166989bfea5ff2b8fbd274f76ce960
+independent: false
+limitations:
+- Original 1–99 signed-integer control panel, with zero and repetitions allowed.
+premise_claim_ids: []
+claim_ids:
+- C-a7aafd6c05dc5665a8fe6071816fd94f

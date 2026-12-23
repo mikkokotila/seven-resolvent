@@ -1,0 +1,14 @@
+id: E-37bcd9655e5e52178926931f3aa41dec
+kind: derivation
+summary: Development Lean accepts fieldSize for every realized Surface.Tower by three
+  index-three enlargements using s, a*s and s². All signatures checked through bound
+  388. Separate scan tests cover the family T^9=p at 5,7 and 11 and precisions up
+  to p³; altered rows and missing precision rejected.
+source_ids:
+- S-60676517a8f956a9b71dfc1dc924fd32
+independent: false
+limitations:
+- No ideal generators yet. New scan tests are finite Python only.
+premise_claim_ids: []
+claim_ids:
+- C-3e68ffb837535fd1add4f7f8e021a71a

@@ -1,0 +1,33 @@
+id: C-ade1202fc78259a18c41b722669ee8b5
+statement: Adynatos recorded PROVED for Trial.batch (975) [(158,18479,1973),(158,12953,1652),(167,19208,2068),(191,15704,2000),(200,14705,1980),(212,17237,2207),(395,21560,3370)]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4deb93cec2da5654917ed5de131d6f43
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for level975_pos_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trial.batch (975) [(158,18479,1973),(158,12953,1652),(167,19208,2068),(191,15704,2000),(200,14705,1980),(212,17237,2207),(395,21560,3370)]
+  provenance:
+    evidence_ids:
+    - E-4deb93cec2da5654917ed5de131d6f43
+    source_ids:
+    - S-0feb2cd063985adb9a8cf2f4865bc6ac
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - acea86f7849e8d9aa8712d2331537de9edeefa24300aea922c1b58ebef3bffff
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

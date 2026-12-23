@@ -1,0 +1,36 @@
+id: C-66a67db3859d58da815b1e98ee64ff11
+statement: 'Adynatos 0be4cf4 · feat: certify finite precision limits for cubic characters
+  (#50)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-95b7553220f558869bd0060c54633c2f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 0be4cf4 · feat: certify finite precision limits for cubic characters
+        (#50)'
+  provenance:
+    evidence_ids:
+    - E-95b7553220f558869bd0060c54633c2f
+    source_ids:
+    - S-43700bf41c4058a6b0fd7592ee7bbbfa
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 0be4cf4d776801f6dd8e4c27f1508a2273946bce
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

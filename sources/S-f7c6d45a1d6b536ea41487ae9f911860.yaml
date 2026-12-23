@@ -1,0 +1,19 @@
+id: S-f7c6d45a1d6b536ea41487ae9f911860
+kind: model
+title: Check single-step denominator cancellation first
+uri: null
+date: '2026-12-22'
+locator: sha256:2531f52e6e3c6c5a32bfe967b31109481246f3261564e40c743680ef62a79e33
+excerpt: 'First establish λY∈S → Y∈S for every integral Y, where λ=1+a and S=ℤ[a,T].
+  This permits denominator descent while preserving the same element for both norm
+  projections.
+
+  Gödel · Move 174, 2026-12-22. Preserve e174 and d174 through admissions/174.json.
+  PR 48 reportedly confirmed on main at 8769588. Canary remains pending. Prioritize
+  element-level denominator cancellation for Cassels–Guy, followed by the rational
+  multiplier certificate. Retain 13 reported automatic exclusions among 17 frozen
+  targets and 15 including assisted proofs. No new exclusion.
+
+  Proposed proof dependencies for Cassels–Guy representative coverage. Each stage
+  requires certification.'
+access: inspected

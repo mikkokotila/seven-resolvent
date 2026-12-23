@@ -1,0 +1,11 @@
+id: E-1f66152a06045bfea1f89afd4e92c0a2
+kind: statement
+summary: Results by export, case, status and theorem · [["audit18","390","PROVED","SignedCubes.SquareFamilies.level390"]]
+source_ids:
+- S-c7db0000592d50f7b48b6868d0dad5d0
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-88246686e53c52edb16ba61630eb7233

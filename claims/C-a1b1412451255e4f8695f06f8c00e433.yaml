@@ -1,0 +1,37 @@
+id: C-a1b1412451255e4f8695f06f8c00e433
+class: observed_fact
+statement: Definition 8.1 and Corollary 8.10 in v4 assert a nonzero invariant sum
+  for projective adelic integral points of X with x0 zero and x1 nonzero mod 5. For
+  ell=2,p=5,q=71=8 mod 9 the primitive [5:-3:-1:1] lies there by 125-54-355+284=0.
+uncertainty: medium
+evidence_ids:
+- E-209a79a4b2f75837a6ead056f5e1c7ce
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - v4 pp 30,33 with q prime
+    observed: {}
+  outcome:
+    name: Projective diagnosis
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Definition 8.1 and Corollary 8.10 in v4 assert a nonzero invariant sum
+        for projective adelic integral points of X with x0 zero and x1 nonzero mod
+        5. For ell=2,p=5,q=71=8 mod 9 the primitive [5:-3:-1:1] lies there by 125-54-355+284=0.
+  provenance:
+    evidence_ids:
+    - E-209a79a4b2f75837a6ead056f5e1c7ce
+    source_ids:
+    - S-3211bd830ab9582183e1b66bf5f09c5d
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - global-cubics/tmp/pdfs/page30.png and page33.png
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

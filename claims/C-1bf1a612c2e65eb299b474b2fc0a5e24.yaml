@@ -1,0 +1,59 @@
+id: C-1bf1a612c2e65eb299b474b2fc0a5e24
+class: derived_inference
+statement: For the requested principal-ideal norm-character proof of the Cassels–Guy
+  surface 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 over Q, this run’s inspection of Elsenhans
+  and Jahnel (2012; 8 November 2011 preprint), Remark 1.10 and §§4.8–4.19; Kresch
+  and Tschinkel (2008; 21 December 2006 preprint), the Cassels–Guy examples in §§6–9;
+  and Bright (2010), arXiv:0810.3535v4 dated 14 September 2010, §§2–3 did not verify
+  the arithmetic hypotheses for passing from local generators to global principal
+  ideals in Q(cuberoot(90)) and Q(cuberoot(30)).
+uncertainty: medium
+evidence_ids:
+- E-f1df59275a0d5f58acc5633f6c2127c3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22d of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22d
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the requested principal-ideal norm-character proof of the Cassels–Guy
+        surface 5x^3 + 12y^3 + 9z^3 + 10w^3 = 0 over Q, this run’s inspection of Elsenhans
+        and Jahnel (2012; 8 November 2011 preprint), Remark 1.10 and §§4.8–4.19; Kresch
+        and Tschinkel (2008; 21 December 2006 preprint), the Cassels–Guy examples
+        in §§6–9; and Bright (2010), arXiv:0810.3535v4 dated 14 September 2010, §§2–3
+        did not verify the arithmetic hypotheses for passing from local generators
+        to global principal ideals in Q(cuberoot(90)) and Q(cuberoot(30)).
+  provenance:
+    evidence_ids:
+    - E-f1df59275a0d5f58acc5633f6c2127c3
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-4bedaee394c454f79b5a7a6587551132
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    - S-9bea736556f85c38a1830393383c6a25
+    - S-b112708888eb56f6b4bad1d8d4a35fee
+    - S-1a5ad11e89425c3c92ce6480e0788aab
+    - S-94b152a00f575e8aa6027f5358d95082
+    - S-509dabc055bc59f7babe3697b3668702
+    - S-bf4b6c6c98345b64b925e3872fdf703f
+    - S-a878d5b2f967522f9262eed28a1b2995
+    - S-84cd60b46877525ab7f01cc27592d493
+    - S-63c4ad09228157be85280ccf83c33c81
+    - S-9cabc2bdb270558aa21d1a94f5fb4da5
+    - S-5b1f71a4756c50e1849311cb26972157
+    - S-1d1d6a134d3d560f95444162e7caf91e
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: E-861f5543d24e584db0145faa0f5bc885
+kind: derivation
+summary: Lean 4.37 and Nanoda · scale
+source_ids:
+- S-f64a43220a455674aa702fa61ed1cca0
+independent: false
+limitations:
+- Manually formalized. No automated discovery claim.
+premise_claim_ids: []
+claim_ids:
+- C-8ebd4f1abc2457278cbc0d56606e16ea

@@ -1,0 +1,38 @@
+id: C-4e2c7881f3b750ae9752c9be3261775a
+statement: Milfoil guidance at move 12 — The reported controls at k=3 and k=6 show
+  that an excluded family can coexist with an integer solution. The proposed global
+  projection still needs universal coverage and a proof eliminating every survivor.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-d712769d757d544f89df27294cca1cea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 12. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Two soluble controls expose the coverage gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 12 — The reported controls at k=3 and k=6 show
+        that an excluded family can coexist with an integer solution. The proposed
+        global projection still needs universal coverage and a proof eliminating every
+        survivor.
+  provenance:
+    evidence_ids:
+    - E-d712769d757d544f89df27294cca1cea
+    source_ids:
+    - S-41bb14b05b6d5558946dc9fddc0fd486
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:3259b220e1f8cbee8abee204e6fb2a1dce73bbdba3d25062db64f038e5c12a97
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,13 @@
+id: E-f71b7e6841be50cd96dd793f8ef53f52
+kind: derivation
+summary: Development Lean accepts the universal character collapse. On a pure cubic
+  order, any ZMod 3 character additive on all p-units with finite p-power precision
+  reads at most two digits at 3 and one at all other primes.
+source_ids:
+- S-ef4fc132d09154c7abbd9aa65afa7a40
+independent: false
+limitations:
+- No restriction on characters lacking the hypotheses and no 71 conclusion yet.
+premise_claim_ids: []
+claim_ids:
+- C-66ceba508b685b09920c49e38c6f7744

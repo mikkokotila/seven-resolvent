@@ -1,0 +1,13 @@
+id: E-d3fb9ec0dc27506ab345923607d983ed
+kind: statement
+summary: Polynomial cancellation and solution-dependent square divisors raised the
+  reported cofactor growth bound to order s^(3/4).
+source_ids:
+- S-f7b1cf42a39351cc9613a46d5dea0a0d
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-42e1c00023a65e5c911a1ad264b03aa4

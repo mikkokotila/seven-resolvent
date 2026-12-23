@@ -1,0 +1,11 @@
+id: R-f180b822aa9157aea6677ab7282afa29
+from: C-d52007e221075eb79ea692706b7c86c0
+to: C-089fc9d16ca956aa9945e4969dd59b8b
+type: dependency
+spec: structural:strong:outward
+reason: The proof of the no-obstruction theorem uses the complete affine Brauer-group
+  calculation, rather than only testing a subgroup inherited from a compactification.
+uncertainty: medium
+evidence_ids:
+- E-4a5e6b0e1eec5926b50c871ac1c1019d
+state: active

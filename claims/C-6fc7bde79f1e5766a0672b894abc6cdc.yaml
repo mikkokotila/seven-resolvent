@@ -1,0 +1,35 @@
+id: C-6fc7bde79f1e5766a0672b894abc6cdc
+statement: 'Adynatos recorded PROVED for ¬ (∀ a b m : ℤ, a ≡ b [ZMOD m] → ¬ m ∣ a+b
+  → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0314f6189e0558be94d45d6d4a77109a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_mod
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ a b m : ℤ, a ≡ b [ZMOD m] → ¬ m ∣ a+b
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-0314f6189e0558be94d45d6d4a77109a
+    source_ids:
+    - S-a96d4f8ee46a53f1ba6c404b472a7bd8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5608046777319d1ba07078206a4d4f5c90c0d923a7758a87257831cd90591e98
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

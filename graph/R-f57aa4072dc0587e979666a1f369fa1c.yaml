@@ -1,0 +1,11 @@
+id: R-f57aa4072dc0587e979666a1f369fa1c
+from: C-e91920e1c3d75c37a10104cbc1aaf75d
+to: C-17323b9d78275207918ea530b0691fe9
+type: dependency
+spec: structural:strong:outward
+reason: The pairwise reciprocity restrictions prove condition (3), the nonlocal part
+  of the solution-to-admissibility implication.
+uncertainty: medium
+evidence_ids:
+- E-a9271e600c02599da180d18c997f4763
+state: active

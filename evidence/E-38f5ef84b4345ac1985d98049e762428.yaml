@@ -1,0 +1,16 @@
+id: E-38f5ef84b4345ac1985d98049e762428
+kind: derivation
+summary: The final six-stage archive Adynatos-verified-cubics.zip SHA256 99cca03d81deccad0493d67714f3622c648ad7d33952c96699108993769fa79d
+  contains 228 files. All manifests and exact benchmark statements were checked. Nanoda
+  rechecked all six extracted exports with 72029,72128,72107,5577,5466,3613 declarations
+  respectively. The proof record documents historical citations, the distinction between
+  automatic and assisted proofs, the gap at 71 and exact command lines.
+source_ids:
+- S-7e67258b7f6d5cc795f02a31a17dbf9d
+independent: false
+limitations:
+- Overlapping declaration totals. This does not certify the literature or the seven
+  unweighted originals.
+premise_claim_ids: []
+claim_ids:
+- C-c725858ce6055bcb8ab61a0fe6718753

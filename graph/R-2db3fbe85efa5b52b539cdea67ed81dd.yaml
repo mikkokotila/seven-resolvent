@@ -1,0 +1,11 @@
+id: R-2db3fbe85efa5b52b539cdea67ed81dd
+from: C-768df8bc467c50de84ba1f7a0b25e702
+to: C-e91920e1c3d75c37a10104cbc1aaf75d
+type: dependency
+spec: structural:strong:outward
+reason: The global-exclusion comparison uses the one-way necessary admissibility theorem
+  as its residue-filter premise; the source’s footnote expressly limits that obstruction.
+uncertainty: medium
+evidence_ids:
+- E-31694fa3d7615ed58d357a199d1e808f
+state: active

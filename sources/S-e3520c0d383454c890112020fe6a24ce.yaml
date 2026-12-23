@@ -1,0 +1,9 @@
+id: S-e3520c0d383454c890112020fe6a24ce
+kind: publication
+title: Mathlib.NumberTheory.FLT.Three
+uri: https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FLT/Three.html
+date: null
+locator: fermatLastTheoremThree
+excerpt: Mathlib has a theorem for exponent three of Fermat. This is a separate transfer
+  control after moving negative cubes across an equality.
+access: inspected

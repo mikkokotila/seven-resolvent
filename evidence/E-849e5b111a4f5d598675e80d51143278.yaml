@@ -1,0 +1,12 @@
+id: E-849e5b111a4f5d598675e80d51143278
+kind: statement
+summary: Study the authors, published proofs and transferable moves behind the nine
+  benchmark problems.
+source_ids:
+- S-ddd4003f22d654a8b2970cf4b391fa73
+independent: false
+limitations:
+- Keep attribution distinct from implementation.
+premise_claim_ids: []
+claim_ids:
+- C-13331395cb745ab396e649463619b4b2

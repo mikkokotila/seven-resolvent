@@ -1,0 +1,21 @@
+id: E-acbf6496597e5334a5802d28bfa5b9da
+kind: external
+summary: The norm choice in Lemma 8.7 is used to control extra bad places and simplify
+  the invariant computations in Proposition 8.8.
+source_ids:
+- S-cc3377bd3e845e10b4456c2282310c5d
+- S-b28f446e517e58cabc08d1a365a9ca7d
+- S-6407cf393f63597d92d24d67f1f1f339
+- S-83f1ee649535506c9cdae70b8c59d6bd
+- S-822243e9dd425e6887d38c555dd4ac2a
+- S-3410cacc60a75d438207c5236c31d6c0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L05, C08 -> C11. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-556180865fd751c4bd9c34f720c89937
+claim_ids: []

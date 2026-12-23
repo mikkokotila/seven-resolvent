@@ -1,0 +1,10 @@
+id: S-0792bec9be6155f3aac3bf7150d46f09
+kind: reasoning
+title: Checked controls
+uri: null
+date: null
+locator: integrality/benchmark/audit.json and benchmark-replay.log
+excerpt: At d29a61d all four final control proofs use AdynatosStep0 through AdynatosStep3
+  respectively, all from integrality. The three soluble controls are UNKNOWN. Lean
+  and Nanoda passed; separate replay checked 4245 declarations.
+access: inspected

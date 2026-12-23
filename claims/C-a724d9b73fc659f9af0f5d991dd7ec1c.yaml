@@ -1,0 +1,41 @@
+id: C-a724d9b73fc659f9af0f5d991dd7ec1c
+class: derived_inference
+statement: For a relative monic cubic T^3-sT^2+tT-u with 3 dividing s and t, the norm
+  form is constant modulo 9 on coordinate triples equal modulo 3. Every mixed coefficient
+  is divisible by 3. The unmixed cubes are unchanged modulo 9. In the Cassels–Guy
+  tower use s=-3, t=3 and u=a+a². Modulo 3 the uniformizer T satisfies T^3=a+a² and
+  T^9=0. Thus modulo 3 may suffice for both projections.
+uncertainty: medium
+evidence_ids:
+- E-97bc2c7636475c03a6c6e2ac8873f576
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposal to replace a modulo 9 unit enumeration by modulo 3.
+    observed: {}
+  outcome:
+    name: Lower precision principle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a relative monic cubic T^3-sT^2+tT-u with 3 dividing s and t, the
+        norm form is constant modulo 9 on coordinate triples equal modulo 3. Every
+        mixed coefficient is divisible by 3. The unmixed cubes are unchanged modulo
+        9. In the Cassels–Guy tower use s=-3, t=3 and u=a+a². Modulo 3 the uniformizer
+        T satisfies T^3=a+a² and T^9=0. Thus modulo 3 may suffice for both projections.
+  provenance:
+    evidence_ids:
+    - E-97bc2c7636475c03a6c6e2ac8873f576
+    source_ids:
+    - S-0e91b1a502ac587e9d1d96777080b0e8
+    derivation:
+      kind: calculated
+      method: Expand the cubic norm formula in the coefficient ring.
+      inputs:
+      - lean/LocalNorm.lean and research/known_cubics/cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

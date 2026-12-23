@@ -1,0 +1,35 @@
+id: C-08acc102300751c5a82a2e211197bc79
+statement: The separate checker accepted the boxes invariant for Exchange-050-1 over
+  30 transition obligations and rejected all three altered controls.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2c01bf05d66955549b5dd7b910378ae2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checker transcript for the selected benchmark instance at cap 256.
+    observed: {}
+  outcome:
+    name: Residual certificate · Exchange-050-1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The separate checker accepted the boxes invariant for Exchange-050-1 over
+        30 transition obligations and rejected all three altered controls.
+  provenance:
+    evidence_ids:
+    - E-2c01bf05d66955549b5dd7b910378ae2
+    source_ids:
+    - S-59bd791ee76c55c49405cdabbf94d76a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - outputs/independent-audit/results.json / 51c70a035b0c2bc1a77945e7d735137549e51da3016564716103f5f604ffbd35
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

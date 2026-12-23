@@ -1,0 +1,35 @@
+id: C-30013d72bd1557e2b1e095cfac408987
+statement: Adynatos recorded PROVED for Adynatos.FamilyCover.Missing [⟨48,1044,5650⟩,⟨48,708,2608⟩,⟨48,1884,18484⟩,⟨48,1236,7954⟩,⟨48,768,30…
+  [full statement in long-statement artifact, SHA-256 388e78125c7d1b46a090a2243755383f93a8f51cd5f64d7b99682ea7d0e33c1f]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bcf5b2131eda54c3a934b8e1b8b31e2a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 633
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.FamilyCover.Missing [⟨48,1044,5650⟩,⟨48,708,2608⟩,⟨48,1884,18484⟩,⟨48,1236,7954⟩,⟨48,768,30…
+        [full statement in long-statement artifact, SHA-256 388e78125c7d1b46a090a2243755383f93a8f51cd5f64d7b99682ea7d0e33c1f]
+  provenance:
+    evidence_ids:
+    - E-bcf5b2131eda54c3a934b8e1b8b31e2a
+    source_ids:
+    - S-7d68210303845520b79c8fdbbc941a2b
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 388e78125c7d1b46a090a2243755383f93a8f51cd5f64d7b99682ea7d0e33c1f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

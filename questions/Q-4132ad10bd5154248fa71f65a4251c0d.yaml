@@ -1,0 +1,8 @@
+id: Q-4132ad10bd5154248fa71f65a4251c0d
+question: Which boundary case matters for the norm bound?
+claim_ids:
+- C-acec11f3b2e2506381fba61b07634431
+- C-f84d49d05e6f580da0f38ede6b4a1ea7
+- C-26fcb1055d185d21a89a0cee8161bfce
+- C-de690d76614956df8d78c75087638646
+state: open

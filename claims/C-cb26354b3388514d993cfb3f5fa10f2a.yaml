@@ -1,0 +1,46 @@
+id: C-cb26354b3388514d993cfb3f5fa10f2a
+statement: Adynatos recorded PROVED for (((-3631):ℤ)^3+(3563)^3+(1382)^3=924 ∧ ThreeCubes.Escapes
+  924) ∧ (((387727):ℤ)^3+(-387725)^3+(-9662)^3=930 ∧ ThreeCubes.Escapes 930) ∧ (((-3344):ℤ)^3+(3154)^3+(1819)^3=939
+  ∧ ThreeCubes.Escapes 939) ∧ (((12694):ℤ)^3+(-12611)^3+(-3416)^3=957 ∧ ThreeCubes.Escapes
+  957) ∧ (((-5608):ℤ)^3+(5450)^3+(2438)^3=960 ∧ ThreeCubes.Escapes 960) ∧ (((-40303):ℤ)^3+(40169)^3+(8666)^3=978
+  ∧ ThreeCubes.Escapes 978) ∧ (((12031):ℤ)^3+(-11999)^3+(-2402)^3=984 ∧ ThreeCubes.Escapes
+  984) ∧ (((-55732):ℤ)^3+(55688)^3+(7427)^3=987 ∧ ThreeCubes.Escapes 987) ∧ (((-27815):ℤ)^3+(27814)^3+(1324)^3=993
+  ∧ ThreeCubes.Escapes 993)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1a61f92d1fae575f8ac95861620743b9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 72
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-3631):ℤ)^3+(3563)^3+(1382)^3=924 ∧ ThreeCubes.Escapes
+        924) ∧ (((387727):ℤ)^3+(-387725)^3+(-9662)^3=930 ∧ ThreeCubes.Escapes 930)
+        ∧ (((-3344):ℤ)^3+(3154)^3+(1819)^3=939 ∧ ThreeCubes.Escapes 939) ∧ (((12694):ℤ)^3+(-12611)^3+(-3416)^3=957
+        ∧ ThreeCubes.Escapes 957) ∧ (((-5608):ℤ)^3+(5450)^3+(2438)^3=960 ∧ ThreeCubes.Escapes
+        960) ∧ (((-40303):ℤ)^3+(40169)^3+(8666)^3=978 ∧ ThreeCubes.Escapes 978) ∧
+        (((12031):ℤ)^3+(-11999)^3+(-2402)^3=984 ∧ ThreeCubes.Escapes 984) ∧ (((-55732):ℤ)^3+(55688)^3+(7427)^3=987
+        ∧ ThreeCubes.Escapes 987) ∧ (((-27815):ℤ)^3+(27814)^3+(1324)^3=993 ∧ ThreeCubes.Escapes
+        993)
+  provenance:
+    evidence_ids:
+    - E-1a61f92d1fae575f8ac95861620743b9
+    source_ids:
+    - S-f9279a65c3fd51bd910bb58d20de0fdf
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a9bef8a213a2cd118f43a17f45ca7c2aaa7459504a465da87289c10145aa91d3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

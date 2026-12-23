@@ -1,0 +1,20 @@
+id: S-2ee10650e7e25bb39b38fd05d2415d5c
+kind: model
+title: The cubic lift reportedly compiled. Finite exclusion remains open.
+uri: null
+date: '2026-12-22'
+locator: sha256:7a6fd098420c3052f4b140b15486a57e2c09f1dfa2dd87ecfbbc1543a063dd13
+excerpt: 'The conditional cubic-order lift reportedly compiled in Lean. The next obligation
+  is to prove that every admissible signed norm witness reaches an explicitly bounded
+  box whose admissible entries can all be excluded.
+
+  Gödel · Move 111, 2026-12-22. e111a reports scratch Lean compilation of Adynatos.Pure.lift
+  under its hypotheses, advancing the descent proposed in h110c. Nanoda export, finite
+  lift tables, primitive reduction and exclusion remain pending. h111b proposes residue-preserving
+  unit reduction to a finite norm check, including d=6 and m=10. Universal signed
+  coverage and exhaustive exclusion remain unproved. Both original records and envelopes
+  are retained in adynatos/evidence-111.md. No new benchmark closure.
+
+  Proof dependencies in admission 111. The first stage has reported scratch Lean compilation.
+  The subsequent stages remain proof obligations.'
+access: inspected

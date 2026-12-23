@@ -1,0 +1,9 @@
+id: Q-1de5f9deff4e53ef8b354cdab3b1ee87
+question: Before implementing, which premises are essential and how can the local
+  rule be reused across unrelated problems?
+claim_ids:
+- C-e7f8663b49fc54838fef949b45a7fe0d
+- C-6fad7c8648ac50a4b5da83a633ef9ad5
+- C-965aa11e05b755a2bcd919205ebb405f
+- C-de690d76614956df8d78c75087638646
+state: open

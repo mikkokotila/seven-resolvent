@@ -1,0 +1,33 @@
+id: C-0694f681dfa75db295677572fc2780f3
+statement: 'Adynatos recorded PROVED for ¬ (∀ n : ℕ, 0 < n → ¬ n.Prime → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3df5c00d5fec52d5af5daea5db617b0a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_prime
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ n : ℕ, 0 < n → ¬ n.Prime → False)'
+  provenance:
+    evidence_ids:
+    - E-3df5c00d5fec52d5af5daea5db617b0a
+    source_ids:
+    - S-b3e3098374635b9bb12dadbbe411f578
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - fcf5316c1962acd7acbf84a2ddd5a15c5ba0ea72617831d0d27c1b21da40a6ed
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

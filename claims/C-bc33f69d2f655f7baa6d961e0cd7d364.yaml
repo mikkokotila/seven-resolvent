@@ -1,0 +1,44 @@
+id: C-bc33f69d2f655f7baa6d961e0cd7d364
+class: derived_inference
+statement: Lean 4.37 and Nanoda and recheck.py passed all 16 draft roots with 4027
+  declarations. Five finite-observation results cover Schur [1,14], Grötzsch 3-coloring,
+  4D orthogonal frame assignments, Petersen parity and the 5x5 tiling with cell 7
+  removed. A sixth excludes arbitrary signed triples with sum 42 and product 367567200.
+  For all seven, any solution must have |x+y+z|>48. A represented k=3 lies just beyond
+  its checked window of 2. k=6 does not close even that window.
+uncertainty: medium
+evidence_ids:
+- E-db4addcd676753c5a4a9174646ae6aca
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Local draft checked source-level theorems
+    observed: {}
+  outcome:
+    name: Lean and Nanoda
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean 4.37 and Nanoda and recheck.py passed all 16 draft roots with 4027
+        declarations. Five finite-observation results cover Schur [1,14], Grötzsch
+        3-coloring, 4D orthogonal frame assignments, Petersen parity and the 5x5 tiling
+        with cell 7 removed. A sixth excludes arbitrary signed triples with sum 42
+        and product 367567200. For all seven, any solution must have |x+y+z|>48. A
+        represented k=3 lies just beyond its checked window of 2. k=6 does not close
+        even that window.
+  provenance:
+    evidence_ids:
+    - E-db4addcd676753c5a4a9174646ae6aca
+    source_ids:
+    - S-200ae91622f85e77a986805c4c8923e6
+    derivation:
+      kind: calculated
+      method: Observed checks, root statements and UNKNOWN parents.
+      inputs:
+      - refutation/draft/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

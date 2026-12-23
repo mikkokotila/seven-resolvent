@@ -1,0 +1,11 @@
+id: S-a38dc1c29f81554894e87588a3263326
+kind: reasoning
+title: Prime reduction
+uri: null
+date: null
+locator: global-cubics/pair/Pair.lean
+excerpt: Adynatos.Pure.transfer compiled in Lean. For arbitrary d,e and character
+  rules, an equal nonzero norm prime to h with nonvanishing first adjugate at all
+  primes forces zero character sum if Compatible holds at all its prime factors. The
+  proof covers scalar, linear and complement branches without a separability hypothesis.
+access: inspected

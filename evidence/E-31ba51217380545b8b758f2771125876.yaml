@@ -1,0 +1,13 @@
+id: E-31ba51217380545b8b758f2771125876
+kind: statement
+summary: Check exact formula alignment with the frozen digest and separate routes
+  actually used in the proofs. Keep the validation script and imports isolated from
+  the unmodified detector.
+source_ids:
+- S-ed14675b06865287947d1300cdc5a478
+independent: false
+limitations:
+- Do not treat lack of a suggested step as a proof of failure.
+premise_claim_ids: []
+claim_ids:
+- C-d2480c376ac959fa8c6ce06c2a199af8

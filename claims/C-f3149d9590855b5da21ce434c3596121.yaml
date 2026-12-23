@@ -1,0 +1,35 @@
+id: C-f3149d9590855b5da21ce434c3596121
+statement: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 : ℤ, y0 = 5*x0 ∧ y1
+  = -1 ∧ y2 = 0) ↔ 5 ∣ (y0) ∧ 1+y1 = 0 ∧ y2 = 0'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-41d687fe8413502eb791fee1ef93b8aa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for first
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ y0 y1 y2 : ℤ, (∃ x0 : ℤ, y0 = 5*x0 ∧ y1
+        = -1 ∧ y2 = 0) ↔ 5 ∣ (y0) ∧ 1+y1 = 0 ∧ y2 = 0'
+  provenance:
+    evidence_ids:
+    - E-41d687fe8413502eb791fee1ef93b8aa
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 4a8ba7510dcfd3ab9e2a962d0099c38ed43711fd2657d5e32909e07a57cdc3da
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-cca8a161aee4542083a37070fe2f11c1
+kind: reasoning
+title: Reproduction
+uri: https://github.com/Arithmology/Adynatos/pull/48
+date: null
+locator: local-norm/classes.rechecked and automatic.rechecked
+excerpt: PR 48 updated at 2971cf2722812fc5099cea2c7bb6515274895ee7. The stage before
+  field construction passed independent replay for 72036 declarations. The depth-three
+  archive also passed a new Nanoda replay, 72029 declarations, 13 of 17 and all seven
+  controls unknown. The final linked replays are running.
+access: inspected

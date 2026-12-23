@@ -1,0 +1,14 @@
+id: E-a8afb9622c3b5487a5c37113159131d1
+kind: statement
+summary: Results by export, case, status and theorem · [["audit1","cross_terms","PROVED","AdynatosClaim_cross_terms"],["audit169","cross_terms","PROVED","AdynatosClaim_cross_terms"],["audit167","cross_terms","UNKNOWN",null]]
+source_ids:
+- S-778babce1e5152eda2d7b8a0e2c51f83
+- S-c6bc43a5c4145a3ba6c26d8fab996ff6
+- S-1e6acd8996ca5e648f0ed7704c55135f
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-cfcec6eb8dcb55ab8d551e10b868f1df

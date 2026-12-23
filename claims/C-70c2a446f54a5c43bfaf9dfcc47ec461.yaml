@@ -1,0 +1,37 @@
+id: C-70c2a446f54a5c43bfaf9dfcc47ec461
+class: observed_fact
+statement: The compatibility canary review command failed with no token for its direct
+  provider mode, with no findings admitted. Canary ask question workflow is now running
+  as which-results-for-ramified-local-fields--202612221652.
+uncertainty: medium
+evidence_ids:
+- E-37693472c6845bdc9222d103f69957e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only public literature question
+    observed: {}
+  outcome:
+    name: Literature intake
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The compatibility canary review command failed with no token for its direct
+        provider mode, with no findings admitted. Canary ask question workflow is
+        now running as which-results-for-ramified-local-fields--202612221652.
+  provenance:
+    evidence_ids:
+    - E-37693472c6845bdc9222d103f69957e2
+    source_ids:
+    - S-c2fa0daa74635334ab9bd0ceae5145d8
+    derivation:
+      kind: calculated
+      method: Canary run logs and status
+      inputs:
+      - canary/norm-digits.log and canary/local-norm.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

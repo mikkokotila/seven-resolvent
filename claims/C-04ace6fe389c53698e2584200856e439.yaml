@@ -1,0 +1,33 @@
+id: C-04ace6fe389c53698e2584200856e439
+class: hypothesis
+statement: A soluble target may support an equally strong excluded chart.
+uncertainty: medium
+evidence_ids:
+- E-1c20cc01141d54d59077f8d3bd9fbb09
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Test a soluble cubic alongside the seven.
+    observed: {}
+  outcome:
+    name: Coverage control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A soluble target may support an equally strong excluded chart.
+  provenance:
+    evidence_ids:
+    - E-1c20cc01141d54d59077f8d3bd9fbb09
+    source_ids:
+    - S-a1214ad35299532895441a581000ebc8
+    derivation:
+      kind: calculated
+      method: Proposed test
+      inputs:
+      - Planned generated chart and concrete integer witness
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

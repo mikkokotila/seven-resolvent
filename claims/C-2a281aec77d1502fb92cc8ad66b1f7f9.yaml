@@ -1,0 +1,42 @@
+id: C-2a281aec77d1502fb92cc8ad66b1f7f9
+class: observed_fact
+statement: Current paired search made no map for any original input. For both field
+  pairs all six orderings per input fail the requisite coefficient ratios. On three
+  weighted positive controls the regenerated maps equal the prior certified maps.
+  Lean and Nanoda checked Check.equalCoefficients and repeated replay passed 6395
+  declarations.
+uncertainty: medium
+evidence_ids:
+- E-4a7f2007cc745667837a05a48ae3005b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Two existing field laws on the unweighted input form
+    observed: {}
+  outcome:
+    name: Equal-coefficient test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Current paired search made no map for any original input. For both field
+        pairs all six orderings per input fail the requisite coefficient ratios. On
+        three weighted positive controls the regenerated maps equal the prior certified
+        maps. Lean and Nanoda checked Check.equalCoefficients and repeated replay
+        passed 6395 declarations.
+  provenance:
+    evidence_ids:
+    - E-4a7f2007cc745667837a05a48ae3005b
+    source_ids:
+    - S-6ea8af9100d95071b8671887c5fbdb40
+    derivation:
+      kind: calculated
+      method: A second-variable ratio of one would imply q^3=p^3 e^j for nonzero q,
+        e=2 or 10, j=1 or 2. Exponent of two is incompatible modulo three.
+      inputs:
+      - seven-e9b51d4/directions.json and method.rechecked
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

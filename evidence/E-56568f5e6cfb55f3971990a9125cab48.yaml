@@ -1,0 +1,13 @@
+id: E-56568f5e6cfb55f3971990a9125cab48
+kind: statement
+summary: Canary export cassels carried 28 supported claims and withheld 0 candidates.
+  The source ledger retains 0 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-de7f128239d65cdf9d20d9c367bed7c0
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-97ac471639845b6a96a1189c3f1088fd

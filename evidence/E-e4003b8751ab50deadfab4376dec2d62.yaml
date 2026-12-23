@@ -1,0 +1,40 @@
+id: E-e4003b8751ab50deadfab4376dec2d62
+kind: external
+summary: This packet now supports the recommendation alone. Its original premises
+  C02, C05, C12 and C21 are preserved. C08 is added for the source’s distinction between
+  the original ratio and a representing Brauer function; C22a records the mechanism
+  comparison, and C22b–C22d record the three inspection-limited unresolved questions.
+  The recommendation calls for direct verification, without asserting a universal
+  absence or inventing any arithmetic character kernel.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+- S-94b152a00f575e8aa6027f5358d95082
+- S-509dabc055bc59f7babe3697b3668702
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. This is retained claim-linked evidence
+  for C22; its source fidelity is assessed separately in that claim check. This packet
+  combines the named mathematical investigations. Their different constructions are
+  addressable, but the inspected introductions and historical attributions show common
+  Cassels–Guy/CKS ancestry; the packet does not establish independent corroboration
+  of its endpoint or a new independently verified arithmetic character proof.'
+premise_claim_ids:
+- C-4e4a21278e8f5b15ac2afc11b3ed4344
+- C-8394edd05acc5a03979b1452debcae6e
+- C-4849406de0115be48d42a5f0509ec3b4
+- C-738810cf756b5287be4cc231be965817
+- C-baad2a568a915a41be0100b1c3347710
+- C-8d11930bc1885c86bcc32ffd8b3f9130
+- C-8f93cffc41b05b64b7fbe7845cd7a792
+- C-369d6d003a1057cca2e8853562048d32
+- C-1bf1a612c2e65eb299b474b2fc0a5e24
+claim_ids:
+- C-2dd9a4663a525043b12df11c119c8208

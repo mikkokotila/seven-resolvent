@@ -1,0 +1,15 @@
+id: E-a0a2ec0901aa518e990f468c120a1bbc
+kind: derivation
+summary: Induction proves that every derivable statement is true on every such family.
+  Read, reduce, pointwise consequence from two facts, and countable collection preserve
+  the model. A model therefore rules out a refutation at any derivation depth in this
+  specified calculus.
+source_ids:
+- S-28896eb74301551792e0763fef51ae14
+independent: false
+limitations:
+- This calculus excludes extra axioms requiring one common integer tuple or other
+  information not preserved on families. No claim of independence.
+premise_claim_ids: []
+claim_ids:
+- C-ad8a16fc117a5900b1d1757ce45bf4d8

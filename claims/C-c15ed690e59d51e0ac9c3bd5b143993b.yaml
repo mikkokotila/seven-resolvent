@@ -1,0 +1,36 @@
+id: C-c15ed690e59d51e0ac9c3bd5b143993b
+statement: 'Adynatos fc4d00e · feat: certify local cubic norms and principal ideal
+  projections (#44)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2f5f67192b5b5092bd29dc45c14566ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos fc4d00e · feat: certify local cubic norms and principal ideal
+        projections (#44)'
+  provenance:
+    evidence_ids:
+    - E-2f5f67192b5b5092bd29dc45c14566ec
+    source_ids:
+    - S-6e7c4975344a583f85d2100674d781ca
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - fc4d00eb4103e49f6cf27320c3981cdaf557c833
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

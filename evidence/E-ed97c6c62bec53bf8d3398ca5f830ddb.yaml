@@ -1,0 +1,22 @@
+id: E-ed97c6c62bec53bf8d3398ca5f830ddb
+kind: external
+summary: The finite-system compactness equivalence is the second bridge, from profinite
+  solvability to solvability at every ordinary modulus.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-673564a8942c5389afd5ae949b33e1f6
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L10 correctly uses C07 to pass
+  between the product/profinite solution and all ordinary moduli in C10. The row reuses
+  the named source construction/example rather than adding an independent investigation.
+  Its source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-840f0547cc77519180b30face36cc43b
+claim_ids: []

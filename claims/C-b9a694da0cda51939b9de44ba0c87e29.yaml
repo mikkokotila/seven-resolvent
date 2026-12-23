@@ -1,0 +1,33 @@
+id: C-b9a694da0cda51939b9de44ba0c87e29
+statement: Adynatos recorded PROVED for Adynatos.LocalNorm.IndexTest (1) (-3) (3)
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5b5410215614579da38cb38b09472c4b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for cubicIndex_1_m3_3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.LocalNorm.IndexTest (1) (-3) (3)
+  provenance:
+    evidence_ids:
+    - E-5b5410215614579da38cb38b09472c4b
+    source_ids:
+    - S-597a2d77fc4a5efb8c58c65955ae76b6
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c760fd1db7e2b793fd336335476940bd73a71af44508d947f5ed552c3fdd07a5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

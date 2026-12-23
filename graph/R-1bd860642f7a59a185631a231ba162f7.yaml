@@ -1,0 +1,12 @@
+id: R-1bd860642f7a59a185631a231ba162f7
+from: C-d22f55ee26a459a3b7248014b9e20291
+to: C-0af45f196138561ea73cdf4e1ad80443
+type: dependency
+spec: structural:strong:outward
+reason: The compatible map provides the coordinate restriction required to apply Corollary
+  8.10 to the stated equation; this link uses the explicitly documented substitution
+  correction.
+uncertainty: medium
+evidence_ids:
+- E-f6ef77c1debe5872a366c9dbce43b5ad
+state: active

@@ -1,0 +1,35 @@
+id: C-2c66aba97ba05d608c5714e3918dff0e
+statement: Adynatos recorded PROVED for Adynatos.Offset.Adaptive 627 66682271966989864015955559058916179291134400222381582126203592333211198892721609934320074124175182895708828272938094527249527200012868191653792000
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d6dca6c2b24e5625b371745559c12c6d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Offset.Adaptive 627 66682271966989864015955559058916179291134400222381582126203592333211198892721609934320074124175182895708828272938094527249527200012868191653792000
+  provenance:
+    evidence_ids:
+    - E-d6dca6c2b24e5625b371745559c12c6d
+    source_ids:
+    - S-f2ca77b124e05cd2bb28580f0800587e
+    - S-75fbd33c8af857799343bde32eb4baa8
+    - S-f86ae31a219452fc89013d3a15e84068
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5eed5ebfe66d97a13f6344d0bd9892eb9b87d397ed70b6ca4e0b9ea77d504eca
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-f5fb2518b550542193a4cbe8f3828ee6
+statement: 'Adynatos recorded PROVED for ∀ a b c : ℤ, a+b+c= -13 → a*b*c= -720720
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a90d615abc8f5e0f809b650592f991c3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sign
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ a b c : ℤ, a+b+c= -13 → a*b*c= -720720
+        → False'
+  provenance:
+    evidence_ids:
+    - E-a90d615abc8f5e0f809b650592f991c3
+    source_ids:
+    - S-bb540948d71b531990c85f0be1cf0f03
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - aeea193d5522daf128e876968788c95b53cf6c0efa5c2623f3c6f8be0bb6372d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

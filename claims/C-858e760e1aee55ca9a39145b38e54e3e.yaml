@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-a7586ef1b65e5de9895f07866a33676a
+id: C-858e760e1aee55ca9a39145b38e54e3e
+statement: Checked gains concentrate on familiar families and their disguised variants,
+  with unrelated eligible cases lacking newly generated reductions.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:fb3af96772580823d80d98e2d25515a80676de034cc88cfcf4095ead9fdf0262#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Checked gains concentrate on familiar families and their disguised variants,
+        with unrelated eligible cases lacking newly generated reductions.
+  provenance:
+    evidence_ids:
+    - E-a7586ef1b65e5de9895f07866a33676a
+    source_ids:
+    - S-92c014cd25155e65905f70c2859d9811
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:fb3af96772580823d80d98e2d25515a80676de034cc88cfcf4095ead9fdf0262#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

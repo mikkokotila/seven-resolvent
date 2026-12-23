@@ -1,0 +1,11 @@
+id: S-18f427a60a595ec3b4af59662b289733
+kind: reasoning
+title: Scope integrity
+uri: null
+date: null
+locator: godel/audit_replay.py with godel/universal/audit.json and obligations.json
+excerpt: The actual five Lean modules match the universal export byte for byte. Its
+  11 statement identifiers cover the seven Boundary, DenseFailure and ObserverResult
+  conjunctions plus exactly 3, 6, 4 and growth controls. The original obligation key
+  set is exactly the seven targets and every status is UNKNOWN.
+access: inspected

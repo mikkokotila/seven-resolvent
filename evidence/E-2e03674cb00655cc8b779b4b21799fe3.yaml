@@ -1,0 +1,13 @@
+id: E-2e03674cb00655cc8b779b4b21799fe3
+kind: statement
+summary: The initial catalogue translated 15,627 theorems into 21,492 rules and verified
+  17,849 two-rule combinations.
+source_ids:
+- S-b783c9db95ff5f92a90c6e3c66bfab4c
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-826d8195989052cc8d20f6aaf1fcb13f

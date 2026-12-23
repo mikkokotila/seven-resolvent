@@ -1,0 +1,35 @@
+id: C-0abe4ec1d2c45f199ad89f4f57b442ad
+class: observed_fact
+statement: Canary review retrieved 25 leads then failed at the provider gate. Its
+  separate full-paper ask workflow was launched.
+uncertainty: medium
+evidence_ids:
+- E-003c09c8253657209147f80b24d72bf8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Canary review-vorobev-consistency-theorem-when--202612211818 and how-do-pairwise-consistency-acyclic-hype-202612211819.
+    observed: {}
+  outcome:
+    name: Canary retrieval status
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary review retrieved 25 leads then failed at the provider gate. Its
+        separate full-paper ask workflow was launched.
+  provenance:
+    evidence_ids:
+    - E-003c09c8253657209147f80b24d72bf8
+    source_ids:
+    - S-5038fe3c694257069c43e0c0d876d053
+    derivation:
+      kind: reported
+      method: Read launch and journal
+      inputs:
+      - Canary review journal events 2 and 4, canary/ask.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

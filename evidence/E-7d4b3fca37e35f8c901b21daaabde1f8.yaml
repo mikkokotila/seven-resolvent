@@ -1,0 +1,11 @@
+id: E-7d4b3fca37e35f8c901b21daaabde1f8
+kind: statement
+summary: How should an application avoid conflating the cutoff with actual representatives?
+source_ids:
+- S-1ec8bf50e8365c99a47ea75b47d3c9c4
+independent: false
+limitations:
+- Historical response to move 157. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-c0d531aca6e9510bbcaa9b560a3cca0c

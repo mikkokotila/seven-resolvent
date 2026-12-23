@@ -1,0 +1,37 @@
+id: C-46faa9e3749053d9895d30625a46e947
+class: derived_inference
+statement: Original reduction uses y=2+5h, h=1+2j, x=z+3k. For the first adjugate
+  (r,s,t), -7r+3s+18t=2 and t=1+2(80j²+121j+46) imply a direct Bezout witness. Check
+  the joint character from equal norms on all h,k,z modulo 9.
+uncertainty: medium
+evidence_ids:
+- E-65f687b4ed2952f78c2ab60f99b4f648
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Signed integers, including zeros.
+    observed: {}
+  outcome:
+    name: Projection proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Original reduction uses y=2+5h, h=1+2j, x=z+3k. For the first adjugate
+        (r,s,t), -7r+3s+18t=2 and t=1+2(80j²+121j+46) imply a direct Bezout witness.
+        Check the joint character from equal norms on all h,k,z modulo 9.
+  provenance:
+    evidence_ids:
+    - E-65f687b4ed2952f78c2ab60f99b4f648
+    source_ids:
+    - S-5b0bdc84547950b1895aede1a343fc08
+    derivation:
+      kind: calculated
+      method: Symbolic expansion of the documented projections
+      inputs:
+      - research/known_cubics/cassels.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

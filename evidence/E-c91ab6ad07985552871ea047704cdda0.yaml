@@ -1,0 +1,11 @@
+id: E-c91ab6ad07985552871ea047704cdda0
+kind: statement
+summary: Results by export, case, status and theorem · [["audit148","adjustOrder_0_0_2_0_0_1","PROVED","Check.adjustOrder_0_0_2_0_0_1"]]
+source_ids:
+- S-90af6c7929fc5a548c2334ec897fe65c
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-cbc70acf4df5514c8c58890062dc256f

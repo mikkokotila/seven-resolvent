@@ -1,0 +1,36 @@
+id: C-22eb52b44f2350b9aa376432faf1dc63
+statement: Research report a53 · The rational construction permits arbitrarily large
+  reduced denominators avoiding any prescribed finite prime set for each target.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-15c10682c8a155329b6c8417b524131e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a53
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a53 · The rational construction permits arbitrarily large
+        reduced denominators avoiding any prescribed finite prime set for each target.
+  provenance:
+    evidence_ids:
+    - E-15c10682c8a155329b6c8417b524131e
+    source_ids:
+    - S-d1d2d92c92aa5bec802da2f0dd5e2251
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-21T19:02:26.452Z / a53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

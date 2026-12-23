@@ -1,0 +1,31 @@
+id: S-27a7c868e9b658c19e7949be751170e8
+kind: model
+title: Gödel · An unbounded exclusion still needs a coverage proof
+uri: null
+date: '2026-12-22'
+locator: sha256:548b722529c722356c15581bcbe5bed3db1a57ae360ee02fd4a763a68ba4d192
+excerpt: 'Retain a separate proof that every admissible source candidate reaches a
+  certified exclusion or an explicit remainder. An unbounded interval can pass every
+  arithmetic check while leaving other unbounded regions untouched.
+
+  Gödel · Move 86, 2026-12-22. e86 reports three designed polynomial refutations with
+  standalone replay of 3169 declarations, including complementary failures of divisibility
+  and squareness. d86 selects a seven-case matched comparison, an all-moduli control
+  and an unbounded square-gap pilot. Baseline performance, exhaustive pilot coverage
+  and transfer remain unresolved. Require separate coverage, elimination, nonvacuity
+  and residual certificates. All seven original denominator-one goals remain UNKNOWN.
+  Both original envelopes and limitations are preserved by reference in adynatos/evidence-86.md.
+
+  Proposed certificate structure. Every original candidate must be accounted for.
+  A surviving branch retains its exact predicate until independently discharged.
+
+  The reported control separates the two arithmetic requirements. At t=−4 the integral
+  quotient survives and squareness fails. At t=−2 the rational discriminant is zero
+  and integrality fails. The reported unrestricted proof supplies the complementary
+  coverage that these individual examples cannot establish.
+
+  The strongest negative control removes an indispensable interval while retaining
+  every other valid exclusion proof. Require rejection specifically at the coverage
+  obligation. Restoring the interval must restore acceptance. An explicit unresolved
+  remainder should instead preserve the partial theorem and leave its parent UNKNOWN.'
+access: inspected

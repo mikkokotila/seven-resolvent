@@ -1,0 +1,39 @@
+id: C-b08b2492729b53faa6db0658c3d9e3e8
+statement: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ ∀ i < 10, ((Trials.incident
+  Trials.petersen i).map (Adynatos.Refutation.values f)).sum % 2=Trials.charge i'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-a92d86064b41579f8991c023bf827d4b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for petersen
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ f : ℕ → Fin 2, ¬ ∀ i < 10, ((Trials.incident
+        Trials.petersen i).map (Adynatos.Refutation.values f)).sum % 2=Trials.charge
+        i'
+  provenance:
+    evidence_ids:
+    - E-a92d86064b41579f8991c023bf827d4b
+    source_ids:
+    - S-eeb829eab852575badc9bc3a296f4431
+    - S-f1cf6c026a2b5be0b03ef49f0c4d0cb6
+    - S-1c42aca4968b5f90a62a0e71ec3f2cc7
+    - S-da3eb71dd142584ab696a92d3c2e1b49
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8fc5e13136f4e6d27f5c739d0c13fb5175c78652ab7f4b5223f3ee837e7d525c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

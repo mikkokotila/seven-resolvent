@@ -1,0 +1,13 @@
+id: E-c949f48ec32c532084880d7fbb90029a
+kind: statement
+summary: Canary export coupled carried 3 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-b321d8067f0f5b9cbaa31fd1cb1e8f25
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-cafade2c9e885fd3aa55bdaeb657857a

@@ -1,0 +1,39 @@
+id: C-a33a6ecc9d83585db09a8eac0f04fdb6
+class: derived_inference
+statement: The zero scores measure the search. Prior published results exclude all
+  nine under the stated restrictions. For Selmer the input requires z nonzero and
+  for exponent three of Fermat it requires all three nonzero. The seven original unweighted
+  targets are separate.
+uncertainty: medium
+evidence_ids:
+- E-3e9a02d2992950f1bf8ff11a8218c54e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Benchmark statements at a30b1a8
+    observed: {}
+  outcome:
+    name: Frozen benchmark
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The zero scores measure the search. Prior published results exclude all
+        nine under the stated restrictions. For Selmer the input requires z nonzero
+        and for exponent three of Fermat it requires all three nonzero. The seven
+        original unweighted targets are separate.
+  provenance:
+    evidence_ids:
+    - E-3e9a02d2992950f1bf8ff11a8218c54e
+    source_ids:
+    - S-507af0002d005d95971e67d652b5b69a
+    derivation:
+      kind: calculated
+      method: Match coefficients, signs and side conditions
+      inputs:
+      - research/known_cubics/cases.json and prior source records 98, 100, 103
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

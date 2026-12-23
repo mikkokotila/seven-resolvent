@@ -1,0 +1,17 @@
+id: E-391873c921ce56b5b7ea227f5c964152
+kind: external
+summary: Equality of complete local projections is the global endpoint.
+source_ids:
+- S-1fdfbb710ad354c78049d6ddb4e5c7cc
+- S-cda0593ccef95551a30e8f6947ed34db
+- S-881b0a873f345e0d838a6643214a04c5
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-d20e6e16c21154a78fb22ea066bda8c6

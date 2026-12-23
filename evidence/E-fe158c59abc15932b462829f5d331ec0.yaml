@@ -1,0 +1,23 @@
+id: E-fe158c59abc15932b462829f5d331ec0
+kind: external
+summary: 'The acquired source bodies identify their titles, authors and arXiv versions:
+  Booker–Sutherland arXiv:2007.01209v4 dated 1 December 2026; Booker arXiv:1903.04284v2
+  dated 18 March 2019. Journal publication metadata does not establish that these
+  source versions are textually identical to their journal versions.'
+source_ids:
+- S-127f967c575c58bc84c9960a51ac86dd
+- S-fa021504187a59ae86c178b2029e1739
+- S-17064d14f4bd5a3c85c3f68a482cbdce
+- S-411c63478eb955f28b5f816043cb2e7c
+- S-3a63db69251e51feac354350c68d1406
+- S-3fb737e2202a504192ff8cc4bf14147c
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. These passages establish source-edition
+  identities, not independent scientific support for a shared mathematical proposition.
+  A between-study independence claim is inapplicable and unestablished.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-33beeeb466125b66b8a671ec271cadde

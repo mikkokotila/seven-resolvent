@@ -1,0 +1,12 @@
+id: E-1a9e8dd32c625727ab8313617cb4f75e
+kind: derivation
+summary: For every target from the seven, any list of up to 31 fixed primes is simultaneously
+  avoided by the denominator d>1 of an exact scaled integer solution.
+source_ids:
+- S-ed320e55a630513488cd360eaf515a1f
+independent: false
+limitations:
+- This proves no integer solution claim either way.
+premise_claim_ids: []
+claim_ids:
+- C-5210786eef6d5dffbfd291694b084fc3

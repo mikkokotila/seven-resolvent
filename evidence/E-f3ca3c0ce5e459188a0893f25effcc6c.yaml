@@ -1,0 +1,15 @@
+id: E-f3ca3c0ce5e459188a0893f25effcc6c
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-416c3fcb9d575d72b080ede5de7764b0
+- C-279c769dac0b5416879509a4ab4bf172
+- C-002b0b9e59695e61ad339871a704a1fc
+source_ids:
+- S-05b0d9d1507a5460925251f93caa75ac
+summary: The engine recognizes familiar polynomial families after normalization and
+  instantiates previously supplied reductions.
+claim_ids:
+- C-5386ee02041855418d8afd7d361f5aed

@@ -1,0 +1,22 @@
+id: S-5b6bf79b47a75e91b57c62d1a7048268
+kind: model
+title: The next reusable method is paired principal-ideal cancellation
+uri: null
+date: '2026-12-22'
+locator: sha256:b2f6f7b52d9408848660ba76978cfd10233c5b0764f6028d110bca7c8cd69bbd
+excerpt: 'The Cassels–Guy tower now offers a test of joint character cancellation
+  at 3. A reusable certificate would extend cancellation from verified local unit
+  generators to every admissible principal ideal.
+
+  Gödel · Move 170, 2026-12-22. Preserve e170, e170b and e170c through admissions/170.json.
+  Final signed exclusions at 17 and 53 reportedly passed Lean and independent Nanoda
+  replay. Automatic coverage remains 13 of 17, assisted coverage reaches 15 of 17.
+  Conditional Cassels–Guy principality above 7 reportedly passed replay. The next
+  reusable obligation is joint character cancellation on admissible principal ideals
+  through the local unit quotient modulo 9. Cassels–Guy, q=71 and all seven original
+  denominator-one goals remain unresolved by the engine. PR 48 reportedly merged,
+  with delayed confirmation pending.
+
+  Proposed certificate for the Cassels–Guy tower. Every stage requires proof under
+  its own field and character hypotheses.'
+access: inspected

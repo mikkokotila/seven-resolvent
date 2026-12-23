@@ -1,0 +1,34 @@
+id: C-f811b2762f995c25b7b551158e54e7bd
+class: observed_fact
+statement: Sergeev separates pure cubic cases by the splitting of three in the base.
+uncertainty: medium
+evidence_ids:
+- E-219fe939926c5869af4527bcaa792150
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Class-number-one quadratic bases
+    observed: {}
+  outcome:
+    name: Э. А. Сергеев, Целый базис чисто кубических расширений одноклассных квадратичных
+      полей алгебраических чисел, 1978
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Sergeev separates pure cubic cases by the splitting of three in the base.
+  provenance:
+    evidence_ids:
+    - E-219fe939926c5869af4527bcaa792150
+    source_ids:
+    - S-7e090302de34510a8bd276361e6aac58
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Introduction and Theorem 3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

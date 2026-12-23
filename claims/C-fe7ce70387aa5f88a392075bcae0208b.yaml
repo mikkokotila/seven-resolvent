@@ -1,0 +1,43 @@
+id: C-fe7ce70387aa5f88a392075bcae0208b
+statement: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(24+w)
+  → 11*(24+w)<32*v → 3*u*v*(((2)*(1*(24+w)))+u+v)=((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w)))
+  → 3*u^2*(((2)*(1*(24+w)))+2*u)≤((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w))) →
+  (3*u*(((2)*(1*(24+w)))+u))^2+4*3*u*((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w)))=(3*u*(((2)*(1*(24+w)))+u+2*v))^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-78fc336fad0750479c70c795431fd1be
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_k627_0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(24+w)
+        → 11*(24+w)<32*v → 3*u*v*(((2)*(1*(24+w)))+u+v)=((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w)))
+        → 3*u^2*(((2)*(1*(24+w)))+2*u)≤((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w)))
+        → (3*u*(((2)*(1*(24+w)))+u))^2+4*3*u*((-627) + (1)*(1*(24+w))*(1*(24+w))*(1*(24+w)))=(3*u*(((2)*(1*(24+w)))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-78fc336fad0750479c70c795431fd1be
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-5913397b5c535f41ac74549b6aa9d0f9
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ed58a0ab5a26ec8fd37cbc686ce6f51d17f229c26b3a4a0b4e46c4d41a2fb79e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

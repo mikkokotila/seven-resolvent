@@ -1,0 +1,28 @@
+id: E-d863a703d83b550eafdf423979ebb4ac
+kind: external
+summary: The inspection-limited definition gap is a specific evidential basis for
+  verifying the two arithmetic characters before claiming the requested proof complete.
+source_ids:
+- S-4eee20923b4f543a8fe37f7934efb9d7
+- S-4bedaee394c454f79b5a7a6587551132
+- S-45228520c31a5b1ab6897e354d4f8f9f
+- S-9bea736556f85c38a1830393383c6a25
+- S-509dabc055bc59f7babe3697b3668702
+- S-bf4b6c6c98345b64b925e3872fdf703f
+- S-a878d5b2f967522f9262eed28a1b2995
+- S-84cd60b46877525ab7f01cc27592d493
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: unknown. L48 supplies the source-bound C22b ->
+  C22 relationship. Its direction, stated reason, structural:strong:outward specification
+  and ordinal uncertainty were checked against the cited source construction and the
+  current propositions. This packet combines the named mathematical investigations.
+  Their different constructions are addressable, but the inspected introductions and
+  historical attributions show common Cassels–Guy/CKS ancestry; the packet does not
+  establish independent corroboration of its endpoint or a new independently verified
+  arithmetic character proof.'
+premise_claim_ids:
+- C-8f93cffc41b05b64b7fbe7845cd7a792
+claim_ids: []

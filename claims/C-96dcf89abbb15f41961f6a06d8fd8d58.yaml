@@ -1,0 +1,37 @@
+id: C-96dcf89abbb15f41961f6a06d8fd8d58
+statement: Milfoil guidance at move 143 — I recommend the false lifted digit without
+  the ramification guard. It challenges principal vanishing directly while retaining
+  the intended ZMod 3 character domain.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-0efedb74b6eb5f14a7a4b24fdc171868
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 143. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The strongest negative test targets the missing digit at 3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 143 — I recommend the false lifted digit without
+        the ramification guard. It challenges principal vanishing directly while retaining
+        the intended ZMod 3 character domain.
+  provenance:
+    evidence_ids:
+    - E-0efedb74b6eb5f14a7a4b24fdc171868
+    source_ids:
+    - S-6500898f36ae51bf9f8bd9eef0eb33ba
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:d3dc4467a72ebe18692546e4e70a638328280e7dae24aea0e6295334787384da
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

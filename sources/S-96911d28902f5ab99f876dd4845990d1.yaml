@@ -1,0 +1,12 @@
+id: S-96911d28902f5ab99f876dd4845990d1
+kind: reasoning
+title: Lean source and seven original obligations
+uri: null
+date: null
+locator: lean/FamilyCover.lean:17, lean/SquareSupport.lean:60,101, research/offsets/adaptive.py:58–64,
+  offsets/exact/obligations.json
+excerpt: The coverage principle already has specialized implementations such as FamilyCover.close.
+  The square theorem applies to any nonnegative integer. The signed factorization
+  criterion is specific to binary cubes, and the opt-in replay leaves the original
+  seven UNKNOWN.
+access: inspected

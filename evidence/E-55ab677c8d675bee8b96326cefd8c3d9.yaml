@@ -1,0 +1,14 @@
+id: E-55ab677c8d675bee8b96326cefd8c3d9
+kind: derivation
+summary: For a cubic relative norm N, N(Y+3Z)=-8N(Y)+6N(Y+Z)+3N(Y-Z)+24N(Z). The four
+  coefficients of the polynomial in a scalar variable agree. This gives reduction
+  modulo 3 on integral elements without constructing an integral relative basis. The
+  first projection is fixed modulo 9 on coordinate triples modulo 3.
+source_ids:
+- S-9710094f72f25c09b95f9adce3a1abd8
+independent: false
+limitations:
+- Formalization in the correct rings still required.
+premise_claim_ids: []
+claim_ids:
+- C-c4d1f9b5bc215ad399b4f0eef97d2585

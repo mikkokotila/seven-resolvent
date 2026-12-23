@@ -1,0 +1,43 @@
+id: C-5ee19c5d0bbe5c96b960f82cfa8dc09e
+statement: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(27+w)
+  → 11*(27+w)<32*v → 3*u*v*((-((2)*(-1*(27+w))))+u+v)=(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))
+  → 3*u^2*((-((2)*(-1*(27+w))))+2*u)≤(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))
+  → (3*u*((-((2)*(-1*(27+w))))+u))^2+4*3*u*(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))=(3*u*((-((2)*(-1*(27+w))))+u+2*v))^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3049d22349675df4aee85f683831be30
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_k921_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<12*(27+w)
+        → 11*(27+w)<32*v → 3*u*v*((-((2)*(-1*(27+w))))+u+v)=(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))
+        → 3*u^2*((-((2)*(-1*(27+w))))+2*u)≤(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))
+        → (3*u*((-((2)*(-1*(27+w))))+u))^2+4*3*u*(-((-921) + (1)*(-1*(27+w))*(-1*(27+w))*(-1*(27+w))))=(3*u*((-((2)*(-1*(27+w))))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-3049d22349675df4aee85f683831be30
+    source_ids:
+    - S-b5c851e679a05014b70599f852233db9
+    - S-5913397b5c535f41ac74549b6aa9d0f9
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 251d085400651debae125403fda668c2894422f70dc511d34aa0da216b11efb4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

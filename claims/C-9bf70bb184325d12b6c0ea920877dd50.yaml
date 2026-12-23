@@ -1,0 +1,37 @@
+id: C-9bf70bb184325d12b6c0ea920877dd50
+statement: Milfoil guidance at move 85 — Require a checked exclusion of candidates
+  that survive the existing rules. Establish generality separately by reproducing
+  exhaustive discovery on independently selected, unrelated families.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-64e49ab441915f0ea292efb6ee5e37c9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 85. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · A wider excluded band alone establishes no additional reach
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 85 — Require a checked exclusion of candidates
+        that survive the existing rules. Establish generality separately by reproducing
+        exhaustive discovery on independently selected, unrelated families.
+  provenance:
+    evidence_ids:
+    - E-64e49ab441915f0ea292efb6ee5e37c9
+    source_ids:
+    - S-19e98e850c945bada3f509cfe67c331e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:167b375a296ae44a038f8945350a326ded6c3ebd9b4cc9d1ef971642843bbf31
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

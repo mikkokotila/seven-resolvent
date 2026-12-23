@@ -1,0 +1,10 @@
+id: S-7144648e2a8d5802b7829d4ba6aa184f
+kind: reasoning
+title: Scheduling of retest
+uri: null
+date: null
+locator: seven-e9b51d4/signed.py and primary.json
+excerpt: Run both depths also on the 19 core and control claims alone and issue identical
+  independent probes in parallel for each sign, to avoid delaying primary results
+  behind expensive branches.
+access: inspected

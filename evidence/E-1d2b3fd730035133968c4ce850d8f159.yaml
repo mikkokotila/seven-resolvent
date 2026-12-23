@@ -1,0 +1,11 @@
+id: E-1d2b3fd730035133968c4ce850d8f159
+kind: external
+summary: Read source · brauer
+source_ids:
+- S-c3a237ae73595e46ad8edc035459dc4d
+independent: false
+limitations:
+- External theorem. Lean verified just its parameter condition. No conclusion of existence.
+premise_claim_ids: []
+claim_ids:
+- C-372a213bbb075aca8e93a032cb6dbb75

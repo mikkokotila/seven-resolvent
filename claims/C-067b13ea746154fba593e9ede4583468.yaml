@@ -1,0 +1,34 @@
+id: C-067b13ea746154fba593e9ede4583468
+statement: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^5+y^5=1267 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4d4a4faa2924529498fd61c9149b7fb1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_fifth
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y : ℤ, x^5+y^5=1267 → False'
+  provenance:
+    evidence_ids:
+    - E-4d4a4faa2924529498fd61c9149b7fb1
+    source_ids:
+    - S-2d4d006f463053648996da5413eba18e
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7f9c3fe3bcae8c6a76ce36f6793125662c3c3e268c2fd0fdeccf97682b6ddab7
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

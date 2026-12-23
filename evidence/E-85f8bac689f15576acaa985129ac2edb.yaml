@@ -1,0 +1,13 @@
+id: E-85f8bac689f15576acaa985129ac2edb
+kind: statement
+summary: Compose discovered reductions from each original signed equation with the
+  gap, keeping both signs separate. Check every source implication, exclusion and
+  local limit independently.
+source_ids:
+- S-5299fc2ce76c5f2ca0ff03805c343dee
+independent: false
+limitations:
+- No original refutation claimed.
+premise_claim_ids: []
+claim_ids:
+- C-baef40b8e1ae5900a96ecd9645a1acb6

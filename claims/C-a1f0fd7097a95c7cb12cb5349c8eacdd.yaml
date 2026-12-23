@@ -1,0 +1,37 @@
+id: C-a1f0fd7097a95c7cb12cb5349c8eacdd
+class: derived_inference
+statement: The six dedicated integrality tests pass including the trace requirement
+  and checked quadratic and quartic projections. The PR remained clean at the latest
+  readback.
+uncertainty: medium
+evidence_ids:
+- E-44bf8f5ccec85a0bb75a53d14e863330
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos d29a61d PR 28.
+    observed: {}
+  outcome:
+    name: Targeted suite
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The six dedicated integrality tests pass including the trace requirement
+        and checked quadratic and quartic projections. The PR remained clean at the
+        latest readback.
+  provenance:
+    evidence_ids:
+    - E-44bf8f5ccec85a0bb75a53d14e863330
+    source_ids:
+    - S-d3c16a15373950b1940d6da7261bb828
+    derivation:
+      kind: calculated
+      method: python3 -BS -m unittest -v test_integrality and GitHub read-back
+      inputs:
+      - work/ScaleSearch/finalcontrols.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

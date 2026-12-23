@@ -1,0 +1,41 @@
+id: C-7d76715b933a5ee19da38992181fbecf
+statement: Canary export known-cubics carried 10 supported claims and withheld 0 candidates.
+  The source ledger retains 1 additional evidence entries outside the delivered assertion
+  links.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-0be84285476d555787a230cbb7841f3f
+- E-85ffa543540b50e38426cf7054b11c4d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Counts of archive contents only. Unattached context has no verdict of its
+        own.
+    observed: {}
+  outcome:
+    name: Canary handoff inventory · known-cubics
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Canary export known-cubics carried 10 supported claims and withheld 0
+        candidates. The source ledger retains 1 additional evidence entries outside
+        the delivered assertion links.
+  provenance:
+    evidence_ids:
+    - E-85ffa543540b50e38426cf7054b11c4d
+    source_ids:
+    - S-e46b0286c7725502853a96332d9b8c28
+    - S-14775b070573565e942fc8fdd432329d
+    - S-f8c3b4fa783e5fb59d1ff833225e59e4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - RUN-97f5dbd944a64acfb9e9784ebadb4633 / 11374209a170ba0f790e3982c525bfbb95aec20770b7728e355b6a7b9d4d0f44
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

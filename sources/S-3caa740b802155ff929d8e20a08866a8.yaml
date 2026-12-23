@@ -1,0 +1,14 @@
+id: S-3caa740b802155ff929d8e20a08866a8
+kind: reasoning
+title: Character vanishing
+uri: null
+date: null
+locator: global-cubics/pair/ram.py and scratch derivation
+excerpt: 'Let K=Q(a), a^3=2, L=Q(b), b^3=10, F=KL=K(c), c^3=5. For each F ideal prime
+  to 15 demand both projections principal with generators in the two monogenic orders
+  and characters summing to zero. Products and inverses preserve this using scalar
+  clearing. Principal F ideals prime to 15 have property: norm to K is cube at the
+  quadratic prime over 5. At the ramified L prime over 3 the relative norm of every
+  local unit is ±1 mod 3. Thus character at 3 vanishes. Square L generators into R=Z[b]
+  and use the explicit norm-one unit (-7-b+2b²)/3 to adjust the two sign residues.'
+access: inspected

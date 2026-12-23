@@ -1,0 +1,38 @@
+id: C-f11a48170b06527fae645115ab689fe2
+class: derived_inference
+statement: For (t²+2)y=t⁴+2t²+1 a compatible model blocks all refutations in the stated
+  calculus. The same checked theorem proves impossibility over ordinary integers by
+  applying the merged benchmark's AdynatosStep0.
+uncertainty: medium
+evidence_ids:
+- E-c2d1f9ea002a5df49be3c4effef87c74
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.separation, same equation and replay.
+    observed: {}
+  outcome:
+    name: Separation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For (t²+2)y=t⁴+2t²+1 a compatible model blocks all refutations in the
+        stated calculus. The same checked theorem proves impossibility over ordinary
+        integers by applying the merged benchmark's AdynatosStep0.
+  provenance:
+    evidence_ids:
+    - E-c2d1f9ea002a5df49be3c4effef87c74
+    source_ids:
+    - S-ea1489c59b145c5dac7269869bfcadee
+    derivation:
+      kind: calculated
+      method: Parameter lemma gives a modular inverse, exact gap excludes integers;
+        both kernels pass
+      inputs:
+      - godel/Cases.lean and godel/evidence/Case7.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

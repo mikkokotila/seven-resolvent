@@ -1,0 +1,39 @@
+id: C-87d0cdb0d17e56bfa8f1428ab920ee69
+statement: Milfoil guidance at move 63 — With problem-specific reductions supplied,
+  the same search produced checked refutations for six benchmark instances. Search
+  completeness remains unproved, and all seven unrestricted three-cube goals remain
+  UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e6024166122f50859eed5e4fedbac5e9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 63. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Six examples support transfer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 63 — With problem-specific reductions supplied,
+        the same search produced checked refutations for six benchmark instances.
+        Search completeness remains unproved, and all seven unrestricted three-cube
+        goals remain UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-e6024166122f50859eed5e4fedbac5e9
+    source_ids:
+    - S-8c26e0906e145814afa64cb3e401738b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:856020e3f99ac8caf7758dc688f2f91b61a6124188993a71ebf0dd1f64a9f5b1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

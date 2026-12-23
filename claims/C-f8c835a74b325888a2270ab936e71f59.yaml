@@ -1,0 +1,42 @@
+id: C-f8c835a74b325888a2270ab936e71f59
+class: derived_inference
+statement: Urquhart’s (1987) comparison of exponential resolution length with polynomial
+  axiomatic refutations for the odd-charge graph-parity family S_m, built by adding
+  a chain along each side of a bipartite expander with n=m² vertices per side, demonstrates
+  a limitation of resolution rather than logical independence of that family.
+uncertainty: medium
+evidence_ids:
+- E-51ba7c46e9d553d0ad2e188f9cdf55f4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Urquhart’s (1987) comparison of exponential resolution length with polynomial
+        axiomatic refutations for the odd-charge graph-parity family S_m, built by
+        adding a chain along each side of a bipartite expander with n=m² vertices
+        per side, demonstrates a limitation of resolution rather than logical independence
+        of that family.
+  provenance:
+    evidence_ids:
+    - E-51ba7c46e9d553d0ad2e188f9cdf55f4
+    source_ids:
+    - S-5998b012df8a5a6ead2f6676fb3cd32a
+    - S-5959b2b08e535c99907b392641f1d800
+    - S-a7101e19cdd454a8975ad4589faa41c1
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

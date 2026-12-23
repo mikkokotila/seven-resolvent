@@ -1,0 +1,12 @@
+id: E-c62455c0c4b3511b9c34ec0a26d23f5a
+kind: statement
+summary: What needs checking beyond the finite field counting step before this would
+  rule out a method on every branch?
+source_ids:
+- S-660c6023ad33553e8c4f64e5a2537240
+independent: false
+limitations:
+- Historical response to move 87. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-9c8d2b79a42d540094f2f50d4ab573c7

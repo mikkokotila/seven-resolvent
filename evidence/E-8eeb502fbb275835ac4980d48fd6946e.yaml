@@ -1,0 +1,13 @@
+id: E-8eeb502fbb275835ac4980d48fd6946e
+kind: statement
+summary: The tangent restrictions eliminated 86 of 112 remaining target-direction
+  pairs. The tested family had zero directions left at 114, 390 and 732.
+source_ids:
+- S-a2deb8c30e9d5a7ca735a82ecf752b61
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-6a0227eff3c85dc6b8a5a88f948dea62

@@ -1,0 +1,11 @@
+id: R-0fc22d24bc795b77b71c5897e9e725a8
+from: C-f8a1ee2ea5045b4781e9a6591abe7afe
+to: C-e9c6a7f79c3d5527bbfba35dcc2a21b3
+type: dependency
+spec: structural:strong:outward
+reason: The empty rational-point set on the derived chart excludes its integer triples
+  because Z is a subset of Q.
+uncertainty: medium
+evidence_ids:
+- E-252cc2e71521574f81db5039cf458747
+state: active

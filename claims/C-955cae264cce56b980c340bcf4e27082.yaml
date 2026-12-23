@@ -1,0 +1,39 @@
+id: C-955cae264cce56b980c340bcf4e27082
+statement: Milfoil guidance at move 69 — The growth bound can close a whole ray when
+  its strict reverse is proved everywhere. For the cubic frame, the stronger prospect
+  is a certified restriction to positive factor magnitudes on both tails, leaving
+  the original existence question open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-a0ed932a8e5e5e3b96c31f6e8c52915d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 69. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The cubic tails admit a proposed sign restriction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 69 — The growth bound can close a whole ray when
+        its strict reverse is proved everywhere. For the cubic frame, the stronger
+        prospect is a certified restriction to positive factor magnitudes on both
+        tails, leaving the original existence question open.
+  provenance:
+    evidence_ids:
+    - E-a0ed932a8e5e5e3b96c31f6e8c52915d
+    source_ids:
+    - S-10611076462e5944928bf164bc01c3af
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:b21860b36fe287130551448411994013711be8e17d0e16e53da9427a5bc5263d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,35 @@
+id: C-0cf66b2d4eb65e5cb928e3ddcc35d101
+statement: Adynatos recorded PROVED for Adynatos.Tangent.Trial ⟨2,2,true,[0, 3, 5,
+  6]⟩ ⟨7,7,false,[3, 5, 6]⟩ (1,1,1) (627) 19409079690 2
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9d9ad5d70716588eb3d367abbd52fcc2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Tangent.Trial ⟨2,2,true,[0, 3, 5,
+        6]⟩ ⟨7,7,false,[3, 5, 6]⟩ (1,1,1) (627) 19409079690 2
+  provenance:
+    evidence_ids:
+    - E-9d9ad5d70716588eb3d367abbd52fcc2
+    source_ids:
+    - S-8af8c956db4a58c290c511ecb5a234ab
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 72a29f0af06d8ad5efa22e13a5bed6a301c7cce3dee9f1bd7da4ba7dc785f11d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

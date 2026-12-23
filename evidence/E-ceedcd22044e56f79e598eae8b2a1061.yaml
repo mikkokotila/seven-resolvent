@@ -1,0 +1,21 @@
+id: E-ceedcd22044e56f79e598eae8b2a1061
+kind: external
+summary: Theorem 4.1(a) proves nonemptiness of the integral Brauer–Manin set; a sufficiency
+  principle converting that nonemptiness into an integer solution is not proved there.
+  Questions 5.8 explicitly distinguish the remaining sufficiency question. This is
+  a limit of the inspected theorem, not an assertion that no later publication could
+  address it.
+source_ids:
+- S-740cf201e4e258babe55f45fb264a0cf
+- S-ede1db0049715c39989981950010f53b
+- S-ce77ad21ba755ff18a2ec78bcfb92777
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The limitation concerns the
+  exact theorem already supported by E14 and its own subsequent sufficiency questions,
+  not a separate source of corroboration.'
+premise_claim_ids:
+- C-d52007e221075eb79ea692706b7c86c0
+claim_ids:
+- C-b7cf3ccf4cf95f8887545102ef82b473

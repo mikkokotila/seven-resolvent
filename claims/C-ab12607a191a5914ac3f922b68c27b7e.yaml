@@ -1,0 +1,37 @@
+id: C-ab12607a191a5914ac3f922b68c27b7e
+statement: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField K]\
+  \ [Field L] [NumberField L]\n    [Field F] [NumberField F] [… [full statement in\
+  \ long-statement artifact, SHA-256 ca890a4f1877d93c61cdd4cf5c6e9759c3892e558c2654d9d23a74f3f51ecbca]"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9b0423fadb7c58e7a52f095881388297
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for commonPrime_2_6
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (K L F : Type) [Field K] [NumberField\
+        \ K] [Field L] [NumberField L]\n    [Field F] [NumberField F] [… [full statement\
+        \ in long-statement artifact, SHA-256 ca890a4f1877d93c61cdd4cf5c6e9759c3892e558c2654d9d23a74f3f51ecbca]"
+  provenance:
+    evidence_ids:
+    - E-9b0423fadb7c58e7a52f095881388297
+    source_ids:
+    - S-27b0ebf92ecc5c3f99b3baca313098ed
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ca890a4f1877d93c61cdd4cf5c6e9759c3892e558c2654d9d23a74f3f51ecbca
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

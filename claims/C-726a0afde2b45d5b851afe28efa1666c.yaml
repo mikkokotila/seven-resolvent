@@ -1,0 +1,40 @@
+id: C-726a0afde2b45d5b851afe28efa1666c
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α β : Type) (g : β → α) (f
+  : α → β), Function.LeftInverse g f → ¬ Function.Injective f → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b99a52f0585b5c0db3f6e5ece1346fed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for fun_injective
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ (α β : Type) (g : β → α) (f
+        : α → β), Function.LeftInverse g f → ¬ Function.Injective f → False'
+  provenance:
+    evidence_ids:
+    - E-b99a52f0585b5c0db3f6e5ece1346fed
+    source_ids:
+    - S-0129c4f9960e5fefacd2521eff5c29c3
+    - S-09ca4a0f21d65c3098921401a6e00dc3
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 30b1e64eb348616c3a25e06de7dbd9835ca15f9825abed5cc3b52a7643deb987
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

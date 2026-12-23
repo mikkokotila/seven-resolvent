@@ -1,0 +1,37 @@
+id: C-427b9e4a4830581088bf872f128846b1
+statement: Adynatos recorded PROVED for (((-54656):ℤ)^3+(54637)^3+(5542)^3=525 ∧ SignedCubes.RootTrial.Passes
+  (525) 5523 49114) ∧ (((-4117):… [full statement in long-statement artifact, SHA-256
+  ac5d80b2b593e1263d5068187274d7432f04dea43861556fe10a77e8753b714d]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-487c79d820a85a50a058fd9f5544592a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for sol32
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-54656):ℤ)^3+(54637)^3+(5542)^3=525 ∧
+        SignedCubes.RootTrial.Passes (525) 5523 49114) ∧ (((-4117):… [full statement
+        in long-statement artifact, SHA-256 ac5d80b2b593e1263d5068187274d7432f04dea43861556fe10a77e8753b714d]
+  provenance:
+    evidence_ids:
+    - E-487c79d820a85a50a058fd9f5544592a
+    source_ids:
+    - S-6365833d3efd547996554590de357f2d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - ac5d80b2b593e1263d5068187274d7432f04dea43861556fe10a77e8753b714d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

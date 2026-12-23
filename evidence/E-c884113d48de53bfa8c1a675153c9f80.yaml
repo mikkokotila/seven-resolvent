@@ -1,0 +1,14 @@
+id: E-c884113d48de53bfa8c1a675153c9f80
+kind: derivation
+summary: Development Lean accepts SurfaceFields.realize, constructing K,L,F and the
+  same integral T over both fields. The supplied residue maps are a=4 at 31 and b=6
+  at 7. SurfaceLocal.annihilate and SurfaceFields.principal hold on these towers with
+  full-basis precision, exact norm index and no assumed integral basis of the compositum.
+source_ids:
+- S-c389dc4778685939baba17f8621d20fb
+independent: false
+limitations:
+- No ideal class table yet or benchmark conclusion and independent replay pending.
+premise_claim_ids: []
+claim_ids:
+- C-fef0ef01b88658df9c7848bdb2a45f15

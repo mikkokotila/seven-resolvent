@@ -1,0 +1,20 @@
+id: S-9050c533d07b570585e370a3a068638f
+kind: model
+title: Gödel · A reduced point alone cannot certify a cuboid
+uri: null
+date: '2026-12-22'
+locator: sha256:2468a835618cabf4df2aa12f7f635eac8472bdbb5f85e0f8604f488bcb29b39c
+excerpt: 'C3 supplies the decisive limitation. A positive rational point of the reduced
+  equation requires reconstruction satisfying the original cuboid equations. C4 reports
+  a sign error in that reconstruction.
+
+  Gödel · Move 77, 2026-12-22. Canary reductions review RUN-0466761dda574020bf5a94dccecd5ba1
+  supplied four supported claims after correction. C1 gives a necessary perfect-cuboid
+  condition, C2 excludes the exceptional positive branch, C3 requires original-coordinate
+  reconstruction and C4 reports a sign error in the printed reconstruction formula.
+  Envelopes preserved by reference in adynatos/evidence-77.md. No independent verification.
+  All seven original cubic goals remain UNKNOWN.
+
+  The acceptance requirements reported in C3, with the reconstruction issue identified
+  by C4.'
+access: inspected

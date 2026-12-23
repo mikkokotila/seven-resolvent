@@ -1,0 +1,34 @@
+id: C-472b97cd62595847a8784bdf75a31540
+statement: 'Adynatos recorded PROVED for ∀ t y : ℤ, t^4+2*t^2+1=(2*t^2+3)*y → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d3d442dead8c5262bd4ee6fb6ecd3c64
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for scaled
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t y : ℤ, t^4+2*t^2+1=(2*t^2+3)*y → False'
+  provenance:
+    evidence_ids:
+    - E-d3d442dead8c5262bd4ee6fb6ecd3c64
+    source_ids:
+    - S-9dac2e6d01785989bffcb350c83a1206
+    - S-33bcce7e6e2153c087e464370230932d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cf449ed7ef29d4b7e60a64bf86f533c325ff48fd86ed8b7cdef540267f16d26b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-b9865bf7567158448313fc0372ef2339
+kind: reasoning
+title: Generator release candidate
+uri: null
+date: null
+locator: local-norm/generators.log and PR 46
+excerpt: PR 46, fb7f5ed, contains the order adjustment, small-field discriminant and
+  class certificates, and two Single proofs. All eight final statements compiled in
+  the fresh run. The index-two example uses T³=2 with generator T², independently
+  of the index-three case.
+access: inspected

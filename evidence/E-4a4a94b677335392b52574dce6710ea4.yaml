@@ -1,0 +1,13 @@
+id: E-4a4a94b677335392b52574dce6710ea4
+kind: derivation
+summary: A translated mixed form of 114 recovered T=a+2b+2c. Changing its last affine
+  shift from 1 to 2 lost the frame because an individual factor required an offset
+  of 3, outside the initial box.
+source_ids:
+- S-18e365b4418a53809431a06dc248c7f5
+independent: false
+limitations:
+- This is a failure of a search grammar. The example is a development case.
+premise_claim_ids: []
+claim_ids:
+- C-c7c2f515e6df59cc9b1e897feb636d54

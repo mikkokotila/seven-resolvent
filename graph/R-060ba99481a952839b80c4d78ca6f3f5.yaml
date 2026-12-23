@@ -1,0 +1,12 @@
+id: R-060ba99481a952839b80c4d78ca6f3f5
+from: C-92a9d4ccf34e5bd79cd4477f2d35d873
+to: C-fba2bda8ca9655c5bd5e88cfb722669c
+reason: The recorded first signed branch supplies this component of the result for
+  921. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-d8070741a7135268a594db6c8fb0aabd
+- E-652f41dbde8e5128ba2438320bafeaac
+state: active

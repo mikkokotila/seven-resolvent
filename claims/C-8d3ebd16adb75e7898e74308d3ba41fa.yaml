@@ -1,0 +1,38 @@
+id: C-8d3ebd16adb75e7898e74308d3ba41fa
+class: observed_fact
+statement: Imposing gcd of the three adjugate coefficients of the d=2 element a power
+  of 2 gave no violation on 36,030 common norms up to coordinate bound 52. This is
+  automatic for alpha*(X-alpha) since the adjugate has a coefficient 2 up to sign.
+uncertainty: medium
+evidence_ids:
+- E-74526fe4a72353eab5428263f1b89742
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the d=2 side restricted. Positive common norms prime to 15.
+    observed: {}
+  outcome:
+    name: Primitive projection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Imposing gcd of the three adjugate coefficients of the d=2 element a power
+        of 2 gave no violation on 36,030 common norms up to coordinate bound 52. This
+        is automatic for alpha*(X-alpha) since the adjugate has a coefficient 2 up
+        to sign.
+  provenance:
+    evidence_ids:
+    - E-74526fe4a72353eab5428263f1b89742
+    source_ids:
+    - S-a29b3bd129525f57b277fd12ce2a57e0
+    derivation:
+      kind: calculated
+      method: finite check and identity
+      inputs:
+      - global-cubics/common3.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

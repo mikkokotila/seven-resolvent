@@ -1,0 +1,11 @@
+id: R-1441f443a9615093a63a2a00eab78829
+from: C-d78ec17040705cf1a5d9b779986c332f
+to: C-8fb3093bf50e52b98f05ad7f5079ac5a
+type: dependency
+spec: structural:strong:outward
+reason: The nonzero invariant sum violates the zero-sum condition required of a global
+  rational point.
+uncertainty: medium
+evidence_ids:
+- E-7e28ba47421e597abdf908416f7a2e29
+state: active

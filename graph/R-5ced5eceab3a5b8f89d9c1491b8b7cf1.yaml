@@ -1,0 +1,12 @@
+id: R-5ced5eceab3a5b8f89d9c1491b8b7cf1
+from: C-2dd9a4663a525043b12df11c119c8208
+to: C-baad2a568a915a41be0100b1c3347710
+type: dependency
+spec: structural:strong:outward
+reason: Remark 1.10 says the original ratio is not a representing Brauer function
+  over its compositum, which is an evidential reason to verify rather than infer the
+  requested arithmetic character mechanism.
+uncertainty: medium
+evidence_ids:
+- E-4e39b3c94bb05e8daf2a8cd1ccb80488
+state: active

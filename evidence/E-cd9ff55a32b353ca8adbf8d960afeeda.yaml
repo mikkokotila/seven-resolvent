@@ -1,0 +1,13 @@
+id: E-cd9ff55a32b353ca8adbf8d960afeeda
+kind: statement
+summary: A finite collection of the tested quadratic families cannot cover the remaining
+  admissible space.
+source_ids:
+- S-ed0b31c59d405b0cbfb87356a1487c46
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-443d068c6c8850cf89103a253c81f08d

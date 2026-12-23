@@ -1,0 +1,36 @@
+id: C-8eb0e342c2cf500593094d06bee1c314
+class: decision
+statement: Check whether both new controls survive every fixed modulus. For the cubic
+  branches combine an exact quotient preserving shift and an exact moving square interval.
+uncertainty: medium
+evidence_ids:
+- E-0f0b9402dfbe551ebdc1c0f7c6f19c05
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Research plan
+    observed: {}
+  outcome:
+    name: Stronger controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Check whether both new controls survive every fixed modulus. For the cubic
+        branches combine an exact quotient preserving shift and an exact moving square
+        interval.
+  provenance:
+    evidence_ids:
+    - E-0f0b9402dfbe551ebdc1c0f7c6f19c05
+    source_ids:
+    - S-52fc209d2ed85ede8e4992efcb79fc10
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - lean/CubicImage.lean and lean/CubicLift.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

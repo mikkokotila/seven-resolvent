@@ -1,0 +1,39 @@
+id: C-1410ad22d54d5a12a565efbc7564b3ec
+class: derived_inference
+statement: The first combined pilot passed Lean, Nanoda and recheck with 16 roots
+  and 4271 declarations, including six complete non-cube claims. Seven restricted
+  window + one-residue reductions left seven original problems UNKNOWN. Both incomplete
+  proof controls were rejected.
+uncertainty: medium
+evidence_ids:
+- E-2314d095362951edad99d7f5326c68ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - b065d94 plus local refutation work, first combined pilot
+    observed: {}
+  outcome:
+    name: Replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first combined pilot passed Lean, Nanoda and recheck with 16 roots
+        and 4271 declarations, including six complete non-cube claims. Seven restricted
+        window + one-residue reductions left seven original problems UNKNOWN. Both
+        incomplete proof controls were rejected.
+  provenance:
+    evidence_ids:
+    - E-2314d095362951edad99d7f5326c68ec
+    source_ids:
+    - S-88b5aff04b755302b8ea8fb9ecb426c2
+    derivation:
+      kind: calculated
+      method: Verified local replay and compared control logs
+      inputs:
+      - refutation/full/audit.json, obligations.json and test_refutation.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

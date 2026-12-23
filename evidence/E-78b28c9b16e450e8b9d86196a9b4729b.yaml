@@ -1,0 +1,12 @@
+id: E-78b28c9b16e450e8b9d86196a9b4729b
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-c214c0636fc4525cad468d43e12f63f9
+summary: The engine depends on familiar pairings of reduction techniques and contradiction
+  rules to complete proofs.
+claim_ids:
+- C-fa4d29e7139551d8b7eef369f65c8456

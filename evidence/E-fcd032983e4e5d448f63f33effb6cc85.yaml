@@ -1,0 +1,12 @@
+id: E-fcd032983e4e5d448f63f33effb6cc85
+kind: statement
+summary: Results by export, case, status and theorem · [["audit2","control_assignment","UNKNOWN",null]]
+source_ids:
+- S-6d7d5d3bcd9159cf86c71f9915177512
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-dd85c34a14905903908390057b34d70a

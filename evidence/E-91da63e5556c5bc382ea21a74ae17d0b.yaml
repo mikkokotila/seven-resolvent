@@ -1,0 +1,12 @@
+id: E-91da63e5556c5bc382ea21a74ae17d0b
+kind: statement
+summary: Identify any missing residual assumptions or domain changes to test in the
+  final proof.
+source_ids:
+- S-f236d313a2485f289e027efb7a311ed5
+independent: false
+limitations:
+- Historical response to move 184. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8b2f8c4bebb25d44bb68b4d79a2fa785

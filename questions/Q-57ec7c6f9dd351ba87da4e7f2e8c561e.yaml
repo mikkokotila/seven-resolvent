@@ -1,0 +1,11 @@
+id: Q-57ec7c6f9dd351ba87da4e7f2e8c561e
+question: Which result actually survives the change of field?
+claim_ids:
+- C-ab2e6f1e3639532591715acbde13709e
+- C-2bb5c435e05b58db8df2916c9f0c95ef
+- C-d162f142e9d55e80a41391712018d355
+- C-00ebabad22b35597b725777c248b0e23
+- C-097c94652d355af08a3317c9479d4617
+- C-10bbaf16dc9952a99c89c0d8d8724711
+- C-de690d76614956df8d78c75087638646
+state: open

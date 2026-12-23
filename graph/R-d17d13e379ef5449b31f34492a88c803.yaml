@@ -1,0 +1,13 @@
+id: R-d17d13e379ef5449b31f34492a88c803
+from: C-a5658ed4155e530c9bd29a24d2894feb
+to: C-7aa9421c50835aaa9c349117dcceadca
+reason: Proposed by the unfinished source review. The proof of Lemma 2.3 explicitly
+  uses factor coprimality to isolate the cubic factor as L times an nth power before
+  contradicting primitivity.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-fd08f58329ee5f5a886a60d0c6eb5fcb
+- E-4c8dfe386efc59f1b933d73eeca75e90
+state: active

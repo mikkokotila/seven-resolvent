@@ -1,0 +1,13 @@
+id: E-023f2941950d5dc4bee4997157de5092
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-0faf8b8c03575bd4b6382329ff9529f8
+source_ids:
+- S-8f1b338032c155e5ac9feb5c592e41e0
+summary: Both growth proofs instantiate previously available family reductions after
+  normalization, with no additional synthesized reduction entering either proof.
+claim_ids:
+- C-49ec76e7e2015ebdbb8b88e717407812

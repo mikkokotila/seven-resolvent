@@ -1,0 +1,38 @@
+id: C-a06615cfc08f5294ba399c13430e96fb
+class: derived_inference
+statement: 'Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10, state
+  that Br(S_E)/Br(E) = 0 for the Cassels–Guy surface S: 5x^3 + 12y^3 + 9z^3 + 10w^3
+  = 0 after base extension to E = Q(cuberoot(90), cuberoot(30)).'
+uncertainty: medium
+evidence_ids:
+- E-ae0b54c94ee258bb9465a43168b302da
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07 of RUN-4725a5275a4d4f6095be774c15807fbc
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Elsenhans and Jahnel (2012; inspected 2011 preprint), Remark 1.10, state
+        that Br(S_E)/Br(E) = 0 for the Cassels–Guy surface S: 5x^3 + 12y^3 + 9z^3
+        + 10w^3 = 0 after base extension to E = Q(cuberoot(90), cuberoot(30)).'
+  provenance:
+    evidence_ids:
+    - E-ae0b54c94ee258bb9465a43168b302da
+    source_ids:
+    - S-4eee20923b4f543a8fe37f7934efb9d7
+    - S-45228520c31a5b1ab6897e354d4f8f9f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

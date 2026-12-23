@@ -1,0 +1,10 @@
+id: Q-1ce5648382155d78ad69de3d9d20d2ae
+question: Which exact inputs, check results and undecided cases occur in outputs/Adynatos_Research/cassels/shadow50/audit.json?
+claim_ids:
+- C-b560d0bd4f5e597fa06248ab256abc5b
+- C-0b71d2e7c1245723b4c2ab533c707905
+- C-5fd855c2caa65fa7aa320339f6000c3b
+- C-01d3619a97e85af9b34b67dfac7da115
+- C-315840afca9f5e23b48d75919f18c50c
+- C-7eed77bb3b0c5930b493feaf5d8c3ff1
+state: open

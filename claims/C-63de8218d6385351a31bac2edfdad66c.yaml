@@ -1,0 +1,37 @@
+id: C-63de8218d6385351a31bac2edfdad66c
+class: hypothesis
+statement: A candidate integral cut should be checked against exact primitive scaled
+  witnesses and soluble controls, and excluded classes should carry explicit coverage
+  conditions.
+uncertainty: medium
+evidence_ids:
+- E-fa8393b691d653b2a357071ac58c2f0c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Inhomogeneous integer rules and homogeneous relaxation.
+    observed: {}
+  outcome:
+    name: Design trial
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: A candidate integral cut should be checked against exact primitive scaled
+        witnesses and soluble controls, and excluded classes should carry explicit
+        coverage conditions.
+  provenance:
+    evidence_ids:
+    - E-fa8393b691d653b2a357071ac58c2f0c
+    source_ids:
+    - S-fb201b2cfe235543946f7b2771365b3e
+    derivation:
+      kind: calculated
+      method: Proposed test
+      inputs:
+      - Current proposed experiment
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

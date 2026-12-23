@@ -1,0 +1,46 @@
+id: C-3c9f48b1985c56998868a0e011ea23cc
+class: derived_inference
+statement: Monge's acquired arXiv:1109.4617v2 manuscript (banner 24 October 2011;
+  internal date 2 November 2018), Section 4, p. 16, specifies a closed finite-index
+  subgroup H of K^* with H U_(0,K)=K^* by surjective quotient maps nu_u:H U_(u,K)->V_u
+  of kernel H U_(u+1,K) at upper breaks u>=0, where K is a local field with finite
+  residue field, U_(0,K)=O_K^* and U_(u,K)=1+p_K^u for integers u>=1.
+uncertainty: medium
+evidence_ids:
+- E-ef225bacba5d5c60b2b84cfaebb3ae99
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Monge's acquired arXiv:1109.4617v2 manuscript (banner 24 October 2011;
+        internal date 2 November 2018), Section 4, p. 16, specifies a closed finite-index
+        subgroup H of K^* with H U_(0,K)=K^* by surjective quotient maps nu_u:H U_(u,K)->V_u
+        of kernel H U_(u+1,K) at upper breaks u>=0, where K is a local field with
+        finite residue field, U_(0,K)=O_K^* and U_(u,K)=1+p_K^u for integers u>=1.
+  provenance:
+    evidence_ids:
+    - E-ef225bacba5d5c60b2b84cfaebb3ae99
+    source_ids:
+    - S-d783c46509835497a314b7f13efef0c8
+    - S-9323fd5a1f20524f81ca5d736b811431
+    - S-e802a74942c0511592f5627a036968b7
+    - S-fcaeb867efd15ff885e3d2cae8d3d753
+    - S-be41642bc6fc5919be825641f972a82d
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

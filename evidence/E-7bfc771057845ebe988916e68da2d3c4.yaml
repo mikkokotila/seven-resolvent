@@ -1,0 +1,18 @@
+id: E-7bfc771057845ebe988916e68da2d3c4
+kind: statement
+summary: 'Source fidelity: Proposition 4.1 displays this norm polynomial with P=pu
+  and the stated prime-to-p square-free condition, which makes the radicand a noncube.
+  A formal determinant calculation confirms the polynomial. Standalone field degree
+  and coefficient domain are supplied. E06 and R_HIR_NORM are documentary algebra,
+  not measured data; no omitted incoming claim premise is needed. Freshness: historical
+  policy, source as_of 2021-07-30, null review_after, correction trigger and rationale
+  are consistent with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-0b7bdf21f2cc54dab468d4b7ede04a4f
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-6f3bca1e8a35549b8387cd16d5789d8b

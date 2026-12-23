@@ -1,0 +1,102 @@
+id: S-ac10d0557bb351f386673303dc76542b
+kind: conversation
+title: Adynatos research history · a46
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T13:41:07.366Z / a46
+excerpt: 'Assistant report a46
+
+  **Adynatos now proves quadratic root exclusions across unbounded parameter families.**
+
+
+  | Result | Verified |
+
+  |---|---:|
+
+  | Targets with new infinite families excluded | 7/7 |
+
+  | Independent impossibility problems proved | 2/2 |
+
+  | Known solutions preserved | 131/131 |
+
+  | Original seven proved impossible | 0/7 |
+
+
+  For 114, Adynatos eliminated candidates that passed every modular test from 2 through
+  256.
+
+
+  **The most important finding** is a proven limitation. For totals above 65,535,
+  the new inequalities cannot eliminate candidates in three of the four quotient classes.
+
+
+  The next priority is universal machinery for handling quadratic roots that grow
+  proportionally to their coefficients, where the current approximation loses its
+  effectiveness.
+
+
+  Lean and Nanoda verified the proofs. All 116 tests passed.
+
+
+  [PR #20 merged](https://github.com/Arithmology/Adynatos/pull/20) following authorized
+  self-approval. [Verified proof archive].
+
+  Earlier observations in this exchange
+
+  p275 · I’ll check the latest Adynatos code, then build and test a general way to
+  rule out integer roots across unbounded families. I’ll report separately what it
+  proves for the seven targets.
+
+  p276 · I found a way to test an entire family at once. Adynatos can estimate where
+  a quadratic’s root lies as the parameter grows, then ask Lean to prove it stays
+  between consecutive allowed integers. I’ll test it on families where every parameter
+  can grow.
+
+  p277 · The new argument applies to two factors whose ratio can change with the solution.
+  I’m testing both signs of the original equation and checking where the argument
+  fails, including the family that escaped the previous proof.
+
+  p278 · Lean checked the new root-gap argument with a denominator that varies across
+  the family. I’ve added it to the standard theorem search and am testing it on independent
+  equations, including examples with positive, zero and negative integer roots.
+
+  p279 · The independent tests proved both impossibility cases and preserved all three
+  solvable controls. For the seven, I’m checking a condition that applies to every
+  exact factorization and a stronger one for factors that are close in size.
+
+  p280 · Lean verified that the new test rules out families that passed the earlier
+  divisor and distance checks. One regression also caught the general search offering
+  a conditional proof without its required bound. I’ve limited automatic use to cases
+  where that extra bound is unnecessary and am rerunning the tests.
+
+  p281 · I found a limit worth proving. For sufficiently large totals in three of
+  the four quotient classes, the new inequalities appear to hold automatically. I’m
+  checking that in Lean so we can identify exactly where another argument is needed.
+
+  p282 · Lean confirmed the limitation. Once the total reaches 65,536, the two new
+  inequalities hold automatically in quotient classes 1, 2 and 3. The verified exclusions
+  are in class 0. I’m checking the exact results against the previous 131 solutions
+  and preparing the replayable proofs.
+
+  p283 · Lean and Nanoda verified the exclusions and the limitation for all seven
+  targets. I also found two cases for 114, one per sign, where the quadratic passes
+  every modulus from 2 through 256. I’ll verify those witnesses independently to show
+  what the new argument adds.
+
+  p284 · For a concrete 114 example, the required value is 51,344,388,826. The quadratic
+  gives 50,431,759,166 at 37 and 51,794,779,722 at 38. That excludes the entire factor
+  pair. The symbolic proof handles arbitrarily large examples using the same reasoning.
+
+  p286 · All three proof exports replayed successfully from the archive. I also tested
+  1,200 generated equations with known integer solutions and found no false exclusions.
+  PR #20 has no review comments or conflicts. I’ll wait for the remaining regression
+  tests before merging.
+
+  p287 · The regression that caught the missing-bound issue now passes. The last tests
+  are checking proof reuse and whether corrupted certificates are rejected. No review
+  comments are outstanding.
+
+  p288 · All 116 tests passed. PR #20 has the authorized self-approval, a clean merge
+  status and no unresolved threads. I’ll merge it and verify that local and remote
+  `main` match.'
+access: inspected

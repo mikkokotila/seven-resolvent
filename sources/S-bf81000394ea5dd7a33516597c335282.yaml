@@ -1,0 +1,14 @@
+id: S-bf81000394ea5dd7a33516597c335282
+kind: reasoning
+title: Additional tests
+uri: null
+date: null
+locator: work/ScaleSearch/strong37.log
+excerpt: In an initial numerical experiment with z a multiple of k/3, seven large
+  examples were found after enlarging the prime range. Those only give splits failing
+  the forced-divisor height bound. A stronger experiment swaps the special coordinate
+  to x, sets x≡0,y≡−z mod D=k/3, and chooses signed pair sum s=±r a product of nine
+  primes congruent to two mod three. For every target a candidate passes r|N, r³≤4|N|<8r³,
+  has the three expected reciprocity exponents zero, and fails the exact fixed sum
+  s modulo 11, 13 or 19.
+access: inspected

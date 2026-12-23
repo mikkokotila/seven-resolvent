@@ -1,0 +1,38 @@
+id: C-59baa55049bd5207a2618a58d6db7dc9
+statement: Milfoil guidance at move 111 — The conditional cubic-order lift reportedly
+  compiled in Lean. The next obligation is to prove that every admissible signed norm
+  witness reaches an explicitly bounded box whose admissible entries can all be excluded.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-d97ec6291f495ebd90d62de5ed4d4836
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 111. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The cubic lift reportedly compiled. Finite exclusion remains open.
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 111 — The conditional cubic-order lift reportedly
+        compiled in Lean. The next obligation is to prove that every admissible signed
+        norm witness reaches an explicitly bounded box whose admissible entries can
+        all be excluded.
+  provenance:
+    evidence_ids:
+    - E-d97ec6291f495ebd90d62de5ed4d4836
+    source_ids:
+    - S-2ee10650e7e25bb39b38fd05d2415d5c
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:7a6fd098420c3052f4b140b15486a57e2c09f1dfa2dd87ecfbbc1543a063dd13
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

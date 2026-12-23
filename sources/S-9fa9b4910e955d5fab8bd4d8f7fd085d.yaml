@@ -1,0 +1,12 @@
+id: S-9fa9b4910e955d5fab8bd4d8f7fd085d
+kind: reasoning
+title: Final exported evidence
+uri: null
+date: null
+locator: global-cubics/replay-archive.log and global-cubics/ideals/pr42-confirmed.json
+excerpt: 'After fresh extraction of the archive and SHA256 comparison, independent
+  replay passed: 23 validation roots/15516 declarations, 5 prime-pair/18722, 5 conditional
+  ideal coverage/64816, 13 at depth 3/72029 and 13 at depth 6/72029. The post-merge
+  check at 16:42:44 confirmed PR42 on main. The PR43 merge was confirmed and its delayed
+  check is scheduled.'
+access: inspected

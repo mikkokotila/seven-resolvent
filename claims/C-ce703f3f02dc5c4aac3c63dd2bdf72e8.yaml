@@ -1,0 +1,36 @@
+id: C-ce703f3f02dc5c4aac3c63dd2bdf72e8
+statement: 'Adynatos 797bd53 · feat: certify discriminant bounds for linked field
+  towers (#47)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-561744cfecd152f1ae1dd77af0529e5e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 797bd53 · feat: certify discriminant bounds for linked field
+        towers (#47)'
+  provenance:
+    evidence_ids:
+    - E-561744cfecd152f1ae1dd77af0529e5e
+    source_ids:
+    - S-f77f205a6a5c50ffa67fb0bd87f18d60
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 797bd53a099cdcaa6916c0c48042ea394ea1ef1d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

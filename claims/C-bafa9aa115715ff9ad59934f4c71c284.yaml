@@ -1,0 +1,40 @@
+id: C-bafa9aa115715ff9ad59934f4c71c284
+statement: 'Adynatos recorded PROVED for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<22*(3+w)
+  → 21*(3+w)<32*v → 13*u*v*(((1)*(1*(3+w)))+u+v)=((1) + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w)))
+  → 13*u^2*(((1)*(1*(3+w)))+2*u)≤((1) + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w))) → (13*u*(((1)*(1*(3+w)))+u))^2+4*13*u*((1)
+  + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w)))=(13*u*(((1)*(1*(3+w)))+u+2*v))^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-758f3d6f82d0554987f5f729f6357d18
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch_chain_0
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ w u v : ℤ, 0≤w → 0<u → u≤v → 32*u<22*(3+w)
+        → 21*(3+w)<32*v → 13*u*v*(((1)*(1*(3+w)))+u+v)=((1) + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w)))
+        → 13*u^2*(((1)*(1*(3+w)))+2*u)≤((1) + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w)))
+        → (13*u*(((1)*(1*(3+w)))+u))^2+4*13*u*((1) + (13)*(1*(3+w))*(1*(3+w))*(1*(3+w)))=(13*u*(((1)*(1*(3+w)))+u+2*v))^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-758f3d6f82d0554987f5f729f6357d18
+    source_ids:
+    - S-6ee6b09cf2b45155843761e3f5fe637f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - cc14dc8c16b12b4c69eca1e31e60ad2835c9410969c3b47bc0b4cac5b89ae2fd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

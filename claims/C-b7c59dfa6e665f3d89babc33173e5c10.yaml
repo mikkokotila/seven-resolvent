@@ -1,0 +1,39 @@
+id: C-b7c59dfa6e665f3d89babc33173e5c10
+class: observed_fact
+statement: PR 47 merged at 797bd53a099cdcaa6916c0c48042ea394ea1ef1d with disclosed
+  bit-mis self-approval after green checks. Local main matches. PR 46 rechecked merged
+  after ten minutes. The 175-file 361855366-byte archive includes all 37 roots in
+  independent stages tested against the manifests.
+uncertainty: medium
+evidence_ids:
+- E-1143f6c28d2e5fe4aae6fe1c5b9f70d6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - PR 44-47, local-norm/Adynatos-tower-certificates.zip.
+    observed: {}
+  outcome:
+    name: Release checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 47 merged at 797bd53a099cdcaa6916c0c48042ea394ea1ef1d with disclosed
+        bit-mis self-approval after green checks. Local main matches. PR 46 rechecked
+        merged after ten minutes. The 175-file 361855366-byte archive includes all
+        37 roots in independent stages tested against the manifests.
+  provenance:
+    evidence_ids:
+    - E-1143f6c28d2e5fe4aae6fe1c5b9f70d6
+    source_ids:
+    - S-b48dfd85955b5a6bb5135340925d09bd
+    derivation:
+      kind: calculated
+      method: Check GH, local git tree, manifest hashes and archive data.
+      inputs:
+      - local-norm/TowerCertificates.md and global-cubics/ideals/pr46-confirmed.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

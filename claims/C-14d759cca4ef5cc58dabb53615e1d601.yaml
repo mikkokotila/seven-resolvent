@@ -1,0 +1,37 @@
+id: C-14d759cca4ef5cc58dabb53615e1d601
+class: hypothesis
+statement: Expanding along a moving square scale H=q*u*n^2+t may recover a polynomial
+  approximation to the exact discriminant root. A strict square gap could exclude
+  intervals of unbounded width even when u, t and n can all grow.
+uncertainty: medium
+evidence_ids:
+- E-6d5ac826968f5072999200d21fccc632
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Coupled branches, both signs.
+    observed: {}
+  outcome:
+    name: Moving square gap
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Expanding along a moving square scale H=q*u*n^2+t may recover a polynomial
+        approximation to the exact discriminant root. A strict square gap could exclude
+        intervals of unbounded width even when u, t and n can all grow.
+  provenance:
+    evidence_ids:
+    - E-6d5ac826968f5072999200d21fccc632
+    source_ids:
+    - S-7b9a5133457e528584650fb67868ef02
+    derivation:
+      kind: calculated
+      method: Match the leading two powers after an affine change in H.
+      inputs:
+      - reductions/final/obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

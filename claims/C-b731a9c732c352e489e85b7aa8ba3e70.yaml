@@ -1,0 +1,35 @@
+id: C-b731a9c732c352e489e85b7aa8ba3e70
+class: observed_fact
+statement: Kresch and Tschinkel describe the class group method in the original article
+  and compute a total local invariant of two thirds using cyclic algebras.
+uncertainty: medium
+evidence_ids:
+- E-99694cad2e035897a46910952c4cf5ec
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cassels–Guy rational projective surface
+    observed: {}
+  outcome:
+    name: Kresch and Tschinkel, Effectivity of Brauer–Manin obstructions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Kresch and Tschinkel describe the class group method in the original article
+        and compute a total local invariant of two thirds using cyclic algebras.
+  provenance:
+    evidence_ids:
+    - E-99694cad2e035897a46910952c4cf5ec
+    source_ids:
+    - S-359187747f745c75bd7565826860126c
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - §9 pp.21–22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

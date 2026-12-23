@@ -1,0 +1,37 @@
+id: C-a217467365995562ab8492afa48ea277
+statement: Milfoil guidance at move 26 — The reported soluble controls at k=3 and
+  6 show that dense nonlifting families can coexist with integer solutions. The selector
+  should close only the cases covered by its proof.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-984db4dad2895c019008b4a3c57e7789
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 26. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Density of nonlifts cannot justify global exclusion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 26 — The reported soluble controls at k=3 and
+        6 show that dense nonlifting families can coexist with integer solutions.
+        The selector should close only the cases covered by its proof.
+  provenance:
+    evidence_ids:
+    - E-984db4dad2895c019008b4a3c57e7789
+    source_ids:
+    - S-5f6fbcbb41735b55a9907dd250718963
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:20f4c46faef216501bf9d105427b8c09c9934410ac8e1a77137c5c6b9d56cfaf
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

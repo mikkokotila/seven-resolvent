@@ -1,0 +1,39 @@
+id: C-82783c12f14053a79bdd72df46e12a9c
+class: derived_inference
+statement: All 142 tests in 23 modules passed on fddb3c1, none skipped. The wrapper
+  initially marked three green modules failed because proof-tool output followed the
+  unittest OK line. A corrected audit checked each expected test ID and each complete
+  unittest summary.
+uncertainty: medium
+evidence_ids:
+- E-11f5e8c78d5b592a8868d459d0aeea01
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Merged tree.
+    observed: {}
+  outcome:
+    name: Regression suite
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All 142 tests in 23 modules passed on fddb3c1, none skipped. The wrapper
+        initially marked three green modules failed because proof-tool output followed
+        the unittest OK line. A corrected audit checked each expected test ID and
+        each complete unittest summary.
+  provenance:
+    evidence_ids:
+    - E-11f5e8c78d5b592a8868d459d0aeea01
+    source_ids:
+    - S-89d5798bf8fa5be2948845cc4a61683d
+    derivation:
+      kind: calculated
+      method: Unittest discovery, run and footer audit
+      inputs:
+      - integrality/regression.txt, work/ScaleSearch/audit_suite.py and suite-fddb3c1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

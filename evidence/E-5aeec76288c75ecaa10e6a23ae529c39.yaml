@@ -1,0 +1,12 @@
+id: E-5aeec76288c75ecaa10e6a23ae529c39
+kind: statement
+summary: Results by export, case, status and theorem · [["audit22","975","PROVED","SignedCubes.SlopeTrial.trial_975"],["audit161","975","PROVED","SignedCubes.SlopeTrial.trial_975"]]
+source_ids:
+- S-ca728db01b0c59309b34240c3e9cdb6e
+- S-cc34e7f6789b547aa3cda12c0e0a2880
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-b94b442376b15a7d9e0767071726d7f4

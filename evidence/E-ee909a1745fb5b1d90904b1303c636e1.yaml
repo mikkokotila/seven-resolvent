@@ -1,0 +1,11 @@
+id: E-ee909a1745fb5b1d90904b1303c636e1
+kind: statement
+summary: Results by export, case, status and theorem · [["audit158","survivors_732","PROVED","ThreeCubes.survivors_732"]]
+source_ids:
+- S-e1db3474ccdc52bb90719f74a0714c68
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-80e2e6478be35b948637a2cd03902012

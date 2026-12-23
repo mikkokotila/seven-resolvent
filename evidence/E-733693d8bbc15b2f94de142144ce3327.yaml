@@ -1,0 +1,12 @@
+id: E-733693d8bbc15b2f94de142144ce3327
+kind: external
+summary: 'test: add a frozen transfer benchmark for integer impossibility proofs (#29)'
+source_ids:
+- S-429002be969c56c3825b3cbba9db6019
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-2196a4946fd6536599860ce9a2267c8b

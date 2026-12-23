@@ -1,0 +1,11 @@
+id: R-4b51ad3eb63c5c5881a4fb56cb768738
+from: C-369d6d003a1057cca2e8853562048d32
+to: C-4c42cfd764a054e595a4ea94dcb1a0c7
+type: dependency
+spec: structural:strong:outward
+reason: The explicit mismatch at 3 prevents the supporting result from filling the
+  missing exceptional joint calculation in this inspection.
+uncertainty: medium
+evidence_ids:
+- E-250bcd3fb3e552b29a12dc3cc26b6397
+state: active

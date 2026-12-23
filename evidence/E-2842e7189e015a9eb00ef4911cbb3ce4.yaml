@@ -1,0 +1,20 @@
+id: E-2842e7189e015a9eb00ef4911cbb3ce4
+kind: statement
+summary: 'Source fidelity: Section 6 explicitly constructs degree-8 local-global failures
+  and displays rational points on their specified hyperelliptic quotients. The stated
+  consequence concerns obstruction on those quotients, not the full Brauer group of
+  the covering curves. The acquired 2021 version is identified and the 2023 publication
+  attribution is not treated as an inspection of another edition. E19 is direct documentary
+  evidence; the source itself gives the quotient comparison, so no additional retained-claim
+  premise is required. Freshness: historical policy, source as_of 2021-07-30, null
+  review_after, correction trigger and rationale are consistent with the inspected
+  edition; no reassessment date has passed.'
+source_ids:
+- S-7de5577fda7d556aa8573d74e5fd0fa6
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-6ad7bb6838ef5f6ca6b4d270e7bf8c0e

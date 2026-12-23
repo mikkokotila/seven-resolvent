@@ -1,0 +1,14 @@
+id: E-764c264085a3556da205be9c9b4c02d5
+kind: derivation
+summary: The current test ledger shows 197 passes from 31 modules. Three module runner
+  labels marked FAIL because a PASS line followed the unittest OK line. Direct inspection
+  confirms all 31 OK and zero skips. Updated depth 3 replay verified 72029 declarations.
+  The larger table and depth 6 rerun are in progress.
+source_ids:
+- S-302c50ebc015543bbce1c340db26ba33
+independent: false
+limitations:
+- New character tests pending
+premise_claim_ids: []
+claim_ids:
+- C-bdb4a6b044d75beb86224b98da7f42d2

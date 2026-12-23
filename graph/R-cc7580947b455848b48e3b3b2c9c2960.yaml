@@ -1,0 +1,12 @@
+id: R-cc7580947b455848b48e3b3b2c9c2960
+from: C-92a9d4ccf34e5bd79cd4477f2d35d873
+to: C-c802d047aca652849e23d22b8267720d
+reason: The fixed-pair theorem has an extra hypothesis. Removing it requires a cover
+  of every other pair sum for 921.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-d8070741a7135268a594db6c8fb0aabd
+- E-67fea20de7dd55d6ad657438f179c308
+state: active

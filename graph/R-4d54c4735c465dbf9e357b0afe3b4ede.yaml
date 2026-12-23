@@ -1,0 +1,12 @@
+id: R-4d54c4735c465dbf9e357b0afe3b4ede
+from: C-faec5463d6d05e9a95384b017d6b9d4c
+to: C-7546d55b839258b9aa00146ea060634f
+reason: The proposed correction supplies a missing dependency without changing the
+  prior statement or establishing its truth.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-1970d07019ed53dab338955317b70234
+- E-b76a3625b95b5dba9607863457dc90d1
+state: active

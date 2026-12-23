@@ -1,0 +1,11 @@
+id: R-09468d1e29a259ccb59e9b531e8a82c3
+from: C-9a55e3080989561a846c8905124ea0da
+to: C-8ac583e08be7592c92cbff01cf3de544
+type: dependency
+spec: structural:strong:outward
+reason: The numerator’s value belongs to K_a after rational evaluation, so N_{K_a/Q}(a)
+  in the derived norm relation has the required domain.
+uncertainty: medium
+evidence_ids:
+- E-6642762f4e0f53ccbebe1fa9cff41385
+state: active

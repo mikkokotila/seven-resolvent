@@ -1,0 +1,37 @@
+id: C-38f800b5cc765725955b9fec84b1762b
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2-34*y^2 = -1 →
+  False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9f853a99dedb507d9aa5a69a96ead549
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for negative_pell
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2-34*y^2 = -1 →
+        False'
+  provenance:
+    evidence_ids:
+    - E-9f853a99dedb507d9aa5a69a96ead549
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c399c706441b842be544f64b663e30ffdda22b603f765c066ab5ad7956887159
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

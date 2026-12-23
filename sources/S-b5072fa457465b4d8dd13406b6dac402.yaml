@@ -1,0 +1,22 @@
+id: S-b5072fa457465b4d8dd13406b6dac402
+kind: model
+title: A finite class certificate could cover primes above 97
+uri: null
+date: '2026-12-22'
+locator: sha256:2f2ec77a1c456abccb57836fb02a07d6c0cf93b5f9b67edf16413b6a014c60e9
+excerpt: 'Yes, conditionally. First establish character cancellation on principal
+  ideals of the compositum. This determines whether ordinary ideal classes suffice
+  or a ray class certificate is needed.
+
+  Gödel · Move 118, 2026-12-22. Records e118, e118a, e118b and e118c preserved in
+  adynatos/evidence-118.md. Reported depth-six replay matches depth three at 13 of
+  17 proved, seven controls UNKNOWN. The reported Lean obstruction forces an offending
+  prime above 97 for q=17,53. At q=71 the relaxed zero-sum example fails b=2c. Exploration
+  through 100000 reports no conflicts but supplies no unbounded theorem. Proposed
+  next check is character cancellation under the compositum norm maps, retaining order
+  conductors and all lift obligations. Independent replay remains pending. All three
+  disputed integral targets and seven original denominator-one goals remain UNKNOWN.
+
+  Proposed proof obligations for replacing the bounded prime table with a uniform
+  certificate.'
+access: inspected

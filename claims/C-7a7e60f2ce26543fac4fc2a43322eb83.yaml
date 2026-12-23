@@ -1,0 +1,36 @@
+id: C-7a7e60f2ce26543fac4fc2a43322eb83
+class: derived_inference
+statement: Lecture 5 introduces elimination using polynomial relations. A relation
+  with explicit polynomial multipliers supplies a one-way consequence without division.
+uncertainty: medium
+evidence_ids:
+- E-ee5c7ca14121527885de4732c65f86ed
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Resultants and elimination, p.71
+    observed: {}
+  outcome:
+    name: Polynomial computer algebra
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lecture 5 introduces elimination using polynomial relations. A relation
+        with explicit polynomial multipliers supplies a one-way consequence without
+        division.
+  provenance:
+    evidence_ids:
+    - E-ee5c7ca14121527885de4732c65f86ed
+    source_ids:
+    - S-8020af90de665234b8059578b0f5436a
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Resultant, lecture 5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: E-03e9cfc4c41856aeb75822d098fd87ea
+kind: statement
+summary: Results by export, case, status and theorem · [["audit48","only_quadratics","PROVED","FamilyAudit.case3"]]
+source_ids:
+- S-d6a29f1baa575d2a836b0d4a4ba1e132
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-44be3392f46b5a92a671f3b356ee9cf5

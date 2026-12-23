@@ -1,0 +1,13 @@
+id: E-234b6225df5b557787fd56f151a1e35c
+kind: derivation
+summary: A secant of the two supplied points produces a third denominator coprime
+  to both originals for each target. Repeated secants and coordinate permutations
+  supplied 32 pairwise coprime denominators per target.
+source_ids:
+- S-7c19f0dcc5365b7d89f42d3e34f485ca
+independent: false
+limitations:
+- Finite construction only.
+premise_claim_ids: []
+claim_ids:
+- C-50f2efcfd62e5b5996dfe49d31ddaa6e

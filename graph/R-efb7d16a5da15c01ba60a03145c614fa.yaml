@@ -1,0 +1,12 @@
+id: R-efb7d16a5da15c01ba60a03145c614fa
+from: C-635f7c3d36505ba9949d63d246e3039f
+to: C-1af1ffc06fbe5a9b931889bbf932bfb4
+reason: This checked benchmark entry contributes its exact outcome to the reported
+  comparison and control counts.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-e69316274ac45bf9ac2d2362ed8e27cf
+- E-82030176989f57a6a36ce2fd0f60b99d
+state: active

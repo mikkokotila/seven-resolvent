@@ -1,0 +1,13 @@
+id: E-23a4542cfa5b5d9480f80fbed0578934
+kind: derivation
+summary: Remaining risk in the paired precision experiment is whether all integral
+  elements admit an order representative with denominator prime to three. Test relative
+  Eisenstein cancellation followed by multiplication by the adjugate.
+source_ids:
+- S-eb24443d5735581dabd418eed16f8481
+independent: false
+limitations:
+- Proposal only
+premise_claim_ids: []
+claim_ids:
+- C-2ab08dfd471e5fff9cde5ca26731648e

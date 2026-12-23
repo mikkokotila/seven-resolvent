@@ -1,0 +1,12 @@
+id: E-e97d25c1dcc457fda43dea1bca5009d3
+kind: statement
+summary: Develop general machinery for the nine missed impossible cubics while retaining
+  exact domain and Lean and Nanoda proof checking.
+source_ids:
+- S-df0e0bd87fbd59f98b99958129f8fe1c
+independent: false
+limitations:
+- A reference to a paper is not a checked proof.
+premise_claim_ids: []
+claim_ids:
+- C-1b19e79c4fda5eb7ac81744c11a419ac

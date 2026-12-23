@@ -1,0 +1,11 @@
+id: S-c81a7cccfe405c0882014680cc806dc4
+kind: reasoning
+title: Merged release and proof archive
+uri: https://github.com/Arithmology/Adynatos/pull/48
+date: null
+locator: local-norm/ProofRecord.md, package48.log and archive checksum
+excerpt: PR 48 self-approved by bit-mis and merged at 8769588bd832ec72b048c74a7e5a72702bba448c.
+  Local main and remote matched. All 31 affected tests passed with 227 cumulative
+  across 37 modules, no skips. The verified replay archive contains 183 files, 359413427
+  bytes, SHA256 6bc6289d8c86b5caad5f50c4bc0942d57693d17a3eb13ec4cc11e3e68aa0ad33.
+access: inspected

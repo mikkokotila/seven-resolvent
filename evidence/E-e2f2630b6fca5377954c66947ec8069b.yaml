@@ -1,0 +1,23 @@
+id: E-e2f2630b6fca5377954c66947ec8069b
+kind: external
+summary: Lyczak, Mitankin and Uppal (2026, section 4.1) use an additive cubic Hilbert
+  symbol with values in Q/Z and identify i in Z/3Z with i/3 in (1/3)Z/Z, with bilinearity,
+  antisymmetry and triviality on cube entries.
+source_ids:
+- S-285062621b4657afbf4c4adc7aa5a926
+- S-86b78c0270d154f29035ed77b8b888d9
+- S-11b03f6286165c5bbd04d56f3e09364b
+- S-e02d4fca9ce653deae0f882164ac6f20
+- S-9ed3f5363a215116a8bb3e089c50798d
+- S-c112c25b47ec58c0aacbfbd7643fc14c
+- S-71c5e4b649665adb9bab0ff2dee525b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the cyclic-algebra
+  identities and symbol definition in section 4.1. This evidence reuses the mathematical
+  source family LMU2026 represented by E22, EL12, EL23 and EL24; it is not an independently
+  observed or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-e0b4359a13205afca11ffb378da09367

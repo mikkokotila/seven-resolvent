@@ -1,0 +1,13 @@
+id: E-8eb0c03a858a5945a8d6c363076e79e5
+kind: statement
+summary: Canary export refutation carried 21 supported claims and withheld 9 candidates.
+  The source ledger retains 2 additional evidence entries outside the delivered assertion
+  links.
+source_ids:
+- S-997a98ea836c543bb6ee189d453e771d
+independent: false
+limitations:
+- Counts of archive contents only. Unattached context has no verdict of its own.
+premise_claim_ids: []
+claim_ids:
+- C-6b16354a7c4d5775bfdcbd5e95e68441

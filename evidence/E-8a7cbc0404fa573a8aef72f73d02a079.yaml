@@ -1,0 +1,17 @@
+id: E-8a7cbc0404fa573a8aef72f73d02a079
+kind: external
+summary: The source begins its reduction analysis with a monic Eisenstein equation
+  and explicitly identifies its root as a uniformizer.
+source_ids:
+- S-e7b7a65588cb568f8d7a7eb19c71b601
+- S-48230045b41e5aceacff18b41ec0e3db
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-245c0817d2f95555804caf35e4f90ba6

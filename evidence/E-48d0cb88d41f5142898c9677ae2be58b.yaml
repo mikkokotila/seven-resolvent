@@ -1,0 +1,14 @@
+id: E-48d0cb88d41f5142898c9677ae2be58b
+kind: statement
+summary: Canary read five studies and audited 30 claims. I retained the complete first
+  audit, stopped the optional correction phase, and will admit only the final connector-supported
+  original claims after dependency checks.
+source_ids:
+- S-3081bbab837e5628b69f99676aea953f
+independent: false
+limitations:
+- The first audit is a process record. No upstream mathematical assertions admitted
+  from this audit until connector validation.
+premise_claim_ids: []
+claim_ids:
+- C-4b29b66f05605448ad8e3c858fc305f8

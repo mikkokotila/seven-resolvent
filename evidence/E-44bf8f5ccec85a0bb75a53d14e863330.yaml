@@ -1,0 +1,13 @@
+id: E-44bf8f5ccec85a0bb75a53d14e863330
+kind: derivation
+summary: The six dedicated integrality tests pass including the trace requirement
+  and checked quadratic and quartic projections. The PR remained clean at the latest
+  readback.
+source_ids:
+- S-d3c16a15373950b1940d6da7261bb828
+independent: false
+limitations:
+- Full regression pending. No global exclusion of a target.
+premise_claim_ids: []
+claim_ids:
+- C-a1f0fd7097a95c7cb12cb5349c8eacdd

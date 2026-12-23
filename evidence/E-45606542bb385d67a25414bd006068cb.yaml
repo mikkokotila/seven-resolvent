@@ -1,0 +1,21 @@
+id: E-45606542bb385d67a25414bd006068cb
+kind: statement
+summary: 'Source fidelity and standalone scope: Proposition 8.11 reports exactly this
+  prime-q family, local endpoint and integral exclusion; the sentence accurately limits
+  certification of its printed proof. The source-map inconsistency is independently
+  confirmed in C25. Dependency defect: E02 has no premises and C02 has no incoming
+  relationship recording C25 as the basis of its proof-verification qualification.
+  Record that scoped dependency or coupling, keeping the documentary theorem statement
+  distinct from the map audit. L18 and L27 correctly record the reported nonzero-sum
+  argument; this finding does not refute the theorem. Freshness: historical policy,
+  source as_of 2026-06-01, null review_after, correction trigger and rationale are
+  consistent with the inspected edition; no reassessment date has passed.'
+source_ids:
+- S-921fc26f05385e218a0e2a03a1b95ca1
+independent: false
+limitations:
+- Audit status only. The investigation was interrupted before the second correction
+  was audited.
+premise_claim_ids: []
+claim_ids:
+- C-02612043e7c25e57b69d095d3e5d85d8

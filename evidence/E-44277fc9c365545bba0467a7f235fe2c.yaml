@@ -1,0 +1,13 @@
+id: E-44277fc9c365545bba0467a7f235fe2c
+kind: statement
+summary: Freeze 24 inputs SHA256 6eba126ad26396566b07bddc3690b86bb270f35f22b1f53dbf555e24fb39eb9e
+  before search. Seven principal cases, five homogeneous cubics, three modular exclusions,
+  two mixed products, seven represented controls. Depth three, original claims only.
+source_ids:
+- S-6d2afc81d1e95848a924c0feb25d5214
+independent: false
+limitations:
+- No per-instance tuning and no novelty claim.
+premise_claim_ids: []
+claim_ids:
+- C-abc9b53b53965f1d9cc0977b9dfe358c

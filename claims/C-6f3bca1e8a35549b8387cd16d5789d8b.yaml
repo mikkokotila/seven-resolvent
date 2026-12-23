@@ -1,0 +1,43 @@
+id: C-6f3bca1e8a35549b8387cd16d5789d8b
+statement: The first corrected audit marked C06 supported within its stated scope.
+  Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, Proposition
+  4.1) writes N_(K/Q)(a+b pi+c pi^2)=a^3+P b^3+P^2 c^3-3Pabc in the cubic field K=Q(pi),
+  pi^3=P, with source radicand P=pu, p prime and u a positive square-free integer
+  prime to p, and integer a,b,c.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7bfc771057845ebe988916e68da2d3c4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C06
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C06 supported within its stated scope.
+        Hirakawa (acquired 2021 arXiv v3 associated with the 2023 publication, Proposition
+        4.1) writes N_(K/Q)(a+b pi+c pi^2)=a^3+P b^3+P^2 c^3-3Pabc in the cubic field
+        K=Q(pi), pi^3=P, with source radicand P=pu, p prime and u a positive square-free
+        integer prime to p, and integer a,b,c.
+  provenance:
+    evidence_ids:
+    - E-7bfc771057845ebe988916e68da2d3c4
+    source_ids:
+    - S-0b7bdf21f2cc54dab468d4b7ede04a4f
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C06 / W3044071473-p0003,
+        W3044071473-p0006, W3044071473-p0028, W3044071473-p0040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

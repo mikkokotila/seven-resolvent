@@ -1,0 +1,37 @@
+id: C-4c0ffa6c930d5ecd88c7ba424cb49bed
+class: decision
+statement: PR 39 presents the universal detector, pilot proofs and a separate residual
+  search on all fourteen exact systems. Verify the release and the same-thread records
+  using recall beyond the active view.
+uncertainty: medium
+evidence_ids:
+- E-c69ef0a4c15e5dd3beec9380941ccef0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Implementation
+    observed: {}
+  outcome:
+    name: PR 39
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 39 presents the universal detector, pilot proofs and a separate residual
+        search on all fourteen exact systems. Verify the release and the same-thread
+        records using recall beyond the active view.
+  provenance:
+    evidence_ids:
+    - E-c69ef0a4c15e5dd3beec9380941ccef0
+    source_ids:
+    - S-0f06c84a129f51389318bc5980e399ac
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - https://github.com/Arithmology/Adynatos/pull/39
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

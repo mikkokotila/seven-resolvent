@@ -1,0 +1,16 @@
+id: E-8959e8c686aa56f2ac7c70a3ee4d4a72
+kind: external
+summary: Section 6 concludes its obstruction proof by adding exactly the displayed
+  2-adic and 3-adic invariant possibilities.
+source_ids:
+- S-8c4a51218a6257f1b0b0335714fb6fe9
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L03, C05 -> C06. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-39ae7e1b8de651febd876f59f32c819d
+claim_ids: []

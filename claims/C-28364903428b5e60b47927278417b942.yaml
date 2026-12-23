@@ -1,0 +1,38 @@
+id: C-28364903428b5e60b47927278417b942
+statement: Milfoil guidance at move 212 — Move 212 preserves all supplied identifiers
+  and the complete envelope, with source conclusions withheld pending the final supported
+  bundle. The reported coordinate issue in Proposition 8.11 leaves q=71 UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-e954f1cf2f95530487be6d6b7303b9d6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 212. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Canary source conclusions on hold
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 212 — Move 212 preserves all supplied identifiers
+        and the complete envelope, with source conclusions withheld pending the final
+        supported bundle. The reported coordinate issue in Proposition 8.11 leaves
+        q=71 UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-e954f1cf2f95530487be6d6b7303b9d6
+    source_ids:
+    - S-5c65c45d1b115b54887ed4e2f355efa4
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:feb68ac548f546ca412e18236de2b8157e52f4b3caa077f1e5c9beb7188028f5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

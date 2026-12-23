@@ -1,0 +1,14 @@
+id: E-d63d91344c3450538ea42202bec9a2af
+kind: derivation
+summary: Local Lean accepts the unrestricted pair cancellation at 2 and 10 using the
+  field diagram, small-prime proof and the generic transfer. A first declaration name
+  collided with an existing lemma, corrected to cancelAll. An analogous field-only
+  theorem exists at 6 and 2.
+source_ids:
+- S-3ac3df1681b0521a8c78433e20ff65a9
+independent: false
+limitations:
+- A full clean kernel replay still required.
+premise_claim_ids: []
+claim_ids:
+- C-92e88560dfa75a15ab738f82aba8140a

@@ -1,0 +1,35 @@
+id: C-e076061d08bf5f32bf4bd5ba93009a7e
+class: derived_inference
+statement: The scheduled GitHub follow-up confirmed PR31 merged at 98f6ce3. Latest
+  main 8798f95 includes PR30 budget changes. The same Milfoil thread is current.
+uncertainty: medium
+evidence_ids:
+- E-b3de2a38e788580ebb443f9fed712641
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - GitHub repository and prior release
+    observed: {}
+  outcome:
+    name: Merge check and source snapshot
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The scheduled GitHub follow-up confirmed PR31 merged at 98f6ce3. Latest
+        main 8798f95 includes PR30 budget changes. The same Milfoil thread is current.
+  provenance:
+    evidence_ids:
+    - E-b3de2a38e788580ebb443f9fed712641
+    source_ids:
+    - S-84d83910cf0b5722a4dc8b634f1b37f6
+    derivation:
+      kind: calculated
+      method: GitHub connector and fetch
+      inputs:
+      - godel/pr31-confirmation.json and 8798f95
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

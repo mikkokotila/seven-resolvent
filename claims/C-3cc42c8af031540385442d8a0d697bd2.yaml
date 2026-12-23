@@ -1,0 +1,43 @@
+id: C-3cc42c8af031540385442d8a0d697bd2
+class: observed_fact
+statement: In Q_3(ω), with ω a fixed primitive cube root and π=1−ω, Lyczak, Mitankin
+  and Uppal (2026, equation 4.6) compute the cubic-symbol index of principal units
+  u_b=1+b1*π+b2*π^2+… and u_c=1+c1*π+c2*π^2+… of Z_3[ω], with integer coefficients
+  b_i,c_i in consistent π-adic expansions, as b1*c1*(b1−c1)−b1*c2+b2*c1 (mod 3), where
+  index i denotes invariant i/3 in Q/Z.
+uncertainty: medium
+evidence_ids:
+- E-37de4d9dbf1d50beb67a7f142577a403
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-6dee3d41cc3849738eeedaf7fe1b5b3f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: In Q_3(ω), with ω a fixed primitive cube root and π=1−ω, Lyczak, Mitankin
+        and Uppal (2026, equation 4.6) compute the cubic-symbol index of principal
+        units u_b=1+b1*π+b2*π^2+… and u_c=1+c1*π+c2*π^2+… of Z_3[ω], with integer
+        coefficients b_i,c_i in consistent π-adic expansions, as b1*c1*(b1−c1)−b1*c2+b2*c1
+        (mod 3), where index i denotes invariant i/3 in Q/Z.
+  provenance:
+    evidence_ids:
+    - E-37de4d9dbf1d50beb67a7f142577a403
+    source_ids:
+    - S-bca2d56646af5d47a9f951b939b0aad7
+    - S-705439614884590a9e88b79d785d30c2
+    - S-71c5e4b649665adb9bab0ff2dee525b3
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

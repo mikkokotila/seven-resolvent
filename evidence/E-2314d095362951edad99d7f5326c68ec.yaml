@@ -1,0 +1,15 @@
+id: E-2314d095362951edad99d7f5326c68ec
+kind: derivation
+summary: The first combined pilot passed Lean, Nanoda and recheck with 16 roots and
+  4271 declarations, including six complete non-cube claims. Seven restricted window
+  + one-residue reductions left seven original problems UNKNOWN. Both incomplete proof
+  controls were rejected.
+source_ids:
+- S-88b5aff04b755302b8ea8fb9ecb426c2
+independent: false
+limitations:
+- No complete refutation on the seven. The reductions use t=x+y+z and are necessary
+  conditions only.
+premise_claim_ids: []
+claim_ids:
+- C-1410ad22d54d5a12a565efbc7564b3ec

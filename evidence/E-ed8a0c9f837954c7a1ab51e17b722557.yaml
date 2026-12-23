@@ -1,0 +1,12 @@
+id: E-ed8a0c9f837954c7a1ab51e17b722557
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","exclude_hiddenGap","PROVED","Checked.exclude_hiddenGap"],["audit139","exclude_hiddenGap","PROVED","Checked.exclude_hiddenGap"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+- S-7a015488f7815c3d8fa5cb53643cb035
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-2570caf5ca8d5158a0b4a7e357189332

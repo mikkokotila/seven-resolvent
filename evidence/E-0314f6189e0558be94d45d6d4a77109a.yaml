@@ -1,0 +1,11 @@
+id: E-0314f6189e0558be94d45d6d4a77109a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit3","control_mod","PROVED","Witness_control_mod"]]
+source_ids:
+- S-a96d4f8ee46a53f1ba6c404b472a7bd8
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6fc7bde79f1e5766a0672b894abc6cdc

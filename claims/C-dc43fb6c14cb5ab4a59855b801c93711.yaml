@@ -1,0 +1,35 @@
+id: C-dc43fb6c14cb5ab4a59855b801c93711
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 0<x → 0<y → 0<z → x^3+y^3=2*z^3
+  → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5f96c9117ed05b21869acc6f6f9acc5e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_three
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, 0<x → 0<y → 0<z → x^3+y^3=2*z^3
+        → False)'
+  provenance:
+    evidence_ids:
+    - E-5f96c9117ed05b21869acc6f6f9acc5e
+    source_ids:
+    - S-99a49193b5d35754bb8abc1a35a94b5d
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0466ee9fb01f9dad6bd46d68a191b6d961b415095881128a830bb030c46d4204
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

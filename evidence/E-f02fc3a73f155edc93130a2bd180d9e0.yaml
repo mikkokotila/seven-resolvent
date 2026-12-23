@@ -1,0 +1,13 @@
+id: E-f02fc3a73f155edc93130a2bd180d9e0
+kind: statement
+summary: The descent search extended to mixed cubic, translated cubic and higher-power
+  comparisons.
+source_ids:
+- S-72a90f58fa33531c8a23954a602fa272
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-92268828e5615c9e8904237c7680f906

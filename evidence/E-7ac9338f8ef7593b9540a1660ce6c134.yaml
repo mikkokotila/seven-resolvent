@@ -1,0 +1,14 @@
+id: E-7ac9338f8ef7593b9540a1660ce6c134
+kind: statement
+summary: Results by export, case, status and theorem · [["audit92","factors","PROVED","Checked.factors"],["audit93","factors","PROVED","Checked.factors"],["audit94","factors","PROVED","Checked.factors"],["audit97","factors","PROVED","Checked.factors"]]
+source_ids:
+- S-eeb829eab852575badc9bc3a296f4431
+- S-f1cf6c026a2b5be0b03ef49f0c4d0cb6
+- S-1c42aca4968b5f90a62a0e71ec3f2cc7
+- S-da3eb71dd142584ab696a92d3c2e1b49
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-c99777aa9ea35f5aab76d895ca27bb6a

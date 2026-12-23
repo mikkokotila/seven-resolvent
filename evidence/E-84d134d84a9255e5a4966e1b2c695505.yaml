@@ -1,0 +1,16 @@
+id: E-84d134d84a9255e5a4966e1b2c695505
+kind: derivation
+summary: Lean compiled singleLeft and singleRight. For all primes greater than 5 and
+  all specified roots, both smaller orders have a generator of norm p with the required
+  evaluation. The order search found identity and -1+3w-w². Lean verified the covering
+  matrices and rejected deletion of the latter multiplier. A second generated example
+  passes from cube root 2 to its square in the index-two order.
+source_ids:
+- S-24f5240cd97056acbc3fcf70b756d3d7
+independent: false
+limitations:
+- Awaiting full Lean and Nanoda pipeline. Linked degree-nine field, size bound and
+  coverage still open.
+premise_claim_ids: []
+claim_ids:
+- C-5f33452ab7de5442bbe706c2408c7503

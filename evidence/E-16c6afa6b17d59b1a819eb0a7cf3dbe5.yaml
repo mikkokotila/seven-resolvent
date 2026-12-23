@@ -1,0 +1,13 @@
+id: E-16c6afa6b17d59b1a819eb0a7cf3dbe5
+kind: statement
+summary: Include a target having a known exact integer solution so the implications
+  of the quantified obstruction cannot be overstated. Reuse hypothesis only in the
+  research dossier.
+source_ids:
+- S-6a1862240f35547182cb7c139fecc3a5
+independent: false
+limitations:
+- A finite pattern is assumed extendible to a coherent family at the outset.
+premise_claim_ids: []
+claim_ids:
+- C-b5ca3052d02e575083ecb1659ebb9ddd

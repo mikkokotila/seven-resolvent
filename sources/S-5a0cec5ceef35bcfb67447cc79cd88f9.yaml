@@ -1,0 +1,62 @@
+id: S-5a0cec5ceef35bcfb67447cc79cd88f9
+kind: conversation
+title: Adynatos research history · a58
+uri: null
+date: '2026-12-22'
+locator: 2026-12-22T08:29:53.661Z / a58
+excerpt: 'Assistant report a58
+
+  **The principle is universal. Our current implementation is still too problem-specific.**
+
+
+  We should draw a firm architectural boundary.
+
+
+  | Nietslov | Adynatos |
+
+  |---|---|
+
+  | Discovers solutions and representations | Discovers contradictions and impossibility
+  proofs |
+
+  | Determines how something can work | Establishes why something cannot work |
+
+  | Searches for witnesses | Searches for proofs excluding every possible witness
+  |
+
+
+  Adynatos should deepen four universal capabilities.
+
+
+  1. **Necessity** — discover what must hold for any solution.
+
+  2. **Exhaustiveness** — prove that every possible solution is covered.
+
+  3. **Contradiction** — prove that the necessary conditions cannot coexist.
+
+  4. **Method limitations** — prove when a particular reasoning strategy cannot succeed.
+
+
+  The seven cubes should remain a benchmark for these capabilities.
+
+
+  **My recommendation:** make exhaustive refutation the next development objective.
+  Require the same underlying mechanism to demonstrate its usefulness across unrelated
+  mathematical domains before accepting it as a universal advancement.
+
+
+  One essential distinction remains. Failure to prove impossibility must return `UNKNOWN`.
+  Possibility requires independent evidence.
+
+
+  I''ve recorded this architectural direction in our existing Milfoil world model.
+
+  Earlier observations in this exchange
+
+  p402 · I’ll check the boundary between Adynatos and Nietslov against the actual
+  code and proof outputs.
+
+  p403 · The code confirms that the cube-specific work runs separately from Adynatos’s
+  default proof search. I’ve also recorded the division of responsibilities in the
+  existing Milfoil thread.'
+access: inspected

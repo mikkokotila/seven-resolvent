@@ -1,0 +1,41 @@
+id: C-ce44324dcf9c52f1873aa94014f7f41f
+statement: The first corrected audit marked C22 supported within its stated scope.
+  Lyczak, Mitankin and Uppal (2026, introduction) study representation of a0 by the
+  fixed integral model a1 u1^3+a2 u2^3+a3 u3^3=a0 with nonzero integer coefficients
+  and gcd(a1,a2,a3)=1.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3043669e9f04547bbdc402cec6e152ea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C22 supported within its stated scope.
+        Lyczak, Mitankin and Uppal (2026, introduction) study representation of a0
+        by the fixed integral model a1 u1^3+a2 u2^3+a3 u3^3=a0 with nonzero integer
+        coefficients and gcd(a1,a2,a3)=1.
+  provenance:
+    evidence_ids:
+    - E-3043669e9f04547bbdc402cec6e152ea
+    source_ids:
+    - S-a36083abfe7e51a08d56e90dcabc024b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C22 / W4388788894-p0008,
+        W4388788894-p0009, W4388788894-p0012
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

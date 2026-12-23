@@ -1,0 +1,46 @@
+id: C-bed3cff03f225624835da12c2605a41a
+class: observed_fact
+statement: Both exact signed-integer statements for 17 and 53 passed Lean and independent
+  Nanoda rechecks on the final sources. The core export contains 10 roots and 72121
+  declarations including all dependencies. The fixed automatic archive had 13 exclusions
+  of 17 and zero of seven represented controls. The assisted total is 15 of 17, seven
+  of the earlier nine misses, including five of seven weighted and both Selmer and
+  Fermat.
+uncertainty: medium
+evidence_ids:
+- E-0738df1e79e4549da9d55a680b5a990d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Source generation compared bytewise across all 39 libraries and every case.
+        Only propext, Classical.choice and Quot.sound allowed.
+    observed: {}
+  outcome:
+    name: Definitive replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both exact signed-integer statements for 17 and 53 passed Lean and independent
+        Nanoda rechecks on the final sources. The core export contains 10 roots and
+        72121 declarations including all dependencies. The fixed automatic archive
+        had 13 exclusions of 17 and zero of seven represented controls. The assisted
+        total is 15 of 17, seven of the earlier nine misses, including five of seven
+        weighted and both Selmer and Fermat.
+  provenance:
+    evidence_ids:
+    - E-0738df1e79e4549da9d55a680b5a990d
+    source_ids:
+    - S-3f1cf7c219725a588f0dead523f70f6b
+    derivation:
+      kind: calculated
+      method: Check exact inputs, manifests, roots, status and independently rerun
+        Nanoda.
+      inputs:
+      - local-norm/{automatic,signed}/audit.json, signed.rechecked, exact_claims.py,
+        compare48.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

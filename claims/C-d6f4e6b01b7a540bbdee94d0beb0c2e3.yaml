@@ -1,0 +1,41 @@
+id: C-d6f4e6b01b7a540bbdee94d0beb0c2e3
+class: derived_inference
+statement: PR 36 merged to Arithmology/Adynatos as a1fe5642bc11f93290e25a5f6b2a70f2d3624e6d
+  after identified self-approval by bit-mis for mikkokotila. The primary local main
+  equals origin/main and the tested tree. All six rerun modules passed 48 tests. The
+  final per-test audit verified all 157 tests across 25 modules, zero skips. No GitHub
+  check runs or review threads.
+uncertainty: medium
+evidence_ids:
+- E-d4bb7966b1ee50678cd14bb0ee95caf5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Merged tree and verification receipts
+    observed: {}
+  outcome:
+    name: Adynatos release
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 36 merged to Arithmology/Adynatos as a1fe5642bc11f93290e25a5f6b2a70f2d3624e6d
+        after identified self-approval by bit-mis for mikkokotila. The primary local
+        main equals origin/main and the tested tree. All six rerun modules passed
+        48 tests. The final per-test audit verified all 157 tests across 25 modules,
+        zero skips. No GitHub check runs or review threads.
+  provenance:
+    evidence_ids:
+    - E-d4bb7966b1ee50678cd14bb0ee95caf5
+    source_ids:
+    - S-6daae348a131546f85dcff8ab53d1966
+    derivation:
+      kind: calculated
+      method: Compared GitHub, tree and complete final local test logs
+      inputs:
+      - refutation/test-summary.txt and PR 36
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

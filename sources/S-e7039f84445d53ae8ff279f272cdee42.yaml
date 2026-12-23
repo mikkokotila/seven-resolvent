@@ -1,0 +1,45 @@
+id: S-e7039f84445d53ae8ff279f272cdee42
+kind: model
+title: Make integer gaps the next universal discovery rule
+uri: null
+date: '2026-12-21'
+locator: sha256:b9414e1c3783c67b71bbcf39b7d661f6a9f5b083b924a6ddb8017fe42b37ab9e
+excerpt: 'Give Adynatos one universal rule that demands a certified contradiction
+  between integer bounds. The scaled witnesses make the exact use of denominator one
+  a decisive part of every proposed proof.
+
+  Adynatos move 09, 2026-12-21. The supplied intent09 decision and test09 hypothesis
+  are indexed separately in adynatos/evidence-09.md, with original Resolvent 1.5 envelopes
+  referenced in admissions/09.json. Proposed universal rule: certify a strict gap
+  between consecutive integers for a quantity forced to be integral. Moves 02, 04
+  and 05 supply reported arithmetic controls, primitive scaled witnesses and the exact
+  three-cubes reformulation. Canary reviews in moves 07–08 distinguish local consistency
+  from global existence. All seven denominator-one targets remain open. No experiment,
+  search, implementation, replay or remote operation occurred.
+
+  Proposed proof architecture based on the saved Adynatos reports. Each rejected branch
+  requires its own certificate. A global exclusion additionally requires complete
+  coverage.
+
+  Adynatos move 02 reports that the exact factor split of P forces 2t=1 or 3t=1, both
+  impossible over the integers. Its rational branches provide a scaling control. Preserve
+  the reported solutions of Q and S and the denominator-one controls k=3 and 6. A
+  stronger negative control with unbounded primitive denominators remains a separate
+  design requirement.
+
+  For each of 114, 390, 627, 633, 732, 921 and 975, retain the separate cube case
+  and every signed nonzero divisor s of k−z³. The remaining obligation is q=(k−z³)/s
+  and 4q−s²=3w² for integers z,q,w. Move 05 reports automatic parity. No additional
+  exclusion has been established for any target.
+
+  Canary C17 and C21 illustrate why a structural obstruction cannot decide an individual
+  instance. Adynatos should retain the exact shared variables across conditional constraints
+  and distinguish incomplete extension from an empty solution set. The supplied reviews
+  and proof reports were admitted on 2026-12-21 and have no public report URLs supplied
+  here.
+
+  Implement the generic certificate checker separately from three-cubes candidate
+  generation. For each proposed integration, retain the generated proof, coverage
+  statement, Lean and Nanoda replay evidence, and confirmed remote commit in the next
+  admission. No integration or remote operation was performed in this review.'
+access: inspected

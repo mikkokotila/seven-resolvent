@@ -1,0 +1,8 @@
+id: Q-055533ff5f645b3eb2595b80b71d4e52
+question: What single boundary regression is most important for the numeric rule?
+claim_ids:
+- C-83d9e3e15c8654f9b4673d1514c24f51
+- C-99feec1ecb79516eac481c3f7c401804
+- C-98b60e312beb578bb4942eaf882a7526
+- C-74310e51215056609312c0ea2817e73e
+state: open

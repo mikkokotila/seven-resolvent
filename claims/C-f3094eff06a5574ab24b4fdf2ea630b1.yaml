@@ -1,0 +1,39 @@
+id: C-f3094eff06a5574ab24b4fdf2ea630b1
+class: observed_fact
+statement: Both leftZero and rightZero now compile without an assumption of being
+  a local unit. The nonunit branches are closed separately. No global class conclusion
+  follows yet.
+uncertainty: medium
+evidence_ids:
+- E-7e64c54b9b4e5595aeea8a0565a13e29
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Any relative norm equal to the specified embedded triple, under the displayed
+        field basis data
+    observed: {}
+  outcome:
+    name: No omitted nonunit branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Both leftZero and rightZero now compile without an assumption of being
+        a local unit. The nonunit branches are closed separately. No global class
+        conclusion follows yet.
+  provenance:
+    evidence_ids:
+    - E-7e64c54b9b4e5595aeea8a0565a13e29
+    source_ids:
+    - S-6aa2a9f426715851afb35ea00c1bbb12
+    derivation:
+      kind: calculated
+      method: Lean check of Frobenius on the quadratic factor and the nilpotent factor
+        at 3
+      inputs:
+      - local-norm/Digits.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

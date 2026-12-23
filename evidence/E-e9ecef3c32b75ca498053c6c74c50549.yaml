@@ -1,0 +1,19 @@
+id: E-e9ecef3c32b75ca498053c6c74c50549
+kind: external
+summary: The one-million count was visually checked as 10^6 on PDF page 11; it counts
+  generated subproblems, not distinct original colorings.
+source_ids:
+- S-4960248bcf01565e8a3e8682724b1e7f
+- S-15a10b782d1954e69d9529f9c0c2a470
+- S-fbcdb5aae91150dd8176b7880b6e602a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-03ba27004d0e5c95bec532c1bc33d815

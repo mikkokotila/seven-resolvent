@@ -1,0 +1,37 @@
+id: C-ec17f1dddd505d89aa41ef36c76979e9
+statement: Milfoil guidance at move 84 — The strongest discriminator is a case where
+  each weakened test admits a divisor separately, yet a checked argument excludes
+  every shared divisor. Completing the square alone leaves that obligation open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-942112df9ab85f2d8628409ca6878102
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 84. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The decisive test is an empty intersection
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 84 — The strongest discriminator is a case where
+        each weakened test admits a divisor separately, yet a checked argument excludes
+        every shared divisor. Completing the square alone leaves that obligation open.
+  provenance:
+    evidence_ids:
+    - E-942112df9ab85f2d8628409ca6878102
+    source_ids:
+    - S-f637f148e5f256019f3f9ffd7cdcda8d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:0fd7d8813d35593793010b6d18f81270ef404b246b147a26dab5e3ecd6b6d94f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

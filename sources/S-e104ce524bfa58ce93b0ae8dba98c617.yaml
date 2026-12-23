@@ -1,0 +1,13 @@
+id: S-e104ce524bfa58ce93b0ae8dba98c617
+kind: publication
+title: Solving and Verifying the Boolean Pythagorean Triples Problem via Cube-and-Conquer
+uri: https://arxiv.org/pdf/1605.00723
+date: '2016-06-11'
+locator: '{"bundle_id": "RB-c4961e97ea064f498b655c2c8a10c1b5", "end": 7852, "original_file":
+  "papers/W2345876752.pdf", "original_sha256": "253958c2775c3fa26f584604daa0ef87f2929a1a36f931e8ba69a06d4d7d88d9",
+  "page": 2, "paper_metadata_id": "W2345876752", "reference_id": "W2345876752", "start":
+  6430, "text_file": "texts/W2345876752.txt", "text_sha256": "9cb2e7fb577e25075aff9968d9adb095ec9fc1e49ad2d44612d8bf26395f5175"}'
+excerpt: Canary passage from Solving and Verifying the Boolean Pythagorean Triples
+  Problem via Cube-and-Conquer. See the archived page and offsets in the locator.
+  Passage SHA-256 9ddf3286a9b725fc176c47f019c4638937830b0c9229e5a7e3ae927c76b49a6e.
+access: inspected

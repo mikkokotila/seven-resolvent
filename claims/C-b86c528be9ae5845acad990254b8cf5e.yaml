@@ -1,0 +1,35 @@
+id: C-b86c528be9ae5845acad990254b8cf5e
+class: derived_inference
+statement: Adynatos searches for checked proofs, with PROVED and UNKNOWN. For impossibility,
+  lack of a proof is inconclusive. The default search does not look for counterexamples.
+uncertainty: medium
+evidence_ids:
+- E-4524b786d90e55b7bce1ab8bef1d7086
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos b065d945c64a262005564cb57f63afaf75e96091
+    observed: {}
+  outcome:
+    name: Adynatos current documentation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos searches for checked proofs, with PROVED and UNKNOWN. For impossibility,
+        lack of a proof is inconclusive. The default search does not look for counterexamples.
+  provenance:
+    evidence_ids:
+    - E-4524b786d90e55b7bce1ab8bef1d7086
+    source_ids:
+    - S-7a51ed007d1b59c6a578dae0d6b969bc
+    derivation:
+      kind: calculated
+      method: Read the documented interface and compared with offsets/exact/obligations.json.
+      inputs:
+      - README.md lines 3–9 and 62
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

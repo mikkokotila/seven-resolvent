@@ -1,0 +1,10 @@
+id: S-ef22125f88785a408200133f0b9b9bed
+kind: reasoning
+title: Root guard expansion
+uri: null
+date: null
+locator: global-cubics/pair/check.py and big.log
+excerpt: Exploratory extension through primes up to 100000 excluding 3 and 5 found
+  all 9483 first-side roots, 6297 required second-side roots and zero character conflicts
+  for chosen lifts.
+access: inspected

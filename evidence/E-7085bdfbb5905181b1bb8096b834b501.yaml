@@ -1,0 +1,12 @@
+id: E-7085bdfbb5905181b1bb8096b834b501
+kind: external
+summary: 'feat: discover and certify polynomial reductions (#37)'
+source_ids:
+- S-e6014294dd6c5ceda7e3ab50e3d956e7
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-89daaf732ce9504280158260f438426e

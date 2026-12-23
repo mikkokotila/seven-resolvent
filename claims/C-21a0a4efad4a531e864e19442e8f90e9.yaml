@@ -1,0 +1,35 @@
+id: C-21a0a4efad4a531e864e19442e8f90e9
+class: hypothesis
+statement: Scaled polynomial division may also close controls with a growing quotient
+  and arbitrary feasible moduli.
+uncertainty: medium
+evidence_ids:
+- E-fe336ae7ee2f512fbd150f92cad5af59
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Integer polynomial divisors and dividends in one parameter.
+    observed: {}
+  outcome:
+    name: Controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Scaled polynomial division may also close controls with a growing quotient
+        and arbitrary feasible moduli.
+  provenance:
+    evidence_ids:
+    - E-fe336ae7ee2f512fbd150f92cad5af59
+    source_ids:
+    - S-d831fa7a4f59545b8c5b77b4258bf6c1
+    derivation:
+      kind: calculated
+      method: Proposed test
+      inputs:
+      - Adynatos planned integrality tests
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

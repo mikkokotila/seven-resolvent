@@ -1,0 +1,44 @@
+id: C-fda2ae60ef8a5640902a48b6b11a0c78
+class: derived_inference
+statement: Booker (2019), Section 3, page 5, and Booker–Sutherland (2021 publication;
+  acquired arXiv v4, 2026), Section 3, page 8, attribute to Cassels (1985, Math. Comp.
+  44(169), 265–266) the cubic-reciprocity restriction x≡y≡z (mod 9) for every signed
+  integer solution of x³+y³+z³=3; this is a k=3 theorem, not a common-modulo-9 rule
+  asserted here for every k≡±3 (mod 9).
+uncertainty: medium
+evidence_ids:
+- E-725f5e5bb687529dad5020cf2d70cb3c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C2 of RUN-37b7c5a452ac4e11a1d9674fc53685ba
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Booker (2019), Section 3, page 5, and Booker–Sutherland (2021 publication;
+        acquired arXiv v4, 2026), Section 3, page 8, attribute to Cassels (1985, Math.
+        Comp. 44(169), 265–266) the cubic-reciprocity restriction x≡y≡z (mod 9) for
+        every signed integer solution of x³+y³+z³=3; this is a k=3 theorem, not a
+        common-modulo-9 rule asserted here for every k≡±3 (mod 9).
+  provenance:
+    evidence_ids:
+    - E-725f5e5bb687529dad5020cf2d70cb3c
+    source_ids:
+    - S-50e6796a2c305a24a63941e4f4feb67e
+    - S-07340ed3c88c58c8838f78e0522824ca
+    - S-40cb3d18c4415840ba55fb8f7c1236c0
+    - S-a2a333f6458e53b7a7a1fcf1c05c4074
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-a47e04bbcf8f50e68306ffd848bd1707
+kind: conversation
+title: Modular control plan
+uri: null
+date: null
+locator: Reuse existing LocalForms partition and combination proofs
+excerpt: Automatically detect two integral sections on which a polynomial becomes
+  affine with coprime nonunit slopes. Prove simultaneous modular admissibility in
+  Lean by combining those two sections. Pair this with a discovered global impossibility
+  for the same input.
+access: inspected

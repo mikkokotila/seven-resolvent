@@ -1,0 +1,43 @@
+id: C-6ad7bb6838ef5f6ca6b4d270e7bf8c0e
+statement: The first corrected audit marked C19 supported within its stated scope.
+  Hirakawa (2023, Section 6; acquired 2021 version) gives degree-8 curves failing
+  the local-global principle whose hyperelliptic quotients have rational points, so
+  the failure is not explained by the Brauer obstruction on those particular quotients.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-2842e7189e015a9eb00ef4911cbb3ce4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C19
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C19 supported within its stated scope.
+        Hirakawa (2023, Section 6; acquired 2021 version) gives degree-8 curves failing
+        the local-global principle whose hyperelliptic quotients have rational points,
+        so the failure is not explained by the Brauer obstruction on those particular
+        quotients.
+  provenance:
+    evidence_ids:
+    - E-2842e7189e015a9eb00ef4911cbb3ce4
+    source_ids:
+    - S-7de5577fda7d556aa8573d74e5fd0fa6
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C19 / W3044071473-p0003,
+        W3044071473-p0006, W3044071473-p0013, W3044071473-p0017, W3044071473-p0050,
+        W3044071473-p0051, W3044071473-p0053
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

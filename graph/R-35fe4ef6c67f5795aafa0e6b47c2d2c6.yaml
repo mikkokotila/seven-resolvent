@@ -1,0 +1,11 @@
+id: R-35fe4ef6c67f5795aafa0e6b47c2d2c6
+from: C-1743765cc7ef51598cf4a752a7186bd5
+to: C-751a91f57b04550ab25e559acbc4d49a
+type: dependency
+spec: structural:strong:outward
+reason: Surjectivity at 5 permits cancellation of the other local invariants for the
+  original locally soluble model with cyclic Brauer quotient.
+uncertainty: medium
+evidence_ids:
+- E-aecc918e94d150ddbc42bea805fa92da
+state: active

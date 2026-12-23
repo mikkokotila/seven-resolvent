@@ -1,0 +1,12 @@
+id: R-70ee79a147545d6b96bac28799008cda
+from: C-0170b96737dc5d7ea85e2d38fe3710b2
+to: C-4248eeb42fc45c8b8176d0efced131ef
+reason: Complementary coverage motivated propagation of common facts between reasoning
+  methods.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-023b886b3e9258b284ee2c54548da757
+- E-d8daa1ba1c2355f69cb72bb2bcef0ecf
+state: active

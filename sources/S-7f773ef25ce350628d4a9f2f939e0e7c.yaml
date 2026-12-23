@@ -1,0 +1,29 @@
+id: S-7f773ef25ce350628d4a9f2f939e0e7c
+kind: model
+title: Gödel · Four translations of 114 recovered the same reduction
+uri: null
+date: '2026-12-22'
+locator: sha256:9027a78a069d49385693edefbc6d44953d9057b85d09a5c2f663a4a90e7eccd0
+excerpt: 'The search reportedly recovered offsets up to 10001 analytically. Bounded
+  directions and a finite fallback for unconstrained offsets leave discovery completeness
+  unproved.
+
+  Gödel · Move 74, 2026-12-22. Records s74 and m74 are preserved separately in adynatos/evidence-74.md.
+  Four translated presentations of 114 reportedly recovered the same reduction, correcting
+  the earlier failure at shift 2 and recovering offsets up to 10001 analytically.
+  Directions remain bounded and unconstrained offsets use a finite fallback. Simultaneous
+  parameter centering leaves the cause of recovery unresolved. Nine pure tests reportedly
+  passed. Combined local and global certification remains pending. All seven original
+  integer goals remain UNKNOWN.
+
+  The supplied regression supports recovery within the tested presentations. Direction
+  selection and degenerate sections retain separate discovery limits.
+
+  The earlier failure at shift 2 is reportedly repaired. Symbolic offset recovery
+  and parameter centering changed together, so the report leaves open whether either
+  change alone sufficed.
+
+  Nine pure tests reportedly passed, including identity and tampering checks. The
+  discovered section slopes are promising, while certification of local admissibility
+  and global impossibility together awaits combined replay.'
+access: inspected

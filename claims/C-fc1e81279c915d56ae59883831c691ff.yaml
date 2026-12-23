@@ -1,0 +1,36 @@
+id: C-fc1e81279c915d56ae59883831c691ff
+class: derived_inference
+statement: If a nonzero constant C equals r(t)D(t)+s(t)X(t) for each t, the same parameter
+  choice with M times |C| also ensures gcd(D(t),X(t))=1.
+uncertainty: medium
+evidence_ids:
+- E-a506f30b1c0450c19d9c814249004f52
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Requires the previous two endpoint and congruence conditions. A nonconstant
+        cubic D with nonzero leading term escapes every bound.
+    observed: {}
+  outcome:
+    name: Adynatos research checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If a nonzero constant C equals r(t)D(t)+s(t)X(t) for each t, the same
+        parameter choice with M times |C| also ensures gcd(D(t),X(t))=1.
+  provenance:
+    evidence_ids:
+    - E-a506f30b1c0450c19d9c814249004f52
+    source_ids:
+    - S-ca750b06f6545adeae4bf29218d0ebfc
+    derivation:
+      kind: calculated
+      method: Lean 4.37 and Nanoda
+      inputs:
+      - checks/Primitive.lean, Primitive.primitive and escape
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

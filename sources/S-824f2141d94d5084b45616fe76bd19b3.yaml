@@ -1,0 +1,12 @@
+id: S-824f2141d94d5084b45616fe76bd19b3
+kind: reasoning
+title: Reduction design
+uri: null
+date: null
+locator: global-cubics/pair/Pair.lean
+excerpt: For each p dividing the common norm and each root in the first order require
+  one norm p lift with a compatible lift for each root in the second. The second projection
+  may be a scalar multiple of p, divisible by a linear lift or divisible by the adjugate
+  of a lift. Strip respectively 3, 1 or 2 powers of the same first-side lift via the
+  nonzero adjugate.
+access: inspected

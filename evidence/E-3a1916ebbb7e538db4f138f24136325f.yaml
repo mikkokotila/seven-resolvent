@@ -1,0 +1,20 @@
+id: E-3a1916ebbb7e538db4f138f24136325f
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","representedTwist","UNKNOWN",null],["audit69","representedTwist","UNKNOWN",null],["audit71","representedTwist","UNKNOWN",null],["audit72","representedTwist","UNKNOWN",null],["audit76","representedTwist","UNKNOWN",null],["audit78","representedTwist","UNKNOWN",null],["audit82","representedTwist","UNKNOWN",null],["audit83","representedTwist","UNKNOWN",null],["audit91","representedTwist","UNKNOWN",null]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-2324460bf7e55fd78b6a2033b456b9e5

@@ -1,0 +1,11 @@
+id: R-2465d45691c15e1aa53452d91aa91dc9
+from: C-9065fd685cfd5a6f94b7aed030fad70d
+to: C-840f0547cc77519180b30face36cc43b
+type: dependency
+spec: structural:strong:outward
+reason: The finite-obstruction conclusion is exactly the contrapositive of the proven
+  equivalence for a fixed finite integer-coefficient system.
+uncertainty: medium
+evidence_ids:
+- E-0ff3fe4cb3435c8faeb3a208131b5dd7
+state: active

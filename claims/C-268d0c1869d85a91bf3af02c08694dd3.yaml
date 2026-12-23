@@ -1,0 +1,39 @@
+id: C-268d0c1869d85a91bf3af02c08694dd3
+class: decision
+statement: Compare two possible universal directions. First exploit an integer-dependent
+  norm, factor allocation or reciprocity constraint beyond raw modular tests. Second
+  derive exact growth or reduction of canonical representatives through an unbounded
+  divisibility chain, with the same tests imposed on controls.
+uncertainty: medium
+evidence_ids:
+- E-84ac4834b27956f7b1991674c8a131bc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - At least one check must exceed finite modular information.
+    observed: {}
+  outcome:
+    name: Proposed discriminators
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Compare two possible universal directions. First exploit an integer-dependent
+        norm, factor allocation or reciprocity constraint beyond raw modular tests.
+        Second derive exact growth or reduction of canonical representatives through
+        an unbounded divisibility chain, with the same tests imposed on controls.
+  provenance:
+    evidence_ids:
+    - E-84ac4834b27956f7b1991674c8a131bc
+    source_ids:
+    - S-ec6b2663522b562a9f9c4c9f1ace1511
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Godel.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

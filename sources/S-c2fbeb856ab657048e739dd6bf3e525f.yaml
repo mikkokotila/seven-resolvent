@@ -1,0 +1,12 @@
+id: S-c2fbeb856ab657048e739dd6bf3e525f
+kind: reasoning
+title: Transfer run
+uri: null
+date: null
+locator: transfer/fresh53/audit.json
+excerpt: Lean and Nanoda verified 72388 declarations in the new coefficient run. Every
+  theorem uses paired_forms. q=431 and a=23,41,59,131,149 are excluded. Six other
+  changed inputs and both represented controls UNKNOWN. Three equivalent rewrites
+  excluded. Including both frozen UNKNOWN trials six of fourteen changed coefficients
+  closed.
+access: inspected

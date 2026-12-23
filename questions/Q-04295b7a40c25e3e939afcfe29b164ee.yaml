@@ -1,0 +1,19 @@
+id: Q-04295b7a40c25e3e939afcfe29b164ee
+question: Which exact inputs, check results and undecided cases occur in work/Unbounded/Adynatos/pilots/three_cubes/height/audit.json?
+claim_ids:
+- C-fe4c18a17c57529cacfbf48fe2e249cf
+- C-b02c6c71d1f55abc8a0926dee223b8a0
+- C-356ce7a9682157d6bacce3c07496b033
+- C-ffbe0738213f5031be69c664258f2153
+- C-e39f27f46c795837ad9a6bec2cb06762
+- C-ff24dd21089858ffb214bdab49bb55af
+- C-b68647807a6955deb939a8ea146c14ca
+- C-e4b0acd89ab85c57bb921c9e7c4aa0f4
+- C-9014200521655b48b7336c77cf1adec7
+- C-80e2e6478be35b948637a2cd03902012
+- C-1c1e15d4594e5d11a26162696fe7036b
+- C-ebe639178a135d419a61a2ef7e90717c
+- C-31466266c0205b75aaf0d4ed94aaa976
+- C-dc3c6ec3c18f5ffd8b2ffc6e2a924c10
+- C-7fd240a23fbf5845b199304e94cb2331
+state: open

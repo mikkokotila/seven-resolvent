@@ -1,0 +1,11 @@
+id: R-2a3213e5c08156e4ba6b5e94103a9fe7
+from: C-2ea11fc666d652c5a35b6ea58046a972
+to: C-445d86df02425419953496adb1782f3b
+type: dependency
+spec: structural:strong:outward
+reason: Identifying the equation is prerequisite to checking the separable quartic
+  norm-form definition of a Châtelet surface.
+uncertainty: medium
+evidence_ids:
+- E-088141aac92057bcbefba01c0c1d0bdc
+state: active

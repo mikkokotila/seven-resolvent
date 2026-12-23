@@ -1,0 +1,38 @@
+id: C-5b0220a62fb150288176cdf7b0a59cf8
+statement: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+  : ℤ, ∀ m ∈ ms, 17*x^3+17*y^3-58*z^3 ≡ 29 [ZMOD m]'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-005ba9f3e4e25e41b63ed6f8639a7994
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for equalB
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ ms : List ℕ, (∀ m ∈ ms, 0<m) → ∃ x y z
+        : ℤ, ∀ m ∈ ms, 17*x^3+17*y^3-58*z^3 ≡ 29 [ZMOD m]'
+  provenance:
+    evidence_ids:
+    - E-005ba9f3e4e25e41b63ed6f8639a7994
+    source_ids:
+    - S-6390e4ea409c56eca67df4c8a6717326
+    - S-519694f671575f798376d343325c0bee
+    - S-bab28af45d6f5b76875949f271f75633
+    - S-a11c027645c951af99c3d6c8f21bb82f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c3c538195bf9f138319f094c58902570c3d8f0832401c869d7b00fcf5ed782a9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

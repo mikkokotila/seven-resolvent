@@ -1,0 +1,18 @@
+id: E-2d9cca82f1fd5e439516e6db9d4c02af
+kind: external
+summary: The same source’s absence of a rational root rules out an ordinary integer
+  root and is the necessary adverse endpoint for failure of the integral implication.
+source_ids:
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-9ddd9d40f3b956beb5328a568f6642ec
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L13 correctly uses C12''s exclusion
+  of rational roots to exclude ordinary integer roots in C13. The row reuses the named
+  source construction/example rather than adding an independent investigation. Its
+  source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-c0f3e36063585bf0818b89160bd56092
+claim_ids: []

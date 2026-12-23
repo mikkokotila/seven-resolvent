@@ -1,0 +1,15 @@
+id: E-60cd546f5a1b5bcd9e01eaeb020f3985
+kind: derivation
+summary: Frozen depth three improved from eight to twelve proofs of the seventeen
+  known impossibilities with zero of seven represented controls closed. AdynatosClaim_equalA,
+  AdynatosClaim_equalB, AdynatosClaim_equalC and AdynatosClaim_fermat use the new
+  steps. Lean and Nanoda passed all twelve roots.
+source_ids:
+- S-a4e412a936e15caaab3cf26fdcf86f8a
+independent: false
+limitations:
+- Seven original unweighted research problems are separate. Five misses here are primeA–C,
+  casselsGuy and selmer.
+premise_claim_ids: []
+claim_ids:
+- C-04d9406f970d5a4e99d86b730ad17a70

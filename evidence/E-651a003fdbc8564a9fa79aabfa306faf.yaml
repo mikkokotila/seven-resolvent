@@ -1,0 +1,16 @@
+id: E-651a003fdbc8564a9fa79aabfa306faf
+kind: statement
+summary: Implement a generic refutation certificate over arbitrary witness types via
+  finite observations, justified impossible partial assignments and exhaustive branching.
+  Keep root coverage separate from local contradictions. Test the identical discovery
+  engine across graph coloring, additive combinatorics, unbounded integer equations
+  and all seven, with positive controls, mutilated proof trees and budgets.
+source_ids:
+- S-73378752221351d0bbe132cbd2df0f92
+independent: false
+limitations:
+- No assertion yet about any outcome. No solution search or inference from exhaustion
+  of resources.
+premise_claim_ids: []
+claim_ids:
+- C-4750a453bd51552bbd7887ff525a43e0

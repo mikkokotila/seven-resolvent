@@ -1,0 +1,36 @@
+id: C-261dd16270c253a980d69207fa5a5884
+statement: 'Adynatos recorded UNKNOWN for ∀ m n l : ℤ, 5*m^3 + 9*n^3 + 10*l^3 = 0
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-931976ed175d5e57acd61b952d7837a3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for zero
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ m n l : ℤ, 5*m^3 + 9*n^3 + 10*l^3 = 0
+        → False'
+  provenance:
+    evidence_ids:
+    - E-931976ed175d5e57acd61b952d7837a3
+    source_ids:
+    - S-00c095ddc3a35856be3a139ba477f530
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 0fa98a71b859da3bec305be7f5ad7871b7564b4830e40d4925ab72b4bcbe441e
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,11 @@
+id: S-3318f51ee15a5a74a627be98a475392a
+kind: reasoning
+title: Development and checks
+uri: https://github.com/Arithmology/Adynatos/pull/53
+date: null
+locator: f782f02e0cbe4737885de7268db0a9e264cb36d6
+excerpt: Published non-draft PR 53 under mikkokotila. No conflicts or open threads.
+  Retained 71 as disputed. Verified Python character predictors independently against
+  prior formulas on units. Independent original benchmark validation replay passed
+  15516 declarations.
+access: inspected

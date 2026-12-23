@@ -1,0 +1,37 @@
+id: C-4c1c060ddbef5d09a6cbf21e2c2b460b
+class: decision
+statement: Okay, let's now have Adynatos discover those mathematical reductions on
+  its own and see if we can prove any of the seven impossible. Again, keeping Adynatos
+  universal and following our research protocol.
+uncertainty: medium
+evidence_ids:
+- E-45d5670db6295895b653bf5623fdf21c
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current user request
+    observed: {}
+  outcome:
+    name: User request
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Okay, let's now have Adynatos discover those mathematical reductions on
+        its own and see if we can prove any of the seven impossible. Again, keeping
+        Adynatos universal and following our research protocol.
+  provenance:
+    evidence_ids:
+    - E-45d5670db6295895b653bf5623fdf21c
+    source_ids:
+    - S-f70230166b475e4b8906db394b5b560a
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Current thread, following merge of PR 36
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

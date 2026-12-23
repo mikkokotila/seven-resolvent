@@ -1,0 +1,13 @@
+id: E-47c6e321586058aaafcd2984575500ba
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-6d3a9fad559f51e69f863a677f0d3220
+source_ids:
+- S-aa9d4d8de030584f833bf360d6d52f4c
+summary: A remaining bound on another affine constant or a failure to reconcile the
+  sections still prevents recovery after the plane offsets are generated.
+claim_ids:
+- C-f9066954ca7c59da97416b25f0eb823c

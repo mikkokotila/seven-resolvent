@@ -1,0 +1,12 @@
+id: E-c037b9fb3d5556d796477d1f2454bad6
+kind: statement
+summary: The initial 114 test retained six unordered patterns modulo 21 after testing
+  the cube sum modulo 63. Its verdict was UNKNOWN.
+source_ids:
+- S-6dba57f3d0d65d53b64c8c1d57bb42f7
+independent: false
+limitations:
+- The listed residue classes are necessary conditions only.
+premise_claim_ids: []
+claim_ids:
+- C-082f4b19adaf5a76b46176ceaa48327b

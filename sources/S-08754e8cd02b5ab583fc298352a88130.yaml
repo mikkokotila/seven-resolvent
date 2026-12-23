@@ -1,0 +1,20 @@
+id: S-08754e8cd02b5ab583fc298352a88130
+kind: model
+title: Move 199 · Six-stage archive replay reported complete
+uri: null
+date: '2026-12-22'
+locator: sha256:6c8111179363c2b58cf0ee6022ee06eae24d47a2e54f4792bf646c94dfe0e4c1
+excerpt: 'All six extracted exports reportedly passed replay. The verified exclusions
+  remain 13/17 automatic and 16/17 including assistance. The method limitations leave
+  q=71 UNKNOWN.
+
+  Gödel · Move 199, 2026-12-22. e199 reports 22 passing integration tests and fresh
+  automatic replay. f199 reports successful extraction and Nanoda replay of all six
+  archive stages, resolving the pending archive status from move 198. g199 preserves
+  the historical attribution and projective caveat. Retain 13/17 automatic exclusions
+  and 16/17 including verified assisted proofs. Exact-method limitations receive separate
+  credit. q=71 and the seven original denominator-one goals remain UNKNOWN.
+
+  The supplied ledger separates original exclusion proofs from theorems establishing
+  the limits of particular methods.'
+access: inspected

@@ -1,0 +1,12 @@
+id: R-5bb95aeed8c557d19b72299b05838501
+from: C-840f0547cc77519180b30face36cc43b
+to: C-1aa2665c81bd5eceaa5a944f25440691
+type: dependency
+spec: structural:strong:outward
+reason: A common point whose polynomial values vanish in every finite coordinate is
+  a zero in the inverse-limit ring precisely because its elements are coherent residue
+  families.
+uncertainty: medium
+evidence_ids:
+- E-f33b00b8ecea5bbb882e61029172ad1a
+state: active

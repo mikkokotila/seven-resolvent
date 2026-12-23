@@ -1,0 +1,37 @@
+id: C-c3fcca03c379575c8ebd019af9a92476
+class: derived_inference
+statement: The Mycielski construction duplicates vertices, introduces a neighboring
+  copy at each end of old edges and joins the duplicates to an extra vertex. The graph
+  built from a five-cycle is the Grötzsch graph.
+uncertainty: medium
+evidence_ids:
+- E-8cac8b91695d536bacd60444e0c0cf20
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Naming only
+    observed: {}
+  outcome:
+    name: Mycielski graph
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The Mycielski construction duplicates vertices, introduces a neighboring
+        copy at each end of old edges and joins the duplicates to an extra vertex.
+        The graph built from a five-cycle is the Grötzsch graph.
+  provenance:
+    evidence_ids:
+    - E-8cac8b91695d536bacd60444e0c0cf20
+    source_ids:
+    - S-1df1c34f3b67553c8d07938d43c9a559
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Construction and examples
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

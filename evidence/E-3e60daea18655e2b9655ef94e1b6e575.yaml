@@ -1,0 +1,13 @@
+id: E-3e60daea18655e2b9655ef94e1b6e575
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-2d7c07f50135572696167d31358dffe1
+source_ids:
+- S-ea3aead0630d5f6fab8a8aaa11021124
+summary: The checker accepts an exclusion even when an admissible zero-sum branch
+  survives.
+claim_ids:
+- C-bd31e0d0b3a5541da6aa930bf67d81b8

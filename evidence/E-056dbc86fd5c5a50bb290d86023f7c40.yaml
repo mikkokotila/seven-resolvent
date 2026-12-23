@@ -1,0 +1,14 @@
+id: E-056dbc86fd5c5a50bb290d86023f7c40
+kind: external
+summary: Vostokov expresses the local norm residue symbol via a trace of a constant
+  coefficient, separating power series data from the operands and the chosen uniformizer
+  and primitive root of unity.
+source_ids:
+- S-178336ec466b58c2b331b0af620fd318
+independent: false
+limitations:
+- Not a direct witness of class coverage, nor evidence of Western neglect. Do not
+  ignore the root-of-unity hypothesis.
+premise_claim_ids: []
+claim_ids:
+- C-e0d2c157c37e524898b2cbd7e979a80a

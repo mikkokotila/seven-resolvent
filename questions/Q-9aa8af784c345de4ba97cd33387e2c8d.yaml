@@ -1,0 +1,18 @@
+id: Q-9aa8af784c345de4ba97cd33387e2c8d
+question: Does the audited evidence exclude x³ + y³ + z³ = 975 for arbitrary signed
+  integers?
+claim_ids:
+- C-3c77db45c14e58c6b7d5cdc1c795c2f3
+- C-f80d75c25a6f58fcac2c01164cf080d3
+- C-068622f436ec5ed48c735bcecc47932e
+- C-2e65f22b471b57b999d5aed8e58763ca
+- C-0d7a926baeb05e728a7c4c1bb113e7c7
+- C-9fb1f5065992596aafa3ae2908e09674
+- C-e9fd8ffa038e5085856dbd3a25298bd0
+- C-2c2593bfd35a594dbb1f86cf79832e30
+- C-40716806cf365472b22aef8e3bba6561
+- C-61801460257c597b8f56c8b535f652fe
+- C-c39d667ecb1158feabea9840732587ac
+- C-9b375308f92359bd9973e04f54285fb6
+- C-33e3df9f686d5d9386b2d6afb0b980d1
+state: open

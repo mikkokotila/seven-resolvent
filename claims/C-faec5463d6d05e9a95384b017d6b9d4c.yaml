@@ -1,0 +1,37 @@
+id: C-faec5463d6d05e9a95384b017d6b9d4c
+statement: The second correction adds C25 as the basis for the qualifications on C02
+  and C03. All 26 statement texts match the prior round. No second audit or final
+  handoff was recovered.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1970d07019ed53dab338955317b70234
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - This describes the proposed repair only.
+    observed: {}
+  outcome:
+    name: Canary paired-norm correction 2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The second correction adds C25 as the basis for the qualifications on
+        C02 and C03. All 26 statement texts match the prior round. No second audit
+        or final handoff was recovered.
+  provenance:
+    evidence_ids:
+    - E-1970d07019ed53dab338955317b70234
+    source_ids:
+    - S-69d799befdc85b8c88a2f07f0eae167b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 474c20d2c6611d27ad346fdce34e9a2c3336f6963a71238865091d8802da990d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

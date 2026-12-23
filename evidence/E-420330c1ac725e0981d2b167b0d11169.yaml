@@ -1,0 +1,15 @@
+id: E-420330c1ac725e0981d2b167b0d11169
+kind: statement
+summary: Results by export, case, status and theorem · [["audit35","nested_product","PROVED","AdynatosClaim_nested_product"],["audit180","nested_product","PROVED","AdynatosClaim_nested_product"],["audit179","nested_product","UNKNOWN",null],["audit181","nested_product","UNKNOWN",null]]
+source_ids:
+- S-1c412aff4c9057679bbd1f70127fef82
+- S-112f7cfa551b52809421e2b5850663ef
+- S-116c2959c80056f28e5ea6a0372b5d6e
+- S-4a7c7fd9beb35021a986558723270945
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-6a4cc5fd75215ee7987650a7af55c653

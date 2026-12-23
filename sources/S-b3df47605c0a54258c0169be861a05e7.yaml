@@ -1,0 +1,12 @@
+id: S-b3df47605c0a54258c0169be861a05e7
+kind: reasoning
+title: Universal criterion
+uri: null
+date: null
+locator: godel/universal/Observer.lean
+excerpt: Lean and Nanoda verified Godel.finiteRun, imitate, abstain, rejectAll and
+  criterion over arbitrary level tests and observed integer coordinates. Matching
+  nonlifting completions for every finite observation imply no sound positive acceptance
+  and existence of a recognizer iff no model lifts. Constant rejection proves the
+  converse.
+access: inspected

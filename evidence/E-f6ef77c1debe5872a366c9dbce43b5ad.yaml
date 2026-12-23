@@ -1,0 +1,20 @@
+id: E-f6ef77c1debe5872a366c9dbce43b5ad
+kind: external
+summary: The compatible map provides the coordinate restriction required to apply
+  Corollary 8.10 to the stated equation; this link uses the explicitly documented
+  substitution correction.
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-2f42bbdcddda593ab2eabdc3079d4fc9
+- S-89c60d91bb84586594a475685052c103
+- S-fc47046b812552d39d3b72ba47f04e94
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L08, C16 -> C10. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-0af45f196138561ea73cdf4e1ad80443
+claim_ids: []

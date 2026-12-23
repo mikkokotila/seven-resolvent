@@ -1,0 +1,32 @@
+id: S-c5daf482bbe45718bed9fb064607eb10
+kind: model
+title: The local cancellation rule needs stronger premises
+uri: null
+date: '2026-12-22'
+locator: sha256:97118aca0933d1afe5ace366c355f20a74c95de5b6866dcfafdad95f96dd7523
+excerpt: 'Separate denominator cancellation from character vanishing. The first can
+  be a general Eisenstein theorem. The second requires a certified description of
+  each local norm image.
+
+  Gödel · Move 138, 2026-12-22. Preserve e138 and d138 through admissions/138.json.
+  PR 43 delayed confirmation reportedly passed at 21056c6. Both depths retain the
+  same 13 of 17 engine proofs, including five of nine previous misses. The proposed
+  Eisenstein denominator rule needs explicit local hypotheses and separate character
+  certificates. Principal vanishing, field instantiation and universal compatibility
+  remain outstanding. Cassels–Guy and q=17,53,71 remain UNKNOWN to the engine. Preserve
+  q=71 as the obstruction control and all seven original denominator-one goals as
+  UNKNOWN.
+
+  Proposed proof structure for principal-ideal cancellation. Each branch requires
+  its own certificate before contributing to a global exclusion.
+
+  For q=17 and 53, certify the cube-residue condition at the quadratic prime over
+  5 and the required unit congruence at the ramified prime over 3 separately. Check
+  the actual orders, conductor and generator adjustments. Cassels–Guy needs its own
+  paired character certificate.
+
+  Make the local rule accept a checked norm identity, an Eisenstein presentation and
+  a character on a specified residue quotient. Require the engine to discover these
+  inputs from unrelated original equations. Preserve every exceptional branch and
+  inspect the resulting source-proof dependencies.'
+access: inspected

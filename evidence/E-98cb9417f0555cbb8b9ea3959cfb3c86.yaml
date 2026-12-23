@@ -1,0 +1,23 @@
+id: E-98cb9417f0555cbb8b9ea3959cfb3c86
+kind: external
+summary: The explicitly scoped local divisor-norm criterion is geometric, so importing
+  it as an arithmetic principal-ideal theorem would leave the requested hypotheses
+  unverified.
+source_ids:
+- S-9bea736556f85c38a1830393383c6a25
+- S-b112708888eb56f6b4bad1d8d4a35fee
+- S-1a5ad11e89425c3c92ce6480e0788aab
+- S-94b152a00f575e8aa6027f5358d95082
+- S-509dabc055bc59f7babe3697b3668702
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L45 supplies the source-bound
+  C21 -> C22d relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids:
+- C-738810cf756b5287be4cc231be965817
+claim_ids: []

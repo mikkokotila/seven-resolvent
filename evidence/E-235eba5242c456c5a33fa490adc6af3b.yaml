@@ -1,0 +1,17 @@
+id: E-235eba5242c456c5a33fa490adc6af3b
+kind: derivation
+summary: Verified the supplemental paired_forms driver reached all 42 target and branch
+  statements, found no maps there, and reached the positive q=431 control. Enabled
+  at depth 3 the control used the regenerated AdynatosStep0 and grind. Disabled it
+  returned depth 0. The step and plan exactly match the prior independently replayed
+  proof.
+source_ids:
+- S-c692eec4a6395e76a136189192aecd86
+independent: false
+limitations:
+- Warm field modules matched byte-identical source for the diagnostic, no fresh full
+  Nanoda export on q=431. Probe dependency verified via used list after the displayed
+  term omitted details.
+premise_claim_ids: []
+claim_ids:
+- C-b3faaa6ee2fa5f60ae475a6aa8013f45

@@ -1,0 +1,15 @@
+id: E-3e9a02d2992950f1bf8ff11a8218c54e
+kind: derivation
+summary: The zero scores measure the search. Prior published results exclude all nine
+  under the stated restrictions. For Selmer the input requires z nonzero and for exponent
+  three of Fermat it requires all three nonzero. The seven original unweighted targets
+  are separate.
+source_ids:
+- S-507af0002d005d95971e67d652b5b69a
+independent: false
+limitations:
+- The local checks do not prove the global exclusions. Use the existing audited literature
+  records only.
+premise_claim_ids: []
+claim_ids:
+- C-a33a6ecc9d83585db09a8eac0f04fdb6

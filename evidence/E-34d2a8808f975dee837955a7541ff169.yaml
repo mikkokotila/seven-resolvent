@@ -1,0 +1,12 @@
+id: E-34d2a8808f975dee837955a7541ff169
+kind: external
+summary: Vorobyev characterizes when every compatible family of measures extends by
+  regularity of the complex.
+source_ids:
+- S-7acdf5e91144520eb2005123940ab002
+independent: false
+limitations:
+- No automatic transfer to integer satisfiability.
+premise_claim_ids: []
+claim_ids:
+- C-c53569f586245df4bad809cf40c22aeb

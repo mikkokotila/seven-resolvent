@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-f3ca3c0ce5e459188a0893f25effcc6c
+id: C-5386ee02041855418d8afd7d361f5aed
+statement: The engine recognizes familiar polynomial families after normalization
+  and instantiates previously supplied reductions.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#alternative
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The engine recognizes familiar polynomial families after normalization
+        and instantiates previously supplied reductions.
+  provenance:
+    evidence_ids:
+    - E-f3ca3c0ce5e459188a0893f25effcc6c
+    source_ids:
+    - S-05b0d9d1507a5460925251f93caa75ac
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a#alternative
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

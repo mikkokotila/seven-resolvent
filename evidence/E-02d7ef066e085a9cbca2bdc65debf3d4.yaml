@@ -1,0 +1,24 @@
+id: E-02d7ef066e085a9cbca2bdc65debf3d4
+kind: external
+summary: Root preservation under reduction supplies the parent-child relation needed
+  to apply the source’s finite-branch compactness pattern to polynomial roots.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-9468ee8a4ada560fa0b4dd015ff67432
+- S-5718957cc76951b889d085eeb8646135
+- S-c30d50844dd85c5d80e529c935bda4b2
+- S-e385465321415afcbc9bea2eeb9c6222
+- S-f97d295922a45b3493e86b3c65c518b3
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L08 correctly uses C05''s preservation
+  of roots under reduction to build the finite-branching root tree in C08. The row
+  reuses the named source construction/example rather than adding an independent investigation.
+  Its source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-6730084856655c1ebf25fe47525ddc28
+claim_ids: []

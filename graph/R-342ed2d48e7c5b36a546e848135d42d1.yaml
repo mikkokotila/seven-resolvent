@@ -1,0 +1,12 @@
+id: R-342ed2d48e7c5b36a546e848135d42d1
+from: C-cdead1bfef8a58779a1d0048b1341be3
+to: C-5125b9c7c5a45d1eb1c6474d28c5b4b3
+reason: The CPython workload provides an offline test of the requested transfer beyond
+  the benchmark.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-457498262cdf5f2a962abe3254fa9562
+- E-9568eb2740aa5d8ca48e2677752730a4
+state: active

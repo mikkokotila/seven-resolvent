@@ -1,0 +1,39 @@
+id: C-78353f4febb750f1bc3f69645e8be81b
+class: derived_inference
+statement: PR 31 authored by mikkokotila, explicit self-approval by bit-mis for 15b7e09
+  after tests with clean review threads. GitHub reports merged by mikkokotila at 2026-12-21T20:41:32Z
+  as 98f6ce3c9686ed28698f3db50738d752b69c27e9. The checked source tree and merged
+  main match. Primary local main fast-forwarded cleanly.
+uncertainty: medium
+evidence_ids:
+- E-854e42b020b8580ba9673ffb77932bcc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - GitHub Arithmology/Adynatos PR 31. Follow-up confirmation scheduled.
+    observed: {}
+  outcome:
+    name: PR 31
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 31 authored by mikkokotila, explicit self-approval by bit-mis for 15b7e09
+        after tests with clean review threads. GitHub reports merged by mikkokotila
+        at 2026-12-21T20:41:32Z as 98f6ce3c9686ed28698f3db50738d752b69c27e9. The checked
+        source tree and merged main match. Primary local main fast-forwarded cleanly.
+  provenance:
+    evidence_ids:
+    - E-854e42b020b8580ba9673ffb77932bcc
+    source_ids:
+    - S-d3f2bf76ab895c05905ae1ac79c0d98e
+    derivation:
+      kind: calculated
+      method: Read remote PR and compare HEAD with fetched main
+      inputs:
+      - pull/31 and Git tree comparison
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

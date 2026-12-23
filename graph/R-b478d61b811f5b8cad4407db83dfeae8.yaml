@@ -1,0 +1,11 @@
+id: R-b478d61b811f5b8cad4407db83dfeae8
+from: C-4b0312dd089c5c6f8e3ae1dc438e857b
+to: C-ecfb149aafe35149968e55025dd849eb
+type: dependency
+spec: structural:strong:outward
+reason: Lemma 4.3 is conditioned on a nonseparating edge set, so its extension conclusion
+  alone does not establish arbitrary size-bounded game extension closure.
+uncertainty: medium
+evidence_ids:
+- E-b5f93f760d7a5f8cbc29112d31ba3b2c
+state: active

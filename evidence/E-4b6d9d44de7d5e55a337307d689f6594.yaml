@@ -1,0 +1,32 @@
+id: E-4b6d9d44de7d5e55a337307d689f6594
+kind: external
+summary: The introduction fixes K complete for a discrete valuation with perfect residue
+  field of characteristic p and L/K finite separable totally ramified. Section 4 writes
+  n=u p^nu with p not dividing u, defines E_h using all K-embeddings and caps v_p(h)
+  at nu. With these conditions, Theorem 4.6 proves the stated ideal containment for
+  every integer r; its proof does not assert equality. The arXiv banner and conflicting
+  internal date identify the acquired text, not an independently matched final journal
+  version.
+source_ids:
+- S-74c1edc0e1c8510e868ffdb706ec2915
+- S-fd79d54364dd58678ed3db755e69708c
+- S-6090bf21a875579c945ff00a1499d46b
+- S-1526a97cf23b5807bab8f4e1242fd451
+- S-f6e14052805d51e7a929e6b35767673b
+- S-62ca8c306d495df79da8f2d210a8e84e
+- S-d15478e947c25231946022b46dbc5350
+- S-3127125362555bd7b6d03dd5cd86e6f7
+- S-95174044177b5a5fad07944ca9631a18
+- S-083fb95cd1b150bc90b0e5bbc931a956
+- S-5365b798305e584995556614a78da35e
+- S-170b979089155b5db8d6b3ec494f1a17
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-16ee51e008715da78ed6cd83d7c00b9c

@@ -1,0 +1,12 @@
+id: R-b695e601097f57d396581bee775d7caa
+from: C-002b0b9e59695e61ad339871a704a1fc
+to: C-49ed0dbad3ba5f10b33ad8f130a96798
+reason: The Milfoil evidence explicitly lists this premise for its derived inference.
+  The inference is conditional on that premise.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-9070e9f3fd76506ba605dd4acb6562e7
+- E-cd4ad69f86785067a1ed98021ad5fc01
+state: active

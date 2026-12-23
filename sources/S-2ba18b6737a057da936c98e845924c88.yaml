@@ -1,0 +1,10 @@
+id: S-2ba18b6737a057da936c98e845924c88
+kind: conversation
+title: Milfoil response 46 and existing SquareFamilies
+uri: null
+date: null
+locator: pilots/three_cubes/SquareFamilies.lean
+excerpt: Test the quantifier reversal with existing unbounded coprime splits DQ where
+  all prime factors of Q are 1 modulo 3. Prove every divisor r of DQ permitting all
+  cube roots divides D, and test fixed-sum residues in the same family.
+access: inspected

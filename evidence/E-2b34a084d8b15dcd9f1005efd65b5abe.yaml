@@ -1,0 +1,11 @@
+id: E-2b34a084d8b15dcd9f1005efd65b5abe
+kind: derivation
+summary: Exhaustive enumeration · relations
+source_ids:
+- S-43159fc83b5f5f339b4459980da5e03d
+independent: false
+limitations:
+- Exact projection loss alone cannot refute existence.
+premise_claim_ids: []
+claim_ids:
+- C-ac0f520350fd57e098fdbf16f543ccd2

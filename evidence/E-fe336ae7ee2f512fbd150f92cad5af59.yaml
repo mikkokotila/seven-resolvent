@@ -1,0 +1,12 @@
+id: E-fe336ae7ee2f512fbd150f92cad5af59
+kind: assumption
+summary: Scaled polynomial division may also close controls with a growing quotient
+  and arbitrary feasible moduli.
+source_ids:
+- S-d831fa7a4f59545b8c5b77b4258bf6c1
+independent: false
+limitations:
+- Strict sign is only a sufficient test.
+premise_claim_ids: []
+claim_ids:
+- C-21a0a4efad4a531e864e19442e8f90e9

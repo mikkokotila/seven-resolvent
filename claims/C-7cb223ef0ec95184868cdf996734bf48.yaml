@@ -1,0 +1,41 @@
+class: observed_fact
+evidence_ids:
+- E-34f5b5a5c0a25df9b523ea0a8b50de1a
+id: C-7cb223ef0ec95184868cdf996734bf48
+statement: User reported “With discovery the hidden norm, hidden polynomial gap, hidden
+  product and original growth cubic changed from UNKNOWN to PROVED. The first three
+  used elimination and the fourth used factor discovery. All four used their step
+  in both the trace and checked Lean replay. They also closed in the earlier separate
+  batches.”
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#report
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: User reported “With discovery the hidden norm, hidden polynomial gap,
+        hidden product and original growth cubic changed from UNKNOWN to PROVED. The
+        first three used elimination and the fourth used factor discovery. All four
+        used their step in both the trace and checked Lean replay. They also closed
+        in the earlier separate batches.”
+  provenance:
+    evidence_ids:
+    - E-34f5b5a5c0a25df9b523ea0a8b50de1a
+    source_ids:
+    - S-05caeb1cfd315c5caf1a8211067ea5c9
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7883928e07420f0909863a52d5ced870b9a41379f1d6231d7092a17af48f5d8d#report
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-0846259e8c8e5e7ba14c58902064d953
+statement: 'Adynatos 727c00c · feat: discover integral descent beyond quadratics and
+  certify cubic limits (#6)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-be6f89759b7a5b1da781dce7d2a5e174
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 727c00c · feat: discover integral descent beyond quadratics
+        and certify cubic limits (#6)'
+  provenance:
+    evidence_ids:
+    - E-be6f89759b7a5b1da781dce7d2a5e174
+    source_ids:
+    - S-5b71d5d6298b54399894fe28e8135e7e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 727c00cca3a42a7b483b7e173d0d1be7fcca705d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,42 @@
+id: C-a807fb2038f2529da7bda9a5f8d97bff
+class: derived_inference
+statement: For every one of the seven, every finite terminal run of a state machine
+  observing only canonical residue triples at successively chosen positive moduli
+  on a compatible family can be matched with the same verdict on a nonlifting compatible
+  family. Hence if Actual k, no such observer accepts exactly the liftable families.
+uncertainty: medium
+evidence_ids:
+- E-3fc86ecc03ae5bdfbac14614f3ca3446
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.observer114 through Checked.observer975, Godel.ObserverResult, 6411
+        declarations with separate Nanoda replay.
+    observed: {}
+  outcome:
+    name: Observer theorem
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For every one of the seven, every finite terminal run of a state machine
+        observing only canonical residue triples at successively chosen positive moduli
+        on a compatible family can be matched with the same verdict on a nonlifting
+        compatible family. Hence if Actual k, no such observer accepts exactly the
+        liftable families.
+  provenance:
+    evidence_ids:
+    - E-3fc86ecc03ae5bdfbac14614f3ca3446
+    source_ids:
+    - S-c5f63b90c0435adf994cbf4b0e295cc9
+    derivation:
+      kind: calculated
+      method: Induction on finite runs then application of density and the bridge;
+        both kernels verified
+      inputs:
+      - godel/Observer.lean, godel/observer/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

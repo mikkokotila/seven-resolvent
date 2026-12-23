@@ -1,0 +1,12 @@
+id: S-68a45100e9a759789b92aea1f2b865cd
+kind: conversation
+title: Lean norm lemma and current pilot
+uri: null
+date: null
+locator: pilots/three_cubes/SquareFamilies.lean
+excerpt: The norm construction actually forces every prime of N to be 1 modulo 3.
+  Thus there are no nontrivial admissible permutation divisors in these examples.
+  Make that explicit. Go beyond a vacuous pass by demanding that the same candidate
+  sum agree at every power of every prime dividing the residual itself, together with
+  all primes through 343. Prescribe Q=3 mod d to handle the divisor primes.
+access: inspected

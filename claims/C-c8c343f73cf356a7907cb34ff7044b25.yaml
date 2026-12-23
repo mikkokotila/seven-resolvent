@@ -1,0 +1,35 @@
+id: C-c8c343f73cf356a7907cb34ff7044b25
+class: observed_fact
+statement: Atserias and Kolaitis already connect Vorobyev and Tseitin in the English
+  literature.
+uncertainty: medium
+evidence_ids:
+- E-561ca10e6dd45e69a50344508df98dfa
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Positive semirings and acyclicity.
+    observed: {}
+  outcome:
+    name: Consistency, Acyclicity, and Positive Semirings
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis already connect Vorobyev and Tseitin in the English
+        literature.
+  provenance:
+    evidence_ids:
+    - E-561ca10e6dd45e69a50344508df98dfa
+    source_ids:
+    - S-88b002ca26675d97b8f687905025ec31
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Abstract
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

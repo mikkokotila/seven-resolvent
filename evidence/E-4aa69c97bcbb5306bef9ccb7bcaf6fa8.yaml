@@ -1,0 +1,23 @@
+id: E-4aa69c97bcbb5306bef9ccb7bcaf6fa8
+kind: external
+summary: The claim is narrowed to the explicitly stated residue-characteristic assumption
+  and gives the inspected edition. The full model and independence hypotheses of the
+  surjectivity result remain in R-Bright-cone; no unqualified surjectivity conclusion
+  is asserted in this claim.
+source_ids:
+- S-9cabc2bdb270558aa21d1a94f5fb4da5
+- S-5b1f71a4756c50e1849311cb26972157
+- S-1d1d6a134d3d560f95444162e7caf91e
+- S-bc4ece04c6465a8ea12e8e912f88a90e
+- S-21539eb9c0915ad3856bdb18de3760d6
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This is retained claim-linked
+  evidence for C19; its source fidelity is assessed separately in that claim check.
+  The row reuses the identified investigation and its passages elsewhere in this run;
+  it supplies no additional independent family. Repeated functions, representatives,
+  proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids:
+- C-a60edda92bab5cbbb76849bd5c2178bf

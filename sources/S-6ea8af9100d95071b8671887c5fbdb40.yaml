@@ -1,0 +1,12 @@
+id: S-6ea8af9100d95071b8671887c5fbdb40
+kind: reasoning
+title: Equal-coefficient test
+uri: null
+date: null
+locator: seven-e9b51d4/directions.json and method.rechecked
+excerpt: Current paired search made no map for any original input. For both field
+  pairs all six orderings per input fail the requisite coefficient ratios. On three
+  weighted positive controls the regenerated maps equal the prior certified maps.
+  Lean and Nanoda checked Check.equalCoefficients and repeated replay passed 6395
+  declarations.
+access: inspected

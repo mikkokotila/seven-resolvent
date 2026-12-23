@@ -1,0 +1,19 @@
+id: E-aafab83ab4e25d22b38a702457ea487d
+kind: external
+summary: The polynomial family and its multiplicative norm subgroup occur together
+  in the full article; p denotes an arbitrary odd prime.
+source_ids:
+- S-8843aaf71e3850328978b521f8a9531a
+- S-ac2c466708265b74be9045704656308f
+- S-49435e20225f5553b017f31936beba66
+- S-0f44e1bc2ad45ff2b0596f600387ce8b
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-32f03380e00553798b376651a3be0adf

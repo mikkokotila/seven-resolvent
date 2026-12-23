@@ -1,0 +1,35 @@
+id: C-7f1c4821f8895093b1d80672cb2121f1
+class: decision
+statement: Replace the scaled benchmark from scaled11 by (t²+1)²=(2t²+3)y so that
+  divisors at t=0 and 1 are coprime. Add degree two and degree four tests.
+uncertainty: medium
+evidence_ids:
+- E-df91d6acad9d526486de66be0b3b0f66
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos regression design.
+    observed: {}
+  outcome:
+    name: Improved controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Replace the scaled benchmark from scaled11 by (t²+1)²=(2t²+3)y so that
+        divisors at t=0 and 1 are coprime. Add degree two and degree four tests.
+  provenance:
+    evidence_ids:
+    - E-df91d6acad9d526486de66be0b3b0f66
+    source_ids:
+    - S-b912e7e8dfd75b448dbff6576c4959af
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - benchmarks/integrality.json, test_integrality.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

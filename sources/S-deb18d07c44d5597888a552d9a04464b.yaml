@@ -1,0 +1,87 @@
+id: S-deb18d07c44d5597888a552d9a04464b
+kind: conversation
+title: Adynatos research history · a43
+uri: null
+date: '2026-12-21'
+locator: 2026-12-21T11:01:34.411Z / a43
+excerpt: 'Assistant report a43
+
+  **Adynatos now discovers solution-dependent partitions that provably cover every
+  exact solution.**
+
+
+  | Result | Verified |
+
+  |---|---:|
+
+  | Seven targets with exhaustive coverage | 7/7 |
+
+  | Possible quotient classes | 4 |
+
+  | Remainders excluded | −32 through 32 |
+
+  | Known solutions preserved | 131/131 |
+
+  | Independent impossibility problems proved | 2/2 |
+
+  | Original seven proved impossible | 0/7 |
+
+
+  Lean and Nanoda verified the proofs. All 110 tests passed.
+
+
+  **The remaining gap is now sharper.** We also proved that arbitrarily large candidates
+  survive the new filters. Increasing the finite cutoff alone cannot finish the job.
+
+
+  My recommendation is to develop universal machinery for proving that the remaining
+  quadratic equations cannot have integer roots across entire unbounded parameter
+  families.
+
+
+  [PR #19](https://github.com/Arithmology/Adynatos/pull/19) merged following authorized
+  self-approval. [Verified proof archive].
+
+  Earlier observations in this exchange
+
+  p265 · I’ll check the latest code, then look for partitions whose parameters come
+  from a hypothetical solution. I’ll test coverage and exclusion separately so we
+  can see exactly what Adynatos proves for each target.
+
+  p266 · I found a way to make the partition depend on the solution. A factor from
+  the exact equation sets the size of each interval. For each fixed remainder, divisibility
+  then gives a finite list to check, even when the original coordinates have no size
+  limit. I’ll have Lean verify both steps.
+
+  p267 · The engine now assigns each candidate a unique quotient and signed remainder,
+  including halfway cases. I’m adding the proof that checking divisors only up to
+  the square root still covers every candidate, because each larger divisor appears
+  as a cofactor.
+
+  p268 · Lean checked the first end-to-end example for 114 through remainder 32. I’ll
+  now run both signs for all seven targets and test the same search on equations with
+  known solutions, where an overstrong exclusion would be visible.
+
+  p269 · The search found four possible quotients, 0 through 3. Lean has verified
+  the reduction from the original signed equation, including both factor orders. The
+  remaining proof run checks which remainders can be ruled out for each target.
+
+  p270 · The 131 known solutions exercise all four quotient classes. One has remainder
+  23, inside the range being tested on the seven. That gives us a useful check that
+  Adynatos preserves a real solution inside a band it can exclude elsewhere.
+
+  p271 · Lean and Nanoda verified the coverage proof and the exclusion through remainder
+  32 for both signs of all seven targets. All 131 known solutions survived. **None
+  of the seven is proved impossible** because the remainder can still grow without
+  bound.
+
+  p272 · The same engine proved two other equations impossible on their full stated
+  domains and kept both solvable controls open. I’m now checking whether arbitrarily
+  large candidates can still pass the seven targets’ new filters. That will show which
+  part of the proof needs a different argument.
+
+  p273 · All 110 tests passed, including a test that deliberately enlarged a proof’s
+  claimed exclusion to cover a real solution. Lean rejected it. The final verification
+  run also checks the construction showing why a larger finite cutoff alone cannot
+  close the gap.'
+access: inspected

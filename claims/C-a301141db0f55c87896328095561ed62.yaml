@@ -1,0 +1,37 @@
+id: C-a301141db0f55c87896328095561ed62
+class: derived_inference
+statement: Cégielski, Grigorieff and Guessarian (2015, Appendix Proposition 36) state
+  that the profinite integer ring Ẑ is compact in its inverse-limit topology.
+uncertainty: medium
+evidence_ids:
+- E-3366179dcd95518797571ffd6bf54b46
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C02 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C02
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cégielski, Grigorieff and Guessarian (2015, Appendix Proposition 36) state
+        that the profinite integer ring Ẑ is compact in its inverse-limit topology.
+  provenance:
+    evidence_ids:
+    - E-3366179dcd95518797571ffd6bf54b46
+    source_ids:
+    - S-673564a8942c5389afd5ae949b33e1f6
+    - S-e045c734ea7455b384e6a6d4303c98d2
+    - S-b1bf67e19d885e3a8a1e9c315ed45275
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C02
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

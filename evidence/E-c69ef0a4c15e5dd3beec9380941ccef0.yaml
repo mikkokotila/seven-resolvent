@@ -1,0 +1,13 @@
+id: E-c69ef0a4c15e5dd3beec9380941ccef0
+kind: statement
+summary: PR 39 presents the universal detector, pilot proofs and a separate residual
+  search on all fourteen exact systems. Verify the release and the same-thread records
+  using recall beyond the active view.
+source_ids:
+- S-0f06c84a129f51389318bc5980e399ac
+independent: false
+limitations:
+- No closure by relaxed arithmetic.
+premise_claim_ids: []
+claim_ids:
+- C-4c0ffa6c930d5ecd88c7ba424cb49bed

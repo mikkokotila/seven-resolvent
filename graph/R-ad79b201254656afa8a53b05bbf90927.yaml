@@ -1,0 +1,11 @@
+id: R-ad79b201254656afa8a53b05bbf90927
+from: C-62a247e31ce95e11829717e818323cc2
+to: C-659ed39f2fb05d438c33911530304dde
+type: dependency
+spec: structural:strong:outward
+reason: The exceptional-branch classification substitutes E10 = E01 = 0 into the denominator-free
+  necessary identity established in C1 before returning to the original quadratics.
+uncertainty: medium
+evidence_ids:
+- E-dafd7b5577335d778eddadc28d8e35a2
+state: active

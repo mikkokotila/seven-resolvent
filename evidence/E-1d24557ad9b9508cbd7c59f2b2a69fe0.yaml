@@ -1,0 +1,14 @@
+id: E-1d24557ad9b9508cbd7c59f2b2a69fe0
+kind: derivation
+summary: PR 48 updated at c71f37b1204c679b23221e4e699097420a9d32cb including the four
+  exception witnesses. Lean compiled all nine roots conditional only on a Linked Tower
+  for 17,53. Independent rechecks are pending.
+source_ids:
+- S-8cba2164a6dd5c06b8b3e048713482c7
+independent: false
+limitations:
+- No automatic benchmark status change. First-stage checks before the update were
+  9 and 6 tests, plus 72017-declaration replays.
+premise_claim_ids: []
+claim_ids:
+- C-3ae51e0b01dc54c1a9abf2f777cf4198

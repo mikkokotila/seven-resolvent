@@ -1,0 +1,41 @@
+id: C-7a8b07675e695cc0adb0b6a3a21d36a8
+class: observed_fact
+statement: Atserias and Kolaitis (2021, Lemma 2) prove that two finite bags admit
+  an exact joint bag witness if and only if their integer-valued marginals on common
+  attributes are equal.
+uncertainty: medium
+evidence_ids:
+- E-ee067ce9f0405378882c540c728e321a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C20 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C20
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2021, Lemma 2) prove that two finite bags admit
+        an exact joint bag witness if and only if their integer-valued marginals on
+        common attributes are equal.
+  provenance:
+    evidence_ids:
+    - E-ee067ce9f0405378882c540c728e321a
+    source_ids:
+    - S-46067c2ff3885e0faad0b9a7209766d8
+    - S-ec8bcb74075d5c84a8ee8e3905b51e3b
+    - S-85d62da1e8bc51ebbd59d22d31df491d
+    - S-1161dfa4d82952bc8c19423aaf226c27
+    - S-d5e4074b69025c65a02d32aa3fa1066c
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C20
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

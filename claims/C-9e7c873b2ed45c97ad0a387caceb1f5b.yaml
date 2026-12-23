@@ -1,0 +1,52 @@
+id: C-9e7c873b2ed45c97ad0a387caceb1f5b
+class: derived_inference
+statement: For Booker’s (2019, arXiv:1903.04284v2, equation (3), PDF p. 2) nonzero
+  branch N = k − z³ ≠ 0 with fixed d > 0 and exact integer q = |N|/d, the condition
+  D = 3(4q − d²) being a nonnegative integer square is sufficient to reconstruct an
+  integer pair {x, y} = {sgn(N)(d ± m)/2}, where m = √D/3, satisfying x³ + y³ = N
+  and |x + y| = d.
+uncertainty: medium
+evidence_ids:
+- E-20df2cd562a05e8dacba25fd6ed1cf36
+- E-d2eb6796ef125a0c989e851bb3670426
+- E-e8133691f11050f48cb723f54c6967e2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C2 of RUN-734f1ab2487a46709f3d307d7cef49c4
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C2
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For Booker’s (2019, arXiv:1903.04284v2, equation (3), PDF p. 2) nonzero
+        branch N = k − z³ ≠ 0 with fixed d > 0 and exact integer q = |N|/d, the condition
+        D = 3(4q − d²) being a nonnegative integer square is sufficient to reconstruct
+        an integer pair {x, y} = {sgn(N)(d ± m)/2}, where m = √D/3, satisfying x³
+        + y³ = N and |x + y| = d.
+  provenance:
+    evidence_ids:
+    - E-e8133691f11050f48cb723f54c6967e2
+    - E-d2eb6796ef125a0c989e851bb3670426
+    - E-20df2cd562a05e8dacba25fd6ed1cf36
+    source_ids:
+    - S-33616737f869500a84f5f16497fe7162
+    - S-ea4a30916adc5541ad707f42e6690bf6
+    - S-c56c4188f08f5a33b92f83f544686c88
+    - S-2d86060fe35458c580b3d2160de18ae2
+    - S-f037986bf8fb54f6aa32d453a12062e4
+    - S-35a4305b183d5be5bdeb7b4853c74433
+    - S-6daa024103935242bcf71870abf2c871
+    - S-c767a0b5e9f355b5b4757bf0b3c0f48a
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

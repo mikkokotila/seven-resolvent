@@ -1,0 +1,15 @@
+id: E-44303fa9ca2350908032198c50df7a43
+kind: derivation
+summary: PR 41 confirmed still merged on remote main at 16:29:55Z more than ten minutes
+  after merge. PR 42 open at 5470add. All prior 32 test modules remain byte unchanged
+  and their existing 200 passing test records were audited. New PR has a separate
+  test module.
+source_ids:
+- S-0e7b379c566b5900b29fff2cb4b6f1a8
+independent: false
+limitations:
+- This does not report a fresh rerun of 200 prior tests or final test status for PR
+  42
+premise_claim_ids: []
+claim_ids:
+- C-7b7c1441e2365e1d953b45f9603f27b3

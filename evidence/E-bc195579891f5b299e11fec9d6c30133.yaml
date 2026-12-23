@@ -1,0 +1,12 @@
+id: E-bc195579891f5b299e11fec9d6c30133
+kind: statement
+summary: Which step in the finite class proof is the most economical reusable test
+  and what false shortcut must we reject?
+source_ids:
+- S-67115ceccc6f50f298095fd4cf5b283e
+independent: false
+limitations:
+- Historical response to move 161. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-d2207e86103c57bcbcfc56ce5fb76e27

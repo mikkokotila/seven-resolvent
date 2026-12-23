@@ -1,0 +1,11 @@
+id: S-f31fb431f93b59b8873c72a98ccb4d7a
+kind: reasoning
+title: General coefficient limitation
+uri: null
+date: null
+locator: seven-e9b51d4/universal.rechecked and Ratio.lean
+excerpt: Check.cubeRatio proves that for any rational noncube e, rational r and nonzero
+  s, neither r^3*e nor r^3*e^2 equals s^3. Lean and Nanoda verified 3599 declarations
+  and replay succeeded. This blocks the variable-pair direction even if the pure cubic
+  radicand or separate rational scalings change.
+access: inspected

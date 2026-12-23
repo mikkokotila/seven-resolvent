@@ -1,0 +1,11 @@
+id: S-94c0bbf847105cabaa21b02ad2950e80
+kind: reasoning
+title: Lean test
+uri: null
+date: null
+locator: global-cubics/PureBound.lean, PureRule.lean, TestPure.lean and TestPure.log
+excerpt: Lean compiled the universal unit orbit reduction and a hand-instantiated
+  application to the exact Selmer statement. It used the real embedding, a norm-one
+  multiplier, 10 small prime-root certificates and a finite signed box. TestPure reports
+  propext, Classical.choice and Quot.sound.
+access: inspected

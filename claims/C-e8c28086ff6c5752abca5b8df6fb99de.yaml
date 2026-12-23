@@ -1,0 +1,40 @@
+id: C-e8c28086ff6c5752abca5b8df6fb99de
+class: observed_fact
+statement: Independent replay checked principalPair and negative controls with 47207
+  declarations. The updated 17/53 regression checked 72128. Development Lean accepts
+  SurfaceClass.cover and SurfaceTransfer.cancellation for all admissible norm pairs,
+  using principal class at 7 and inverse norm two at 3.
+uncertainty: medium
+evidence_ids:
+- E-246f9def05be581cab072d884f50b56d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Admissible pairs include coprimality at 3 and primitive first adjugate.
+    observed: {}
+  outcome:
+    name: Universal prime compatibility
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Independent replay checked principalPair and negative controls with 47207
+        declarations. The updated 17/53 regression checked 72128. Development Lean
+        accepts SurfaceClass.cover and SurfaceTransfer.cancellation for all admissible
+        norm pairs, using principal class at 7 and inverse norm two at 3.
+  provenance:
+    evidence_ids:
+    - E-246f9def05be581cab072d884f50b56d
+    source_ids:
+    - S-65dc71a9b2975e7eaa11357ffc20d18d
+    derivation:
+      kind: calculated
+      method: Lean plus Nanoda local replay. Separate Lean development builds for
+        global steps.
+      inputs:
+      - cassels/{fil49.recheck,reg49b.recheck,SurfaceClass.lean,SurfaceTransfer.lean}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

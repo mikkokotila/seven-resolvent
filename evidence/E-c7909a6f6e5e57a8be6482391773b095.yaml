@@ -1,0 +1,12 @@
+id: E-c7909a6f6e5e57a8be6482391773b095
+kind: external
+summary: 'feat: bound signed quadratic roots for exhaustive proof search (#12)'
+source_ids:
+- S-35a51de71d485a84902f4edf9137446b
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-b6f4e02455205264a71bc9d063c908d2

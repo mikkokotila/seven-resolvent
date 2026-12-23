@@ -1,0 +1,31 @@
+id: E-dafd7b5577335d778eddadc28d8e35a2
+kind: external
+summary: Using C1, examine the exceptional case in the undivided equations, rather
+  than substituting into the rational inverse formulas. The linear reconstruction
+  matrix is [[E10,E01],[−E01,E10]], with determinant D = E10² + E01² and printed common
+  denominator 8D. For real coordinates, D = 0 implies E10 = E01 = 0. The denominator-free
+  F then specializes to 4E11² + L⁴ = 0, which forces E11 = L = 0. The original equation
+  x1² + x2² + x3² = L² forces every real xi = 0, and the three original face equations
+  force every di = 0. This exhausts the exceptional original-system branch and excludes
+  it by the positivity requirement. Over complex coordinates, D = 0 need not imply
+  E10 = E01 = 0; no complex-locus classification is claimed.
+source_ids:
+- S-16946a9b0bc3513dbc1e72b5c038ce99
+- S-ca923e041b0e5bff86f14695cf3f9cd1
+- S-5ad6186ad3f85b39ba2097f04270a253
+- S-0aead67565f25e278542d49687d85a76
+- S-5fb11be8d4b0563cbee97d4e32208727
+- S-b3397c3bdffa55db8d11608a12deb837
+- S-7ff3c8459d9c532588cfaa0ed11c4411
+- S-e6e95b7a962b5851bd85a6d04a7ff76f
+- S-c88c9f6168bf5704a152c2723f96aae4
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. E2 derives the exceptional
+  branch from the same original equations and F identity as E1. Its different algebraic
+  endpoint and the audit''s separate calculation do not create an independent family.'
+premise_claim_ids:
+- C-659ed39f2fb05d438c33911530304dde
+claim_ids:
+- C-62a247e31ce95e11829717e818323cc2

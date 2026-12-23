@@ -1,0 +1,39 @@
+id: C-4c3d4785dc825fe09f177f9b42a8bebb
+class: derived_inference
+statement: Fourteen independent Lean and Nanoda validation roots replayed, 14613 exported
+  declarations. Each of the seven weighted affine claims, including 5x³+9y³+10z³=12,
+  passes any prescribed finite list of positive moduli simultaneously. The other seven
+  roots refute the represented controls by supplied witnesses.
+uncertainty: medium
+evidence_ids:
+- E-c7f8749b32945705820376fda3126daf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Benchmark input quality
+    observed: {}
+  outcome:
+    name: Independent input validation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Fourteen independent Lean and Nanoda validation roots replayed, 14613
+        exported declarations. Each of the seven weighted affine claims, including
+        5x³+9y³+10z³=12, passes any prescribed finite list of positive moduli simultaneously.
+        The other seven roots refute the represented controls by supplied witnesses.
+  provenance:
+    evidence_ids:
+    - E-c7f8749b32945705820376fda3126daf
+    source_ids:
+    - S-8d178145c6535f6d8e65332d18e4dc4e
+    derivation:
+      kind: calculated
+      method: Check original formulas, compile, export and replay
+      inputs:
+      - known-cubics/validation/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

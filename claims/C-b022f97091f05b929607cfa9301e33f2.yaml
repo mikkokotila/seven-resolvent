@@ -1,0 +1,35 @@
+class: hypothesis
+evidence_ids:
+- E-5bd40a36f15659049bcc92ec6d9db7b7
+id: C-b022f97091f05b929607cfa9301e33f2
+statement: The two proposal hooks enable additional original goals to close within
+  the fixed budget through reductions that the checked proofs actually use.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#explanation
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The two proposal hooks enable additional original goals to close within
+        the fixed budget through reductions that the checked proofs actually use.
+  provenance:
+    evidence_ids:
+    - E-5bd40a36f15659049bcc92ec6d9db7b7
+    source_ids:
+    - S-7d4daec1f33556bfab38c1664a5f8388
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:7e56a506f2c8dc78035eabd0dca9e066af614480077a4f211dfb16a46ae760a4#explanation
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

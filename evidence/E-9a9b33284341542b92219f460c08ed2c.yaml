@@ -1,0 +1,14 @@
+id: E-9a9b33284341542b92219f460c08ed2c
+kind: statement
+summary: Results by export, case, status and theorem · [["audit130","hiddenFrame","UNKNOWN",null],["audit131","hiddenFrame","PROVED","AdynatosClaim_hiddenFrame"],["audit140","hiddenFrame","PROVED","AdynatosClaim_hiddenFrame"]]
+source_ids:
+- S-63cc7cd0f5cc552f829170885d6a0852
+- S-edfe4bda05b85b4eb24a51fdbf592156
+- S-0455fb0999eb5c4a89d6b9b9f8fd66b2
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-a4796b99ba9c5eaa89dd14c7dc4373da

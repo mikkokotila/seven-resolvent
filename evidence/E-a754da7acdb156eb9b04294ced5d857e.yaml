@@ -1,0 +1,14 @@
+id: E-a754da7acdb156eb9b04294ced5d857e
+kind: derivation
+summary: Lean compiled the universal unit orbit reduction and a hand-instantiated
+  application to the exact Selmer statement. It used the real embedding, a norm-one
+  multiplier, 10 small prime-root certificates and a finite signed box. TestPure reports
+  propext, Classical.choice and Quot.sound.
+source_ids:
+- S-94c0bbf847105cabaa21b02ad2950e80
+independent: false
+limitations:
+- The manual application is not scored as discovery or dual replay.
+premise_claim_ids: []
+claim_ids:
+- C-0e060991c2465493b4a25f82bcd57efc

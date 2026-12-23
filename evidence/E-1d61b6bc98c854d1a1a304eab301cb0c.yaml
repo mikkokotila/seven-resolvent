@@ -1,0 +1,18 @@
+id: E-1d61b6bc98c854d1a1a304eab301cb0c
+kind: external
+summary: The formal stronger statement begins with a nonacyclic hypergraph, but the
+  following informal sentence says acyclic. The adjacent formal statement and converse
+  proof support the nonacyclic reading.
+source_ids:
+- S-16ca02358b8f5fafa2f6cfb294ad547b
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-7f3fa1ebebfd5d3bbb34b293523b712a

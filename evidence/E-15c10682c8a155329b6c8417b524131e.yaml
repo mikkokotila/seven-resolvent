@@ -1,0 +1,13 @@
+id: E-15c10682c8a155329b6c8417b524131e
+kind: statement
+summary: The rational construction permits arbitrarily large reduced denominators
+  avoiding any prescribed finite prime set for each target.
+source_ids:
+- S-d1d2d92c92aa5bec802da2f0dd5e2251
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-22eb52b44f2350b9aa376432faf1dc63

@@ -1,0 +1,11 @@
+id: R-c3ae37796ae953f782573b3e97126f6f
+from: C-fb3e5acb4f0951e485a2fb2419c72a51
+to: C-f5f79719168853398190fc3cdfe4e028
+type: dependency
+spec: structural:strong:outward
+reason: The no-falsified-derived-clause invariant excludes the empty clause because
+  the family is nonempty.
+uncertainty: medium
+evidence_ids:
+- E-5c899a0cbb3b54d0a6d56e7d2ee6f8e8
+state: active

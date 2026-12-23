@@ -1,0 +1,13 @@
+id: E-cd4ad69f86785067a1ed98021ad5fc01
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-8faada3dca205a55bf87bf1f1feb76ec
+source_ids:
+- S-326dd6cbe6915c7f8e1a543898598061
+summary: The joint rule closes a previously uncovered mathematical case or certifies
+  a strictly smaller residual through a checked dependency on the coupled arithmetic.
+claim_ids:
+- C-49ed0dbad3ba5f10b33ad8f130a96798

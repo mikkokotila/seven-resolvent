@@ -1,0 +1,12 @@
+id: E-e8e7e323bd8e56a18573e7cab1283d24
+kind: statement
+summary: Record the release scope. Preserve the unresolved exact unbounded remainder
+  and the proved method limit distinctly.
+source_ids:
+- S-a70c9916361f54a4864948137d534ea4
+independent: false
+limitations:
+- Historical response to move 66. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-944005e9ccba5b69bc5767d1804c366e

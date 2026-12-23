@@ -1,0 +1,20 @@
+id: E-d5cf6fd47fda5f298da8b6b96530a13b
+kind: statement
+summary: Results by export, case, status and theorem · [["audit68","equalB","UNKNOWN",null],["audit69","equalB","UNKNOWN",null],["audit71","equalB","PROVED","AdynatosClaim_equalB"],["audit72","equalB","PROVED","AdynatosClaim_equalB"],["audit76","equalB","PROVED","AdynatosClaim_equalB"],["audit78","equalB","PROVED","AdynatosClaim_equalB"],["audit82","equalB","PROVED","AdynatosClaim_equalB"],["audit83","equalB","PROVED","AdynatosClaim_equalB"],["audit91","equalB","PROVED","AdynatosClaim_equalB"]]
+source_ids:
+- S-c9842357e31150b995393e4a5dc26ff6
+- S-24136422e0405e8b8f475ece12a11238
+- S-51a35ebbf6aa551db9037560684d8393
+- S-755c865908bc5051a8021509200c1d81
+- S-905abd517fd65e1789c31f62a34f7fbe
+- S-2bc74c67afee574eb309ed0a200b00c2
+- S-851c4b87efb2525daad1f458d58f8cd3
+- S-df27d7aa40445d25b2c93f35d399568d
+- S-ddcf5722dd2b5c818e59bffbe5796f24
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-cf4412224a37512f84ed4f30fd9b0bdc

@@ -1,0 +1,37 @@
+id: C-734f0d05e1b056769224f5b00ab1fe96
+statement: Milfoil guidance at move 53 — No. The principle of exhaustive refutation
+  is universal. Adynatos currently demonstrates specialized applications, with general
+  discovery of exhaustive proofs still unestablished.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-28bf7d1754f959df9f39303cd3f35209
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 53. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Universality stops at the proof principle
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 53 — No. The principle of exhaustive refutation
+        is universal. Adynatos currently demonstrates specialized applications, with
+        general discovery of exhaustive proofs still unestablished.
+  provenance:
+    evidence_ids:
+    - E-28bf7d1754f959df9f39303cd3f35209
+    source_ids:
+    - S-823e94aae8b350429a5a99d28a18440b
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:4470c10ef14880b138a476124797216139fb9c2da525f73302c0bbee2654c82f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

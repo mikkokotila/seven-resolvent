@@ -1,0 +1,12 @@
+id: S-9985f666bb275278a7bf60ebaca518b5
+kind: reasoning
+title: General cubic norm bridge
+uri: null
+date: null
+locator: local-norm/LocalNorm.lean and NormBasis.lean
+excerpt: LocalNorm.lean compiles the denominator cancellation theorem and two residue
+  implications over any domain with well-founded divisibility. NormBasis.lean now
+  proves the norm polynomial by the actual multiplication determinant and clears denominators
+  of every element of any cubic field with a power basis. It derives both implications
+  for Algebra.norm.
+access: inspected

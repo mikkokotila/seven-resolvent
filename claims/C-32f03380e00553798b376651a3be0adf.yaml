@@ -1,0 +1,40 @@
+id: C-32f03380e00553798b376651a3be0adf
+class: derived_inference
+statement: Pauli (2006), Section 7, p. 648, gives the norm subgroup generated topologically
+  by p(1+p)^k, a (p-1)-th root of unity and (1+p)^p for the normal degree-p extension
+  of Q_p defined by T^p+(p-1)p T^(p-1)+p+k p^2, with p odd and 0<=k<p.
+uncertainty: medium
+evidence_ids:
+- E-aafab83ab4e25d22b38a702457ea487d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C14 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Pauli (2006), Section 7, p. 648, gives the norm subgroup generated topologically
+        by p(1+p)^k, a (p-1)-th root of unity and (1+p)^p for the normal degree-p
+        extension of Q_p defined by T^p+(p-1)p T^(p-1)+p+k p^2, with p odd and 0<=k<p.
+  provenance:
+    evidence_ids:
+    - E-aafab83ab4e25d22b38a702457ea487d
+    source_ids:
+    - S-8843aaf71e3850328978b521f8a9531a
+    - S-ac2c466708265b74be9045704656308f
+    - S-49435e20225f5553b017f31936beba66
+    - S-0f44e1bc2ad45ff2b0596f600387ce8b
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

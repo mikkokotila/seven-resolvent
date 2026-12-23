@@ -1,0 +1,37 @@
+id: C-74e1527f9cf55f1bb769db9445b15a0c
+class: observed_fact
+statement: Matiyasevich explains how his result with earlier work by Davis, Putnam
+  and Robinson yields Diophantine representability of enumerable predicates and undecidability
+  of Hilbert's tenth problem.
+uncertainty: medium
+evidence_ids:
+- E-1fb2733326ec503a997233d682801056
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Unrestricted decision problem.
+    observed: {}
+  outcome:
+    name: Диофантово представление перечислимых предикатов
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Matiyasevich explains how his result with earlier work by Davis, Putnam
+        and Robinson yields Diophantine representability of enumerable predicates
+        and undecidability of Hilbert's tenth problem.
+  provenance:
+    evidence_ids:
+    - E-1fb2733326ec503a997233d682801056
+    source_ids:
+    - S-c5d610314ee65365a25fd6b26be3e374
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Ю. В. Матиясевич, 1971, pp.3–30, introduction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

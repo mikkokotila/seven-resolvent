@@ -1,0 +1,59 @@
+id: C-0d811a3f91b358f0afd6e0be9dadd5b7
+statement: 'The first corrected audit marked C09 supported within its stated scope.
+  Hirakawa and Shimizu (acquired 2020 arXiv v2 associated with the 2022 publication,
+  Proposition 3.3) prove that ell divides x and y in every primitive integer solution
+  of x^3+P^i y^3=ell^m z^n under the following conditions: p is an odd prime, P is
+  p or 2p with P not congruent to plus or minus 1 modulo 9, pi is the real cube root
+  of P, K=Q(pi), and epsilon=alpha+beta pi+gamma pi^2>1 is a fundamental unit of K
+  with integer alpha,beta,gamma; set i=1 when beta is nonzero modulo p or both beta
+  and gamma are zero modulo p, and i=2 when beta is zero and gamma is nonzero modulo
+  p; n>=5 and p^i divides n; m>=1; ell is prime, ell is congruent to 2 modulo 3 and
+  ell does not divide P; an integral lambda=a+b pi^i+c pi^(2i), a,b,c in Z, has norm
+  ell; and the integer coefficients defined by epsilon^k lambda^m=A_k+B_k pi^i+C_k
+  pi^(2i) satisfy C_k nonzero modulo p for every integer k.'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-bb8e76412fda5b40bd5db17bdebb0a77
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'The first corrected audit marked C09 supported within its stated scope.
+        Hirakawa and Shimizu (acquired 2020 arXiv v2 associated with the 2022 publication,
+        Proposition 3.3) prove that ell divides x and y in every primitive integer
+        solution of x^3+P^i y^3=ell^m z^n under the following conditions: p is an
+        odd prime, P is p or 2p with P not congruent to plus or minus 1 modulo 9,
+        pi is the real cube root of P, K=Q(pi), and epsilon=alpha+beta pi+gamma pi^2>1
+        is a fundamental unit of K with integer alpha,beta,gamma; set i=1 when beta
+        is nonzero modulo p or both beta and gamma are zero modulo p, and i=2 when
+        beta is zero and gamma is nonzero modulo p; n>=5 and p^i divides n; m>=1;
+        ell is prime, ell is congruent to 2 modulo 3 and ell does not divide P; an
+        integral lambda=a+b pi^i+c pi^(2i), a,b,c in Z, has norm ell; and the integer
+        coefficients defined by epsilon^k lambda^m=A_k+B_k pi^i+C_k pi^(2i) satisfy
+        C_k nonzero modulo p for every integer k.'
+  provenance:
+    evidence_ids:
+    - E-bb8e76412fda5b40bd5db17bdebb0a77
+    source_ids:
+    - S-d2a167ce668256529fd18532d0068285
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C09 / W3063500270-p0005,
+        W3063500270-p0007, W3063500270-p0032, W3063500270-p0033, W3063500270-p0035,
+        W3063500270-p0037
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

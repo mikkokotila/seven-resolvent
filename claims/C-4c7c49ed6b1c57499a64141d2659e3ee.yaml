@@ -1,0 +1,39 @@
+id: C-4c7c49ed6b1c57499a64141d2659e3ee
+class: observed_fact
+statement: For the Cassels–Guy pairing d=2 and 6 the observed equal norm relation
+  space on units modulo 2,5,9 has only the scalar norm relation on the sampled pairs.
+  The alternate pairings also gave one dimension after correcting the coefficient
+  of basis multiplication.
+uncertainty: medium
+evidence_ids:
+- E-ccbf1a57d7775398a641b60a324dba94
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Full triples, 28 coordinate bound, norms prime to 30 up to 50000
+    observed: {}
+  outcome:
+    name: Abstraction test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For the Cassels–Guy pairing d=2 and 6 the observed equal norm relation
+        space on units modulo 2,5,9 has only the scalar norm relation on the sampled
+        pairs. The alternate pairings also gave one dimension after correcting the
+        coefficient of basis multiplication.
+  provenance:
+    evidence_ids:
+    - E-ccbf1a57d7775398a641b60a324dba94
+    source_ids:
+    - S-bde92fedaf4156809a743de3d7dfddc2
+    derivation:
+      kind: calculated
+      method: rank over F3
+      inputs:
+      - global-cubics/general.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

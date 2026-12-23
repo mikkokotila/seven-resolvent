@@ -1,0 +1,44 @@
+id: C-c725858ce6055bcb8ab61a0fe6718753
+class: observed_fact
+statement: The final six-stage archive Adynatos-verified-cubics.zip SHA256 99cca03d81deccad0493d67714f3622c648ad7d33952c96699108993769fa79d
+  contains 228 files. All manifests and exact benchmark statements were checked. Nanoda
+  rechecked all six extracted exports with 72029,72128,72107,5577,5466,3613 declarations
+  respectively. The proof record documents historical citations, the distinction between
+  automatic and assisted proofs, the gap at 71 and exact command lines.
+uncertainty: medium
+evidence_ids:
+- E-38f5ef84b4345ac1985d98049e762428
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Eight of nine original misses, sixteen of seventeen targets and seven controls
+        unknown.
+    observed: {}
+  outcome:
+    name: Final archive
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The final six-stage archive Adynatos-verified-cubics.zip SHA256 99cca03d81deccad0493d67714f3622c648ad7d33952c96699108993769fa79d
+        contains 228 files. All manifests and exact benchmark statements were checked.
+        Nanoda rechecked all six extracted exports with 72029,72128,72107,5577,5466,3613
+        declarations respectively. The proof record documents historical citations,
+        the distinction between automatic and assisted proofs, the gap at 71 and exact
+        command lines.
+  provenance:
+    evidence_ids:
+    - E-38f5ef84b4345ac1985d98049e762428
+    source_ids:
+    - S-7e67258b7f6d5cc795f02a31a17dbf9d
+    derivation:
+      kind: calculated
+      method: Test zip integrity and re-run python3 -BS recheck.py on every extracted
+        folder
+      inputs:
+      - cassels/bundle52.py, cassels/*-zip52.log and outputs/Adynatos_Cubic_Proofs/ProofRecord.md
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

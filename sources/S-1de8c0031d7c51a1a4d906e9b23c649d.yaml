@@ -1,0 +1,11 @@
+id: S-1de8c0031d7c51a1a4d906e9b23c649d
+kind: conversation
+title: Refinement
+uri: null
+date: null
+locator: engine/frames.py
+excerpt: Eliminate the imposed plane-offset bound whenever possible by differentiating
+  a symbolic section in the direction transverse to its proposed parameter. Solve
+  the resulting univariate constraints exactly over the integers and recheck the full
+  polynomial identity.
+access: inspected

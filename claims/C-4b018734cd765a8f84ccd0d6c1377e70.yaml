@@ -1,0 +1,35 @@
+id: C-4b018734cd765a8f84ccd0d6c1377e70
+class: observed_fact
+statement: Bhargava describes the parametrization by Delone and Faddeev and its refinements.
+  This is evidence against claiming Western neglect of the parametrization.
+uncertainty: medium
+evidence_ids:
+- E-efa9568c3b5b545f87a8515c80e5bb0e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Later literature on integral cubic forms
+    observed: {}
+  outcome:
+    name: Bhargava, Higher composition laws II
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Bhargava describes the parametrization by Delone and Faddeev and its refinements.
+        This is evidence against claiming Western neglect of the parametrization.
+  provenance:
+    evidence_ids:
+    - E-efa9568c3b5b545f87a8515c80e5bb0e
+    source_ids:
+    - S-4b2cdb03fe055664b4462d1ca91ecc93
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - §2.2, cubic rings
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

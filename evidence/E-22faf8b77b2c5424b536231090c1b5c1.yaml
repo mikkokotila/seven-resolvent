@@ -1,0 +1,16 @@
+id: E-22faf8b77b2c5424b536231090c1b5c1
+kind: derivation
+summary: PR 52 merged after disclosed bit-mis self-approval at ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+  Lean and Nanoda independently verified 3613 declarations and four roots, including
+  the universal equivalence between arbitrary high collisions at every modulus and
+  failure of periodic separation on the positive tails. The branch lift preserves
+  arbitrary precision in two coordinates under its homogeneous and local hypotheses.
+source_ids:
+- S-cac265a581ab5a4c9906757ec388f69e
+independent: false
+limitations:
+- Tests local, no CI configured. Independent applications separated parity and verified
+  the periodic limitation for squares and twice squares.
+premise_claim_ids: []
+claim_ids:
+- C-ff2fbd9b67e15654bf9dd015f4b15349

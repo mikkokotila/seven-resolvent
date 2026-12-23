@@ -1,0 +1,50 @@
+id: S-0637e4a10a5857e090c4c5386df787b2
+kind: conversation
+title: Adynatos research history · a1
+uri: null
+date: '2026-12-19'
+locator: 2026-12-19T15:02:52.941Z / a1
+excerpt: 'Assistant report a1
+
+  Recovered the prior conversation and continued with independent verification.
+
+
+  - Original benchmark reproduced; all **84 tests passed**.
+
+  - A separate checker accepted all **13 residual impossibility proofs** and rejected
+  **39 deliberately invalid variants**.
+
+  - External benchmarking remains pending because the model host timed out.
+
+
+  [Audit report] · [Checker and evidence]
+
+  Earlier observations in this exchange
+
+  p4 · I recovered the prior conversation. The current evidence supports complementary
+  value from proof discovery; the gain from failed-path guidance remains small.
+
+
+  I’ll first reproduce the archived checks, then assess an external benchmark for
+  the next experiment.
+
+  p5 · The archive reproduces cleanly: 10,070 recorded solver reports verified, both
+  scorecards matched, and all 84 tests passed.
+
+
+  The external catalog lists small models within the engine’s size limit. Its property
+  format still needs checking: the engine accepts exact target states, so compatibility
+  requires more than importing the nets.
+
+  p7 · The external model host is timing out. I’ll use this pass to check another
+  gap: the existing checkers share solver code. I’ll independently verify the 13 impossibility
+  proofs found on the difficult residual cases.
+
+  p8 · All 13 residual impossibility proofs passed the separate checker: five arithmetic
+  certificates and eight box invariants. It checked 2,294 rule obligations and rejected
+  all 39 deliberately invalid variants.
+
+
+  This strengthens confidence in those proofs. It adds no evidence about performance
+  on unseen problems.'
+access: inspected

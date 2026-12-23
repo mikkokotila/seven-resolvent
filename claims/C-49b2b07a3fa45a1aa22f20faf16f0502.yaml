@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-43b41dd0ce3c5db1b9e5c8360271b343
+id: C-49b2b07a3fa45a1aa22f20faf16f0502
+statement: Proofs concentrate on familiar families, including disguised versions,
+  while structurally unfamiliar cases lack independently generated reductions.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Proofs concentrate on familiar families, including disguised versions,
+        while structurally unfamiliar cases lack independently generated reductions.
+  provenance:
+    evidence_ids:
+    - E-43b41dd0ce3c5db1b9e5c8360271b343
+    source_ids:
+    - S-237337268f225da0ad071bfc0a0d4a07
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:0f8604d466efa4b6725ca090e4048d887b99bf2e8fd784de0e653eee9f23f439#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

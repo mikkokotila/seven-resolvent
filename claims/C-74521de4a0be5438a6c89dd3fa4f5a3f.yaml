@@ -1,0 +1,37 @@
+id: C-74521de4a0be5438a6c89dd3fa4f5a3f
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+2*y^6+4*z^6=0
+  → ¬ (x=0 ∧ y=0 ∧ z=0) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9657c772e18c5b22b9a183c1b58edd9f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for unequal_degrees
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y z : ℤ, x^3+2*y^6+4*z^6=0
+        → ¬ (x=0 ∧ y=0 ∧ z=0) → False'
+  provenance:
+    evidence_ids:
+    - E-9657c772e18c5b22b9a183c1b58edd9f
+    source_ids:
+    - S-7aeeaa02fb97582c8795f389dee4f344
+    - S-4830ffd165335f04b625a28b6c54d879
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - caba69fa9f85e43a38958c0ad0fb8a1ddbaeb4bc05a5457b9e90bfa033b5bb74
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

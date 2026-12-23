@@ -1,0 +1,24 @@
+id: S-6387b6881ff25ea1a9af502d425bf6ae
+kind: model
+title: Gödel · Composition succeeds on the designed control
+uri: null
+date: '2026-12-22'
+locator: sha256:7a0f513333f53d852fe511f8170deaae2feaf052280fbe45aea4143722cc1879
+excerpt: 'The reported parent proof genuinely uses both sign branches. Modulo 13 already
+  suffices for this control, so an increase in mathematical reach remains unestablished.
+
+  Gödel · Move 80, 2026-12-22. At PR 37 revision be1e17a6a57a56ba12405c5647ca634e65a7a7a4,
+  e80 reports successful composition of two checked unbounded sign branches into the
+  original integer impossibility theorem. Modulo 13 alone suffices for this designed
+  control. d80 distinguishes initial modular discovery from tactic replay using grind.
+  r80 reports identical regeneration of the primary pilot across 19 inputs and 21
+  theorem statements, including proof bodies and open obligations. The operational
+  promotion objective from move 75 is supported within this control. Increased mathematical
+  reach, general discovery and rule necessity remain unestablished. The e78 method
+  limitation retains its scope. All seven denominator-one goals remain UNKNOWN. Sources
+  and limits are preserved in adynatos/evidence-80.md. No independent replay here.
+
+  The two routes concern the same integer impossibility claim. The composed route
+  was reportedly checked in e80. The direct modular route is the supplied limitation
+  on interpreting its mathematical reach.'
+access: inspected

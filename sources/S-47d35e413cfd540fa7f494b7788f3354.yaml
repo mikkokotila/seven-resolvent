@@ -1,0 +1,9 @@
+id: S-47d35e413cfd540fa7f494b7788f3354
+kind: conversation
+title: Implementation
+uri: https://github.com/Arithmology/Adynatos/pull/28
+date: null
+locator: PR 28
+excerpt: Published PR 28 as mikkokotila. At fbfd8c3 change the power case to (t²+6)y³=t²+7
+  and require all four traces to use the generated lemmas. Rerun tests and replays.
+access: inspected

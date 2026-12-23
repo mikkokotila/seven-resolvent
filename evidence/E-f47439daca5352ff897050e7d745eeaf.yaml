@@ -1,0 +1,13 @@
+id: E-f47439daca5352ff897050e7d745eeaf
+kind: derivation
+summary: The most reusable missing capability is lifting a check on a bounded set
+  of prime ideals to all primes via certified class generation and character cancellation
+  on principal ideals. Distinguish from the separate 71 obstruction failure.
+source_ids:
+- S-22641cf4f15f50069b291bbdaa62deae
+independent: false
+limitations:
+- No formal bridge claimed. No effect on seven ordinary sums.
+premise_claim_ids: []
+claim_ids:
+- C-57fee5f32e2e5d1098842c773f41a2e7

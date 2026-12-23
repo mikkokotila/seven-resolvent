@@ -1,0 +1,11 @@
+id: R-b91e522b740853658d8a65f1b2ddbad2
+from: C-4eec3d4634f95bdeb69dc859a7f6f5f3
+to: C-fdc8b24e5dbc5073a86a27a09e417177
+reason: The alternative generator implements the cover obligation in the design.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-917b1c4e2492584aa644c847097b68ea
+- E-b33419a9947e59189b77e3c0d13b003d
+state: active

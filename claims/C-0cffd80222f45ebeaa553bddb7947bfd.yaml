@@ -1,0 +1,38 @@
+id: C-0cffd80222f45ebeaa553bddb7947bfd
+class: derived_inference
+statement: If the homogeneous form has no rational root, the scaled inequalities WITH
+  the transformed divisibility are equivalent to the initial divisibility. Necessity
+  follows by the common-factor lemma. For the converse use m=0, n=g=1.
+uncertainty: medium
+evidence_ids:
+- E-10315af96322556c9e652324356d5c9e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - With every m,n,g as in global12. Does not assert the inequalities by themselves
+        imply divisibility.
+    observed: {}
+  outcome:
+    name: Scope of global12
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: If the homogeneous form has no rational root, the scaled inequalities
+        WITH the transformed divisibility are equivalent to the initial divisibility.
+        Necessity follows by the common-factor lemma. For the converse use m=0, n=g=1.
+  provenance:
+    evidence_ids:
+    - E-10315af96322556c9e652324356d5c9e
+    source_ids:
+    - S-33d3cf9820c0550f933ed3326a7c84e2
+    derivation:
+      kind: calculated
+      method: Apply specialization; check all three pair sums
+      inputs:
+      - lean/Projection.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-33e3df9f686d5d9386b2d6afb0b980d1
+class: observed_fact
+statement: Check.cubeRatio proves that for any rational noncube e, rational r and
+  nonzero s, neither r^3*e nor r^3*e^2 equals s^3. Lean and Nanoda verified 3599 declarations
+  and replay succeeded. This blocks the variable-pair direction even if the pure cubic
+  radicand or separate rational scalings change.
+uncertainty: medium
+evidence_ids:
+- E-cf817f9e3c5f59baa9b77a83516df094
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current two-column direction test only
+    observed: {}
+  outcome:
+    name: General coefficient limitation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Check.cubeRatio proves that for any rational noncube e, rational r and
+        nonzero s, neither r^3*e nor r^3*e^2 equals s^3. Lean and Nanoda verified
+        3599 declarations and replay succeeded. This blocks the variable-pair direction
+        even if the pure cubic radicand or separate rational scalings change.
+  provenance:
+    evidence_ids:
+    - E-cf817f9e3c5f59baa9b77a83516df094
+    source_ids:
+    - S-f31fb431f93b59b8873c72a98ccb4d7a
+    derivation:
+      kind: calculated
+      method: If u^3 e^j=1 then e=(e u²)^3 for j=1 and e=(e u)^3 for j=2. Use u=r/s.
+      inputs:
+      - seven-e9b51d4/universal.rechecked and Ratio.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

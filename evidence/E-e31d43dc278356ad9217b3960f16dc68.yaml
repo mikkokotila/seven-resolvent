@@ -1,0 +1,12 @@
+id: E-e31d43dc278356ad9217b3960f16dc68
+kind: external
+summary: 'feat: certify quadratic root exclusions over unbounded families (#20)'
+source_ids:
+- S-85fd6a4773a759ce9b548d241360d8e7
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-7b77820a5a465f949e74f9abd9fc5e70

@@ -1,0 +1,12 @@
+id: E-826d8f01af5b59659bd92cefbfceec40
+independent: false
+kind: assumption
+limitations:
+- Provisional model interpretation.
+premise_claim_ids: []
+source_ids:
+- S-54d8060017f350c4abf7a1843f9cf198
+summary: The checker requires a separate certified character conflict on every surviving
+  signed branch.
+claim_ids:
+- C-bcac19f405215b15a687fbc935d6b490

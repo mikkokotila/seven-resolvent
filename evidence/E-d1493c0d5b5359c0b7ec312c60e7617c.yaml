@@ -1,0 +1,16 @@
+id: E-d1493c0d5b5359c0b7ec312c60e7617c
+kind: external
+summary: The formal family definition requires closure and extension for every query;
+  these are the proposed certificate checks.
+source_ids:
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. S-AD’s formal definition supplies
+  the recommendation’s C02→C22 obligations. This repeats E02’s definition rather than
+  independently testing its adequacy.'
+premise_claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13
+claim_ids: []

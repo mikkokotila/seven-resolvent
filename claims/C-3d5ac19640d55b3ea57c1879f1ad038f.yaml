@@ -1,0 +1,39 @@
+id: C-3d5ac19640d55b3ea57c1879f1ad038f
+statement: "Adynatos recorded PROVED for \n    ∃ Q : ∀ p, Check.Patch.Point p, (∀\
+  \ p, Check.Patch.integral p (Q p)) ∧ ∀ (Y : Type) (read : ∀ p, Check.Patch.Point\
+  \ p → Y),\n      (∀ p, Check.Patch.bad p → ∀ u v, read p u = read p v) →\n     \
+  \ (fun p => read p (Q p)) = (fun p => read p (Check.Patch.base p))"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3ae60eb51e2159709b45e9332f751b0d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for values
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for \n    ∃ Q : ∀ p, Check.Patch.Point p, (∀\
+        \ p, Check.Patch.integral p (Q p)) ∧ ∀ (Y : Type) (read : ∀ p, Check.Patch.Point\
+        \ p → Y),\n      (∀ p, Check.Patch.bad p → ∀ u v, read p u = read p v) →\n\
+        \      (fun p => read p (Q p)) = (fun p => read p (Check.Patch.base p))"
+  provenance:
+    evidence_ids:
+    - E-3ae60eb51e2159709b45e9332f751b0d
+    source_ids:
+    - S-3b1369e511b45effb7716f4c6f58963a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9c11f47ad3f7ca072a4e9c1c36f534d023cea81161d7c4d039c433f0142a9cc4
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

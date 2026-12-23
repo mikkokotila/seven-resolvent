@@ -1,0 +1,37 @@
+id: C-023fb3e0562d548f97a0ff2995b37ce7
+statement: Adynatos recorded PROVED for (((-1328):ℤ)^3+(1060)^3+(1048)^3=-960 ∧ Adynatos.ExactPartition.Eqn
+  (⟨[960,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact, SHA-256
+  11fc8e9c2057729a383354fcaab51f1c7ee935afba4af894d853e82be0d2ae2d]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-d6e82d6e73575c9386c277c2e9e26637
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 112
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for (((-1328):ℤ)^3+(1060)^3+(1048)^3=-960 ∧ Adynatos.ExactPartition.Eqn
+        (⟨[960,0,0,1],fun _ _ => 3,fun s… [full statement in long-statement artifact,
+        SHA-256 11fc8e9c2057729a383354fcaab51f1c7ee935afba4af894d853e82be0d2ae2d]
+  provenance:
+    evidence_ids:
+    - E-d6e82d6e73575c9386c277c2e9e26637
+    source_ids:
+    - S-4ba39b6ec0d65d5e9fb44b6059abb659
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 11fc8e9c2057729a383354fcaab51f1c7ee935afba4af894d853e82be0d2ae2d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

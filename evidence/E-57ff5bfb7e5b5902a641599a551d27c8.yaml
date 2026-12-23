@@ -1,0 +1,13 @@
+id: E-57ff5bfb7e5b5902a641599a551d27c8
+kind: statement
+summary: Results by export, case, status and theorem · [["audit73","primeARational","PROVED","Check.primeARational"],["audit81","primeARational","PROVED","Check.primeARational"],["audit84","primeARational","PROVED","Check.primeARational"]]
+source_ids:
+- S-519694f671575f798376d343325c0bee
+- S-bab28af45d6f5b76875949f271f75633
+- S-a11c027645c951af99c3d6c8f21bb82f
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-6328882f56205d61bed85d942c2d3242

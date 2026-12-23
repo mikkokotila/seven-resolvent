@@ -1,0 +1,12 @@
+id: R-7f0bc410b657580185c493e291fbe533
+from: C-460365eb29a45fdb995e4417f21912e7
+to: C-4eec3d4634f95bdeb69dc859a7f6f5f3
+reason: The insufficiency of a tested direction list identifies the missing exhaustive
+  implication.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-47339fe17b175bafa49b7b0d013de116
+- E-917b1c4e2492584aa644c847097b68ea
+state: active

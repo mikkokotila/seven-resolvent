@@ -1,0 +1,19 @@
+id: E-395356f6a6625c208f3448deeacf1d38
+kind: external
+summary: The characteristic polynomial defines E_h and identifies E_n with N; its
+  constant coefficient is (-1)^n times the multiplication determinant.
+source_ids:
+- S-4c5900a01aac5d10aa39668505b2472b
+- S-01e2cc1dc2a157bdb0262652947fd5e5
+- S-e925215a02fd58e4ac77bbc19f156aa5
+- S-938bcb469b765f92893e5ea1163574f0
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row directly attributes
+  a statement or limitation to an inspected acquired theoretical report already represented
+  elsewhere in this run. Repeated theorem locations, examples and manuscript/journal
+  metadata do not create an additional independent study family.'
+premise_claim_ids: []
+claim_ids:
+- C-5902482d08065ad7b36acd13a26cd280

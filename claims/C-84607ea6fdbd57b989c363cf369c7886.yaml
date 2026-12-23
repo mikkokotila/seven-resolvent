@@ -1,0 +1,38 @@
+id: C-84607ea6fdbd57b989c363cf369c7886
+class: derived_inference
+statement: Cégielski, Grigorieff and Guessarian (2015, Appendix Proposition 35) identify
+  Ẑ as the topological product ring ∏_p Z_p, where Z_p denotes the p-adic integers
+  and p ranges over all primes.
+uncertainty: medium
+evidence_ids:
+- E-f6dcade2f3405bba9573dbdcfbf22a74
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C03 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C03
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cégielski, Grigorieff and Guessarian (2015, Appendix Proposition 35) identify
+        Ẑ as the topological product ring ∏_p Z_p, where Z_p denotes the p-adic integers
+        and p ranges over all primes.
+  provenance:
+    evidence_ids:
+    - E-f6dcade2f3405bba9573dbdcfbf22a74
+    source_ids:
+    - S-e045c734ea7455b384e6a6d4303c98d2
+    - S-b1bf67e19d885e3a8a1e9c315ed45275
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C03
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

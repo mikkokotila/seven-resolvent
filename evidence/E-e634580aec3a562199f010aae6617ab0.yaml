@@ -1,0 +1,16 @@
+id: E-e634580aec3a562199f010aae6617ab0
+kind: statement
+summary: Results by export, case, status and theorem · [["audit88","ordinary","PROVED","Check.ordinaryClasses"],["audit150","ordinary","PROVED","Check.ordinaryClasses"],["audit151","ordinary","PROVED","Check.ordinaryClasses"],["audit153","ordinary","PROVED","Check.ordinaryClasses"],["audit154","ordinary","PROVED","Check.ordinaryClasses"],["audit155","ordinary","PROVED","Check.ordinaryClasses"]]
+source_ids:
+- S-466b83b894d85fb99029931dcd00bdba
+- S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+- S-490baea0a7985e98b9af5aceade8ed28
+- S-ed5248640b95597bbdd21d84e299754e
+- S-c8f67fab1efc5d159d7a2d1a1deab47a
+- S-7f9727f4af385bc89267fc3af0cc4d55
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-8eef3f5381d6550f8ffdd1839636fe4e

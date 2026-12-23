@@ -1,0 +1,13 @@
+id: E-28bf7d1754f959df9f39303cd3f35209
+kind: statement
+summary: Can the same rule prove that all hypothetical witnesses are covered and eliminated
+  in unrelated problem classes, while leaving any unproved branch open, without directing
+  a search for solutions?
+source_ids:
+- S-823e94aae8b350429a5a99d28a18440b
+independent: false
+limitations:
+- Historical response to move 53. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-734f0d05e1b056769224f5b00ab1fe96

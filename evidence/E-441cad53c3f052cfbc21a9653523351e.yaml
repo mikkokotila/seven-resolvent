@@ -1,0 +1,19 @@
+id: E-441cad53c3f052cfbc21a9653523351e
+kind: external
+summary: Proposition 8.11 invokes Corollary 8.10 to make the invariant sum equal 2/3
+  on the restricted integral model.
+source_ids:
+- S-467622783f1d516d92cc48f9a85048b8
+- S-4afed80e035f548baa1052e23197ea61
+- S-fc47046b812552d39d3b72ba47f04e94
+- S-6e763adc9e045bfebdca40b8769d7142
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected the source-bound
+  reason for L06, C11 -> C10. The row reuses the same LMU2026 construction or computational
+  method that supports the connected claims; a relationship explanation is not another
+  independent study or confirmation.'
+premise_claim_ids:
+- C-0ff7c7ddf4f55ea1ba5a514864f05a9e
+claim_ids: []

@@ -1,0 +1,12 @@
+id: E-00071fc70c9751378fc433b88fc57b5c
+kind: statement
+summary: Keep the three-round primary figure of eight verified closures among 17 known
+  impossibilities separate from the deeper search while final checks run.
+source_ids:
+- S-8a2fdce48b1a5ef8b3b1046383e1bdb1
+independent: false
+limitations:
+- No update to engine and no claim that absence of proof is evidence of existence.
+premise_claim_ids: []
+claim_ids:
+- C-15c9a623521a500fb85ba928f1b0a43b

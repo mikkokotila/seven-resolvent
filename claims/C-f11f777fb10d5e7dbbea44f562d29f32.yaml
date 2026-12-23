@@ -1,0 +1,47 @@
+id: C-f11f777fb10d5e7dbbea44f562d29f32
+class: derived_inference
+statement: For a finite separable Eisenstein extension L=K(pi) of a nonarchimedean
+  local field K, every integer m>=1 and every subset S of O_K/p_K^m, the assertion
+  N_L/K(x) mod p_K^m belongs to S for every x in L with N_L/K(x) in O_K is equivalent
+  to checking the induced norm residue of every class in the finite set O_L/p_K^m
+  O_L.
+uncertainty: medium
+evidence_ids:
+- E-81aabcace8aa5eddba317e7b802f73df
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a finite separable Eisenstein extension L=K(pi) of a nonarchimedean
+        local field K, every integer m>=1 and every subset S of O_K/p_K^m, the assertion
+        N_L/K(x) mod p_K^m belongs to S for every x in L with N_L/K(x) in O_K is equivalent
+        to checking the induced norm residue of every class in the finite set O_L/p_K^m
+        O_L.
+  provenance:
+    evidence_ids:
+    - E-81aabcace8aa5eddba317e7b802f73df
+    source_ids:
+    - S-74c1edc0e1c8510e868ffdb706ec2915
+    - S-4c5900a01aac5d10aa39668505b2472b
+    - S-01e2cc1dc2a157bdb0262652947fd5e5
+    - S-e925215a02fd58e4ac77bbc19f156aa5
+    - S-938bcb469b765f92893e5ea1163574f0
+    - S-e7b7a65588cb568f8d7a7eb19c71b601
+    - S-48230045b41e5aceacff18b41ec0e3db
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

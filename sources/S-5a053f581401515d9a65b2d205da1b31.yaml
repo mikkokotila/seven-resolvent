@@ -1,0 +1,12 @@
+id: S-5a053f581401515d9a65b2d205da1b31
+kind: reasoning
+title: One-sided witness search
+uri: null
+date: null
+locator: cassels/xlarge, cassels/yresults, cassels/direct.cpp, cassels/exact2.py
+excerpt: For each of the nine residue pairs, separate searches retaining exactly one
+  side at a time found equal norm candidates with the other side explicitly off its
+  image. This suggests even intersecting both one-sided tests fails at these residues.
+  A targeted search for a correction or counterexample turned up no new source resolving
+  the affine integer case.
+access: inspected

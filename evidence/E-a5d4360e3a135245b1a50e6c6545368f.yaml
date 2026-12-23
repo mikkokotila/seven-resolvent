@@ -1,0 +1,13 @@
+id: E-a5d4360e3a135245b1a50e6c6545368f
+kind: statement
+summary: Verify an unconditional failure of sound-and-complete classification of liftability
+  on the two soluble controls. For each of the seven, require a liftability hypothesis
+  for any statement that needs a positive input.
+source_ids:
+- S-c3932df8cf855679bd6dbf51e1630960
+independent: false
+limitations:
+- Does not establish undecidability of the original seven equations.
+premise_claim_ids: []
+claim_ids:
+- C-51e0f8dae0b05ac4b2ddd704a8ac42b7

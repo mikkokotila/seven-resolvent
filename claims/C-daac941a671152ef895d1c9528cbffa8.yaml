@@ -1,0 +1,41 @@
+id: C-daac941a671152ef895d1c9528cbffa8
+class: hypothesis
+statement: Use the old simultaneous congruence witnesses to construct a single compatible
+  system of answers at every positive modulus. Prove by induction no finite derivation
+  using only pointwise checks, reduction compatibility and truth-preserving rules
+  on such families can derive false.
+uncertainty: medium
+evidence_ids:
+- E-45771c5c29245560ac9d0ceb82af1af4
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - For all seven and a globally impossible growing quotient control. Try one
+        soluble control and a modular refutation.
+    observed: {}
+  outcome:
+    name: Suggested proof of method insufficiency
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Use the old simultaneous congruence witnesses to construct a single compatible
+        system of answers at every positive modulus. Prove by induction no finite
+        derivation using only pointwise checks, reduction compatibility and truth-preserving
+        rules on such families can derive false.
+  provenance:
+    evidence_ids:
+    - E-45771c5c29245560ac9d0ceb82af1af4
+    source_ids:
+    - S-1f709233fae25bc0b21398d6e1309091
+    derivation:
+      kind: calculated
+      method: Finite residue profiles via ultrafilter selection and a proof calculus
+        with an explicit preservation condition
+      inputs:
+      - Gödel research prototype under godel, using the merged Adynatos proof files
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

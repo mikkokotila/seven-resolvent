@@ -1,0 +1,36 @@
+id: C-6c765424ca32503bb8515a9d549111d0
+class: observed_fact
+statement: Lean checked the character product laws and triviality on all units in
+  the d=2 and d=10 orders by adapting the unit orbit bound to arbitrary stable predicates.
+uncertainty: medium
+evidence_ids:
+- E-ba72cc69a8515682a1e9e45a8f8e87f3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Rules left and right in scratch modules
+    observed: {}
+  outcome:
+    name: Character proof
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Lean checked the character product laws and triviality on all units in
+        the d=2 and d=10 orders by adapting the unit orbit bound to arbitrary stable
+        predicates.
+  provenance:
+    evidence_ids:
+    - E-ba72cc69a8515682a1e9e45a8f8e87f3
+    source_ids:
+    - S-9f8aa6f120d85479985419f1deb82bc6
+    derivation:
+      kind: calculated
+      method: Lean kernel
+      inputs:
+      - global-cubics/pair/Characters.lean and Units.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

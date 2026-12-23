@@ -1,0 +1,33 @@
+id: C-ef69331a391b5319a14700b095bcc959
+class: derived_inference
+statement: The plain modular calculus does refute target 4 by reading modulus nine.
+uncertainty: medium
+evidence_ids:
+- E-19b815941e995272bb978186c51335ae
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.detectable, no order constraint.
+    observed: {}
+  outcome:
+    name: Positive control
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The plain modular calculus does refute target 4 by reading modulus nine.
+  provenance:
+    evidence_ids:
+    - E-19b815941e995272bb978186c51335ae
+    source_ids:
+    - S-93f75069a3d258d3b8d3d1d15d3ea92e
+    derivation:
+      kind: calculated
+      method: Cubic residues and allowed inference rule
+      inputs:
+      - godel/Cases.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,37 @@
+id: C-7bfde167a1e955f7bf4c752352c00791
+class: derived_inference
+statement: No compatible family for the growing benchmark can have an ordinary lift,
+  although its pure modular refutation is blocked. The control at target 3 admits
+  such a lift. Target 4 has a modular refutation and no integer solution.
+uncertainty: medium
+evidence_ids:
+- E-10202ac3a1b15749a6184a8b5a592be7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked.noLift, Checked.canLift, Checked.cannotPass.
+    observed: {}
+  outcome:
+    name: New control results
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: No compatible family for the growing benchmark can have an ordinary lift,
+        although its pure modular refutation is blocked. The control at target 3 admits
+        such a lift. Target 4 has a modular refutation and no integer solution.
+  provenance:
+    evidence_ids:
+    - E-10202ac3a1b15749a6184a8b5a592be7
+    source_ids:
+    - S-2ed1a3a510c155b69031c8e21d6b2f19
+    derivation:
+      kind: calculated
+      method: Second Lean and Nanoda export and replay
+      inputs:
+      - godel/scope/Case7.lean through Case9.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

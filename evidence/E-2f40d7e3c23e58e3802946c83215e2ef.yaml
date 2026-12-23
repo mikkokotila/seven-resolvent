@@ -1,0 +1,13 @@
+id: E-2f40d7e3c23e58e3802946c83215e2ef
+kind: derivation
+summary: 'Two failed transfer tests exposed earlier proofs: X^3+3Y^3=7Z^3 closed via
+  dilation, affine 3x^3+4y^3=5 via mod 7 despite a pure_order seed. Kept both controls
+  with explicit route checks and added new transfers with m=13 and affine RHS 1715.'
+source_ids:
+- S-55170335bce9531e811a80ba88dfc5d8
+independent: false
+limitations:
+- Revised tests pending
+premise_claim_ids: []
+claim_ids:
+- C-1e25cf5d65b45ff4a74fab29381b5c6f

@@ -1,0 +1,41 @@
+id: C-eb4a51f2dfb35b65a5b6d90980f075b3
+class: observed_fact
+statement: For a^3=2, c^3=5, w^3=w^2+3w+3, r=wt with r^3=3r^2+9r+9 and s=r^2/3, a
+  bounded search found four exceptional candidates. Independent exact 9 by 9 multiplication
+  determinants are N(t-w)=-768, N(w-2r-1+s)=363, N(c-2-a)=-2285, N(a^2-2a-1+(a-a^2)c)=-7775.
+  s^3=9s^2-3s+3.
+uncertainty: medium
+evidence_ids:
+- E-783f0f15d4575cfea891c88b2adf2de8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Product algebras with the supplied bases. Corrected the expected sign on the
+        second determinant, whose negative had also appeared in the search.
+    observed: {}
+  outcome:
+    name: Exceptional candidate search
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a^3=2, c^3=5, w^3=w^2+3w+3, r=wt with r^3=3r^2+9r+9 and s=r^2/3, a
+        bounded search found four exceptional candidates. Independent exact 9 by 9
+        multiplication determinants are N(t-w)=-768, N(w-2r-1+s)=363, N(c-2-a)=-2285,
+        N(a^2-2a-1+(a-a^2)c)=-7775. s^3=9s^2-3s+3.
+  provenance:
+    evidence_ids:
+    - E-783f0f15d4575cfea891c88b2adf2de8
+    source_ids:
+    - S-738ec78e8ea259679ef4c98a0d7a71eb
+    derivation:
+      kind: calculated
+      method: Search relative norms, then verify absolute norms using independent
+        multiplication matrices with exact rational arithmetic.
+      inputs:
+      - local-norm/exceptional.py, check_exceptional.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

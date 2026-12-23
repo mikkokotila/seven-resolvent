@@ -1,0 +1,11 @@
+id: Q-51f9c0d0b1545ea0a70db5890e7642f0
+question: Compare variable and quartic under disabled, rewrite-only and joint configurations
+  at the same depth and build. Inspect final proof dependencies and original-domain
+  residuals. Disable exact-gap reasoning separately to identify its contribution.
+  Preserve represented controls and group verified translations together.
+claim_ids:
+- C-2b231f10917053e29a018832cf06da45
+- C-7d05a7fa06f05b17aed6ce439701b920
+- C-c58851aa7f30559c931b8744d92127cd
+- C-ee98a5aaa9f8538c967469ab7e5ec21c
+state: open

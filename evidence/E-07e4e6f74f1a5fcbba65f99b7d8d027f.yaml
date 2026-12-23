@@ -1,0 +1,14 @@
+id: E-07e4e6f74f1a5fcbba65f99b7d8d027f
+kind: derivation
+summary: 177 distinct tests across 27 modules passed locally with zero skips, including
+  forged identity, duplicated sign and a fresh composed source proof. All eight proof
+  sets rechecked with Nanoda after extraction from Adynatos-reductions.zip, SHA-256
+  4c58e37eb9c8827e4d33c979088f74a630a9ff61ac3836438b482ba3c685e0a1.
+source_ids:
+- S-cc5908b27ded5a3399f660c3ea0d497f
+independent: false
+limitations:
+- No hosted checks configured. Proof checking does not prove completeness of discovery.
+premise_claim_ids: []
+claim_ids:
+- C-5dd38ed6f994592ba23c6d73ebcbc076

@@ -1,0 +1,12 @@
+id: R-7983422741c0500982b911f6050b732f
+from: C-bfb92760f91058c19683132239999d7d
+to: C-a788c0b5f810522ea46af57c8ca3753b
+reason: The recorded first signed branch supplies this component of the result for
+  732. Its search status cannot be promoted to an exclusion.
+type: dependency
+spec: structural:strong:outward
+uncertainty: medium
+evidence_ids:
+- E-0198a0d5feb450fb8e7df578be670ea7
+- E-af49db1734c45fb584961a15d1e28ff6
+state: active

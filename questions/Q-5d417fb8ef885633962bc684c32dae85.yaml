@@ -1,0 +1,10 @@
+id: Q-5d417fb8ef885633962bc684c32dae85
+question: Which claim here bears most directly on a checkable limit of a proof method?
+  Do not infer independence.
+claim_ids:
+- C-4f34258306ef51f3b85094cfdf1d6cf4
+- C-03d7ec276eb85dde97b226841f95c0e8
+- C-6c5f48b3ede450deba41e6f21c7e1ef1
+- C-9065fd685cfd5a6f94b7aed030fad70d
+- C-4295201acb315493962c5edb0d477eff
+state: open

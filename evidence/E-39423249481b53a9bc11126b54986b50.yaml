@@ -1,0 +1,19 @@
+id: E-39423249481b53a9bc11126b54986b50
+kind: external
+summary: The survey labels the conic-bundle discovery 1970; the bibliographic witnesses
+  identify the Russian publication as 1971. The sources do not settle whether the
+  date difference reflects discovery versus publication.
+source_ids:
+- S-00f755b7b4ce5240ae93a250e49c915e
+- S-900ac4e857b5529c93b49307cf71d696
+- S-ae9b4a86a31255ed9e094f3e9e81ccc2
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The dates are documentary reports
+  about the same Iskovskikh example and original publication. Distinct witnesses do
+  not create multiple counterexamples or resolve discovery chronology.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids: []
+claim_ids:
+- C-118f1ddb97a65fdc8acec557b47a6fcb

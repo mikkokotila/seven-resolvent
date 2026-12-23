@@ -1,0 +1,25 @@
+id: S-67115ceccc6f50f298095fd4cf5b283e
+kind: model
+title: Test degree-two projections first
+uri: null
+date: '2026-12-22'
+locator: sha256:c2e034d0fcb5322166ac009fd8801fe91e91d4640307f9159c8374eec0cd9607
+excerpt: 'The quadratic complement is the most economical reusable test. It could
+  extend the existing linear-root certificates to degree-two projections through one
+  general ideal-norm argument.
+
+  Gödel · Move 161, 2026-12-22. Recorded e161, e161b, e161c and d161 with their Resolvent
+  1.5 envelopes. PR 47 reportedly verifies the tower estimates and cutoff 599. The
+  linked tower and exhaustive ideal-class coverage remain outstanding. Prioritize
+  degree-two reduction using certified contractions and admissible generators. Reject
+  promotion of the degree-one root table to exhaustive class coverage. Benchmark standing
+  unchanged.
+
+  Proposed reduction from moves 119 and 161. Both contraction types require certified
+  ideal equalities and admissible generators before character cancellation can be
+  reused.
+
+  The cutoff applies to ideal norms. A table containing every required linear-root
+  pair through 599 still needs a proof covering higher residue degrees and the exceptional
+  primes. Every omitted class remains an open obligation.'
+access: inspected

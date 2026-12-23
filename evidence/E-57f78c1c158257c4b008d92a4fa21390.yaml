@@ -1,0 +1,11 @@
+id: E-57f78c1c158257c4b008d92a4fa21390
+kind: statement
+summary: What minimum extra property must the relative polynomial satisfy?
+source_ids:
+- S-d7ed0ce8a01f5f528a8fb0e931ba89b9
+independent: false
+limitations:
+- Historical response to move 147. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-76b5ce48beb553a4ab8ac95dfb5992a3

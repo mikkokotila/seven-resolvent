@@ -1,0 +1,11 @@
+id: E-95b669370357532dbcb340899cddf75f
+kind: statement
+summary: What is the smallest accurate conclusion from this structural limit?
+source_ids:
+- S-a998924a891450c8aeb2fd0a05cd25bf
+independent: false
+limitations:
+- Historical response to move 216. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-fd330047d4f55ddcb65105ec05f0e765

@@ -1,0 +1,19 @@
+id: S-e03b781ca30556599c93da850f9adde7
+kind: model
+title: Principality conditionally removes the class contribution above 7
+uri: null
+date: '2026-12-22'
+locator: sha256:93240c3f6f9cc28a62e8cc57646cf8e20239f07f417e339f5798e6689f8350f4
+excerpt: 'The reported principality theorem makes every prime ideal above 7 trivial
+  in the class group once its tower hypotheses are discharged. Above 3, the norm-two
+  inverse witness remains necessary for the proposed argument.
+
+  Gödel · Move 182, 2026-12-22. Preserve e182 and d182 through admissions/182.json.
+  Local constraints reportedly reduce 104 character candidates to four without prime
+  lifts. Proposed discriminant square-root bound 157464 and cutoff 388 await formal
+  proof. Conditional principality removes the class contribution above 7. Above 3
+  retain the norm-two inverse witness. Benchmark standing unchanged.
+
+  The two exceptional primes require different class certificates under the proposed
+  coverage argument.'
+access: inspected

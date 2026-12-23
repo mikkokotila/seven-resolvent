@@ -1,0 +1,19 @@
+id: Q-59046ad0d0425d138cda6eb4cd4a57cd
+question: Which residual invariants survived the transition and mutation checks?
+claim_ids:
+- C-059ef6fd4c865b2784cc32d7a9ea0504
+- C-36e13d0e2e0853adaed853cd9a8c1cb0
+- C-d043c698747b546fa74db81f99d2be63
+- C-b8225a4e9dce5e0598fb00e2bcd4598c
+- C-3db25354f863546bb09934525c5721cb
+- C-7731fd7954125fcd80f60c3601f649d4
+- C-35549857178c5696955aab01897078f9
+- C-f78edfa2f3d85fe7a5ea5149596a1bf9
+- C-dec140058f5a5e3f93e45af0996fc7f8
+- C-7cfc1f65ca965fe6aab4fcb626f14ac2
+- C-08acc102300751c5a82a2e211197bc79
+- C-362196eba38e5b72aa012fbf88a650fa
+- C-d5048cbc73a055da91a7bb9fe119dfa1
+- C-ec4ce586bd755fc7b31a0f482e4d5959
+- C-af373c4e82815cc08e2b1da3ccc98eec
+state: open

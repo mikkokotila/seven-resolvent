@@ -1,0 +1,17 @@
+id: E-3eeac753ff0a5ae3b745e59911e0b862
+kind: external
+summary: The source identifies the invariant of the common coset representative zeta
+  as 2/3, making evaluation constant on the surface points.
+source_ids:
+- S-63c4ad09228157be85280ccf83c33c81
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L11 supplies the source-bound
+  C12 -> C13 relationship. Its direction, stated reason, structural:strong:outward
+  specification and ordinal uncertainty were checked against the cited source construction
+  and the current propositions. The row reuses the identified investigation and its
+  passages elsewhere in this run; it supplies no additional independent family. Repeated
+  functions, representatives, proof steps and citations are not new observations.'
+premise_claim_ids: []
+claim_ids: []

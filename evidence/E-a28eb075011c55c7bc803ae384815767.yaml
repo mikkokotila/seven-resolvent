@@ -1,0 +1,12 @@
+id: E-a28eb075011c55c7bc803ae384815767
+kind: derivation
+summary: A tangent-plane search produced four integer polynomials D,X,Y,Z per target
+  with gcd(D(0),D(1))=1. Each cubic identity passed ten sample evaluations.
+source_ids:
+- S-3616ca5f92fe51ccb5b7320750ccf703
+independent: false
+limitations:
+- Lean verification and all-modulus argument pending.
+premise_claim_ids: []
+claim_ids:
+- C-e4cfcd1c9de955049d8c3fcd1817ddc5

@@ -1,0 +1,11 @@
+id: E-7b8dbdfa8e175835a2afff6647b074d7
+kind: statement
+summary: Record the evidence and name the five open benchmark claims only.
+source_ids:
+- S-112500dfdfa1522faad3f8e4534e7df9
+independent: false
+limitations:
+- Historical response to move 109. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-9452635a4c6a570ebb8cc518b75e2361

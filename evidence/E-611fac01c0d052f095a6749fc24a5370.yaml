@@ -1,0 +1,14 @@
+id: E-611fac01c0d052f095a6749fc24a5370
+kind: derivation
+summary: Five projection tests and twelve regressions passed with no skips. Lean rejected
+  removal of one residue even though each remaining witness matched. Reuse across
+  four further pairs of orders was checked.
+source_ids:
+- S-32899577c4b75e11bfead44facf4a344
+independent: false
+limitations:
+- Finite test inputs alone do not prove the unbounded image. Lean separately proves
+  coverage.
+premise_claim_ids: []
+claim_ids:
+- C-10b16e94a6c25faaad3cca88ee46f675

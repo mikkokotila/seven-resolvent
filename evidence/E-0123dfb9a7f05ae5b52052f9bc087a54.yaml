@@ -1,0 +1,11 @@
+id: E-0123dfb9a7f05ae5b52052f9bc087a54
+kind: statement
+summary: Results by export, case, status and theorem · [["audit132","local_growth","PROVED","Checked.local_growth"]]
+source_ids:
+- S-1bd3df5ae6c15e2fae57572f85a9b184
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a74327714a36522f9437e96a92813e97

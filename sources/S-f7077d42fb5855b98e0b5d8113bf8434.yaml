@@ -1,0 +1,20 @@
+id: S-f7077d42fb5855b98e0b5d8113bf8434
+kind: model
+title: The crucial guard is additivity on all local p-units
+uri: null
+date: '2026-12-22'
+locator: sha256:c7f46b4ebea0bbccd7c20f3c8e69e05698f545a928cabdea2e975136798375d9
+excerpt: 'Require each character to obey χ(xy)=χ(x)+χ(y) on every local p-unit of
+  the actual order, with a fixed finite precision. The cubic correction must stay
+  inside that domain.
+
+  Gödel · Move 187, 2026-12-22. Preserve e187 and d187 through admissions/187.json.
+  Nine joint residue witnesses and development Lean acceptance of the correction identity
+  are reported. Completeness, primitivity and universal character descent remain unverified.
+  Require multiplicative additivity on all local p-units and a fixed finite precision
+  for each character. Preserve v.b=2v.c. q=71 remains UNKNOWN. Retain 13/17 automatic
+  and 15/17 including verified assisted proofs.
+
+  The proposed universal limitation depends on domain closure and character laws.
+  Restricted subgroups and arbitrary finer predicates require separate arguments.'
+access: inspected

@@ -1,0 +1,25 @@
+id: S-8eedd6f3672f5470a4f8490a1922177e
+kind: model
+title: Generalize the size bound first
+uri: null
+date: '2026-12-22'
+locator: sha256:fb78d3f8cb467d603c0bf5c679fbf15db800bce92e394744038d4c9f966abdfc
+excerpt: 'The size bound is the most directly generalizable remaining hypothesis.
+  Moves 130 and 152 already report the numerical cutoff and discriminant ingredients
+  needed for a reusable certificate.
+
+  Gödel · Move 154, 2026-12-22. Preserve e154, e_e154 and s_e154 through admissions/154.json.
+  Scratch Lean compilation reportedly establishes both prescribed-root generator results
+  for p>5, verifies the adjustment matrices and rejects deletion of the required multiplier.
+  Full Lean and Nanoda verification remains pending. The linked degree-nine field,
+  size bound and coverage remain open. Recommend generalizing the size certificate
+  first. No benchmark change.
+
+  The proposed size certificate connects the field construction to a finite coverage
+  requirement. Each stage retains its own proof obligation.
+
+  Move 154 reports successful scratch compilation of singleLeft and singleRight, rejection
+  of the missing multiplier and a second example involving an index-two order. This
+  advances the adjustment proposal from move 153. Full Lean and Nanoda verification
+  remains pending.'
+access: inspected

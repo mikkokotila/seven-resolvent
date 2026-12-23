@@ -1,0 +1,41 @@
+id: C-6b7038c5a41c551da22ef60ecd83040a
+class: derived_inference
+statement: Final joint replay passed 25 theorem roots with 4564 exported declarations
+  and no disallowed axiom. Six complete examples, two infinite control families, seven
+  restricted equivalences and seven method limits, one restricted positive control
+  and two known control identities. The direct triangle CLI emitted UNKNOWN with one
+  probe and double-checked PROVED with 19 probes.
+uncertainty: medium
+evidence_ids:
+- E-52d4d154794e5d66a6a01f0e2969aa79
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Verified export on b065d94 plus refutation worktree
+    observed: {}
+  outcome:
+    name: Double checks
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Final joint replay passed 25 theorem roots with 4564 exported declarations
+        and no disallowed axiom. Six complete examples, two infinite control families,
+        seven restricted equivalences and seven method limits, one restricted positive
+        control and two known control identities. The direct triangle CLI emitted
+        UNKNOWN with one probe and double-checked PROVED with 19 probes.
+  provenance:
+    evidence_ids:
+    - E-52d4d154794e5d66a6a01f0e2969aa79
+    source_ids:
+    - S-ccbefb429b505c44874b1046e284832c
+    derivation:
+      kind: calculated
+      method: Examined replay logs and independently reran Nanoda
+      inputs:
+      - refutation/verified/audit.json, obligations.json and refutation/triangle/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

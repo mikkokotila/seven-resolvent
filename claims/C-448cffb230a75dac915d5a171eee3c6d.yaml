@@ -1,0 +1,47 @@
+id: C-448cffb230a75dac915d5a171eee3c6d
+class: derived_inference
+statement: 'Vavilov (2022, §5.2, printed p. 24; PDF p. 20), in the Russian-language
+  article Computer as a New Reality of Mathematics: V. The Easier Waring Problem,
+  presents the three-cube divisor reduction m − z³ = (x + y)(x² − xy + y²) with the
+  signed parameter d = x + y.'
+uncertainty: medium
+evidence_ids:
+- E-07282794b34058b1ba3ba38d4618a69b
+- E-4b91b5ca7fae5928a703e3c7db9086f3
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C3 of RUN-734f1ab2487a46709f3d307d7cef49c4
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C3
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Vavilov (2022, §5.2, printed p. 24; PDF p. 20), in the Russian-language
+        article Computer as a New Reality of Mathematics: V. The Easier Waring Problem,
+        presents the three-cube divisor reduction m − z³ = (x + y)(x² − xy + y²) with
+        the signed parameter d = x + y.'
+  provenance:
+    evidence_ids:
+    - E-4b91b5ca7fae5928a703e3c7db9086f3
+    - E-07282794b34058b1ba3ba38d4618a69b
+    source_ids:
+    - S-ab1e1e1deed45785ac081d01fbf2851d
+    - S-bb9158dee3c55d019b7afc39b8a8bfa5
+    - S-1223a050c4ca5286b533422a45621358
+    - S-a3813b44de2b5b37b82d6825a4d15ae2
+    - S-9177469209115d8bad8abb976d216353
+    - S-4494bd8979f855c4b5a4ed2a1eaab2de
+    - S-b8725a48a3cc5501b24b54359c8dc516
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

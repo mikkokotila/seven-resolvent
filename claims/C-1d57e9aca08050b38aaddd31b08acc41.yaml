@@ -1,0 +1,37 @@
+id: C-1d57e9aca08050b38aaddd31b08acc41
+class: observed_fact
+statement: PR 45 merged as c6fbaa0 with authorized bit-mis self-approval. Two fresh
+  replays passed eight roots with Nanoda checking 71736 declarations. Four new tests
+  and six local norm regressions passed.
+uncertainty: medium
+evidence_ids:
+- E-c1a4822f758b5aaeb84177838fb453df
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Common prime step and conditional applications only.
+    observed: {}
+  outcome:
+    name: Relative prime release
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 45 merged as c6fbaa0 with authorized bit-mis self-approval. Two fresh
+        replays passed eight roots with Nanoda checking 71736 declarations. Four new
+        tests and six local norm regressions passed.
+  provenance:
+    evidence_ids:
+    - E-c1a4822f758b5aaeb84177838fb453df
+    source_ids:
+    - S-e8de5ddfe44b52549a396f8867ea1678
+    derivation:
+      kind: calculated
+      method: Verify merge tree, replay and inspect logs
+      inputs:
+      - local-norm/joint/audit.json, joint.rechecked, prime45.log and t45.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

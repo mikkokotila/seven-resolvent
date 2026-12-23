@@ -1,0 +1,14 @@
+id: E-6296fbeb86175cc4a830bf7943c7f7cb
+kind: derivation
+summary: The candidate map is sufficient only if all solution progressions, both polynomial
+  Bézout identities, the exact scaled norm difference and finite character conflict
+  are checked. Denying a represented branch by omitting its residue must cause the
+  checker to fail.
+source_ids:
+- S-03d49259eb20590da69368e860e1c78e
+independent: false
+limitations:
+- Independent controls and exact root comparison are required.
+premise_claim_ids: []
+claim_ids:
+- C-74e65bac874550dfb7d5e11de8228b97

@@ -1,0 +1,16 @@
+id: E-7bfff8ce8f675ea1ab57a375f1c5f449
+kind: external
+summary: Sato identifies the equation as a counterexample to the converse from all
+  Q_p-points to a Q-rational point. The rational-point nonexistence theorem is attributed
+  to Cassels and Guy rather than proved anew in the reviewed introduction.
+source_ids:
+- S-961251aa2a635d7d94a9195f1eed3b85
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The global rational nonexistence
+  report is the other component of the same historical counterexample assertion supporting
+  E2; no distinct original nonexistence proof was acquired.'
+premise_claim_ids: []
+claim_ids:
+- C-c547a8ae6e2e5154a034fb36a23ea59d

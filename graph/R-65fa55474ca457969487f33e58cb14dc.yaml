@@ -1,0 +1,11 @@
+id: R-65fa55474ca457969487f33e58cb14dc
+from: C-0ff7c7ddf4f55ea1ba5a514864f05a9e
+to: C-3a2258641bc35501a022ef6b75e385e3
+type: dependency
+spec: structural:strong:outward
+reason: Proposition 8.8 explicitly selects the Table 2 decomposition-group cases and
+  norm/Galois data from section 4.3 before evaluating its constant local maps.
+uncertainty: medium
+evidence_ids:
+- E-8ed281fb2e245c50bba733d3b3039222
+state: active

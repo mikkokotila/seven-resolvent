@@ -1,0 +1,33 @@
+id: C-63d2c31a026a50398b0c91744e4a702c
+statement: Adynatos recorded PROVED for Trial.Packed (975) [(50,11945,892,0,[]),(50,19235,1132,0,[]),(50,18065,1097,0,[]),(50,4025,518,0,[]),(503,22568,3890,1,[174551]),(509,8624,2419,1,[40988]),(53,18032,1129,0,[]),(53,17078,1099,0,[]),(68,22673,1434,0,[]),(71,16268,1241,0,[]),(71,11156,1028,0,[]),(8,15377,405,0,[]),(8,8249,297,3,[9190670114614014754750439020335864697344797382]),(8,7889,290,0,[]),(8,1337,119,1,[19958]),(8,16313,417,0,[]),(8,11633,352,0,[])]
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-fae3610b267154c9b77ba66e24ad2905
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for all975_pos_1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Trial.Packed (975) [(50,11945,892,0,[]),(50,19235,1132,0,[]),(50,18065,1097,0,[]),(50,4025,518,0,[]),(503,22568,3890,1,[174551]),(509,8624,2419,1,[40988]),(53,18032,1129,0,[]),(53,17078,1099,0,[]),(68,22673,1434,0,[]),(71,16268,1241,0,[]),(71,11156,1028,0,[]),(8,15377,405,0,[]),(8,8249,297,3,[9190670114614014754750439020335864697344797382]),(8,7889,290,0,[]),(8,1337,119,1,[19958]),(8,16313,417,0,[]),(8,11633,352,0,[])]
+  provenance:
+    evidence_ids:
+    - E-fae3610b267154c9b77ba66e24ad2905
+    source_ids:
+    - S-73c49d87c1f95c38a6ecaf24b5988f17
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 5fad86a74280b39ecd47fb47c6d9d94033146e8b5ab5aecdf71f725fa6f7f424
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

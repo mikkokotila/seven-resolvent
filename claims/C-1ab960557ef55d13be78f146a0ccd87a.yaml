@@ -1,0 +1,37 @@
+id: C-1ab960557ef55d13be78f146a0ccd87a
+statement: 'Adynatos recorded PROVED for ∀ m n : ℕ, Odd m → Odd n → Even (m*n) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-cc2caeab74fc5291a1a44e1d8aa1d3cd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for odd_product
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ m n : ℕ, Odd m → Odd n → Even (m*n) →
+        False'
+  provenance:
+    evidence_ids:
+    - E-cc2caeab74fc5291a1a44e1d8aa1d3cd
+    source_ids:
+    - S-778babce1e5152eda2d7b8a0e2c51f83
+    - S-b3e70fd404c45392ac90b9f9a8708057
+    - S-044f997951e3503f8ee4b1c0d86f7ecb
+    - S-4a3ed6bc60bd5d1abb89429f071f4ac2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1cdd386c137fec39686d499c3f771fa663d192c32e5086d0037df40befa4ef53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

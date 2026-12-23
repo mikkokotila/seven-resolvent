@@ -1,0 +1,13 @@
+id: E-8c501e785f1e5d4696c22c1488d278cf
+independent: false
+kind: derivation
+limitations:
+- Provisional model interpretation.
+premise_claim_ids:
+- C-5163bb7ec74f57eb84ef39e1f2723b86
+source_ids:
+- S-04c5f002a2dd556e8da6dd5ff51a2933
+summary: Symbolic offset recovery alone restores the complete frames across all four
+  presentations under the original reconstruction rules.
+claim_ids:
+- C-040097d2d5ec588da681f4b6751824fb

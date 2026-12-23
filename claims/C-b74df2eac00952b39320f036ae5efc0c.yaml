@@ -1,0 +1,39 @@
+id: C-b74df2eac00952b39320f036ae5efc0c
+statement: Milfoil guidance at move 108 — Yes. The norm argument forces equal parity
+  wherever its prime and coordinate guards hold. Each of the three equal-coefficient
+  cubics forces opposite parity, giving a complete mathematical contradiction awaiting
+  Lean and Nanoda verification.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-021c5175802b56a6827c3e22020f26e6
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 108. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Three weighted cubics force incompatible parities
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 108 — Yes. The norm argument forces equal parity
+        wherever its prime and coordinate guards hold. Each of the three equal-coefficient
+        cubics forces opposite parity, giving a complete mathematical contradiction
+        awaiting Lean and Nanoda verification.
+  provenance:
+    evidence_ids:
+    - E-021c5175802b56a6827c3e22020f26e6
+    source_ids:
+    - S-ae07e273dc285d5994da6b8fde765197
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:2a56d452e47fc6f9265de537c973136fc9cc0ee6dd4ee1ee651334e2160b2cf1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

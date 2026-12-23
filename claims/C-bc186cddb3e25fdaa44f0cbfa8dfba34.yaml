@@ -1,0 +1,36 @@
+id: C-bc186cddb3e25fdaa44f0cbfa8dfba34
+statement: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, (t^2+2)*y=t^4+2*t^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-8fa49f8f848150ff9b38c2d33ac6c4a7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for integer
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ t y : ℤ, (t^2+2)*y=t^4+2*t^2 → False'
+  provenance:
+    evidence_ids:
+    - E-8fa49f8f848150ff9b38c2d33ac6c4a7
+    source_ids:
+    - S-9dac2e6d01785989bffcb350c83a1206
+    - S-33bcce7e6e2153c087e464370230932d
+    - S-a9425e2a88f85653b310cc751bf0e27a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7bb01f6858c0fa733dfde519f85243ea7539c3ab43f613495ae719177bd08bde
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

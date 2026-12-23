@@ -1,0 +1,15 @@
+id: E-323df0ba277a57ea963cb38084b38d66
+kind: derivation
+summary: For every one of the seven, plain compatible families exist. For every such
+  family and every M>0, a compatible family with no ordinary lift agrees on all divisors
+  of M. The new family also satisfies m<y<x<−z for its representative at every positive
+  level m.
+source_ids:
+- S-21a7aab7b85555b3903541558a5f3bd4
+independent: false
+limitations:
+- This is not failure of all lifts. It does not assert that every isolated residue
+  extends. No assertion about computational novelty.
+premise_claim_ids: []
+claim_ids:
+- C-28e32408b669525ab0d6b94703a6e3c0

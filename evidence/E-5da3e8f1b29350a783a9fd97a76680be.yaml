@@ -1,0 +1,12 @@
+id: E-5da3e8f1b29350a783a9fd97a76680be
+kind: statement
+summary: Results by export, case, status and theorem · [["audit100","principal","PROVED","Check.principalPair"],["audit101","principal","PROVED","Check.principalPair"]]
+source_ids:
+- S-6532a0b5e17a5adca4e2e0b87697aef7
+- S-adad3220140a5417adf25d9ea3413dc4
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-e16810008c265cd3859f1a57543ad7e3

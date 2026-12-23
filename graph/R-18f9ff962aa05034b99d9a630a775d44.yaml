@@ -1,0 +1,11 @@
+id: R-18f9ff962aa05034b99d9a630a775d44
+from: C-4c42cfd764a054e595a4ea94dcb1a0c7
+to: C-a60edda92bab5cbbb76849bd5c2178bf
+type: dependency
+spec: structural:strong:outward
+reason: The cone theorem explicitly excludes residue characteristic 3, so its conclusion
+  cannot be imported into the surface-specific 3-adic calculation.
+uncertainty: medium
+evidence_ids:
+- E-370d977e624156478d1de629f169778a
+state: active

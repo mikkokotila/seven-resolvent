@@ -1,0 +1,12 @@
+id: E-1082a975ded8576390d66362d218c0ca
+kind: statement
+summary: Results by export, case, status and theorem · [["audit24","control_moving","UNKNOWN",null]]
+source_ids:
+- S-7793f2e48e565ca49f09a226e412c24a
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-aea656090efb5c5b81758ed49501251f

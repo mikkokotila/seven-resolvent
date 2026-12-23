@@ -1,0 +1,11 @@
+id: R-97bd9b563b1b5f03818a52488dae73f1
+from: C-34d2554190245aa09443f1513c282f5f
+to: C-d232b10963345e27bba648b8ef376416
+type: dependency
+spec: structural:strong:outward
+reason: The degree-three homogeneous form and explicit projective scope in Sato allow
+  common denominator scaling without changing whether the polynomial vanishes.
+uncertainty: medium
+evidence_ids:
+- E-f734690ace555fd5adf583f992d3a6de
+state: active

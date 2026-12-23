@@ -1,0 +1,37 @@
+id: C-9d084cf798a859b581eb939f23c138cc
+statement: 'Adynatos recorded UNKNOWN for ∀ a b : ℤ, 0<a → 0<b → a*b+1 ∣ a^2+b^2 →
+  ¬ (∃ t : ℤ, a^2+b^2=(a*b+1)*(t^2+2)) → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ed2a9e1cd7205039b23e9262cb434517
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_1988
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b : ℤ, 0<a → 0<b → a*b+1 ∣ a^2+b^2
+        → ¬ (∃ t : ℤ, a^2+b^2=(a*b+1)*(t^2+2)) → False'
+  provenance:
+    evidence_ids:
+    - E-ed2a9e1cd7205039b23e9262cb434517
+    source_ids:
+    - S-adb93e4495fa504ea558cbac7619a61b
+    - S-9378b710394a55f78c63f009f864be08
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - a40821a12911b42955f1ffe8378820e8de8c1ec3d4c5b7494aa82534ea9a37e9
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

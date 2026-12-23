@@ -1,0 +1,36 @@
+id: C-54078970f2ff581fbf0037a756e263b3
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2 + 2 = y^2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-5906b9b73a6b52da82d95a579917438b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x y : ℤ, x^2 + 2 = y^2 → False'
+  provenance:
+    evidence_ids:
+    - E-5906b9b73a6b52da82d95a579917438b
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-d15500a11d0958d1b8a390e349132f45
+    - S-f058ae949df254bda628c06098b052ea
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - e71ba2824d1877e64274876ad1d6353e9b146ab4a5fd70309209eb3bbb8511d3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

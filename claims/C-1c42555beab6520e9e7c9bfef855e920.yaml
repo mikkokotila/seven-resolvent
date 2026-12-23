@@ -1,0 +1,37 @@
+id: C-1c42555beab6520e9e7c9bfef855e920
+statement: Milfoil guidance at move 96 — The reported release checks are complete.
+  The depth-three search leaves every exact signed residual branch open, and the fixed-offset
+  square gap excludes only its stated candidate.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-5e489778d40c578e84abae36372ca3e1
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 96. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · PR 39 closed, all seven goals remain UNKNOWN
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 96 — The reported release checks are complete.
+        The depth-three search leaves every exact signed residual branch open, and
+        the fixed-offset square gap excludes only its stated candidate.
+  provenance:
+    evidence_ids:
+    - E-5e489778d40c578e84abae36372ca3e1
+    source_ids:
+    - S-77bcadf66d335ee6b2aa112e2f2eb0bb
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:9e2dcef797d91964a95bdd8121700ba3e3a24cfc3bfc8b9db897a13cf6b71d90
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

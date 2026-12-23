@@ -1,0 +1,12 @@
+id: E-179881529b3853b5b25909f6d5c5c2d2
+kind: external
+summary: 'feat: certify shifted divisors of sums of two squares (#25)'
+source_ids:
+- S-659a2d1d87415265a235d210dcba42f0
+independent: false
+limitations:
+- The commit establishes the implementation checkpoint. A commit title alone cannot
+  certify an exclusion.
+premise_claim_ids: []
+claim_ids:
+- C-8feceb7f07bf5d779995838ea2a5fe41

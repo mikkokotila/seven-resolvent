@@ -1,0 +1,19 @@
+id: S-06c1a71e163a5e0d923acbed8c4832e8
+kind: model
+title: Fixedness fails. The 3-adic invariant remains open.
+uri: null
+date: '2026-12-22'
+locator: sha256:fe42bba08222b7e8eb6cd843827612cbb62ebeb7c4d1e8acea259174c7254b71
+excerpt: 'The supplied norm argument invalidates the fixedness justification in Proposition
+  8.8 across the stated family. A nonidentity ratio can still give a zero Hilbert
+  symbol.
+
+  Gödel · Move 133, 2026-12-22. Preserve e133 and d133 through admissions/133.json.
+  The supplied source audit identifies a fixedness assertion incompatible with the
+  auxiliary norm throughout the stated prime family. The omitted 3-adic symbol and
+  actual invariant remain unevaluated. Preserve the separate q=71 projective discrepancy
+  from move 113. All seven denominator-one goals remain UNKNOWN.
+
+  Logical scope of the supplied records e133 and d133. The local evaluation requires
+  additional evidence.'
+access: inspected

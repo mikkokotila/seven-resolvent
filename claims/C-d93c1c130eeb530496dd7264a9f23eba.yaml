@@ -1,0 +1,36 @@
+id: C-d93c1c130eeb530496dd7264a9f23eba
+statement: 'Adynatos 8798f95 · feat: size Vieta descent from the remaining search
+  budget (#30)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-836f3886d6c15607a359f4c9fb0c138a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 8798f95 · feat: size Vieta descent from the remaining search
+        budget (#30)'
+  provenance:
+    evidence_ids:
+    - E-836f3886d6c15607a359f4c9fb0c138a
+    source_ids:
+    - S-f322567bd6df5a2dad826fc495e78f03
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 8798f953fe8f085d6e2fa1f3fca81ca5052d8247
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

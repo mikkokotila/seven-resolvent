@@ -1,0 +1,12 @@
+id: E-a506f30b1c0450c19d9c814249004f52
+kind: derivation
+summary: If a nonzero constant C equals r(t)D(t)+s(t)X(t) for each t, the same parameter
+  choice with M times |C| also ensures gcd(D(t),X(t))=1.
+source_ids:
+- S-ca750b06f6545adeae4bf29218d0ebfc
+independent: false
+limitations:
+- The Bezout and growth conditions require explicit evidence.
+premise_claim_ids: []
+claim_ids:
+- C-fc1e81279c915d56ae59883831c691ff

@@ -1,0 +1,34 @@
+id: C-5aace018ec955a839ebf96032c6b2c8d
+statement: 'Adynatos recorded UNKNOWN for ∀ a b c : ℤ, a+b+c=30 → a*b*c=1000 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-f71aa99219ed51ed8e987a028c8c076a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for ctrl
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b c : ℤ, a+b+c=30 → a*b*c=1000 → False'
+  provenance:
+    evidence_ids:
+    - E-f71aa99219ed51ed8e987a028c8c076a
+    source_ids:
+    - S-bb540948d71b531990c85f0be1cf0f03
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9dfb33ba0f42f042e0bccdbaa9739689c78538869cbc57dcd3bfb62868b04572
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,12 @@
+id: E-49cc7e14429851cdbf505ae0cc48e014
+kind: derivation
+summary: For q=2r+1 and cubic norm M, interpolate M(x+qy)-M(x)=q*((r+1)*M(x+y)+r*M(x-y)-q*M(x)+(q²-1)*M(y)).
+  Evaluate at integral x,y in both projections separately, with the same x,y.
+source_ids:
+- S-a8a248140b8c57bbbe34ddc64bc748f9
+independent: false
+limitations:
+- Interpolation requires verification and integral inputs.
+premise_claim_ids: []
+claim_ids:
+- C-e7681de7bbbe519f86e25db2f752fc08

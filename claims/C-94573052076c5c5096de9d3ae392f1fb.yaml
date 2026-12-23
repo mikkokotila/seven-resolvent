@@ -1,0 +1,36 @@
+id: C-94573052076c5c5096de9d3ae392f1fb
+statement: 'Adynatos d634389 · feat: rule out integer solutions using quadratic divisors
+  (#14)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-9b375d2c809a51a6bade27591975a6d9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos d634389 · feat: rule out integer solutions using quadratic divisors
+        (#14)'
+  provenance:
+    evidence_ids:
+    - E-9b375d2c809a51a6bade27591975a6d9
+    source_ids:
+    - S-3009ee4d6732576398314c048f091fb2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - d6343895caf7588ebb22a10a83ee9fdf6bbd4fce
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

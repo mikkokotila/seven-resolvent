@@ -1,0 +1,14 @@
+id: E-c087f01b42ba551d8af06185845995dc
+kind: statement
+summary: Results by export, case, status and theorem · [["audit50","weak_mod","PROVED","AdynatosClaim_weak_mod"],["audit51","weak_mod","PROVED","AdynatosClaim_weak_mod"],["audit65","weak_mod","PROVED","AdynatosClaim_weak_mod"],["audit185","weak_mod","PROVED","AdynatosClaim_weak_mod"]]
+source_ids:
+- S-9d2a6ef1dbc756649d0e7d09ee8e9205
+- S-f058ae949df254bda628c06098b052ea
+- S-824363bec8e65683921b2038f1caf55e
+- S-d15500a11d0958d1b8a390e349132f45
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-0ce89b6eae5c57e19f806c656d97aa0a

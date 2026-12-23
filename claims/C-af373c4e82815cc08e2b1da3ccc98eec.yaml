@@ -1,0 +1,35 @@
+id: C-af373c4e82815cc08e2b1da3ccc98eec
+statement: The follow-up invariant selected on Q02 excluded 1,788 targets over Q02,
+  Q06 and Q12. Its selection was separate from the fixed comparison.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-51a3d319aea75fe686c66d7664e5ea8b
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Checked queue state counts only. The three workloads share a model.
+    observed: {}
+  outcome:
+    name: Offline queue invariant
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The follow-up invariant selected on Q02 excluded 1,788 targets over Q02,
+        Q06 and Q12. Its selection was separate from the fixed comparison.
+  provenance:
+    evidence_ids:
+    - E-51a3d319aea75fe686c66d7664e5ea8b
+    source_ids:
+    - S-0797beaed8185cb6aec4623d7baf9c62
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - work/Offline_Benchmark/queue_proof.json / ebaf223e82f097f81c26fdae75dc3266debf5e46de1e9e3faacee33e3d57aa59
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,21 @@
+id: S-41bb14b05b6d5558946dc9fddc0fd486
+kind: model
+title: Two soluble controls expose the coverage gap
+uri: null
+date: '2026-12-21'
+locator: sha256:3259b220e1f8cbee8abee204e6fb2a1dce73bbdba3d25062db64f038e5c12a97
+excerpt: 'The reported controls at k=3 and k=6 show that an excluded family can coexist
+  with an integer solution. The proposed global projection still needs universal coverage
+  and a proof eliminating every survivor.
+
+  Adynatos move 12, 2026-12-21. Six supplied records are indexed separately in adynatos/evidence-12.md
+  with their Resolvent 1.5 envelopes referenced in admissions/12.json. Reported Lean
+  and Nanoda verification covers generated integer-parameter families for all seven
+  targets. The soluble controls k=3 and k=6 establish the reported counterexample
+  to family-wide inference anticipated by transfer11. The global projection remains
+  hypothetical. Universal coverage, joint divisibility and elimination of surviving
+  candidates remain open. No new experiments or searches.
+
+  The supplied reports distinguish exclusion inside a generated family from exclusion
+  across the entire cubic. The proposed projection must bridge that gap.'
+access: inspected

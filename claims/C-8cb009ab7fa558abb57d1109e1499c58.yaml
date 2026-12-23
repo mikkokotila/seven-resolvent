@@ -1,0 +1,37 @@
+id: C-8cb009ab7fa558abb57d1109e1499c58
+class: derived_inference
+statement: 'Canary first audited refutation batch, original labels in attachment order:
+  C16, C17, C18, C19, C20, C22, C23, C24, C25, C30. Withheld labels excluded: C06,
+  C13, C14, C15, C21, C26, C27, C28, C29.'
+uncertainty: medium
+evidence_ids:
+- E-fd6bc31bc7125de2867c17ba4dbb549e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - First completed audit on five sources.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary first audited refutation batch, original labels in attachment
+        order: C16, C17, C18, C19, C20, C22, C23, C24, C25, C30. Withheld labels excluded:
+        C06, C13, C14, C15, C21, C26, C27, C28, C29.'
+  provenance:
+    evidence_ids:
+    - E-fd6bc31bc7125de2867c17ba4dbb549e
+    source_ids:
+    - S-41778ba12b7759e1a6569603ed1b8137
+    derivation:
+      kind: calculated
+      method: Validated the connector and original evidence links
+      inputs:
+      - canary/refutation.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

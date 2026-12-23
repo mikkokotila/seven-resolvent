@@ -1,0 +1,12 @@
+id: S-ede2fb03387154b0b979aa4ce4b0fcf3
+kind: reasoning
+title: Boundary on a second problem
+uri: null
+date: null
+locator: research/known_cubics/characters.py and engine/pure_order.py
+excerpt: At the repeated primes for the Cassels–Guy orders 6,2 through 388, the empty
+  or unique paired test succeeds at 2,5,11,13,17,19 and fails at 7. There are three
+  roots of 6 modulo 7 and no roots of 2. Norm 7 lifts at those three roots have three
+  distinct character values. The triples (13,-3,-2) for 6 and (7,0,0) for 2 have equal
+  norm 343 and character values 2 and 0.
+access: inspected

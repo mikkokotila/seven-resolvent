@@ -1,0 +1,8 @@
+id: S-0797beaed8185cb6aec4623d7baf9c62
+kind: reasoning
+title: Offline queue invariant
+uri: null
+date: null
+locator: work/Offline_Benchmark/queue_proof.json / ebaf223e82f097f81c26fdae75dc3266debf5e46de1e9e3faacee33e3d57aa59
+excerpt: '{"Q02":{"excluded":6,"included":24,"obligations":88,"enabled_images":30},"Q06":{"excluded":186,"included":164,"obligations":88,"enabled_images":30},"Q12":{"excluded":1596,"included":614,"obligations":88,"enabled_images":30}}'
+access: inspected

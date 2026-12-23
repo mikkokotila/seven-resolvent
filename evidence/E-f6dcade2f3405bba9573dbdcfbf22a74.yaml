@@ -1,0 +1,16 @@
+id: E-f6dcade2f3405bba9573dbdcfbf22a74
+kind: external
+summary: The product is of integer rings Z_p, not the p-adic fields Q_p; the topology
+  is the product topology.
+source_ids:
+- S-e045c734ea7455b384e6a6d4303c98d2
+- S-b1bf67e19d885e3a8a1e9c315ed45275
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The product description is
+  another part of Proposition 35 of the framework in E01-E02; it supplies a different
+  mathematical premise without a new investigation family.'
+premise_claim_ids: []
+claim_ids:
+- C-84607ea6fdbd57b989c363cf369c7886

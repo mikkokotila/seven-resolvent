@@ -1,0 +1,19 @@
+id: E-85c2c8d6219d5a45b4f5c6ccc1c90d64
+kind: external
+summary: Direct rational substitution in the acquired q=17 equation gives 125*(−1/10)^3+85*(1/2)^3+68*(−1/2)^3=2.
+  This verification needs no projective-map premise.
+source_ids:
+- S-384ce112633359e6996032f06415e85e
+- S-89c60d91bb84586594a475685052c103
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected an exact substitution
+  into the q=17 specialization of Proposition 8.11. This evidence reuses the mathematical
+  source family LMU2026 represented by E10 and E16 for the same defining equations;
+  it is not an independently observed or independently acquired confirmation of the
+  associated claim. Source-bound arithmetic or logical recombination is a verification/derivation
+  using those equations and does not create an external evidence source.'
+premise_claim_ids: []
+claim_ids:
+- C-78f190c02c615a85887c68875a5604bc

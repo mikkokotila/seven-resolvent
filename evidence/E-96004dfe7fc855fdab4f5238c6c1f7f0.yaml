@@ -1,0 +1,13 @@
+id: E-96004dfe7fc855fdab4f5238c6c1f7f0
+kind: derivation
+summary: 21 separate checks pass Lean, Nanoda and replay with 14621 declarations including
+  all 6 rational witnesses, 7 integral modular coverage claims, 7 represented controls
+  and Check.projective71.
+source_ids:
+- S-12f0193837df5b64810495dfe6430877
+independent: false
+limitations:
+- No certification of global reciprocity or integer conclusion from the rational point
+premise_claim_ids: []
+claim_ids:
+- C-b0ff98946e0252d6b7919c10f8126e78

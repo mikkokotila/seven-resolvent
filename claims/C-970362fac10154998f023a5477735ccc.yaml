@@ -1,0 +1,39 @@
+id: C-970362fac10154998f023a5477735ccc
+class: derived_inference
+statement: For each Pauli cubic L_k/Q_3 defined by T^3+6T^2+3+9k with k in {0,1,2},
+  every element with integral norm has norm residue in {0,1,3,6,8} modulo 9.
+uncertainty: medium
+evidence_ids:
+- E-c0645a9c89fd5ddcbff133825e739296
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C16 of RUN-e15be9cb5bb24e8f90540be9c202bcf0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C16
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For each Pauli cubic L_k/Q_3 defined by T^3+6T^2+3+9k with k in {0,1,2},
+        every element with integral norm has norm residue in {0,1,3,6,8} modulo 9.
+  provenance:
+    evidence_ids:
+    - E-c0645a9c89fd5ddcbff133825e739296
+    source_ids:
+    - S-8843aaf71e3850328978b521f8a9531a
+    - S-ac2c466708265b74be9045704656308f
+    - S-49435e20225f5553b017f31936beba66
+    - S-0f44e1bc2ad45ff2b0596f600387ce8b
+    - S-938bcb469b765f92893e5ea1163574f0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C16
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

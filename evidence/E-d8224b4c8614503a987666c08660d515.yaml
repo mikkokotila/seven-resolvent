@@ -1,0 +1,14 @@
+id: E-d8224b4c8614503a987666c08660d515
+kind: external
+summary: The related pure cubic tests with coefficients 29 and 41 have prime coefficient
+  congruent to 2 or 5 modulo nine. The engine includes a dedicated descent rule for
+  this type and some prime squares.
+source_ids:
+- S-0e66d9cf456c5f22bfe37b26ab402d85
+independent: false
+limitations:
+- The prime square 529 is graded with independent Lean verification, not by extending
+  the source.
+premise_claim_ids: []
+claim_ids:
+- C-3cf519d001da5f8286b48a6b45a0d4af

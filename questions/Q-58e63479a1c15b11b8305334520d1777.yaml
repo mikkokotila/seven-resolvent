@@ -1,0 +1,11 @@
+id: Q-58e63479a1c15b11b8305334520d1777
+question: Compare the seven identical native inputs with the proposal hook disabled
+  and enabled under fixed conditions. Add a rewrite-only comparison to isolate the
+  arithmetic contribution. Inspect source proof dependencies and residual sets. Count
+  translations once. Failure throughout leaves attribution unresolved.
+claim_ids:
+- C-742e7c4c37a25224b19fd49238c5f880
+- C-7dc926db728f5653b2c10b6f95b0a9b9
+- C-5bf11aea0b0a57d89c8091d3a293f9a9
+- C-8c9c1d7bd3825703a9609d7ca72e3c14
+state: open

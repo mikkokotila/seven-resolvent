@@ -1,0 +1,14 @@
+id: E-82551596ab265d4685b875ffca4b2d5d
+kind: derivation
+summary: The generated Lean file compiled both universal refutations form(0,0,7) =
+  2d³ and form(-3,0,3) = 2d³ with d nonzero. Automated search selects p=7 depth 1
+  and p=3 depth 2 respectively.
+source_ids:
+- S-3398de0902755a7992ca0c82bc8f1ad6
+independent: false
+limitations:
+- Norm form only, no further original benchmark case closed. Full independent export
+  running.
+premise_claim_ids: []
+claim_ids:
+- C-c6ef93c36144538288f160d99d13922b

@@ -1,0 +1,11 @@
+id: E-deaa2b68a30951a2a4530bdfc3996742
+kind: statement
+summary: Results by export, case, status and theorem · [["audit29","975","PROVED","SignedCubes.interval_975"]]
+source_ids:
+- S-6d8c4aa15d9657a7b9a38307b6ee899e
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-8f6f48a52e765a66868597b72289bbb6

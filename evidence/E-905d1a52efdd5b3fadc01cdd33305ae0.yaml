@@ -1,0 +1,21 @@
+id: E-905d1a52efdd5b3fadc01cdd33305ae0
+kind: external
+summary: The construction retains exact overlap marginal equality and the impossible
+  modular total, rather than relying merely on support overlap.
+source_ids:
+- S-65cf4659243650cf84557927f59fca5e
+- S-222563aa16ce5e2a8abe80777d3dce40
+- S-aebb890c4999544d8e20953e47839c84
+- S-f40938e9232f56a59bed2236bbc2e717
+- S-5818062108a75b02ad581368141458d3
+- S-7e04ba4d39cd5d88b4ea49b48731fdbf
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. This row repeats source material
+  from the same inspected mathematical work or works used by other retained evidence
+  rows and linked results. It is not a separate observation, study or independent
+  corroboration merely because it has another evidence ID.'
+premise_claim_ids: []
+claim_ids:
+- C-be6053d1d03652a2934717b15a8ec32e

@@ -1,0 +1,11 @@
+id: R-a992d6e889c8589d9d4c02d5976449a8
+from: C-6c5f48b3ede450deba41e6f21c7e1ef1
+to: C-c0f3e36063585bf0818b89160bd56092
+type: dependency
+spec: structural:strong:outward
+reason: The same source’s absence of a rational root rules out an ordinary integer
+  root and is the necessary adverse endpoint for failure of the integral implication.
+uncertainty: medium
+evidence_ids:
+- E-2d9cca82f1fd5e439516e6db9d4c02af
+state: active

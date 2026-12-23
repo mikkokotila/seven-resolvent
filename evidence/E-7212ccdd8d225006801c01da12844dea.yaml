@@ -1,0 +1,13 @@
+id: E-7212ccdd8d225006801c01da12844dea
+kind: statement
+summary: Independent replay accepted 13 residual impossibility proofs, rejected 39
+  altered variants and passed 84 tests.
+source_ids:
+- S-0637e4a10a5857e090c4c5386df787b2
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-059ef6fd4c865b2784cc32d7a9ea0504

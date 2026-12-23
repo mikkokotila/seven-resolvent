@@ -1,0 +1,11 @@
+id: S-8d6ba65347235101aba47fbc79daa2ab
+kind: reasoning
+title: Prime reduction
+uri: null
+date: null
+locator: global-cubics/evalpair.py and pair/Pair.lean
+excerpt: Target a generic reduction to prime certificates. Use A=X-alpha, B=-pi_q(2z+y
+  beta)/(beta-2), alpha^3=2, beta^3=10. Norms agree, adj(A) has last coordinate 1.
+  Beta-2 of norm 2 divides the indicated factor. The right unit character simplifies
+  to (b-c)/(a+b+c) mod 3 on units.
+access: inspected

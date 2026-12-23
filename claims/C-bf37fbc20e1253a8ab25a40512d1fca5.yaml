@@ -1,0 +1,37 @@
+id: C-bf37fbc20e1253a8ab25a40512d1fca5
+class: derived_inference
+statement: 'Canary final audited known-cubics batch, original labels in attachment
+  order: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10. Withheld labels excluded: .'
+uncertainty: medium
+evidence_ids:
+- E-ed9a4147cdff5ce6835b4b5c7da02827
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Complete first audit. Partial literature coverage. Secondary historical account.
+        Sign change by simultaneous negation applies to our chart.
+    observed: {}
+  outcome:
+    name: Canary Gödel review
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Canary final audited known-cubics batch, original labels in attachment
+        order: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10. Withheld labels excluded:
+        .'
+  provenance:
+    evidence_ids:
+    - E-ed9a4147cdff5ce6835b4b5c7da02827
+    source_ids:
+    - S-2ce39e437f72503b83df564096816e71
+    derivation:
+      kind: calculated
+      method: Validated the connector and original evidence links
+      inputs:
+      - canary/known-cubics.index.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

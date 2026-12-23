@@ -1,0 +1,37 @@
+id: C-91336183a345561ebc39464361a07f13
+class: observed_fact
+statement: 'The Soviet survey describes Mal''tsev''s local theorem: satisfiability
+  in first-order logic is controlled by finite subsystems. It notes his application
+  of the local method to group theory.'
+uncertainty: medium
+evidence_ids:
+- E-8d72139a9b5159de809ba6f92315e36d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Russian-language review of Mal'tsev's work.
+    observed: {}
+  outcome:
+    name: Анатолий Иванович Мальцев
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'The Soviet survey describes Mal''tsev''s local theorem: satisfiability
+        in first-order logic is controlled by finite subsystems. It notes his application
+        of the local method to group theory.'
+  provenance:
+    evidence_ids:
+    - E-8d72139a9b5159de809ba6f92315e36d
+    source_ids:
+    - S-ca17c3e8bc7f5067b2e4ece894cbcff6
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Успехи математических наук, 1968, second page, local theorem discussion
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

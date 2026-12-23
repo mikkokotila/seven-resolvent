@@ -1,0 +1,42 @@
+id: C-4750a453bd51552bbd7887ff525a43e0
+class: decision
+statement: Implement a generic refutation certificate over arbitrary witness types
+  via finite observations, justified impossible partial assignments and exhaustive
+  branching. Keep root coverage separate from local contradictions. Test the identical
+  discovery engine across graph coloring, additive combinatorics, unbounded integer
+  equations and all seven, with positive controls, mutilated proof trees and budgets.
+uncertainty: medium
+evidence_ids:
+- E-651a003fdbc8564a9fa79aabfa306faf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed engineering plan
+    observed: {}
+  outcome:
+    name: User and project direction
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Implement a generic refutation certificate over arbitrary witness types
+        via finite observations, justified impossible partial assignments and exhaustive
+        branching. Keep root coverage separate from local contradictions. Test the
+        identical discovery engine across graph coloring, additive combinatorics,
+        unbounded integer equations and all seven, with positive controls, mutilated
+        proof trees and budgets.
+  provenance:
+    evidence_ids:
+    - E-651a003fdbc8564a9fa79aabfa306faf
+    source_ids:
+    - S-73378752221351d0bbe132cbd2df0f92
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Adynatos b065d94
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

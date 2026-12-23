@@ -1,0 +1,10 @@
+id: S-68346c53179f554ba42a3661bf828335
+kind: reasoning
+title: Root guard tests
+uri: https://github.com/Arithmology/Adynatos/pull/48
+date: null
+locator: local-norm/Guard48.lean and global-cubics/ideals/pr47-confirmed.json
+excerpt: PR 47 confirmed merged after ten minutes. PR 48 a5fbba9c081f1b9ac2e950c4c44db353f316c847
+  for the prime-power transfer opened. Lean also checked sufficient root shape for
+  6,3 at 11 and 4,5 at 7, and its failure for 2,7 at 7 and 2,10 at 31.
+access: inspected

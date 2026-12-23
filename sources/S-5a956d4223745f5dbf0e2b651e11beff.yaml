@@ -1,0 +1,35 @@
+id: S-5a956d4223745f5dbf0e2b651e11beff
+kind: model
+title: Gödel · Test one locally soluble, globally impossible cubic
+uri: null
+date: '2026-12-22'
+locator: sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a
+excerpt: 'Choose an unfamiliar ternary cubic that passes every local test yet has
+  a known proof of integer impossibility. This directly challenges the engine to discover
+  a global obstruction beyond fixed congruences.
+
+  Gödel · Move 97, 2026-12-22. q97 requests original equations with known outcomes.
+  d97 freezes Adynatos at e95620d, prohibits engine changes and published proof hints,
+  and separates complete double-checked proofs from reductions. Recommend an unseen,
+  locally soluble but globally impossible affine ternary cubic. Markoff level 46 is
+  a proposed candidate pending independent source and exposure checks. Literature
+  lead, Ghosh and Sarnak, arXiv, 2017, https://arxiv.org/abs/1706.06712 . Earlier
+  development gains leave general transfer and arithmetic attribution unresolved.
+  All seven original denominator-one goals remain UNKNOWN. No experiment or external
+  inspection occurred.
+
+  The proposed control must satisfy each eligibility condition before the frozen engine
+  receives the original equation. These are evaluation requirements with no asserted
+  experimental outcome.
+
+  Screen x²+y²+z²−xyz=46 as the proposed control. The mixed cubic term changes the
+  algebra while preserving three unrestricted integer variables. Confirm the exact
+  published outcome before admission. Ghosh and Sarnak, Integral points on Markoff
+  type cubic surfaces, arXiv, 2017, https://arxiv.org/abs/1706.06712 . This is an
+  uninspected literature lead.
+
+  Earlier comparisons reported gains on variable and quartic, while the old engine
+  already closed the original split control. An unfamiliar equation makes successful
+  discovery more informative. Inspect the final proof to establish which arithmetic
+  rule actually contributed.'
+access: inspected

@@ -1,0 +1,37 @@
+id: C-7ab4b7acbb1d5b22839d0e4fb2de10dc
+class: observed_fact
+statement: Urquhart (1987), Lemma 4.1, proves that a Tseitin parity formula on a finite
+  connected graph is contradictory if and only if its total vertex charge is odd.
+uncertainty: medium
+evidence_ids:
+- E-b59de293faef5e2f8c9266d011c48762
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C09 of RUN-b22e748fa8bc4f6f95835ee78132f83f
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C09
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Urquhart (1987), Lemma 4.1, proves that a Tseitin parity formula on a
+        finite connected graph is contradictory if and only if its total vertex charge
+        is odd.
+  provenance:
+    evidence_ids:
+    - E-b59de293faef5e2f8c9266d011c48762
+    source_ids:
+    - S-fb589370b7155bfaa81f6935a4672c38
+    - S-723aa1ca73715f1e9e3349a29000ee2f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C09
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

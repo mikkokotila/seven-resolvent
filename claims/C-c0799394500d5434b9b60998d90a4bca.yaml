@@ -1,0 +1,40 @@
+id: C-c0799394500d5434b9b60998d90a4bca
+class: derived_inference
+statement: The coverage principle already has specialized implementations such as
+  FamilyCover.close. The square theorem applies to any nonnegative integer. The signed
+  factorization criterion is specific to binary cubes, and the opt-in replay leaves
+  the original seven UNKNOWN.
+uncertainty: medium
+evidence_ids:
+- E-667ec19b35b65ab0a3c57b011044ced7
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Adynatos b065d945c64a262005564cb57f63afaf75e96091
+    observed: {}
+  outcome:
+    name: Lean source and seven original obligations
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The coverage principle already has specialized implementations such as
+        FamilyCover.close. The square theorem applies to any nonnegative integer.
+        The signed factorization criterion is specific to binary cubes, and the opt-in
+        replay leaves the original seven UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-667ec19b35b65ab0a3c57b011044ced7
+    source_ids:
+    - S-96911d28902f5ab99f876dd4845990d1
+    derivation:
+      kind: calculated
+      method: Inspected theorem statements, coverage quantifiers and replay scope.
+      inputs:
+      - lean/FamilyCover.lean:17, lean/SquareSupport.lean:60,101, research/offsets/adaptive.py:58–64,
+        offsets/exact/obligations.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

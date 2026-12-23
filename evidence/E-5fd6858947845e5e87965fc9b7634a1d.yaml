@@ -1,0 +1,13 @@
+id: E-5fd6858947845e5e87965fc9b7634a1d
+kind: external
+summary: Minkowski class bound and ideal norm formulas are the standard theorems used
+  in the written argument. Local power-basis generation invokes the Eisenstein case
+  of Theorem 11.5.
+source_ids:
+- S-4d537bbeb61e58359a8320cbcfc31c58
+independent: false
+limitations:
+- No implication for correctness of this particular application from citations alone
+premise_claim_ids: []
+claim_ids:
+- C-a88aa229d1ed55f58315c53d89c33966

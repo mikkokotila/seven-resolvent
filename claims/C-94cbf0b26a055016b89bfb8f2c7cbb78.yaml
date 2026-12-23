@@ -1,0 +1,39 @@
+id: C-94cbf0b26a055016b89bfb8f2c7cbb78
+class: derived_inference
+statement: PR 39 merged at e95620d509e30c35efcf2a3839ad6b28141824f7 with explicit
+  self-approval after 190 passes with no skips. Local main and reviewed tree agree.
+  Independent Nanoda replay verified all five exports. ZIP SHA256 a83571920d423592461ac7190c94882ad4ee7f67ed7eecbd28e3ebd948b2e435.
+  Missing active-view entries were checked by Milfoil recall.
+uncertainty: medium
+evidence_ids:
+- E-7a685133651258d08508f00e93ea9a79
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Release and literature audit
+    observed: {}
+  outcome:
+    name: PR 39
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: PR 39 merged at e95620d509e30c35efcf2a3839ad6b28141824f7 with explicit
+        self-approval after 190 passes with no skips. Local main and reviewed tree
+        agree. Independent Nanoda replay verified all five exports. ZIP SHA256 a83571920d423592461ac7190c94882ad4ee7f67ed7eecbd28e3ebd948b2e435.
+        Missing active-view entries were checked by Milfoil recall.
+  provenance:
+    evidence_ids:
+    - E-7a685133651258d08508f00e93ea9a79
+    source_ids:
+    - S-7df7410cc886506b999240bd58627fa6
+    derivation:
+      kind: calculated
+      method: Local audit plus GitHub merge confirmation
+      inputs:
+      - coupled/Adynatos-coupled.zip and coupled/test-summary.txt
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

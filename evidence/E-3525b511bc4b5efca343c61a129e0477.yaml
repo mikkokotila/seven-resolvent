@@ -1,0 +1,18 @@
+id: E-3525b511bc4b5efca343c61a129e0477
+kind: external
+summary: Definition 2 states all family conditions; Spoiler queries variables or forgets
+  assignments, while Duplicator supplies Boolean values. Falsification requires every
+  literal of a clause to be assigned false; leaving a clause undecided is allowed.
+source_ids:
+- S-f2759a62bac1542d9484ce39be534743
+- S-d6fdad9c779c5f2790351bad0656b1f0
+- S-2aaed135642158de9b990dfd7c7fcccb
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Definition 2 and the game rules
+  directly establish the family obligations in S-AD. The same definition supplies
+  E07, E22 and multiple dependency rows; these are repeated uses of one original definition.'
+premise_claim_ids: []
+claim_ids:
+- C-4ff64eecdd735b6a9641358e942c2a13

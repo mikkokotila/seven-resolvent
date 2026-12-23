@@ -1,0 +1,41 @@
+id: C-6f2f04035145589f9e84880950877a3c
+class: derived_inference
+statement: We can avoid dividing generators in a smaller order entirely. If an ideal
+  has given projections, multiply its relation by an inverse-class zero witness and
+  check the product on principal ideals using a squared unit. The missing global hypothesis
+  becomes coverage by zero-valued bounded class representatives, together with a lift
+  for any tested pair.
+uncertainty: medium
+evidence_ids:
+- E-5faceba2be2051c084161877fbd75866
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Potentially all paired norms with values in ZMod 3.
+    observed: {}
+  outcome:
+    name: Multiply an existing witness
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: We can avoid dividing generators in a smaller order entirely. If an ideal
+        has given projections, multiply its relation by an inverse-class zero witness
+        and check the product on principal ideals using a squared unit. The missing
+        global hypothesis becomes coverage by zero-valued bounded class representatives,
+        together with a lift for any tested pair.
+  provenance:
+    evidence_ids:
+    - E-5faceba2be2051c084161877fbd75866
+    source_ids:
+    - S-b0a25a7ed16c56d2a21b5a8f4fa25852
+    derivation:
+      kind: calculated
+      method: Apply a multiplicative relation before any coordinate division
+      inputs:
+      - local-norm/OrderProjection.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

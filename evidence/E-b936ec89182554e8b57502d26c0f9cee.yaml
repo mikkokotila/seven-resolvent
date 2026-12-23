@@ -1,0 +1,11 @@
+id: E-b936ec89182554e8b57502d26c0f9cee
+kind: statement
+summary: Results by export, case, status and theorem · [["audit47","114","PROVED","ThreeCubes.outside114"]]
+source_ids:
+- S-4144c1ffa2d253d0ae59a0145250bab5
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-a5641c30888953f591b8aa3a8d09fb6f

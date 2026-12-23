@@ -1,0 +1,14 @@
+id: S-936fe05a191053d9a5bb2a34f9e6c5a0
+kind: reasoning
+title: Ablation result
+uri: null
+date: null
+locator: reductions/compare.log and reductions/with/lean.log
+excerpt: At be1e17a the matched nine cases at three rounds closed two without discovery
+  and six with it. With only the two new discovery hooks disabled, only a direct contradiction
+  and the non-unimodular transformed variant failed. With discovery the hidden norm,
+  hidden polynomial gap, hidden product and original growth cubic changed from UNKNOWN
+  to PROVED. The first three used elimination and the fourth used factor discovery.
+  All four used their step in both the trace and checked Lean replay. They also closed
+  in the earlier separate batches. Represented controls and 114 remained open.
+access: inspected

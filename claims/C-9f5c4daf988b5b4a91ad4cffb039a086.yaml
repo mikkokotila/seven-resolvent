@@ -1,0 +1,37 @@
+id: C-9f5c4daf988b5b4a91ad4cffb039a086
+statement: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=10 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3c1507b9a5ad5e01a62f949e84cd8ec0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_cubic_with_square
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ x y z : ℤ, x^3+y^3+(x+y)*z^2=10 → False'
+  provenance:
+    evidence_ids:
+    - E-3c1507b9a5ad5e01a62f949e84cd8ec0
+    source_ids:
+    - S-1c412aff4c9057679bbd1f70127fef82
+    - S-116c2959c80056f28e5ea6a0372b5d6e
+    - S-112f7cfa551b52809421e2b5850663ef
+    - S-4a7c7fd9beb35021a986558723270945
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - d74a826687279ae9fa1c4b51667a2d5fce045bbf2d2e463d34e003dab69f353d
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

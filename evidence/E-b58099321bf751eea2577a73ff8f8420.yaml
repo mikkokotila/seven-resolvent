@@ -1,0 +1,11 @@
+id: E-b58099321bf751eea2577a73ff8f8420
+kind: statement
+summary: Record the delivery status with no further tasks.
+source_ids:
+- S-4b1790eb19d35680a8fcb29f15a74e1a
+independent: false
+limitations:
+- Historical response to move 211. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-8575467f0da45995b04d327df0cf9dfb

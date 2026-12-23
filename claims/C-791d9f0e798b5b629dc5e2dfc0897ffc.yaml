@@ -1,0 +1,38 @@
+id: C-791d9f0e798b5b629dc5e2dfc0897ffc
+class: derived_inference
+statement: Enlarge the rational tensor lattice by three integral elements s=(1+a)/c,
+  a*s, s². Replace columns (0,2),(1,2),(0,1) of a^i c^j in that order. Each new diagonal
+  coordinate is 1/3 and the square root discriminant bound becomes 157464.
+uncertainty: medium
+evidence_ids:
+- E-a2a7bc72f4af56f382c466b2dfa8e952
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fixed K, c³=3, a³=2.
+    observed: {}
+  outcome:
+    name: Discriminant bound
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Enlarge the rational tensor lattice by three integral elements s=(1+a)/c,
+        a*s, s². Replace columns (0,2),(1,2),(0,1) of a^i c^j in that order. Each
+        new diagonal coordinate is 1/3 and the square root discriminant bound becomes
+        157464.
+  provenance:
+    evidence_ids:
+    - E-a2a7bc72f4af56f382c466b2dfa8e952
+    source_ids:
+    - S-163d3a3f869a579ca52c7e983201ff29
+    derivation:
+      kind: calculated
+      method: Expand s³=1+a+a² and s=(1+a)c²/3
+      inputs:
+      - lean/IntegralStep.lean, research/known_cubics/Grid.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

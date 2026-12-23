@@ -1,0 +1,10 @@
+id: S-25b40df6a4925facbe19cd08c2fe2f80
+kind: reasoning
+title: Full ring cover
+uri: null
+date: null
+locator: cassels/LocalFiltration.lean
+excerpt: LocalFiltration.cover and lift elaborated with no diagnostics. They turn
+  an index dividing any prime, a nilpotent modulo q, and finite backward implications
+  into coverage of the full integer ring.
+access: inspected

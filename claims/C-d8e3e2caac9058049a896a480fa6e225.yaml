@@ -1,0 +1,43 @@
+id: C-d8e3e2caac9058049a896a480fa6e225
+statement: "Adynatos recorded PROVED for \n    ∀ {F : ℤ → ℤ → ℤ → ℤ} {r : ℕ}, Adynatos.LocalForms.Respects\
+  \ F → Adynatos.LocalForms.Homogeneous F r →\n    ∀ {k x y z a b : ℤ} {d : ℕ}, 0\
+  \ < d → F x y z = k * (d:ℤ)^r →\n      (∀ n : ℕ, ∃ t : ℤ, F t a b ≡ k [ZMOD (d:ℤ)^n])\
+  \ →\n      ∀ m : ℕ, 0 < m → ∀ (h : ℕ) (H : ℤ),\n      ∃ t u v : ℤ, H < t ∧ H < u\
+  \ ∧ H < v ∧\n        u ≡ a [ZMOD (d:ℤ)^h] ∧ v ≡ b [ZMOD (d:ℤ)^h] ∧ F t u v ≡ k [ZMOD\
+  \ (m:ℤ)]"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-1262e597e33a5e7b9c302fcca0fe1c9f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for branch
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for \n    ∀ {F : ℤ → ℤ → ℤ → ℤ} {r : ℕ}, Adynatos.LocalForms.Respects\
+        \ F → Adynatos.LocalForms.Homogeneous F r →\n    ∀ {k x y z a b : ℤ} {d :\
+        \ ℕ}, 0 < d → F x y z = k * (d:ℤ)^r →\n      (∀ n : ℕ, ∃ t : ℤ, F t a b ≡\
+        \ k [ZMOD (d:ℤ)^n]) →\n      ∀ m : ℕ, 0 < m → ∀ (h : ℕ) (H : ℤ),\n      ∃\
+        \ t u v : ℤ, H < t ∧ H < u ∧ H < v ∧\n        u ≡ a [ZMOD (d:ℤ)^h] ∧ v ≡ b\
+        \ [ZMOD (d:ℤ)^h] ∧ F t u v ≡ k [ZMOD (m:ℤ)]"
+  provenance:
+    evidence_ids:
+    - E-1262e597e33a5e7b9c302fcca0fe1c9f
+    source_ids:
+    - S-b001b96480595ed19fd0c17c37a8a238
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 910291a24bf60691b8566b97405e584bc5c43158deb2dfec973dddc471f7daba
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

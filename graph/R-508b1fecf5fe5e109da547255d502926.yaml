@@ -1,0 +1,15 @@
+id: R-508b1fecf5fe5e109da547255d502926
+from: C-fa62bb4d0c425c7ead1d9e5f27cd6f36
+to: C-5902482d08065ad7b36acd13a26cd280
+type: dependency
+spec: structural:strong:outward
+reason: C05 is needed for the explicit mathematical inference in C06. Use the integral
+  power basis to give multiplication matrices with O_K entries. If x-y lies in p_K^m
+  O_L, their matrices agree modulo p_K^m and so do their determinants. The n coordinate
+  residues each have q^m possibilities. This is a polynomial and multiplicative set
+  map, not an additive ring homomorphism; the precision is sufficient, not asserted
+  minimal.
+uncertainty: medium
+evidence_ids:
+- E-f9b08d92330a57deb857e7a33073886e
+state: active

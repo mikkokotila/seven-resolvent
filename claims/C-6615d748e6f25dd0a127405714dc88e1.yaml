@@ -1,0 +1,37 @@
+id: C-6615d748e6f25dd0a127405714dc88e1
+statement: Milfoil guidance at move 200 — Recorded e200 with its original IDs and
+  envelope. q=71 remains undecided, and the seven unweighted originals remain a separate
+  task.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-de9d89a0a4cc533bb67de56829dce06f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 200. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Move 200 recorded
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 200 — Recorded e200 with its original IDs and
+        envelope. q=71 remains undecided, and the seven unweighted originals remain
+        a separate task.
+  provenance:
+    evidence_ids:
+    - E-de9d89a0a4cc533bb67de56829dce06f
+    source_ids:
+    - S-7eab709d6f985b4cae4ec094ffc4b319
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:26aeb6be7b85877b8bdd56c9be1c4177fa798f71ff15c49499548acf94c9619c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

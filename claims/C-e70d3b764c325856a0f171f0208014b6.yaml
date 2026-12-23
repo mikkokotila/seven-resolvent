@@ -1,0 +1,36 @@
+id: C-e70d3b764c325856a0f171f0208014b6
+statement: 'Adynatos 6e9ef9f · feat: discover multivariate gaps between integer powers
+  (#15)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-34040305936f53f6a4a5d3552afd4b32
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos 6e9ef9f · feat: discover multivariate gaps between integer powers
+        (#15)'
+  provenance:
+    evidence_ids:
+    - E-34040305936f53f6a4a5d3552afd4b32
+    source_ids:
+    - S-4673ff5a5dbb5d6c8e2cba842137198e
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 6e9ef9f1a763adc622ca619f0de23d488b7efc3f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

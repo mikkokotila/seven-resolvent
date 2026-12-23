@@ -1,0 +1,35 @@
+id: C-fbb7fc3a1e8156e3adde055a689281ea
+statement: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+2*y^6+8*z^6=0 → ¬ (x=0
+  ∧ y=0 ∧ z=0) → False)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-ac4edfa7da2958ab89ec6e43e1942d11
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for control_unequal_degrees
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ¬ (∀ x y z : ℤ, x^3+2*y^6+8*z^6=0 → ¬ (x=0
+        ∧ y=0 ∧ z=0) → False)'
+  provenance:
+    evidence_ids:
+    - E-ac4edfa7da2958ab89ec6e43e1942d11
+    source_ids:
+    - S-59e1450a2cc95d0bad6b8ac0603e94e8
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 56636698f455d090f131fd6f398eaffcc5017baf1183099d6f1b7b0393a458fd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,39 @@
+id: C-635f7c3d36505ba9949d63d246e3039f
+class: observed_fact
+statement: Automatic depth 3 delivered 16 of 17 exact integer target proofs, 76952
+  declarations, Lean and Nanoda PASS, all statements identical to inputs. The seventh
+  weighted claim at 71 and all seven represented controls remain UNKNOWN. No prior
+  application modules or earlier reductions in imported laws.
+uncertainty: medium
+evidence_ids:
+- E-e69316274ac45bf9ac2d2362ed8e27cf
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Fixed benchmark
+    observed: {}
+  outcome:
+    name: Automatic benchmark
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Automatic depth 3 delivered 16 of 17 exact integer target proofs, 76952
+        declarations, Lean and Nanoda PASS, all statements identical to inputs. The
+        seventh weighted claim at 71 and all seven represented controls remain UNKNOWN.
+        No prior application modules or earlier reductions in imported laws.
+  provenance:
+    evidence_ids:
+    - E-e69316274ac45bf9ac2d2362ed8e27cf
+    source_ids:
+    - S-5cd971a269695e078c8dfda26a7333fb
+    derivation:
+      kind: calculated
+      method: Compared all statements, methods and source identities
+      inputs:
+      - transfer/bench53/audit.json and exported sources
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

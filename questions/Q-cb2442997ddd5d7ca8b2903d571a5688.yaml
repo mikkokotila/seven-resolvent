@@ -1,0 +1,11 @@
+id: Q-cb2442997ddd5d7ca8b2903d571a5688
+question: Do all four new proofs demonstrably use the division rule with no weaker
+  earlier argument selected? Keep this distinct from the universal impossibility of
+  earlier arguments.
+claim_ids:
+- C-6207b9d15814511f87a4e942e7af2a63
+- C-11408ae7feba556c99d71c9ca9cdcee4
+- C-6f67998de08456f2ba7d137cc845932b
+- C-a43ff9fa2ba5563e94f761e57a2d5bcb
+- C-4295201acb315493962c5edb0d477eff
+state: open

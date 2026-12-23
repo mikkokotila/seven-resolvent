@@ -1,0 +1,38 @@
+id: C-10ec63c2e467527ba5b447dc596a1754
+statement: Milfoil guidance at move 97 — Choose an unfamiliar ternary cubic that passes
+  every local test yet has a known proof of integer impossibility. This directly challenges
+  the engine to discover a global obstruction beyond fixed congruences.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-1b1797ce4ceb5e698007503d150f4dd2
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 97. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Test one locally soluble, globally impossible cubic
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 97 — Choose an unfamiliar ternary cubic that
+        passes every local test yet has a known proof of integer impossibility. This
+        directly challenges the engine to discover a global obstruction beyond fixed
+        congruences.
+  provenance:
+    evidence_ids:
+    - E-1b1797ce4ceb5e698007503d150f4dd2
+    source_ids:
+    - S-5a956d4223745f5dbf0e2b651e11beff
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:dc6ac3f40fb076fefac58357da022dfe6ee972923c2430e9871ea6cd2aab0c3a
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

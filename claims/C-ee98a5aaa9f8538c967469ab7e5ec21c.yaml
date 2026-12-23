@@ -1,0 +1,35 @@
+class: forecast
+evidence_ids:
+- E-18bd7a39da04548abe76c8a69e5fc253
+id: C-ee98a5aaa9f8538c967469ab7e5ec21c
+statement: Rewriting alone reproduces the joint configuration's exclusions in the
+  original candidate domain.
+uncertainty: high
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Provisional Milfoil entry specific to sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#alternative.prediction
+    observed: {}
+  outcome:
+    name: Milfoil inquiry
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Rewriting alone reproduces the joint configuration's exclusions in the
+        original candidate domain.
+  provenance:
+    evidence_ids:
+    - E-18bd7a39da04548abe76c8a69e5fc253
+    source_ids:
+    - S-9b75da63787a55fd98430c67def61524
+    derivation:
+      kind: reported
+      method: Read existing claim and premise trace
+      inputs:
+      - sha256:61ae04b270eb7c63b821d6a826fa32cb6559276b3c995218d5e7b753ffd7f965#alternative.prediction
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

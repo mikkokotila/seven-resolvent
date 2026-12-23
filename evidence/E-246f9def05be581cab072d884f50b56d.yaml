@@ -1,0 +1,15 @@
+id: E-246f9def05be581cab072d884f50b56d
+kind: derivation
+summary: Independent replay checked principalPair and negative controls with 47207
+  declarations. The updated 17/53 regression checked 72128. Development Lean accepts
+  SurfaceClass.cover and SurfaceTransfer.cancellation for all admissible norm pairs,
+  using principal class at 7 and inverse norm two at 3.
+source_ids:
+- S-65dc71a9b2975e7eaa11357ffc20d18d
+independent: false
+limitations:
+- Global transfer still awaiting independent clean build and replay. No original equation
+  conclusion yet.
+premise_claim_ids: []
+claim_ids:
+- C-e8c28086ff6c5752abca5b8df6fb99de

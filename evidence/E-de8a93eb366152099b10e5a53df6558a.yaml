@@ -1,0 +1,13 @@
+id: E-de8a93eb366152099b10e5a53df6558a
+kind: derivation
+summary: Extend the character search with exact local generator pairs computed until
+  the first cleared power. Ask Lean to recompute the full sequence from the polynomial
+  coefficients and test false opposite sign and one-short precision.
+source_ids:
+- S-413b2d84fb3f5f1791a048de2bb471a1
+independent: false
+limitations:
+- Providing the two polynomial models remains assisted.
+premise_claim_ids: []
+claim_ids:
+- C-f5c6616b81235b5e86ac33f205eb782f

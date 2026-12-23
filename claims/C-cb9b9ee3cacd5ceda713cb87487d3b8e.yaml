@@ -1,0 +1,37 @@
+id: C-cb9b9ee3cacd5ceda713cb87487d3b8e
+statement: Milfoil guidance at move 127 — Lean and Nanoda reportedly accepted the
+  same 13 proof roots at both depths. Independent replay is complete for the reported
+  exports, including the prime auxiliaries.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-ca6f4c204a0357c5a51b25737cdddfb5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 127. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Five new verified exclusions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 127 — Lean and Nanoda reportedly accepted the
+        same 13 proof roots at both depths. Independent replay is complete for the
+        reported exports, including the prime auxiliaries.
+  provenance:
+    evidence_ids:
+    - E-ca6f4c204a0357c5a51b25737cdddfb5
+    source_ids:
+    - S-8451d018ce7953198ef42d1f2d2a60c9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:ec0c69b77ed9907cf38ad5c8e18e18472690da18b02e3daefc3545350c36afc3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

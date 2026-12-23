@@ -1,0 +1,13 @@
+id: E-24977fcf5c0c539a960700244409da66
+kind: statement
+summary: Work on the active research goal was paused after PR 53. The last Canary
+  investigation was unfinished.
+source_ids:
+- S-79475f8069a1575b9b52234395898895
+independent: false
+limitations:
+- Historical project report. Exact proof outputs and later qualifications control
+  its interpretation.
+premise_claim_ids: []
+claim_ids:
+- C-6646ce7de09259b581ab7a02609fbb57

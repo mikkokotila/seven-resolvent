@@ -1,0 +1,40 @@
+id: C-10c212fea6c158f29b2c3a074a90c2d6
+class: derived_inference
+statement: For full pure cubic orders it suffices to check norm-p lifts at all roots
+  up to the field bound whenever every possible small higher degree prime divides
+  the radicand. The reduction of the generator is then zero at that prime. This avoids
+  separately handling the norm 25 ideal when the cutoff is 8.
+uncertainty: medium
+evidence_ids:
+- E-8be3c94fc7685da38cfc0d5d10b2a60a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Class-number-one criterion with explicit degree guard.
+    observed: {}
+  outcome:
+    name: Root generator criterion
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For full pure cubic orders it suffices to check norm-p lifts at all roots
+        up to the field bound whenever every possible small higher degree prime divides
+        the radicand. The reduction of the generator is then zero at that prime. This
+        avoids separately handling the norm 25 ideal when the cutoff is 8.
+  provenance:
+    evidence_ids:
+    - E-8be3c94fc7685da38cfc0d5d10b2a60a
+    source_ids:
+    - S-40a5cd0caeb15de69d8d4d68e3757321
+    derivation:
+      kind: calculated
+      method: Class group generation by small prime ideals; norm-p generators via
+        full residue field or ramification
+      inputs:
+      - cassels/FullPrincipal.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

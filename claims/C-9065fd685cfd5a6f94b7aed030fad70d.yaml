@@ -1,0 +1,44 @@
+id: C-9065fd685cfd5a6f94b7aed030fad70d
+class: derived_inference
+statement: For a fixed finite system of integer-coefficient polynomials in finitely
+  many variables, the compactness application derived from Cégielski, Grigorieff and
+  Guessarian (2015) implies that absence of a profinite solution is witnessed by failure
+  of simultaneous solvability at some finite positive modulus.
+uncertainty: medium
+evidence_ids:
+- E-050ed7ba80465283a6e13842326d03e5
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C14 of RUN-0f6a026a43a34d309ad9e901df1921a0
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For a fixed finite system of integer-coefficient polynomials in finitely
+        many variables, the compactness application derived from Cégielski, Grigorieff
+        and Guessarian (2015) implies that absence of a profinite solution is witnessed
+        by failure of simultaneous solvability at some finite positive modulus.
+  provenance:
+    evidence_ids:
+    - E-050ed7ba80465283a6e13842326d03e5
+    source_ids:
+    - S-6c5b652d04915c3cb2db2b9747351dc5
+    - S-73e5bf809335564f952140e3c420c08b
+    - S-1ec9c355474e55b289fbb6fa1195f9ab
+    - S-673564a8942c5389afd5ae949b33e1f6
+    - S-e045c734ea7455b384e6a6d4303c98d2
+    - S-b1bf67e19d885e3a8a1e9c315ed45275
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C14
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

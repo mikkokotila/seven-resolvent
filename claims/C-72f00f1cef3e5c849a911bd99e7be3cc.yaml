@@ -1,0 +1,39 @@
+id: C-72f00f1cef3e5c849a911bd99e7be3cc
+statement: Milfoil guidance at move 49 — Completeness requires a checked proof that
+  every possible integer solution enters the covered splits and that every remaining
+  split has a nonsquare T. The reported tower theorem leaves this universal premise
+  open.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-77b5db687bde5cacbe3b180e33218753
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 49. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · The detector still needs exhaustive coverage
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 49 — Completeness requires a checked proof that
+        every possible integer solution enters the covered splits and that every remaining
+        split has a nonsquare T. The reported tower theorem leaves this universal
+        premise open.
+  provenance:
+    evidence_ids:
+    - E-77b5db687bde5cacbe3b180e33218753
+    source_ids:
+    - S-b3cb5e9ff0cb5316abdb15c4c38785f3
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:34e4bc7b8f17cf7b2c82ac2a08fb38c17c99d83677b71283d1b7af635108a4ab
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

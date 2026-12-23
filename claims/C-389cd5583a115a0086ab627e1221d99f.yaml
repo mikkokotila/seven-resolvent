@@ -1,0 +1,41 @@
+id: C-389cd5583a115a0086ab627e1221d99f
+class: derived_inference
+statement: Atserias and Kolaitis’s 2020 semiring theorem assumes finite attribute
+  sets and finitely supported relations valued in a nontrivial commutative semiring
+  with no zero-divisors and with a+b=0 only when a=b=0.
+uncertainty: medium
+evidence_ids:
+- E-eb1abf268af95d8c8472e75657deb205
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C07 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C07
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis’s 2020 semiring theorem assumes finite attribute
+        sets and finitely supported relations valued in a nontrivial commutative semiring
+        with no zero-divisors and with a+b=0 only when a=b=0.
+  provenance:
+    evidence_ids:
+    - E-eb1abf268af95d8c8472e75657deb205
+    source_ids:
+    - S-bce65b37e71c546293e3feec50018cf8
+    - S-6b4056329d465dfc8a9c279168e09ead
+    - S-f1fe5b16de095ebeaae5dfc46f196968
+    - S-b6e0ed65a4c5533ea259f11798eb132f
+    - S-b7623973ea62552b9183a584c2c4643f
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C07
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

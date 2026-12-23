@@ -1,0 +1,15 @@
+id: E-91dbb1cfd5f253fb9a237e7a72247cb8
+kind: derivation
+summary: The separate finite arithmetic checker evaluated all 21 characters as one
+  using the Eisenstein basis at inert primes and separately mapping zeta at both primes
+  above every split prime. The seven examples meet Booker and Sutherland Definition
+  3.1.
+source_ids:
+- S-3d20306cf8155757a064a028a99a8b2c
+independent: false
+limitations:
+- The identification with the published cubic symbol and the direct field computation
+  are external to the Lean proofs. Not every known filter has been imposed.
+premise_claim_ids: []
+claim_ids:
+- C-ae84fb6d8ae15ec0be0205910c658cd8

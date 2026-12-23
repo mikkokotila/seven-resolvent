@@ -1,0 +1,37 @@
+id: C-77d1c80745fa535b97ea28bd5a4436a1
+class: derived_inference
+statement: At d29a61d all four final control proofs use AdynatosStep0 through AdynatosStep3
+  respectively, all from integrality. The three soluble controls are UNKNOWN. Lean
+  and Nanoda passed; separate replay checked 4245 declarations.
+uncertainty: medium
+evidence_ids:
+- E-f4728934e9fb5b5e906c4c18639a1456
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Four developed controls growing, scaled, power, direct.
+    observed: {}
+  outcome:
+    name: Checked controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: At d29a61d all four final control proofs use AdynatosStep0 through AdynatosStep3
+        respectively, all from integrality. The three soluble controls are UNKNOWN.
+        Lean and Nanoda passed; separate replay checked 4245 declarations.
+  provenance:
+    evidence_ids:
+    - E-f4728934e9fb5b5e906c4c18639a1456
+    source_ids:
+    - S-0792bec9be6155f3aac3bf7150d46f09
+    derivation:
+      kind: calculated
+      method: Inspect used, seed.method, statuses and Nanoda replay
+      inputs:
+      - integrality/benchmark/audit.json and benchmark-replay.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

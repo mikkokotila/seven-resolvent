@@ -1,0 +1,20 @@
+id: S-5c65c45d1b115b54887ed4e2f355efa4
+kind: model
+title: Canary source conclusions on hold
+uri: null
+date: '2026-12-22'
+locator: sha256:feb68ac548f546ca412e18236de2b8157e52f4b3caa077f1e5c9beb7188028f5
+excerpt: 'Move 212 preserves all supplied identifiers and the complete envelope, with
+  source conclusions withheld pending the final supported bundle. The reported coordinate
+  issue in Proposition 8.11 leaves q=71 UNKNOWN.
+
+  Gödel · Move 212, 2026-12-22. e212 reports Canary round 0 covering 24 records across
+  four papers, with 11 supported and 13 flagged. Round 1 corrections ongoing. C02,C03,C04
+  identify a reported coordinate caveat concerning Proposition 8.11. Source conclusions
+  withheld pending the final supported bundle. Mathematical standing unchanged, including
+  q=71 UNKNOWN. Source s_e212, godel/sources/transfer-audit.json C02,C03,C04 and canary/round-zero.json.
+  Public URI unspecified.
+
+  Preliminary Canary classifications supplied in e212, dated 2026-12-22. Round 1 corrections
+  are underway.'
+access: inspected

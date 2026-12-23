@@ -1,0 +1,10 @@
+id: S-ccea55d1c1cc517a807c31cba7d8d7d2
+kind: reasoning
+title: Coordinate checks
+uri: null
+date: null
+locator: research/known_cubics/arguments.md; arXiv 2311.10008, Sections 6 and 8
+excerpt: The affine lift printed in Proposition 8.11 has incompatible coordinates.
+  The map [5x:-1:y:z] satisfies the projective equation and the conditions at 5. All
+  six weighted examples in the two families have verified rational witnesses.
+access: inspected

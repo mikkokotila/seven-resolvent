@@ -1,0 +1,11 @@
+id: R-5332af3dbea0596c9ee98ddf51d6659d
+from: C-78010aeeb336590d8da3f395c8a6b499
+to: C-04906b02169b52dda972ae26c76fe3c0
+type: dependency
+spec: structural:strong:outward
+reason: Equation (4.7) and Remark 4.1 supply the uniformizer/unit term L(b) and the
+  coefficient precision required by the recommended 3-adic decomposition.
+uncertainty: medium
+evidence_ids:
+- E-0df6dd3d642d56c2ae4a36939d10b4f0
+state: active

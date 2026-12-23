@@ -1,0 +1,37 @@
+id: C-01722775568b5f8386a949681544b1b1
+class: observed_fact
+statement: Cassels and Guy originally used ideal class groups. The later Kresch and
+  Tschinkel computation uses charts over the cyclotomic field with invariant sum two
+  thirds.
+uncertainty: medium
+evidence_ids:
+- E-884b5194de9951f4991aa93655ceb85d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Cassels–Guy only
+    observed: {}
+  outcome:
+    name: Effectivity of Brauer-Manin obstructions
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Cassels and Guy originally used ideal class groups. The later Kresch and
+        Tschinkel computation uses charts over the cyclotomic field with invariant
+        sum two thirds.
+  provenance:
+    evidence_ids:
+    - E-884b5194de9951f4991aa93655ceb85d
+    source_ids:
+    - S-0084d770f81c532eaebd7fc545cbc0a2
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - Section 9 pp 21–22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

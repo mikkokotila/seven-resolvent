@@ -1,0 +1,40 @@
+id: C-de0232017c7b5729b242d3566f82d722
+statement: "Adynatos recorded PROVED for ∀ (q : ℤ) (u : Adynatos.Pure.T ℤ),\n    q%9\
+  \ = 8 → Adynatos.Pure.N 10 u = q → 1 + Adynatos.Pure.right u ≠ 0 →\n    ∀ x y z\
+  \ : ℤ, 125*x^3 + 5*q*y^3 + 4*q*z^3 = 2 → False"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-67d11446fc8b58ffb8ca02f98c180778
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for family
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for ∀ (q : ℤ) (u : Adynatos.Pure.T ℤ),\n   \
+        \ q%9 = 8 → Adynatos.Pure.N 10 u = q → 1 + Adynatos.Pure.right u ≠ 0 →\n \
+        \   ∀ x y z : ℤ, 125*x^3 + 5*q*y^3 + 4*q*z^3 = 2 → False"
+  provenance:
+    evidence_ids:
+    - E-67d11446fc8b58ffb8ca02f98c180778
+    source_ids:
+    - S-466b83b894d85fb99029931dcd00bdba
+    - S-b46fc30bdfc65a6a9ef78e1d7446a7ec
+    - S-490baea0a7985e98b9af5aceade8ed28
+    - S-7f9727f4af385bc89267fc3af0cc4d55
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - c20521c962b778ab5cbb6de4846b2b6a859d204426a9bb3ec65b9ca30e1841bd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

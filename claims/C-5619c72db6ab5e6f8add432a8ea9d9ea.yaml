@@ -1,0 +1,45 @@
+id: C-5619c72db6ab5e6f8add432a8ea9d9ea
+class: derived_inference
+statement: An integral element X can first be multiplied by a scalar prime to 3 to
+  land in the order O_K[T], using denominator cancellation at 1+a and replacing the
+  remaining denominator by its rational norm. For any integral Y,Z, twice the relative
+  cubic norm of Y+3Z can be interpolated from norms of Y, Y+Z, Y-Z and Z with all
+  coefficients of nonconstant contributions divisible by 3. This should control the
+  second projection without constructing a new integral basis.
+uncertainty: medium
+evidence_ids:
+- E-e69f3338d7915dea93a9aa40e3021fb9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Proposed universal argument using integral closure and a cubic norm identity.
+    observed: {}
+  outcome:
+    name: Norm congruence without a second basis
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: An integral element X can first be multiplied by a scalar prime to 3 to
+        land in the order O_K[T], using denominator cancellation at 1+a and replacing
+        the remaining denominator by its rational norm. For any integral Y,Z, twice
+        the relative cubic norm of Y+3Z can be interpolated from norms of Y, Y+Z,
+        Y-Z and Z with all coefficients of nonconstant contributions divisible by
+        3. This should control the second projection without constructing a new integral
+        basis.
+  provenance:
+    evidence_ids:
+    - E-e69f3338d7915dea93a9aa40e3021fb9
+    source_ids:
+    - S-74c5540241b85160998ae56c57e9857b
+    derivation:
+      kind: calculated
+      method: Separate the even and odd coefficients of the cubic polynomial in an
+        integer parameter.
+      inputs:
+      - local-norm/precision.log and lean/NormBasis.lean
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

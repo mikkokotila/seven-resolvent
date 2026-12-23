@@ -1,0 +1,12 @@
+id: E-0d093be579fc55c38d2366cb8efa945c
+kind: statement
+summary: Which coefficient changes produce informative holdouts on this field law
+  while testing that one proven cancellation is not mistaken for universal exclusion?
+source_ids:
+- S-080577cc94bc50e9b1038e01f78a4646
+independent: false
+limitations:
+- Historical response to move 203. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-b8582b0a5b96534cb162f8a3aad5a179

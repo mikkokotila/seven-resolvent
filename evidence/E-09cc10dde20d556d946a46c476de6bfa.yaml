@@ -1,0 +1,13 @@
+id: E-09cc10dde20d556d946a46c476de6bfa
+kind: derivation
+summary: Exploratory extension through primes up to 100000 excluding 3 and 5 found
+  all 9483 first-side roots, 6297 required second-side roots and zero character conflicts
+  for chosen lifts.
+source_ids:
+- S-ef22125f88785a408200133f0b9b9bed
+independent: false
+limitations:
+- No theorem above 97. No limiting or heuristic conclusion.
+premise_claim_ids: []
+claim_ids:
+- C-9be87a33cd4254cab5d1c05d5114a205

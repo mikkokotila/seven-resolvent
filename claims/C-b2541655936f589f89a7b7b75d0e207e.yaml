@@ -1,0 +1,38 @@
+id: C-b2541655936f589f89a7b7b75d0e207e
+class: observed_fact
+statement: Deeper saved export passed 72026 declarations. Generic prime transfer with
+  cubic pilot at cutoff 97, 17/53 prime obligations, 71 cancellation and exact lost-coordinate
+  witness passed Lean and Nanoda and replay with 18704 declarations.
+uncertainty: medium
+evidence_ids:
+- E-6bf476bbc87c5b089875b1f156e1b786
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Four auxiliary claims only
+    observed: {}
+  outcome:
+    name: Projection replay
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Deeper saved export passed 72026 declarations. Generic prime transfer
+        with cubic pilot at cutoff 97, 17/53 prime obligations, 71 cancellation and
+        exact lost-coordinate witness passed Lean and Nanoda and replay with 18704
+        declarations.
+  provenance:
+    evidence_ids:
+    - E-6bf476bbc87c5b089875b1f156e1b786
+    source_ids:
+    - S-35b4c9dd39315e1eae9e947e719e5a0b
+    derivation:
+      kind: calculated
+      method: audit
+      inputs:
+      - global-cubics/pairproof.log and final6.log
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

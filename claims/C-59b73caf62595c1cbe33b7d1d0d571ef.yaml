@@ -1,0 +1,39 @@
+id: C-59b73caf62595c1cbe33b7d1d0d571ef
+class: derived_inference
+statement: The 1969 Russian work of Manin discusses Brauer equivalence on cubic hypersurfaces.
+  The modern three-cubes paper explicitly discusses the reciprocity link to Brauer–Manin.
+  There is no evidence of an overlooked universal integer impossibility theorem here.
+uncertainty: medium
+evidence_ids:
+- E-89e0231b685c551fb3fd313d6b4fbf8e
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical background. No transfer of a theorem about rational points to an
+        integer proof.
+    observed: {}
+  outcome:
+    name: Manin, Кубические гиперповерхности III
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The 1969 Russian work of Manin discusses Brauer equivalence on cubic hypersurfaces.
+        The modern three-cubes paper explicitly discusses the reciprocity link to
+        Brauer–Manin. There is no evidence of an overlooked universal integer impossibility
+        theorem here.
+  provenance:
+    evidence_ids:
+    - E-89e0231b685c551fb3fd313d6b4fbf8e
+    source_ids:
+    - S-6ab6a6884f0255ec802175c3e5b49256
+    derivation:
+      kind: reported
+      method: Read source
+      inputs:
+      - 1969 opening page and Booker–Sutherland section 3
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

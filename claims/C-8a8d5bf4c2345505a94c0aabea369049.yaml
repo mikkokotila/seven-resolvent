@@ -1,0 +1,38 @@
+id: C-8a8d5bf4c2345505a94c0aabea369049
+statement: 'Adynatos recorded UNKNOWN for ∀ a b m : ℤ, a ≡ b [ZMOD m] → ¬ m ∣ b^3-a^2
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3248e97e94b05c93ad0a70a47b59fb77
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for modbad
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded UNKNOWN for ∀ a b m : ℤ, a ≡ b [ZMOD m] → ¬ m ∣ b^3-a^2
+        → False'
+  provenance:
+    evidence_ids:
+    - E-3248e97e94b05c93ad0a70a47b59fb77
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    - S-d15500a11d0958d1b8a390e349132f45
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 907cd26d83789a85f7b468fb3cab84b7588bf2395c305a4693c10c2fededaa1f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,36 @@
+id: C-d9e4baaeaa645b5eadbe777dfe56d2c1
+statement: 'Adynatos ccf5cb7 · docs: add a verified quickstart, citation and MIT license
+  (#2)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-4d27a268f3f75ba6a0538b2cee5339fc
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos ccf5cb7 · docs: add a verified quickstart, citation and MIT
+        license (#2)'
+  provenance:
+    evidence_ids:
+    - E-4d27a268f3f75ba6a0538b2cee5339fc
+    source_ids:
+    - S-4d6ef9e892f050b3bd4dcfa354f90fe9
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - ccf5cb741a7b6f8fafc85a7a5dc50c98ce91f05c
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

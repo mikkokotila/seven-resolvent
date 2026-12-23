@@ -1,0 +1,41 @@
+id: C-3745c2129256526f97d5d290b07e4121
+class: observed_fact
+statement: All four distributed proof exports replayed independently. All 39 distinct
+  targeted tests passed. Earlier paired, validation and tower runs replayed 18722,15516
+  and 72128 declarations. Reviewed source, obtained disclosed bit-mis self-approval
+  and merged PR 53 into e9b51d448f5186fa89c468f1128411a0f82896a8. Clean main matches
+  reviewed tree. No remote CI configured.
+uncertainty: medium
+evidence_ids:
+- E-340524d25f1a551a922fc8c034c00e1f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - PR 53
+    observed: {}
+  outcome:
+    name: Remote and regression
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: All four distributed proof exports replayed independently. All 39 distinct
+        targeted tests passed. Earlier paired, validation and tower runs replayed
+        18722,15516 and 72128 declarations. Reviewed source, obtained disclosed bit-mis
+        self-approval and merged PR 53 into e9b51d448f5186fa89c468f1128411a0f82896a8.
+        Clean main matches reviewed tree. No remote CI configured.
+  provenance:
+    evidence_ids:
+    - E-340524d25f1a551a922fc8c034c00e1f
+    source_ids:
+    - S-d99f2888551c558ea616fa4ba2ecdbdf
+    derivation:
+      kind: calculated
+      method: GitHub API and local replay
+      inputs:
+      - transfer/tests53.log, tpair2.log, fresh53.recheck and PR 53
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

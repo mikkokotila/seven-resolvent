@@ -1,0 +1,22 @@
+id: E-d9929a919b8d51129ee238a10b8b734d
+kind: external
+summary: For X:x0^3+ℓ*x1^3+p*q*x2^3+q*ℓ^2*x3^3=0 with distinct primes ℓ,p,q, q≡8 (mod
+  9) and {ℓ mod 9,p mod 9}={2,5}, Lyczak, Mitankin and Uppal (2026, Remark 8.4) invoke
+  a conjecture of Colliot-Thélène to infer rational-point existence for the general
+  family.
+source_ids:
+- S-d9868bbdcb365761ba48431733893336
+- S-59dbdfff059a5c1180fc794254efe7d7
+- S-ed816e468eef52de94f4a4bd35c4826f
+- S-ddd787936d0b5298bc8a610ff17ed7dd
+- S-3ef52320547e5903a0e66625e6bf5e6a
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. Inspected Remark 8.4 on the
+  general X_{ell,p,q} family. This evidence reuses the mathematical source family
+  LMU2026 represented by E09 and E14 for section 8 source context; it is not an independently
+  observed or independently acquired confirmation of the associated claim.'
+premise_claim_ids: []
+claim_ids:
+- C-2d26b007836350909f18bf689213814a

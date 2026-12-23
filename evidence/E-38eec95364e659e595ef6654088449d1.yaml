@@ -1,0 +1,11 @@
+id: E-38eec95364e659e595ef6654088449d1
+kind: derivation
+summary: 'Lean and Nanoda verified impossibility: (t²+3)y³=t²+2'
+source_ids:
+- S-6c0ba33c4da858b89e875fc75c16dc9f
+independent: false
+limitations:
+- One control equation only.
+premise_claim_ids: []
+claim_ids:
+- C-8fcb94caa472552aa70a244fa216c0a4

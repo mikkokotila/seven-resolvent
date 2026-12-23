@@ -1,0 +1,10 @@
+id: S-66e5bd4046de554eb1b5a80e68da0352
+kind: reasoning
+title: Integrated verification
+uri: null
+date: null
+locator: cassels/integration52.log, cassels/automatic51.recheck and GitHub PR 51
+excerpt: PR 51 remained merged at the ten-minute follow-up. All 22 integration tests
+  in the five affected modules passed together without skips on main ef8cfa8250d99d733d4dec0439f2d554deb288c6.
+  The fresh automatic export independently replayed. The local main was clean.
+access: inspected

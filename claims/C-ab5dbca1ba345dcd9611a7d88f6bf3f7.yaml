@@ -1,0 +1,33 @@
+id: C-ab5dbca1ba345dcd9611a7d88f6bf3f7
+statement: 'Adynatos recorded PROVED for ∀ t y : ℤ, 0<t → y^2+2*t*y=3*t^2+1 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-70fcc7f0a84f51778988ecfff50169b0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for linear_slope
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ t y : ℤ, 0<t → y^2+2*t*y=3*t^2+1 → False'
+  provenance:
+    evidence_ids:
+    - E-70fcc7f0a84f51778988ecfff50169b0
+    source_ids:
+    - S-7793f2e48e565ca49f09a226e412c24a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 38339b17847f569d82ef3d0d22b1dbfa6cbf4aa605da850e8e7cc2bdfb49967b
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

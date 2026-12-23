@@ -1,0 +1,39 @@
+id: C-1454515b20775245b5caab2d6c5a7250
+statement: Milfoil guidance at move 46 — Fix z first and ask whether some admissible
+  forced divisor r(z) eliminates every candidate signed sum s under the registered
+  tests. The reported survivors allow z to depend on r and require sum agreement only
+  modulo M, leaving all seven integer goals UNKNOWN.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-90c983001d7057d28f08896ce581f32a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 46. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · Adaptive exclusion remains open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 46 — Fix z first and ask whether some admissible
+        forced divisor r(z) eliminates every candidate signed sum s under the registered
+        tests. The reported survivors allow z to depend on r and require sum agreement
+        only modulo M, leaving all seven integer goals UNKNOWN.
+  provenance:
+    evidence_ids:
+    - E-90c983001d7057d28f08896ce581f32a
+    source_ids:
+    - S-fda694dfd0a7578abf4cb8157f6b3f6d
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:c655cb3e03545cb740e607192686a9f0f2bfda2aac5fef7b6bc57f1d646e7b98
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

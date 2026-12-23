@@ -1,0 +1,12 @@
+id: E-6603066d2f3b5471897311a36d7b46d9
+kind: statement
+summary: Results by export, case, status and theorem · [["audit92","class4","PROVED","Checked.class4"],["audit97","class4","PROVED","Checked.class4"]]
+source_ids:
+- S-eeb829eab852575badc9bc3a296f4431
+- S-da3eb71dd142584ab696a92d3c2e1b49
+independent: false
+limitations:
+- Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+premise_claim_ids: []
+claim_ids:
+- C-9d267db0340751c4ad6657e9e33278b5

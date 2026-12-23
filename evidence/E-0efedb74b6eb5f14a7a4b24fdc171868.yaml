@@ -1,0 +1,11 @@
+id: E-0efedb74b6eb5f14a7a4b24fdc171868
+kind: statement
+summary: Which of these detects the most serious false transfer?
+source_ids:
+- S-6500898f36ae51bf9f8bd9eef0eb33ba
+independent: false
+limitations:
+- Historical response to move 143. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-96dcf89abbb15f41961f6a06d8fd8d58

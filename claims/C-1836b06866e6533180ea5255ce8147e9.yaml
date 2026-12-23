@@ -1,0 +1,45 @@
+id: C-1836b06866e6533180ea5255ce8147e9
+class: derived_inference
+statement: For 53(x³+y³)=11(2z³+1), exactly two of 27 signed residue settings pass
+  modulo nine, with (X,Y,T)=(1,1,−1) or (−1,−1,1). Z3 supports equal nonzero signed
+  cube residues and opposite binary parity.
+uncertainty: medium
+evidence_ids:
+- E-a1865922225a54ca9eb4105a2c98d9fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":0,"multiplier":1,"symbols":1000,"width":1}
+      - controls={"T":[-1,1,3],"X":[-1,0,1],"Y":[-1,0,1]}
+      - hypotheses={"mod2":{"modulus":2},"mod9":{"modulus":9}}
+      - projections={"word":{"offset":360,"terms":{"T":-11,"X":53,"Y":53}}}
+      - targets={"accepted":{"max":null,"min":1}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For 53(x³+y³)=11(2z³+1), exactly two of 27 signed residue settings pass
+        modulo nine, with (X,Y,T)=(1,1,−1) or (−1,−1,1). Z3 supports equal nonzero
+        signed cube residues and opposite binary parity.
+  provenance:
+    evidence_ids:
+    - E-a1865922225a54ca9eb4105a2c98d9fd
+    source_ids:
+    - S-684f7f37ffe8518790e27a8c9f82863d
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":0,"multiplier":1,"symbols":1000,"width":1}
+      - controls = {"T":[-1,1,3],"X":[-1,0,1],"Y":[-1,0,1]}
+      - hypotheses = {"mod2":{"modulus":2},"mod9":{"modulus":9}}
+      - projections = {"word":{"offset":360,"terms":{"T":-11,"X":53,"Y":53}}}
+      - targets = {"accepted":{"max":null,"min":1}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

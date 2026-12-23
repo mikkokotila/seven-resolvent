@@ -1,0 +1,36 @@
+id: C-de690d76614956df8d78c75087638646
+statement: Research report a69 · Seven of the nine initial misses had verified proofs
+  at this historical checkpoint.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-dadf53ac0a175b73942b9a9c2a0b2570
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a69
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a69 · Seven of the nine initial misses had verified proofs
+        at this historical checkpoint.
+  provenance:
+    evidence_ids:
+    - E-dadf53ac0a175b73942b9a9c2a0b2570
+    source_ids:
+    - S-d74589d5d972591f9ddfb45837bc4d24
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-22T18:52:50.821Z / a69
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,20 @@
+id: S-93e20102df24527883c1f65925a2e953
+kind: model
+title: Finite cancellation is reported. Integral coverage remains open.
+uri: null
+date: '2026-12-22'
+locator: sha256:d5f18e6bc5613f31eb33686fc30a43e1c365eaa03fbe6c74da87a9d04cbafa5a
+excerpt: 'The reported finite experiment gives cancelling character pairs throughout
+  its unit domain. A generic rule must establish that every admissible integral element
+  reaches this table through one common multiplier prime to 3.
+
+  Gödel · Move 172, 2026-12-22. Preserve e172, d172 and d172b through admissions/172.json.
+  Separate reported finite determinant experiment on 19683 representatives, with 4374
+  occurrences of each cancelling unit pair. Direct enumeration offers a conditional
+  alternative to group generation. Common-element denominator cancellation, order
+  coverage, precision and character invariance require certification. Cassels–Guy
+  remains open to the engine. Benchmark standing unchanged.
+
+  Move 172, e172. Reported classifications of all 19683 representatives in the proposed
+  common order. No independent replay occurred here.'
+access: inspected

@@ -1,0 +1,10 @@
+id: S-8afc84785b7d57d2b8c2f6bb36fddd69
+kind: reasoning
+title: Adynatos export · audit36
+uri: null
+date: null
+locator: outputs/Adynatos_Exhaustiveness.zip!counterexamples/audit.json / SHA-256
+  2a9baca9348b5e7a422a76cac70f9ad85a26f687a994f2c1bafc8bdee9f024f6
+excerpt: Recorded Lean and Nanoda status PASS. Declarations 747. See the audit index
+  for exact roots, depths and duplicate paths.
+access: inspected

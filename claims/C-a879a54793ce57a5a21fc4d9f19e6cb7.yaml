@@ -1,0 +1,39 @@
+id: C-a879a54793ce57a5a21fc4d9f19e6cb7
+class: derived_inference
+statement: The complete cube tables give residues {0,1} modulo 2, {0,1,2} modulo 3
+  and {0,1,8} modulo 9. Cubing preserves the residue modulo three.
+uncertainty: medium
+evidence_ids:
+- E-86a9d26a2837549aa6ad2cb9be88ea76
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - fixed={"initial":1,"symbols":2,"width":3,"word":0}
+      - controls={"multiplier":{"count":9,"start":0,"step":1}}
+      - hypotheses={"mod2":{"modulus":2},"mod3":{"modulus":3},"mod9":{"modulus":9}}
+    observed: {}
+  outcome:
+    name: computation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The complete cube tables give residues {0,1} modulo 2, {0,1,2} modulo
+        3 and {0,1,8} modulo 9. Cubing preserves the residue modulo three.
+  provenance:
+    evidence_ids:
+    - E-86a9d26a2837549aa6ad2cb9be88ea76
+    source_ids:
+    - S-fcd895a627ce55499ddb60795c598eb0
+    derivation:
+      kind: calculated
+      method: computation
+      inputs:
+      - fixed = {"initial":1,"symbols":2,"width":3,"word":0}
+      - controls = {"multiplier":{"count":9,"start":0,"step":1}}
+      - hypotheses = {"mod2":{"modulus":2},"mod3":{"modulus":3},"mod9":{"modulus":9}}
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

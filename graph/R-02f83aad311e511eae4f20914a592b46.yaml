@@ -1,0 +1,12 @@
+id: R-02f83aad311e511eae4f20914a592b46
+from: C-2951071103e55631972c6cfcccd0017a
+to: C-4054068160e1584cad5d130b7fc75c9b
+reason: The unqualified assertion covering all nine misses is superseded for the q
+  = 71 member.
+type: coupling
+spec: structural:moderate:balanced
+uncertainty: medium
+evidence_ids:
+- E-3208bd8b53505730872fc25babeaa035
+- E-e315b3d7650052cb97c3146cee7954af
+state: active

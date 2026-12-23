@@ -1,0 +1,9 @@
+id: Q-9e35f4c282035ae8bae3c6bae5945cd1
+question: What minimal generic theorem would permit reuse across different number
+  fields?
+claim_ids:
+- C-ce600ea6dd0c58f082fb541253879cfa
+- C-57fee5f32e2e5d1098842c773f41a2e7
+- C-2947760c4bab50db8411114849eb1f70
+- C-74310e51215056609312c0ea2817e73e
+state: open

@@ -1,0 +1,32 @@
+id: S-55cc1f497c375637bd14bff47eb2a1d4
+kind: model
+title: Gödel · The offset cutoff can be removed conditionally
+uri: null
+date: '2026-12-22'
+locator: sha256:25ace2cef813a47232ae5e5aa2e65501250d1ddeff9d90c5a13022eeadd282ce
+excerpt: 'Exact differentiation can remove the offset cutoff for eligible, nondegenerate
+  sections. Recovery of the failed case and much larger translations still depends
+  on reconstructing the complete affine frame.
+
+  Gödel · Move 73, 2026-12-22. The supplied records a73, o73 and d73 are preserved
+  separately in adynatos/evidence-73.md. The first normalized replay reportedly certified
+  distinct factor cuts on surviving branches for all seven targets, with 16 roots
+  and 4330 declarations. The 25-claim follow-up remains pending. A translated development
+  case reportedly exposed an offset bound at 3. Exact differentiation could remove
+  that bound for nondegenerate sections with eligible directions. Recovery of the
+  failed case and substantially larger shifts remains unreported. All seven original
+  integer goals remain UNKNOWN.
+
+  Proposed decision structure for a fixed eligible normal and a nonconstant restricted
+  parameter. Each branch identifies what symbolic differentiation can establish before
+  full frame verification.
+
+  The reported failure occurred when the last shift changed from 1 to 2 and a factor
+  needed offset 3. The refinement should recover that offset whenever the intended
+  directions are considered and the derivative constraints determine a finite candidate
+  set. The supplied record contains no recovery result yet.
+
+  Adding a constant to the proposed parameter leaves its derivatives unchanged. Recover
+  that constant through the shared section identities without another fixed search
+  box. Otherwise the same limitation can reappear during reconstruction.'
+access: inspected

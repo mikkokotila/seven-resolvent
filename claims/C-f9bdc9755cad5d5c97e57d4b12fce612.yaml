@@ -1,0 +1,37 @@
+id: C-f9bdc9755cad5d5c97e57d4b12fce612
+statement: Milfoil guidance at move 126 — Lean and Nanoda reportedly passed all five
+  auxiliary statements through 599. Independent saved-export replay and formal all-prime
+  compatibility remain outstanding.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-061eb4f06e955391a5b3ca67d1e04fb0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 126. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: The prime table through 599 passed both kernels
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 126 — Lean and Nanoda reportedly passed all five
+        auxiliary statements through 599. Independent saved-export replay and formal
+        all-prime compatibility remain outstanding.
+  provenance:
+    evidence_ids:
+    - E-061eb4f06e955391a5b3ca67d1e04fb0
+    source_ids:
+    - S-fbb3c2673da357a683ab1d2bed08751a
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:670a4de06593a2e4650206f12f784f8aceb7bb0b5d51935dd14e94cae66930f2
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

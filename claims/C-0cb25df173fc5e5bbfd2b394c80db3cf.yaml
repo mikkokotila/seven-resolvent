@@ -1,0 +1,35 @@
+id: C-0cb25df173fc5e5bbfd2b394c80db3cf
+statement: 'Adynatos recorded PROVED for ∀ u v w : ℤ, 9*w^3 + 82*u^3 = 12 - 41*v^3
+  → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-93cabf8766dd501baf4e01c93618559f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for blind5
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED for ∀ u v w : ℤ, 9*w^3 + 82*u^3 = 12 - 41*v^3
+        → False'
+  provenance:
+    evidence_ids:
+    - E-93cabf8766dd501baf4e01c93618559f
+    source_ids:
+    - S-00c095ddc3a35856be3a139ba477f530
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9c6c22adb96d17ebe167339c958fc9e752ea27f492554523a854a2471838f0bd
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

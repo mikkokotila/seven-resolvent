@@ -1,0 +1,37 @@
+id: C-69c635bf88945cb39a36e3bece302910
+statement: "Adynatos recorded PROVED for \n    (∃ x y z : ℤ, 125*x^3+355*y^3+284*z^3=2)\
+  \ ↔\n    ∃ a b : Adynatos.Pure.T ℤ, (5 ∣ a.a ∧ 1+a.b = 0 ∧ a.c = 0) ∧\n      4*b.a+b.b+18*b.c\
+  \ = 0 ∧ Adynatos.Pure.N 2 a = Adynatos.Pure.N 10 b"
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-b6f99698077355c79e7320ed5d2fcf8f
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for simultaneous
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: "Adynatos recorded PROVED for \n    (∃ x y z : ℤ, 125*x^3+355*y^3+284*z^3=2)\
+        \ ↔\n    ∃ a b : Adynatos.Pure.T ℤ, (5 ∣ a.a ∧ 1+a.b = 0 ∧ a.c = 0) ∧\n  \
+        \    4*b.a+b.b+18*b.c = 0 ∧ Adynatos.Pure.N 2 a = Adynatos.Pure.N 10 b"
+  provenance:
+    evidence_ids:
+    - E-b6f99698077355c79e7320ed5d2fcf8f
+    source_ids:
+    - S-7b16da19e55c576abffcf209da07af3a
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 9f60545de7e37dfa633ad5ecf664e8cfd44e182b83bf3c1211448abd3225bd3f
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

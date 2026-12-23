@@ -1,0 +1,11 @@
+id: S-e165e8e8061c554e9e6dccf13a91d327
+kind: reasoning
+title: Arithmetic library
+uri: null
+date: null
+locator: lean/PairLaw.lean and research/known_cubics/PairTen.lean, PairSix.lean
+excerpt: Development Lean accepts both cancellation theorems packaged as laws on arbitrary
+  pairs, and the generic exclusion using two explicit integer combinations. Application-specific
+  consequences were physically separated from the dependency graph. Clean replays
+  are in flight.
+access: inspected

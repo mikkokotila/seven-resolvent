@@ -1,0 +1,33 @@
+id: C-d357dc97fc50517996e1df31c0309c8d
+statement: Adynatos recorded PROVED for Adynatos.Forced.Result 3 390 4
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-3f5468f8422553de9875209754906d7d
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for power_3_390
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for Adynatos.Forced.Result 3 390 4
+  provenance:
+    evidence_ids:
+    - E-3f5468f8422553de9875209754906d7d
+    source_ids:
+    - S-e36370c85f3b5687ba1de3d73d0bc15f
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 1a3cac29d84b4f47498289e9cdc4d07254f4049d7f05b98b88e58da7ac46bb66
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

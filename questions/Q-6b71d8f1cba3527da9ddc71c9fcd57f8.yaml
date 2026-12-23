@@ -1,0 +1,12 @@
+id: Q-6b71d8f1cba3527da9ddc71c9fcd57f8
+question: Which exact inputs, check results and undecided cases occur in work/Global/evidence/audit.json?
+claim_ids:
+- C-fe4c18a17c57529cacfbf48fe2e249cf
+- C-356ce7a9682157d6bacce3c07496b033
+- C-e39f27f46c795837ad9a6bec2cb06762
+- C-b68647807a6955deb939a8ea146c14ca
+- C-9014200521655b48b7336c77cf1adec7
+- C-1c1e15d4594e5d11a26162696fe7036b
+- C-31466266c0205b75aaf0d4ed94aaa976
+- C-42e1c00023a65e5c911a1ad264b03aa4
+state: open

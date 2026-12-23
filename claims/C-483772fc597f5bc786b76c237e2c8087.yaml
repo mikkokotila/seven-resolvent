@@ -1,0 +1,40 @@
+id: C-483772fc597f5bc786b76c237e2c8087
+class: observed_fact
+statement: When certifying the exclusion of five-colorings of integers 1 through 161
+  without monochromatic a+b=c, Heule (2018) connects parsed and checked proof parts
+  using external diff comparisons and cat concatenation of certified cube-blocking
+  clauses.
+uncertainty: medium
+evidence_ids:
+- E-2d7f88fae17b59a8946b5e485a659ee9
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C23 of RUN-c4961e97ea064f498b655c2c8a10c1b5
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C23
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: When certifying the exclusion of five-colorings of integers 1 through
+        161 without monochromatic a+b=c, Heule (2018) connects parsed and checked
+        proof parts using external diff comparisons and cat concatenation of certified
+        cube-blocking clauses.
+  provenance:
+    evidence_ids:
+    - E-2d7f88fae17b59a8946b5e485a659ee9
+    source_ids:
+    - S-69d2dc1c11405d4fb68de806da7099d1
+    - S-23de644c16945a83a3a2efdb0600b593
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C23
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

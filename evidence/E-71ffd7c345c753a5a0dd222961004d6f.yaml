@@ -1,0 +1,12 @@
+id: E-71ffd7c345c753a5a0dd222961004d6f
+kind: statement
+summary: If the last field proof passes, what claim distinctions must be preserved
+  for assisted proof versus discovery and for the q=71 branch?
+source_ids:
+- S-a5a989ade32953f692271a5fa52f7ff9
+independent: false
+limitations:
+- Historical response to move 166. Its advice and interpretations are provisional.
+premise_claim_ids: []
+claim_ids:
+- C-625e1b138d655d0a88b26808760eb51c

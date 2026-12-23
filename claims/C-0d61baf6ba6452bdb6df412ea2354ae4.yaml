@@ -1,0 +1,39 @@
+id: C-0d61baf6ba6452bdb6df412ea2354ae4
+class: derived_inference
+statement: The verified result for 17,53 and the six further prime parameters is independent
+  confirmation of specific integer exclusions. It makes no claim to a first solution
+  of the mathematical problem and gives no conclusion for the zero-character instances
+  71 and 179.
+uncertainty: medium
+evidence_ids:
+- E-c194924c7cc658bfbfc428388f81c752
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Current merged proof record 8769588bd832ec72b048c74a7e5a72702bba448c.
+    observed: {}
+  outcome:
+    name: Limits of the confirmation
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The verified result for 17,53 and the six further prime parameters is
+        independent confirmation of specific integer exclusions. It makes no claim
+        to a first solution of the mathematical problem and gives no conclusion for
+        the zero-character instances 71 and 179.
+  provenance:
+    evidence_ids:
+    - E-c194924c7cc658bfbfc428388f81c752
+    source_ids:
+    - S-7416e8d4c5d55b08858818c249488a6a
+    derivation:
+      kind: calculated
+      method: Compare the original inputs and the hypotheses of the parameter theorem.
+      inputs:
+      - local-norm/ProofRecord.md and signed/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

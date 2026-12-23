@@ -1,0 +1,10 @@
+id: S-ac3f5d9de7ed547d8bdd15b18fda01ae
+kind: reasoning
+title: Transfer retest
+uri: null
+date: null
+locator: global-cubics/ptest3.log, Adynatos/test_pure_order.py
+excerpt: All three revised pure order tests including an eight-claim transfer batch
+  passed with Lean and Nanoda. Added affine RHS 1715, changed order, degree six, two
+  earlier proof routes and two represented controls. Pushed a3f0fd0 on PR 41.
+access: inspected

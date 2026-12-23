@@ -1,0 +1,36 @@
+id: C-059ef6fd4c865b2784cc32d7a9ea0504
+statement: Research report a1 · Independent replay accepted 13 residual impossibility
+  proofs, rejected 39 altered variants and passed 84 tests.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7212ccdd8d225006801c01da12844dea
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical project report. Exact proof outputs and later qualifications control
+        its interpretation.
+    observed: {}
+  outcome:
+    name: Adynatos research history · a1
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Research report a1 · Independent replay accepted 13 residual impossibility
+        proofs, rejected 39 altered variants and passed 84 tests.
+  provenance:
+    evidence_ids:
+    - E-7212ccdd8d225006801c01da12844dea
+    source_ids:
+    - S-0637e4a10a5857e090c4c5386df787b2
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 2026-12-19T15:02:52.941Z / a1
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

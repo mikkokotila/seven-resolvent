@@ -1,0 +1,21 @@
+id: E-cb4b4371354a5763b844c380e67b8e56
+kind: external
+summary: Definition 4.1 gives one variable per edge. Lemma 4.2 prints n d/2 variables
+  while calling d the maximum degree; for general irregular graphs that expression
+  is an upper bound rather than the edge-count equality used for regular graphs. The
+  report retains the edge-variable definition and does not use the printed equality.
+source_ids:
+- S-e5611755639f525a9a04a80b818a438a
+- S-770c08068b3851fda405a214dcba2601
+independent: false
+limitations:
+- 'Recorded evidence relation: qualifies'
+- 'Audited study-family assessment: same_study_family. Definition 4.1 and Lemma 4.2
+  of S-BW contain the two statements compared by the discrepancy record. This is a
+  within-source inconsistency in an exact count, not independent confirmation or a
+  failure of C08’s edge-variable definition.'
+- Retained as context in the export inventory only. No additional finding is inferred.
+premise_claim_ids:
+- C-65d05fb2a8bc5c5ba452413329f54e5d
+claim_ids:
+- C-bc10854cded952869bd49919debbbba5

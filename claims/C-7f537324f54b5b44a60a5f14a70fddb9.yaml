@@ -1,0 +1,35 @@
+id: C-7f537324f54b5b44a60a5f14a70fddb9
+statement: 'Adynatos recorded PROVED and UNKNOWN for ∀ x : ℤ, (0:ℤ) ∣ x^2-2 → False'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-7bc08f256ebd56509e0f35446ca9955a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+        search.
+    observed: {}
+  outcome:
+    name: Recorded outcome for divzero
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos recorded PROVED and UNKNOWN for ∀ x : ℤ, (0:ℤ) ∣ x^2-2 → False'
+  provenance:
+    evidence_ids:
+    - E-7bc08f256ebd56509e0f35446ca9955a
+    source_ids:
+    - S-9d2a6ef1dbc756649d0e7d09ee8e9205
+    - S-f058ae949df254bda628c06098b052ea
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 8f05eb2d1c522dc1c6504e69c4bd0944872b869909d5d42350a8dc4ba24c83d8
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

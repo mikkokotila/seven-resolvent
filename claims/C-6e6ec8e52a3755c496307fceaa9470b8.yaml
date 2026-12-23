@@ -1,0 +1,42 @@
+id: C-6e6ec8e52a3755c496307fceaa9470b8
+class: derived_inference
+statement: For M=5135130 and a seed d=1 or 17, arbitrarily large r have bijective
+  cubing and r≡1 mod 3Md. For every such positive r, arbitrarily large positive z
+  have a negative s with r dividing s, s dividing k−z³, sign and height satisfied,
+  and a compatible family at all moduli whose sums equal s modulo M. Verified on the
+  seven and two controls in 9 roots and 17994 declarations.
+uncertainty: medium
+evidence_ids:
+- E-17d07e737b42516189de8a7373a3d900
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Verified by Lean and Nanoda plus separate replay. The order is for every eligible
+        r then arbitrarily large z.
+    observed: {}
+  outcome:
+    name: All-shifts test
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: For M=5135130 and a seed d=1 or 17, arbitrarily large r have bijective
+        cubing and r≡1 mod 3Md. For every such positive r, arbitrarily large positive
+        z have a negative s with r dividing s, s dividing k−z³, sign and height satisfied,
+        and a compatible family at all moduli whose sums equal s modulo M. Verified
+        on the seven and two controls in 9 roots and 17994 declarations.
+  provenance:
+    evidence_ids:
+    - E-17d07e737b42516189de8a7373a3d900
+    source_ids:
+    - S-a2bffb19a18b50e49a0ac0d9c6c0451d
+    derivation:
+      kind: calculated
+      method: Lean proof by CRT construction
+      inputs:
+      - offsets/surviving/audit.json
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

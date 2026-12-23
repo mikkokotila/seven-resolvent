@@ -1,0 +1,8 @@
+id: S-ad68d93016335df5aa61e258dc3333c2
+kind: reasoning
+title: Canary handoff inventory · ask
+uri: null
+date: null
+locator: RUN-5d0145f3e5864d72be53040492b9568e / 7a39d821aab546e863a01ec66841738051926667da67a0ea46a1c2fdf62d515e
+excerpt: '{"supported":["C01","C02","C03","C04","C05","C06","C07","C09","C10","C12","C15","C17","C20","C21","C22","C23","C24","C26"],"withheld":["C08","C11","C13","C14","C16","C18","C19","C25"],"additional_context":["lit2_e8","lit2_e27","lit2_e28","lit2_e29"]}'
+access: inspected

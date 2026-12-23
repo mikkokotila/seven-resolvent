@@ -1,0 +1,35 @@
+id: C-5b9a109362ad5868b8e9d9a77b078d0b
+statement: Adynatos recorded PROVED for SignedCubes.ProperCover 627
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-429617edaeac5e0eb824dc4e1027e005
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Stored Lean and Nanoda result for the exact statement, including all hypotheses.
+    observed: {}
+  outcome:
+    name: Recorded outcome for 627
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Adynatos recorded PROVED for SignedCubes.ProperCover 627
+  provenance:
+    evidence_ids:
+    - E-429617edaeac5e0eb824dc4e1027e005
+    source_ids:
+    - S-a5f892f80c4d5440b8dca9fca5cb90ad
+    - S-a031d7339a385293b484aefdd1143062
+    - S-f02d4a23efc65ec6a4d93029f30bdef2
+    derivation:
+      kind: reported
+      method: Exact statement grouping
+      inputs:
+      - 7989e11630f09189ce5ccaf2b7d32636ffdcbfc2b1d3d83bbfe02940bf453bb5
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

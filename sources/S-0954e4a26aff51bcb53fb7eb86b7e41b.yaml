@@ -1,0 +1,21 @@
+id: S-0954e4a26aff51bcb53fb7eb86b7e41b
+kind: model
+title: The exact conditions survive scaling for all seven targets
+uri: null
+date: '2026-12-21'
+locator: sha256:0d9f196e96e3b00067893de3ad4db012892a2525fc000f0d88cc021a7d28b063
+excerpt: 'Accept an impossibility claim only when a checked proof covers every original
+  integer case and identifies exactly where integrality prevents the contradiction
+  from extending to known scaled witnesses.
+
+  Adynatos move 05, admitted 2026-12-21. Supplied Lean 4.37 and Nanoda reports establish
+  the exact integer equivalence, automatic parity and simultaneous satisfaction of
+  the exact conditions at arbitrarily large primitive scales for k in {114,390,627,633,732,921,975}.
+  Controls 3 and 6 pass at d=1. All seven denominator-one questions remain open. The
+  proposed universal acceptance rule requires explicit use of the original integer
+  domain and exhaustive proof. Four scoped records are indexed in adynatos/evidence-05.md
+  against admissions/05.json. Earlier evidence files are preserved.
+
+  The supplied Adynatos move 05 reports distinguish verified equivalence, successful
+  scaled witnesses and the unresolved integer question.'
+access: inspected

@@ -1,0 +1,38 @@
+id: C-8fe316d9b03f5f648f2acff5294f1cdc
+class: derived_inference
+statement: Atserias and Kolaitis (2025) define the transportation property of a nontrivial
+  positive commutative monoid as the existence of a matrix realizing any finite prescribed
+  row and column margins whose totals agree.
+uncertainty: medium
+evidence_ids:
+- E-7f877e5acda4582298254682be9ccdd8
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Scope as stated in C22 of RUN-5d0145f3e5864d72be53040492b9568e
+    observed: {}
+  outcome:
+    name: Reviewed mathematical claim C22
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Atserias and Kolaitis (2025) define the transportation property of a nontrivial
+        positive commutative monoid as the existence of a matrix realizing any finite
+        prescribed row and column margins whose totals agree.
+  provenance:
+    evidence_ids:
+    - E-7f877e5acda4582298254682be9ccdd8
+    source_ids:
+    - S-a6fb8acfc90452d1b607eb84cbadba71
+    - S-aa0c4c87bf75510aaeb15864acbf2ce0
+    derivation:
+      kind: reported
+      method: Canary source audit
+      inputs:
+      - C22
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

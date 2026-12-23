@@ -1,0 +1,10 @@
+id: S-d457839fcf3c526aa350bba3449bf99d
+kind: conversation
+title: Adynatos PR 31
+uri: null
+date: null
+locator: research/godel
+excerpt: Published non-draft PR 31 as mikkokotila, 15b7e09 on 9c29f8c. Validate against
+  an intentionally wrong rational witness in a temporary copy and verify the proof
+  and open goal manifests before merge.
+access: inspected

@@ -1,0 +1,39 @@
+id: C-c9e17331843f5f00b784da3f55875b23
+class: derived_inference
+statement: Nine pure tests passed. Reversing equation order preserved the chosen contradiction
+  technique in three systems. Exact multiplier identities were checked, malformed
+  and tampered plans rejected. The local section search discovered slopes 2 and 3
+  for the impossible cubic and 22 and 17 on its mixed translation.
+uncertainty: medium
+evidence_ids:
+- E-03fac9923dbc54fea43574e1eda56f05
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Python checks and a standalone Lean section check, combined replay pending
+    observed: {}
+  outcome:
+    name: Controls
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Nine pure tests passed. Reversing equation order preserved the chosen
+        contradiction technique in three systems. Exact multiplier identities were
+        checked, malformed and tampered plans rejected. The local section search discovered
+        slopes 2 and 3 for the impossible cubic and 22 and 17 on its mixed translation.
+  provenance:
+    evidence_ids:
+    - E-03fac9923dbc54fea43574e1eda56f05
+    source_ids:
+    - S-39ad1efc4e0a5e1988a47c294d3efef0
+    derivation:
+      kind: calculated
+      method: Checked test log and proposed coefficients
+      inputs:
+      - test_reductions.py and engine/linear_patches.py
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

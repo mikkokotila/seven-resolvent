@@ -1,0 +1,24 @@
+id: E-e7e23aade07d59cda83e6aea3c45719a
+kind: external
+summary: A common root modulo the least common multiple satisfies every prescribed
+  lower-modulus congruence because polynomial roots are preserved by reduction.
+source_ids:
+- S-6c5b652d04915c3cb2db2b9747351dc5
+- S-73e5bf809335564f952140e3c420c08b
+- S-1ec9c355474e55b289fbb6fa1195f9ab
+- S-000c3498b0805aa68714c2457bfc7e8c
+- S-59c6e3d4df2350a2a05e50b81ac12733
+- S-60c9f568c58752adafef384d18e2bdff
+- S-84c299ff3fbe5fa49689a3e48430c70a
+- S-6ee0ddf5a1b25df7a7e132e563751bad
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. L03 correctly uses C05 to reduce
+  one least-common-multiple root to every specified lower modulus in C06. The row
+  reuses the named source construction/example rather than adding an independent investigation.
+  Its source-bound reason, prerequisite direction, structural:strong:outward specification
+  and low ordinal uncertainty agree with the inspected deduction.'
+premise_claim_ids:
+- C-6730084856655c1ebf25fe47525ddc28
+claim_ids: []

@@ -1,0 +1,17 @@
+id: E-85c62a3bb6845a2a9d7ada333d67129a
+kind: external
+summary: Theorem 1 concerns derivability from the specified finite clause axioms,
+  with extension excluded in its calculus.
+source_ids:
+- S-e582f4035c605747b15571f9e845b7da
+independent: false
+limitations:
+- 'Recorded evidence relation: supports'
+- 'Audited study-family assessment: same_study_family. The original-source passage
+  identifies a result or verification stage within the family also represented by
+  other retained evidence rows. The row does not provide an additional independent
+  study family; same-family status is separate from the claim’s source fidelity or
+  uncertainty.'
+premise_claim_ids: []
+claim_ids:
+- C-02b8968ff5ce5100bc8e59739fb98188

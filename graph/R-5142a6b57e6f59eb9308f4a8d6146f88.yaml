@@ -1,0 +1,11 @@
+id: R-5142a6b57e6f59eb9308f4a8d6146f88
+from: C-78010aeeb336590d8da3f395c8a6b499
+to: C-3cc42c8af031540385442d8a0d697bd2
+type: dependency
+spec: structural:strong:outward
+reason: Equation (4.6) supplies the unit/unit term D(b,c) in the recommended decomposition
+  at the ramified prime 3.
+uncertainty: medium
+evidence_ids:
+- E-ebc121fb1d2c55b9b7d5e7177555a761
+state: active

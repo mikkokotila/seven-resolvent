@@ -1,0 +1,36 @@
+id: C-e1790de2d54d5639b8ef3074f50ca271
+statement: 'Adynatos d08686c · feat: refine residue checks for descent and quadratic
+  divisors (#26)'
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-e2a4184175f25e4f95650c6044babc1a
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - The commit establishes the implementation checkpoint. A commit title alone
+        cannot certify an exclusion.
+    observed: {}
+  outcome:
+    name: Adynatos source history
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: 'Adynatos d08686c · feat: refine residue checks for descent and quadratic
+        divisors (#26)'
+  provenance:
+    evidence_ids:
+    - E-e2a4184175f25e4f95650c6044babc1a
+    source_ids:
+    - S-09707e5d59f150f98624a8aadbac7d75
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - d08686cd81da0fc175b37bc9da44facc6da9cdba
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,46 @@
+id: C-4cb9cb5c204054828f3379dc1e9bcb91
+statement: The first corrected audit marked C14 supported within its stated scope.
+  For a x^3+b y^3+c z^3=d with nonzero integer a,b,c,d, let theta^3=a^2 b and eta^3=a^2
+  c generate distinct cubic fields K and L; the norm rewrite derived from Lyczak-Mitankin-Uppal
+  (2026) and Hirakawa (2023) proves integral nonrepresentation if exhaustive descriptions
+  of N_K(ax+theta y)=a^2(d-c z^3) and N_L(ax+eta z)=a^2(d-b y^3) have no solution
+  pair sharing the same integer x,y,z.
+class: observed_fact
+uncertainty: medium
+evidence_ids:
+- E-84b550cec9385679ab3e210b0cd6b8a0
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Audit status only. The investigation was interrupted before the second correction
+        was audited.
+    observed: {}
+  outcome:
+    name: Canary transfer review · C14
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: The first corrected audit marked C14 supported within its stated scope.
+        For a x^3+b y^3+c z^3=d with nonzero integer a,b,c,d, let theta^3=a^2 b and
+        eta^3=a^2 c generate distinct cubic fields K and L; the norm rewrite derived
+        from Lyczak-Mitankin-Uppal (2026) and Hirakawa (2023) proves integral nonrepresentation
+        if exhaustive descriptions of N_K(ax+theta y)=a^2(d-c z^3) and N_L(ax+eta
+        z)=a^2(d-b y^3) have no solution pair sharing the same integer x,y,z.
+  provenance:
+    evidence_ids:
+    - E-84b550cec9385679ab3e210b0cd6b8a0
+    source_ids:
+    - S-bafcd7beda0b5be5b8135834a1da1785
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - 72b977a496c6c0b24c72c3f1b1f922472409409bccda273fca094f3d2c6e1852 / C14 / W4388788894-p0008,
+        W4388788894-p0009, W4388788894-p0012, W3044071473-p0003, W3044071473-p0006,
+        W3044071473-p0028, W3044071473-p0040
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

@@ -1,0 +1,14 @@
+id: E-b95390d65d7f5efbb7e7b50dddbe3146
+kind: external
+summary: The Russian-language survey by Manin and Panchishkin explicitly warns that
+  the local-global principle can fail for cubic forms. Use this to separate local
+  from global tests.
+source_ids:
+- S-22a433b93d4552a7a3b945296a94fe4d
+independent: false
+limitations:
+- Indexed Russian passage and publication metadata. No historical priority claim or
+  source for the specific new affine examples.
+premise_claim_ids: []
+claim_ids:
+- C-2f945b85d00358d7b274b291471fc029

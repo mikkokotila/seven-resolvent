@@ -1,0 +1,37 @@
+id: C-a34d9d4217585d6cb9c71e7aeffdbd2a
+statement: Milfoil guidance at move 94 — C1 and C2 make the discriminant decisive
+  for a fixed divisor and coordinate. Global impossibility still requires exhaustive
+  coverage of every admissible candidate.
+class: observed_fact
+uncertainty: high
+evidence_ids:
+- E-6618a0ca4ed6507eaee5bd843bda19fd
+state: active
+envelope:
+  scope:
+    asserted:
+      conditions:
+      - Historical response to move 94. Its advice and interpretations are provisional.
+    observed: {}
+  outcome:
+    name: Gödel · An exact candidate test leaves global coverage open
+  assertion:
+    relation: descriptive
+    value:
+      type: qualitative
+      text: Milfoil guidance at move 94 — C1 and C2 make the discriminant decisive
+        for a fixed divisor and coordinate. Global impossibility still requires exhaustive
+        coverage of every admissible candidate.
+  provenance:
+    evidence_ids:
+    - E-6618a0ca4ed6507eaee5bd843bda19fd
+    source_ids:
+    - S-a1a9bde77f4e5113b2b628cbeebf2ede
+    derivation:
+      kind: reported
+      method: Retrospective extraction
+      inputs:
+      - sha256:f219fbe00755678a4145efa29b1307eda2753f254c59a7e8bbcb11468666a634
+edition:
+  submission_id: RUN-9b81a9d9591e5c69a81c5bbd723d1fe9
+  number: 1

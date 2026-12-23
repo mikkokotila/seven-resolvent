@@ -1,0 +1,13 @@
+id: E-a6513b858130575fa7f74fa81ba9bf8a
+kind: statement
+summary: Results by export, case, status and theorem · [["audit109","pos627","UNKNOWN",null],["audit118","pos627","UNKNOWN",null]]
+source_ids:
+- S-b5c851e679a05014b70599f852233db9
+- S-a0656e137ad152c4882f86b796911b92
+independent: false
+limitations:
+- Only the printed statement with all hypotheses. UNKNOWN records an unsuccessful
+  search.
+premise_claim_ids: []
+claim_ids:
+- C-34042c436eff58ac9eaccae4bf94cfe9
